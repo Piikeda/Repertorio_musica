@@ -1,2436 +1,4165 @@
-const REPERTORIO =
+const MUSICA =
 [
    {
+      "id":1,
       "musica":"take on me",
       "genero":"Pop Internacional",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"A-há"
+      "interprete":"A-há",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":2,
       "musica":"Anunciação",
       "genero":"Forró",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Alceu Valenca"
+      "interprete":"Alceu Valenca",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":3,
       "musica":"Beija flor",
       "genero":"Forró",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Alceu Valenca"
+      "interprete":"Alceu Valenca",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":4,
       "musica":"La Belle De Jour",
       "genero":"Forró",
-      "genero2":"null",
+      "genero2":"Raiz",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Alceu Valenca"
+      "interprete":"Alceu Valenca",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":5,
       "musica":"Tocando em frente",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Almir Sater"
+      "interprete":"Almir Sater",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":6,
       "musica":"Agamamou",
       "genero":"Pagode",
       "genero2":"Samba",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"art popular"
+      "interprete":"art popular",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":7,
       "musica":"Dormi na praça",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Cifra",
-      "interprete":"Bruno e Marrone"
+      "interprete":"Bruno e Marrone",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":8,
       "musica":"Programa de fim de semana",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Bruno e Marrone"
+      "interprete":"Bruno e Marrone",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":9,
       "musica":"Eu vou estar",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Capital Inicial"
+      "interprete":"Capital Inicial",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":10,
       "musica":"Passageiro",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Capital Inicial"
+      "interprete":"Capital Inicial",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":11,
       "musica":"Cai a noite",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Capital Inicial"
+      "interprete":"Capital Inicial",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":12,
       "musica":"Exagerado",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Cazuza"
+      "interprete":"Cazuza",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":13,
       "musica":"Ciumenta",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Cesar Menotti e Fabiano"
+      "interprete":"Cesar Menotti e Fabiano",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":14,
       "musica":"Como um anjo",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Cesar Menotti e Fabiano"
+      "interprete":"Cesar Menotti e Fabiano",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":15,
       "musica":"Leilao",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Cesar Menotti e Fabiano"
+      "interprete":"Cesar Menotti e Fabiano",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":16,
       "musica":"Baby can i hold you",
       "genero":"Pop Internacional",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Chapman"
+      "interprete":"Chapman",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":17,
       "musica":"Proibida pra mim",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Charlie Brown"
+      "interprete":"Charlie Brown",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":18,
       "musica":"Só os loucos sabem",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Charlie Brown"
+      "interprete":"Charlie Brown",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":19,
       "musica":"Zoio de lula",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Ska",
       "conhecimento":"Memória",
-      "interprete":"Charlie Brown"
+      "interprete":"Charlie Brown",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":20,
       "musica":"Jorge Maravilha",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Chico Buarque"
+      "interprete":"Chico Buarque",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":21,
       "musica":"Evidencias",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
-      "interprete":"Chitaozinho e xororo"
+      "interprete":"Chitaozinho e xororo",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":22,
       "musica":"Regina lets Go",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"CPM22"
+      "interprete":"CPM22",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":23,
       "musica":"Nova York",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Cristhian e Ralf"
+      "interprete":"Cristhian e Ralf",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":24,
       "musica":"eu me amarrei",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Daniel"
+      "interprete":"Daniel",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":25,
       "musica":"Space Oddty",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"Cifra",
-      "interprete":"David Bowie"
+      "interprete":"David Bowie",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":26,
       "musica":"Oceano",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
-      "interprete":"Djavan"
+      "interprete":"Djavan",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":27,
       "musica":"Samurai",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"Jazz",
       "conhecimento":"Memória",
-      "interprete":"Djavan"
+      "interprete":"Djavan",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":28,
       "musica":"se",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Djavan"
+      "interprete":"Djavan",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":29,
       "musica":"sina",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Djavan"
+      "interprete":"Djavan",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":30,
       "musica":"Te devoro",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"Calma",
       "conhecimento":"Memória",
-      "interprete":"Djavan"
+      "interprete":"Djavan",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":31,
       "musica":"Flor de Lis",
       "genero":"MPB",
       "genero2":"Samba",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Djavan"
+      "interprete":"Djavan",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":32,
       "musica":"Flor do medo",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Djavan"
+      "interprete":"Djavan",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":33,
       "musica":"i cant help falling in love with you",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
-      "interprete":"Elvis Presley"
+      "interprete":"Elvis Presley",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":34,
       "musica":"Eu que nao amo voce",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Calma",
       "conhecimento":"Memória",
-      "interprete":"Engenheiros"
+      "interprete":"Engenheiros",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":35,
       "musica":"Easy",
       "genero":"Pop Internacional",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Faith no More"
+      "interprete":"Faith no More",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":36,
       "musica":"Flor de Liz",
       "genero":"Forró",
-      "genero2":"null",
+      "genero2":"Universitário",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Falamansa"
+      "interprete":"Falamansa",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":37,
       "musica":"Xote dos milagres",
       "genero":"Forró",
-      "genero2":"null",
+      "genero2":"Universitário",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Falamansa"
+      "interprete":"Falamansa",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":38,
       "musica":"Esperando na janela",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"Forró",
       "conhecimento":"null",
-      "interprete":"Gilberto Gil"
+      "interprete":"Gilberto Gil",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":39,
       "musica":"Sitio do Pica Pau Amarelo",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
-      "interprete":"Gilberto Gil"
+      "interprete":"Gilberto Gil",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":40,
       "musica":"A novidade",
       "genero":"Reggae",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Gilberto Gil"
+      "interprete":"Gilberto Gil",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":41,
       "musica":"Vamos fugir",
       "genero":"Reggae",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Gilberto Gil"
+      "interprete":"Gilberto Gil",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":42,
       "musica":"Knock on a heavens doors",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Guns n Roses"
+      "interprete":"Guns n Roses",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":43,
       "musica":"Patience",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Guns n Roses"
+      "interprete":"Guns n Roses",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":44,
       "musica":"Sweet Child o Mine",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Guns n Roses"
+      "interprete":"Guns n Roses",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":45,
       "musica":"Radioactive",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Imagine Dragons"
+      "interprete":"Imagine Dragons",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":46,
       "musica":"Stand by me",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"John Lennon"
+      "interprete":"John Lennon",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":47,
       "musica":"Do you wanna dance",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Johnny Rivers"
+      "interprete":"Johnny Rivers",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":48,
       "musica":"Secret agent man",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Johnny Rivers"
+      "interprete":"Johnny Rivers",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":49,
       "musica":"Pais tropical - fio maravilha - taj mahal",
       "genero":"MPB",
       "genero2":"Samba rock",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Jorge Ben"
+      "interprete":"Jorge Ben Jor",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
-      "musica":"Umbabarauma",
+      "id":50,
+      "musica":"umbabarauma",
       "genero":"MPB",
       "genero2":"Samba",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Jorge Ben"
+      "interprete":"Jorge Ben Jor",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":51,
       "musica":"Mais que nada",
       "genero":"Samba rock",
       "genero2":"Samba",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Jorge Ben"
+      "interprete":"Jorge Ben Jor",
+      "conteudo":"",
+      "link":"https://www.youtube.com/watch?v=xQOCfau91xM",
+      "linkKaraoke":""
    },
    {
+      "id":52,
       "musica":"Menina mulher da pele preta",
       "genero":"Samba rock",
       "genero2":"Samba",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Jorge Ben"
+      "interprete":"Jorge Ben Jor",
+      "conteudo":"",
+      "link":"https://www.youtube.com/watch?v=xQOCfau91xM",
+      "linkKaraoke":""
    },
    {
+      "id":53,
       "musica":"Minha menina",
       "genero":"Samba rock",
       "genero2":"Samba",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Jorge Ben"
+      "interprete":"Jorge Ben Jor",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":54,
       "musica":"O telefone tocou novamente",
       "genero":"Samba rock",
       "genero2":"Samba",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Jorge Ben"
+      "interprete":"Jorge Ben Jor",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":55,
       "musica":"Facil",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Jota Quest"
+      "interprete":"Jota Quest",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":56,
       "musica":"Temporal de amor",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Leandro e Leonardo"
+      "interprete":"Leandro e Leonardo",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":57,
       "musica":"A sua maneira",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Legião Urbana"
+      "interprete":"Capital Inicial",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":58,
       "musica":"Hoje a noite não tem luar",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Legião Urbana"
+      "interprete":"Legião Urbana",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":59,
       "musica":"Pais e filhos",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Legião Urbana"
+      "interprete":"Legião Urbana",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":60,
       "musica":"Quase sem querer",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Legião Urbana"
+      "interprete":"Legião Urbana",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":61,
       "musica":"Sera",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Legião Urbana"
+      "interprete":"Legião Urbana",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":62,
       "musica":"Tempo perdido",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Legião Urbana"
+      "interprete":"Legião Urbana",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":63,
       "musica":"O Vento",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Indie",
       "conhecimento":"Memória",
-      "interprete":"Los Hermanos"
+      "interprete":"Los Hermanos",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":64,
       "musica":"Robocop Gay",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Irreverente",
       "conhecimento":"Memória",
-      "interprete":"Mamonas"
+      "interprete":"Mamonas",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":65,
       "musica":"Vira vira",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Irreverente",
       "conhecimento":"Memória",
-      "interprete":"Mamonas"
+      "interprete":"Mamonas",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":66,
       "musica":"tentei te esquecer",
       "genero":"Sertanejo",
-      "genero2":"null",
+      "genero2":"Raiz",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"Matogrosso e Mathias"
+      "conhecimento":null,
+      "interprete":"Matogrosso e Mathias",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":67,
       "musica":"Suedehead",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
-      "interprete":"Morrisey"
+      "interprete":"Morrisey",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":68,
       "musica":"Andei so",
       "genero":"Reggae",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Nando Reis"
+      "interprete":"Nando Reis",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":69,
       "musica":"Por ande andei",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Nando Reis"
+      "interprete":"Nando Reis",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":70,
       "musica":"Liberdade pra dentro da cabeça",
-      "genero":"Forró",
-      "genero2":"null",
+      "genero":"Reggae",
+      "genero2":"Nacional",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Natiruts"
+      "interprete":"Natiruts",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":71,
       "musica":"Astronauta de Marmore",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Nenhum de nos"
+      "interprete":"Nenhum de nos",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":72,
       "musica":"Camila",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Nenhum de nos"
+      "interprete":"Nenhum de nos",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":73,
       "musica":"Razoes e emoções",
-      "genero":"Rock",
-      "genero2":"null",
+      "genero":"Hardcore",
+      "genero2":"Emocore",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Nx Zero"
+      "interprete":"NX Zero",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":74,
       "musica":"Pescador de ilusões",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"O Rappa"
+      "interprete":"O Rappa",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":75,
       "musica":"wonderwall",
-      "genero":"Classic Rock",
-      "genero2":"null",
-      "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"Oasis"
+      "genero":"Rock",
+      "genero2":"Britanico",
+      "tipo":"Calma",
+      "conhecimento":"Cifra",
+      "interprete":"Oasis",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":76,
       "musica":"Black",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Pearl Jam"
+      "interprete":"Pearl Jam",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":77,
       "musica":"Como que ode pode abandonar eu",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Irreverente",
       "conhecimento":"Memória",
-      "interprete":"Pedra Leticia"
+      "interprete":"Pedra Leticia",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":78,
       "musica":"Sozinho",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"Calma",
       "conhecimento":"Memória",
-      "interprete":"Peninha"
+      "interprete":"Peninha",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":79,
       "musica":"Cheia de manias",
       "genero":"Pagode",
       "genero2":"Samba",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Raça Negra"
+      "interprete":"Raça Negra",
+      "conteudo":"F#m\n   Cheia de manias\nE\n  Toda dengosa\nF#m\n   Menina bonita\nE\n  Sabe que é gostosa\nF#m\n   Com esse seu jeito\n                   E\nFaz o que quer de mim\n                  F#m\nDomina o meu coração\n\nEu fico sem saber o que fazer\nE\n  Quero te deixar\n           F#m       E\nVocê não quer, não quer\n\n[Refrão]\n\n           F#m\nEntão me ajude a segurar\n      E\nEssa barra que é gostar de você\n           F#m\nEntão me ajude a segurar\n      E                       \nEssa barra que é gostar de você\n\n  F#m\nHiê!\n              E\nDidididididiê\n            F#m\nDidididididiê ê ê\n              E\nDidididididiê\n\n[Segunda Parte]\n\nF#m                              \n   Estou na sua casa quero ir pro \n   E\nCinema você não gosta\nF#m                            E\n   Um motelzinho você fecha a porta\n\n[Refrão]\n\n           F#m\nEntão me ajude a segurar\n      E\nEssa barra que é gostar de você\n           F#m\nEntão me ajude a segurar\n      E                      \nEssa barra que é gostar de você\n\n  F#m\nHiê!\n              E\nDidididididiê\n            F#m\nDidididididiê ê ê\n              E\nDidididididiê",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":80,
       "musica":"Cowboy fora da ley",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Raul Seixas"
+      "interprete":"Raul Seixas",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":81,
       "musica":"sapato 36",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Raul Seixas"
+      "interprete":"Raul Seixas",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":82,
       "musica":"creep 1",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"readiohead"
+      "interprete":"readiohead",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":83,
       "musica":"Garçom",
       "genero":"Brega",
       "genero2":"null",
       "tipo":"Irreverente",
       "conhecimento":"null",
-      "interprete":"Reginaldo Rossi"
+      "interprete":"Reginaldo Rossi",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":84,
       "musica":"Ciume",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Roberto Carlos"
+      "interprete":"Roberto Carlos",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":85,
       "musica":"Estradas de santos",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Roberto Carlos"
+      "interprete":"Roberto Carlos",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":86,
       "musica":"Eu te amo",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Roberto Carlos"
+      "interprete":"Roberto Carlos",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":87,
       "musica":"Wisky a gogo",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Roupa Nova"
+      "interprete":"Roupa Nova",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":88,
       "musica":"Bruguesinha",
       "genero":"MPB",
       "genero2":"Samba",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Seu Jorge"
+      "interprete":"Seu Jorge",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":89,
       "musica":"Carolina",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Seu Jorge"
+      "interprete":"Seu Jorge",
+      "conteudo":"Intro: E7(9+)   A7(13)\n\nE7(9+)                    \n  Carolina é uma menina bem \n                   A7(13)\ndifícil de esquecer.\nAndar bonito e um brilho no \nE7(9+)\nolhar\nTem um jeito adolescente que me \n         A7(13)\nfaz enlouquecer\nE um molejo que não vou te \n  E7(9+)\nenganar\nMaravilha feminina, meu docinho \n  A7(13)\nde pavê\n                          E7(9+)\nInteligente ela é muito sensual\nTe confesso que estou apaixonado\n    A7(13)\n por você\n\n                        G7(13)\nCarolina isso é muito natural\n                         F#7(13)\nO Carolina eu preciso de você\n       F7(13)                   \nO Carolina não vou suportar não \n    E7(9+)\nte ver\n\nF7(9+) E7(9+)  G7(13)\n                         F#7(13)\nO Carolina eu preciso te falar\n      F7(13)           ( E7(9+)   \nO Carolina eu vou amar você\nF7(9+)  ) 2x\n\n\nE7(13)                    \n  De segunda a segunda fico \n            A7(13)\nlouco pra te ver\nQuando eu te ligo você quase \n     E7(9+)\nnunca está\nIsso era outra coisa que eu \n         A7(13)\nqueria te dizer\nNão temos tempo então melhor \n        E7(9+)\ndeixar pra lá\nA princípio no Domingo o que \n         A7(13)\nvocê quer fazer?\nFaça um pedido que eu irei \n   E7(9+)\nrealizar\nOlha aí amigo eu digo que ela só\n       A7(13)\n me dá prazer\n\n\n                         G7(13)\nEssa mina Carolina é de abalar  \n(ôôii)\nPágina 1 / 2\n                         F#7(13)\nO Carolina eu preciso de você\n       F7(13)                   \nO Carolina não vou suportar não \n    E7(9+)\nte ver\n\nF7(9+) E7(9+)  G7(13)\n                         F#7(13)\nO Carolina eu preciso te falar\n      F7(13)           ( E7(9+)   \nO Carolina eu vou amar você.\nF7(9+)  ) 3x\n\n\nE7(9+)\n\n     C7M                      \nCarolina eu preciso te \nBm7(11)\nencontrar\n     Am7(11)             Em7(9)\nCarolina me sinto muito só\n     C7M               Bm7(11)\nCarolina preciso te dizer\n       Am7(11)              \nO Carolina eu só quero amar \n   Em7(9)\nvocê.\n\n(  C7M  Bm7  Am7(11)  Em7(9) )\nCarol, Carol, Carol,\nCarol, Carol, Carol, Carol\n",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":90,
       "musica":"Tive razão",
       "genero":"MPB",
       "genero2":"Samba",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Seu Jorge"
+      "interprete":"Seu Jorge",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":91,
       "musica":"O meu sangue ferve por voce",
       "genero":"Brega",
       "genero2":"null",
       "tipo":"Irreverente",
       "conhecimento":"null",
-      "interprete":"Sidney Magal"
+      "interprete":"Sidney Magal",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":92,
       "musica":"Jack Tequila",
       "genero":"Reggae",
       "genero2":"null",
-      "tipo":"Baladinha",
+      "tipo":"Ska",
       "conhecimento":"Memória",
-      "interprete":"Skank"
+      "interprete":"Skank",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":93,
       "musica":"Resposta",
       "genero":"Rock",
       "genero2":"Nacional",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Skank"
+      "interprete":"Skank",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":94,
       "musica":"Que se chama amor",
       "genero":"Pagode",
       "genero2":"Samba",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Só pra Contrariar"
+      "interprete":"Só pra Contrariar",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":95,
       "musica":"creep 2",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Stone Temple Pilots"
+      "interprete":"Stone Temple Pilots",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":96,
       "musica":"all my love",
       "genero":"Classic Rock",
-      "genero2":"null",
+      "genero2":"Britanico",
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
-      "interprete":"the beatles"
+      "interprete":"the beatles",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":97,
       "musica":"Black Bird",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"the beatles"
+      "interprete":"the beatles",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":98,
       "musica":"help",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"the beatles"
+      "interprete":"the beatles",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":99,
       "musica":"i want hold your hand",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"the beatles"
+      "interprete":"the beatles",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":100,
       "musica":"if i feel",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"the beatles"
+      "interprete":"the beatles",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":101,
       "musica":"in my life",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"the beatles"
+      "interprete":"the beatles",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":102,
       "musica":"Love me do",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"the beatles"
+      "interprete":"the beatles",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":103,
       "musica":"Ring of fire",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"Country",
       "conhecimento":"Memória",
-      "interprete":"the beatles"
+      "interprete":"the beatles",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":104,
       "musica":"she loves you",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"the beatles"
+      "interprete":"the beatles",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":105,
       "musica":"while my gitar gently weeps",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"the beatles"
+      "interprete":"the beatles",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":106,
       "musica":"you`ve got a hide your love away",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"the beatles"
+      "interprete":"the beatles",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":107,
       "musica":"In between days",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"The Cure"
+      "interprete":"The Cure",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":108,
       "musica":"Love me two times",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"The Doors"
+      "interprete":"The Doors",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":109,
       "musica":"Ho hey",
       "genero":"Classic Rock",
-      "genero2":"null",
+      "genero2":"Raiz",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"The Luminiers"
+      "interprete":"The Luminiers",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":110,
       "musica":"There is a light that never goes out",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"The Smiths"
+      "interprete":"The Smiths",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":111,
       "musica":"Psycho killer",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"The Talking Heads"
+      "interprete":"The Talking Heads",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":112,
       "musica":"Metamorfose Ambulante- Lucky Man",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"The Verve"
+      "interprete":"The Verve",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":113,
       "musica":"Dona maria",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"Memória",
-      "interprete":"Thiago Brava"
+      "interprete":"Thiago Brava",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":114,
       "musica":"azul da cor do mar",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Tim Maia"
+      "interprete":"Tim Maia",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":115,
       "musica":"eu amo voce",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Tim Maia"
+      "interprete":"Tim Maia",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":116,
       "musica":"Gostava tanto de voce",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Tim Maia"
+      "interprete":"Tim Maia",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":117,
       "musica":"Nao quero dinheiro",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Tim Maia"
+      "interprete":"Tim Maia",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":118,
       "musica":"Não vou ficar",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Tim Maia"
+      "interprete":"Tim Maia",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":119,
       "musica":"primavera",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Tim Maia"
+      "interprete":"Tim Maia",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":120,
       "musica":"Você",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Tim Maia"
+      "interprete":"Tim Maia",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":121,
       "musica":"Nao vou me adaptar",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Titãs"
+      "interprete":"Titãs",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":122,
       "musica":"Os cegos do castelo",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Titãs"
+      "interprete":"Titãs",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
-      "musica":"Pra dizer adeus",
-      "genero":"Rock",
-      "genero2":"null",
-      "tipo":"Baladinha",
-      "conhecimento":"Memória",
-      "interprete":"Titãs"
-   },
-   {
+      "id":123,
       "musica":"Marvin",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Titãs"
+      "interprete":"Titãs",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":124,
       "musica":"Boa sorte",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Vanessa da Mata"
+      "interprete":"Vanessa da Mata",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":125,
       "musica":"Amigo apaixonado",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Victor e Leo"
+      "interprete":"Victor e Leo",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":126,
       "musica":"Fada",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Victor e Leo"
+      "interprete":"Victor e Leo",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":127,
       "musica":"Fotos",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Victor e Leo"
+      "interprete":"Victor e Leo",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":128,
       "musica":"O sol",
       "genero":"Rock",
-      "genero2":"null",
-      "tipo":"Pop",
+      "genero2":"Nacional",
+      "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Victor Kley"
+      "interprete":"Victor Kley",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":129,
       "musica":"Fogo e Paixao",
       "genero":"Brega",
       "genero2":"null",
       "tipo":"Irreverente",
       "conhecimento":"null",
-      "interprete":"Wando"
+      "interprete":"Wando",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":130,
       "musica":"Seu Policia",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Zé Neto e Cristiano"
+      "interprete":"Zé Neto e Cristiano",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":131,
       "musica":"Chao de giz",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"Calma",
       "conhecimento":"Memória",
-      "interprete":"Zé Ramalho"
+      "interprete":"Zé Ramalho",
+      "conteudo":"Afinação: E A D G B E\n[Intro] G  D/F#  Em  C\n        D4  D  D4  D\n        G  D/F#  Em  C\n        D4  D  D4  D\n\n[Primeira Parte]\n\n    G\nEu desço dessa solidão\n   D/F#                          Em\nEspalho coisas sobre um chão de giz\nC                    \n  Há meros devaneios \n D               G  Em\nTolos a me torturar\nC                   D    \n  Fotografias recortadas \n               G        Em\nEm jornais de folhas amiúde\n\n[Segunda Parte]\n\nAm                 \n   Eu vou te jogar    \nBm                         Am   D\n   Num pano de guardar confetes\nAm\n   Eu vou te jogar\nBm                         Am  \n   Num pano de guardar confetes\n\n( D4  D  D5(9)  D )\n\n[Primeira Parte]\n\n    G\nDisparo balas de canhão\n    D/F#                        Em\nÉ inútil pois existe um grão-vizir\nC                     D     \n  Há tantas violetas velhas \n             G  Em\nSem um colibri\nC             D\n  Queria usar   quem sabe\n               G           Em\nUma camisa de força ou de vênus\n\n[Segunda Parte]\n\nAm                       Bm \n   Mas não vão gozar de nós \n             Am   D\nApenas um cigarro\nAm\n   Nem vou lhe beijar\nBm                         Am \n   Gastando assim o meu batom\n\n( D4  D  D5(9)  D )\n( G  D/F#  Em  C )\n( D4  D  D4  D )\n\n[Primeira Parte]\n\n  G                    \nAgora pego um caminhão\n    D/F#                     Em\nNa lona vou a nocaute outra vez\nC                        D   \n  Pra sempre fui acorrentado \n              G  Em\nNo seu calcanhar\nC                      D\n  Meus vinte anos de \"boy\"\n               G               Em\n\"That's over, baby\", Freud explica\n\n[Segunda Parte]\n\nAm                  \n   Não vou me sujar    \nBm                      Am   D\n  Fumando apenas um cigarro\nAm                    \n   Nem vou lhe beijar    \nBm                         Am  D\n   Gastando assim o meu batom\nAm                        Bm   \n   Quanto ao pano dos confetes \n                    Am  D\nJá passou meu carnaval\nAm                          Bm  \n   E isso explica porque o sexo \n               Am  D\nÉ assunto popular\n\nAm                       Bm\n   No mais estou indo embora\nAm                       Bm\n   No mais estou indo embora\nAm                       Bm\n   No mais estou indo embora\nAm         D4  D  D5(9)  D\n   No mais\n\n[Final] G  D/F#  Em  C\n        D4  D  D4  D\n",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":132,
       "musica":"Sinônimos",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"Calma",
       "conhecimento":"Memória",
-      "interprete":"Zé Ramalho"
+      "interprete":"Zé Ramalho",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":133,
       "musica":"Telegrama",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"Zeca Baleiro"
+      "interprete":"Zeca Baleiro",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":134,
       "musica":"É o Amor",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Zeze de Camargo e Luciano"
+      "interprete":"Zeze de Camargo e Luciano",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":135,
       "musica":"Born to be wild",
       "genero":"Classic Rock",
-      "genero2":"null",
+      "genero2":"Rock",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"SteppenWolf"
+      "interprete":"SteppenWolf",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":136,
       "musica":"Killing Moon",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Echos & the bunnyMan"
+      "interprete":"Echos & the bunnyMan",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":137,
       "musica":"Ticket to Ride",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"the beatles"
+      "interprete":"the beatles",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":138,
       "musica":"Wish you where Here",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
-      "interprete":"Pink Floyd"
+      "interprete":"Pink Floyd",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
-      "musica":"Ai que Saudades d 'oce",
+      "id":139,
+      "musica":"Ai que Saudade doce",
       "genero":"Forró",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"Geraldo Azevedo"
+      "conhecimento":null,
+      "interprete":"Geraldo Azevedo",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":140,
       "musica":"Asa Branca",
       "genero":"Forró",
-      "genero2":"null",
-      "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "genero2":"Raiz",
+      "tipo":"Classico",
+      "conhecimento":"Cifra",
+      "interprete":"Luiz Gonzaga",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
-      "musica":"Como 2 animais",
+      "id":141,
+      "musica":"Como Dois animais",
       "genero":"Forró",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Alceu Valenca",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":142,
       "musica":"Magamalabares",
       "genero":"Forró",
-      "genero2":"null",
+      "genero2":"Universitário",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Falamansa",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":143,
       "musica":"A francesa",
       "genero":"MPB",
-      "genero2":"null",
+      "genero2":"Rock",
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
-      "interprete":"Marina Lima"
+      "interprete":"Marina Lima",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":144,
       "musica":"A primeira vista",
       "genero":"MPB",
-      "genero2":"null",
-      "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "genero2":null,
+      "tipo":"Baladinha",
+      "conhecimento":"Memória",
+      "interprete":"Chico Cesar",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":145,
       "musica":"Avohai",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Zé Ramalho"
+      "interprete":"Zé Ramalho",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":146,
       "musica":"Boa noite",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Cifra",
-      "interprete":"Djavan"
+      "interprete":"Djavan",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":147,
       "musica":"Clube da esquina",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Milton Nascimento",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":148,
       "musica":"Como nossos pais",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Elis Regina",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":149,
       "musica":"Condinome beija flor",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Cazuza",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":150,
       "musica":"descobridor dos sete mares",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Tim Maia",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":151,
       "musica":"Escada na subida",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Catedral",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":152,
       "musica":"Esperando avioes",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Vander Lee",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":153,
       "musica":"Eu só quero um xodo",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Dominguinhos",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":154,
       "musica":"Fato consumado",
       "genero":"MPB",
       "genero2":"Samba",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Djavan",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":155,
       "musica":"Faz parte do meu show",
       "genero":"MPB",
       "genero2":"null",
-      "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "tipo":"Calma",
+      "conhecimento":"Cifra",
+      "interprete":"Cazuza",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":156,
       "musica":"Felicidade",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Seu Jorge",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":157,
       "musica":"Fico assim sem voce",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Claudinho & Buchecha",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":158,
       "musica":"Garota de Ipanema",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Tom Jobim e Vinicius de Moraes",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":159,
       "musica":"Garoto de aluguel",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Zé Ramalho",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":160,
       "musica":"Garotos",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Leoni",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":161,
       "musica":"Já sei namorar",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Tribalistas",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":162,
       "musica":"jardim das acacias",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Zé Ramalho",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":163,
       "musica":"London London",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Caetano Veloso",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":164,
       "musica":"Luz dos olhos",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Nando Reis",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":165,
       "musica":"Nem um dia",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Djavan",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":166,
       "musica":"O bebado e o equilibrista",
       "genero":"MPB",
       "genero2":"Samba",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Elis Regina",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":167,
       "musica":"O mundo é um moinho",
       "genero":"MPB",
       "genero2":"Samba",
-      "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "tipo":"Classico",
+      "conhecimento":"Cifra",
+      "interprete":"Cartola",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":168,
       "musica":"Palpite",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Vanessa Rangel",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":169,
       "musica":"Planeta venus",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Azymuth",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":170,
       "musica":"Poema",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Ney Matogrosso",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":171,
       "musica":"Preciso dizer que te amo",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Cazuza",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":172,
       "musica":"Pupila",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Vitor Kley e ANAVITÓRIA",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":173,
       "musica":"Quem de nos 2",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Ana Carolina",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":174,
       "musica":"Relicario",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Nando Reis",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":175,
       "musica":"Sangue latino",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Secos & Molhados",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":176,
       "musica":"Sensível demais",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Chrystian & Ralf",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":177,
       "musica":"Só pro meu prazer",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Leoni",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":178,
       "musica":"Só voce",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Vinny",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":179,
       "musica":"Socorro",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"Calma",
       "conhecimento":"Memória",
-      "interprete":"null"
+      "interprete":"Arnaldo Antunes",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":180,
       "musica":"Sonho de Flauta",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"O Teatro Magico",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":181,
       "musica":"Sossego",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Tim Maia",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":182,
       "musica":"Tarde em itapua",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Toquinho & Vinicius de Moraes",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":183,
       "musica":"Uma noite e meia",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
-      "interprete":"Marina Lima"
+      "interprete":"Marina Lima",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":184,
       "musica":"A Grande familia",
       "genero":"Pagode",
       "genero2":"Samba",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"Dudu Nobre"
+      "interprete":"Dudu Nobre",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":185,
       "musica":"Barata da vizinha",
       "genero":"Pagode",
       "genero2":"Samba",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"null"
+      "interprete":"Só Pra Contrariar",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":186,
       "musica":"Cigana",
       "genero":"Pagode",
       "genero2":"Samba",
       "tipo":"Classico",
       "conhecimento":"Cifra",
-      "interprete":"Raça Negra"
+      "interprete":"Raça Negra",
+      "conteudo":"C                  E7         Am      Gm  C7\n Não deixe o tempo acabar com nosso amor\nF                 G7                 C           C7\n Eu faço tudo e o impossível e você não dá valor\nF               G7\n Te amo como um louco\nEm              Am\n Estou morrendo aos poucos\nDm             G7\n Você parece estar feliz\nGm            C7\n Pisando sobre mim\nPágina 1 / 2\nF          G7\n Desesperadamente\nEm            Am\n  Eu choro por você\nDm              G7          C             G7\n  Meu coração carece... do seu amor  (do seu amor)\n\n       C\nEntão vem  (então vem)\n             E7\nMaltrata de vez  (maltrata de vez)\n              F              G7              C\nEstou com saudade e a sua maldade me faz delirar\n       G7\nTe perder!\n       C\nTe perder\n                 E7\nEu não vou resistir  (eu não vou resistir)\n            F                G7                  C\nEu vivo sofrendo estou te querendo, nasci pra você\n  G7\nCigana\n\n",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":187,
       "musica":"Conselho",
       "genero":"Pagode",
       "genero2":"Samba",
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
-      "interprete":"Almir Guineto"
+      "interprete":"Almir Guineto",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":188,
       "musica":"É tarde demais",
       "genero":"Pagode",
       "genero2":"Samba",
       "tipo":"null",
       "conhecimento":null,
-      "interprete":"Raça Negra"
+      "interprete":"Raça Negra",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":189,
       "musica":"Essa tal liberdade",
       "genero":"Pagode",
       "genero2":"Samba",
       "tipo":"null",
       "conhecimento":null,
-      "interprete":"Só pra Contrariar"
+      "interprete":"Só pra Contrariar",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":190,
       "musica":"O Show tem que continuar",
       "genero":"Pagode",
       "genero2":"Samba",
       "tipo":"Classico",
       "conhecimento":"Cifra",
-      "interprete":"Arlindo Cruz"
+      "interprete":"Arlindo Cruz",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":191,
       "musica":"Quando te encontrei",
       "genero":"Pagode",
       "genero2":"Samba",
       "tipo":"Classico",
       "conhecimento":"Cifra",
-      "interprete":"Raça Negra"
+      "interprete":"Raça Negra",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":192,
       "musica":"Just Two of us",
       "genero":"Pop Internacional",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Grover Washington Jr. / Bill Withers",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":193,
       "musica":"This love",
       "genero":"Pop Internacional",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Maroon 5",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":194,
       "musica":"Amor pra recomecar",
       "genero":"Rock",
       "genero2":"null",
-      "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "tipo":"Baladinha",
+      "conhecimento":"Cifra",
+      "interprete":"Frejat",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":195,
       "musica":"Aonde quer que eu va",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Paralamas do Sucesso",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":196,
       "musica":"capim guine",
       "genero":"Rock",
       "genero2":"null",
-      "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "tipo":"Classico",
+      "conhecimento":null,
+      "interprete":"Raul Seixas",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":197,
       "musica":"Dias melhores",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Jota Quest",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":198,
       "musica":"Dois Rios",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Skank",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":199,
       "musica":"Eu amei te ver",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Tiago Iorc",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":200,
       "musica":"há tempos",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Legião Urbana",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":201,
       "musica":"Homem não chora",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Frejat",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":202,
       "musica":"Ideologia",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Cazuza",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":203,
       "musica":"Independencia",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Capital Inicial",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":204,
       "musica":"Jesus numa Moto",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Sá & Guarabyra",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":205,
       "musica":"Lanterna dos afogados",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Os Paralamas do Sucesso",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":206,
       "musica":"Malandragem",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Cássia Eller",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":207,
       "musica":"Mensagem de amor",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Os Paralamas do Sucesso",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":208,
       "musica":"O poeta esta vivo",
       "genero":"Rock",
-      "genero2":"null",
+      "genero2":"Nacional",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Barão Vermelho",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":209,
       "musica":"O tempo não para",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Cazuza",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":210,
       "musica":"Por voce",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Barão Vermelho",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":211,
       "musica":"Segredos",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Frejat",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":212,
       "musica":"Segundo sol",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Cássia Eller",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":213,
       "musica":"Sobre nos 2 e o resto do mundo",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Frejat",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":214,
       "musica":"Starway to heaven",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Toquinho & Vinicius de Moraes",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":215,
       "musica":"Bala de prata",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"null"
+      "interprete":"Fernando & Sorocaba",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":216,
       "musica":"Chora me liga",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"null"
+      "interprete":"João Bosco & Vinícius",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":217,
       "musica":"Paga pau",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"Animada",
       "conhecimento":"Memória",
-      "interprete":"null"
+      "interprete":"Fernando & Sorocaba",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":218,
       "musica":"Sou Foda",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Avassaladores",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":219,
       "musica":"Xote da alegria",
       "genero":"Forró",
-      "genero2":"null",
+      "genero2":"Universitário",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Falamansa",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":220,
       "musica":"Cadeira de aço",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Zé Neto e Cristiano",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":221,
       "musica":"Oi Balde",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Zé Neto & Cristiano",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":"https://www.youtube.com/watch?v=RbL23vLQoxY"
    },
    {
+      "id":222,
       "musica":"Na sola da bota",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Rio negro e Solimões",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":223,
       "musica":"De  são paulo a belem",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Rio negro e Solimões",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":224,
       "musica":"A gente se entrega",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"Animada",
-      "conhecimento":"null",
-      "interprete":"Rio Negro e Sao Limoes"
+      "conhecimento":"Memória",
+      "interprete":"Rio negro e Solimões",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":225,
       "musica":"É um mexe mexe",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Leandro e Leonardo",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":226,
       "musica":"Coracao em pedaços",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Zezé Di Camargo & Luciano",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":227,
       "musica":"não olhe assim não",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Leandro e Leonardo",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":228,
       "musica":"não aprendi dizer adeus",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
+      "conhecimento":null,
+      "interprete":"Leandro e Leonardo",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":229,
       "musica":"eu juro",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Leandro & Leonardo",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
-      "musica":"iris",
-      "genero":"Rock",
-      "genero2":"null",
-      "tipo":"null",
-      "conhecimento":"null",
-      "interprete":"null"
-   },
-   {
+      "id":231,
       "musica":"black baloon",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Goo Goo Dolls",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":232,
       "musica":"follow you down",
       "genero":"Rock",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"null",
-      "interprete":"null"
+      "interprete":"Gin Blossoms",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":233,
       "musica":"Eyes Without a Face",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
-      "interprete":"Billy Idol"
+      "interprete":"Billy Idol",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":234,
       "musica":"Adoro amar voce",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
-      "interprete":"Daniel"
+      "interprete":"Daniel",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":235,
       "musica":"Retratos e canções",
       "genero":"MPB",
       "genero2":"null",
       "tipo":"Calma",
       "conhecimento":"Cifra",
-      "interprete":"Sandra de Sa"
+      "interprete":"Sandra de Sa",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":236,
       "musica":"Wicked Game",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"Calma",
       "conhecimento":"Cifra",
-      "interprete":"Chris Isaak"
+      "interprete":"Chris Isaak",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":237,
       "musica":"Wicked Game",
       "genero":"Classic Rock",
       "genero2":"null",
       "tipo":"Calma",
       "conhecimento":"Cifra",
-      "interprete":"Chris Isaak"
+      "interprete":"Chris Isaak",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":238,
       "musica":"Poeira da Estrada",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"Cifra",
-      "interprete":"Daniel"
+      "interprete":"Daniel",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":239,
       "musica":"Só da voce na minha vida",
       "genero":"Sertanejo",
       "genero2":"null",
       "tipo":"null",
       "conhecimento":"Cifra",
-      "interprete":"Daniel"
+      "interprete":"Daniel",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":240,
       "musica":"What's Up",
-      "genero":null,
+      "genero":"Rock",
       "genero2":null,
-      "tipo":null,
+      "tipo":"Romantica",
       "conhecimento":"Cifra",
-      "interprete":"4 Non Blondes"
+      "interprete":"4 Non Blondes",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":241,
       "musica":"Rolling In The Deep",
-      "genero":null,
+      "genero":"Pop Internacional",
       "genero2":null,
-      "tipo":null,
+      "tipo":"Animada",
       "conhecimento":"Cifra",
-      "interprete":"Adele"
+      "interprete":"Adele",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":242,
       "musica":"O Bem",
-      "genero":null,
+      "genero":"Samba",
       "genero2":null,
-      "tipo":null,
+      "tipo":"Classico",
       "conhecimento":"Cifra",
-      "interprete":"Arlindo Cruz"
+      "interprete":"Arlindo Cruz",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":243,
       "musica":"O Show Tem Que Continuar 2",
-      "genero":null,
+      "genero":"Samba",
       "genero2":null,
-      "tipo":null,
+      "tipo":"Classico",
       "conhecimento":"Cifra",
-      "interprete":"Arlindo Cruz"
+      "interprete":"Arlindo Cruz",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":244,
       "musica":"Eyes without a face meio tom abaixo",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Billy Idol"
-   },
-   {
-      "musica":"Boate Azul",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Bruno & Marrone"
-   },
-   {
-      "musica":"Locked Out Of Heaven",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Bruno Mars"
-   },
-   {
-      "musica":"Evidências",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Chitãozinho & Xororó"
-   },
-   {
-      "musica":"Na hora de Amar",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Cleiton e Camargo"
-   },
-   {
-      "musica":"Um Minuto Para o Fim do Mundo",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"CPM 22"
-   },
-   {
-      "musica":"Adoro Amar Você",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Daniel"
-   },
-   {
-      "musica":"Can't Help Falling In Love 2",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Elvis Presley"
-   },
-   {
-      "musica":"Can't Help Falling In Love",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Elvis Presley"
-   },
-   {
-      "musica":"Rindo À Toa",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Falamansa"
-   },
-   {
-      "musica":"Xote da Alegria",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Falamansa"
-   },
-   {
-      "musica":"Djobi Djoba",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Gipsy Kings"
-   },
-   {
-      "musica":"Black Balloon",
       "genero":"Classic Rock",
       "genero2":null,
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
-      "interprete":"Goo Goo Dolls"
+      "interprete":"Billy Idol",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
-      "musica":"Iris",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Goo Goo Dolls"
-   },
-   {
-      "musica":"Just The Two Of Us",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Grover Washington Jr."
-   },
-   {
-      "musica":"Conselho",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Grupo Revelação"
-   },
-   {
-      "musica":"Poeira da Estrada",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"João Paulo e Daniel"
-   },
-   {
-      "musica":"Só Dá Você Na Minha Vida",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"João Paulo e Daniel"
-   },
-   {
-      "musica":"Bad Romance",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Lady Gaga"
-   },
-   {
-      "musica":"Metal Contra As Nuvens",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Legião Urbana"
-   },
-   {
-      "musica":"The Next Time Around",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Little Joy"
-   },
-   {
-      "musica":"Anna Júlia",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Los Hermanos"
-   },
-   {
-      "musica":"Condicional",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Los Hermanos"
-   },
-   {
-      "musica":"Corre Corre",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Los Hermanos"
-   },
-   {
-      "musica":"Último Romance",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Los Hermanos"
-   },
-   {
-      "musica":"This Love",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Maroon 5"
-   },
-   {
-      "musica":"Clube da Esquina nº2",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Milton Nascimento"
-   },
-   {
-      "musica":"Quem Sabe Isso Quer Dizer Amor",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Milton Nascimento"
-   },
-   {
-      "musica":"Sorri, Sou Rei",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Natiruts"
-   },
-   {
-      "musica":"Um Sonho",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Nação Zumbi"
-   },
-   {
-      "musica":"Cedo Ou Tarde",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"NX Zero"
-   },
-   {
-      "musica":"Time",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Pink Floyd"
-   },
-   {
-      "musica":"Equalize",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Pitty"
-   },
-   {
-      "musica":"Mulher de Fases",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Raimundos"
-   },
-   {
-      "musica":"Gita",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Raul Seixas"
-   },
-   {
-      "musica":"Retratos e Canções",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Sandra de Sá"
-   },
-   {
-      "musica":"Man! I Feel Like a Woman!",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Shania Twain"
-   },
-   {
-      "musica":"Here Comes The Sun",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"The Beatles"
-   },
-   {
-      "musica":"Wherever You Will Go",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"The Calling"
-   },
-   {
-      "musica":"Heaven knows I'm miserable now",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"The Smiths"
-   },
-   {
-      "musica":"Epitáfio",
-      "genero":null,
-      "genero2":null,
-      "tipo":null,
-      "conhecimento":"Cifra",
-      "interprete":"Titãs"
-   },
-   {
-      "musica":"10 Minutos Longe de Você (part. Henrique e Juliano)",
+      "id":245,
+      "musica":"Boate Azul",
       "genero":"Sertanejo",
       "genero2":null,
-      "tipo":null,
+      "tipo":"Classico",
       "conhecimento":"Cifra",
-      "interprete":"Victor & Leo"
+      "interprete":"Bruno & Marrone",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":246,
+      "musica":"Locked Out Of Heaven",
+      "genero":"Pop Internacional",
+      "genero2":null,
+      "tipo":"Animada",
+      "conhecimento":"Cifra",
+      "interprete":"Bruno Mars",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":247,
+      "musica":"Evidências",
+      "genero":"Sertanejo",
+      "genero2":null,
+      "tipo":"Classico",
+      "conhecimento":"Cifra",
+      "interprete":"Chitãozinho & Xororó",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":248,
+      "musica":"Na hora de Amar",
+      "genero":"Sertanejo",
+      "genero2":null,
+      "tipo":"Romantica",
+      "conhecimento":"Cifra",
+      "interprete":"Cleiton e Camargo",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":249,
+      "musica":"Um Minuto Para o Fim do Mundo",
+      "genero":"Rock",
+      "genero2":null,
+      "tipo":"Hard Core Nacional",
+      "conhecimento":"Cifra",
+      "interprete":"CPM 22",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":250,
+      "musica":"Adoro Amar Você",
+      "genero":"Sertanejo",
+      "genero2":null,
+      "tipo":"Romantica",
+      "conhecimento":"Cifra",
+      "interprete":"Daniel",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":251,
+      "musica":"Can't Help Falling In Love 2",
+      "genero":"Classic Rock",
+      "genero2":null,
+      "tipo":"Classico",
+      "conhecimento":"Cifra",
+      "interprete":"Elvis Presley",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":252,
+      "musica":"Can't Help Falling In Love",
+      "genero":"Classic Rock",
+      "genero2":null,
+      "tipo":"Classico",
+      "conhecimento":"Cifra",
+      "interprete":"Elvis Presley",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":"https://www.youtube.com/watch?v=gd4mB-zUcO8&list=RDgd4mB-zUcO8&start_radio=1"
+   },
+   {
+      "id":253,
+      "musica":"Rindo À Toa",
+      "genero":"Forró",
+      "genero2":"Universitário",
+      "tipo":"Baladinha",
+      "conhecimento":"Cifra",
+      "interprete":"Falamansa",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":254,
+      "musica":"Xote da Alegria",
+      "genero":"Forró",
+      "genero2":"Universitário",
+      "tipo":"Baladinha",
+      "conhecimento":"Cifra",
+      "interprete":"Falamansa",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":255,
+      "musica":"Djobi Djoba",
+      "genero":"Cigana",
+      "genero2":null,
+      "tipo":"Classico",
+      "conhecimento":"Cifra",
+      "interprete":"Gipsy Kings",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":256,
+      "musica":"Black Balloon",
+      "genero":"Pop Internacional",
+      "genero2":"Rock",
+      "tipo":"Baladinha",
+      "conhecimento":"Cifra",
+      "interprete":"Goo Goo Dolls",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":257,
+      "musica":"Iris",
+      "genero":"Pop Internacional",
+      "genero2":null,
+      "tipo":"Baladinha",
+      "conhecimento":"Cifra",
+      "interprete":"Goo Goo Dolls",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":258,
+      "musica":"Just The Two Of Us",
+      "genero":"Soul",
+      "genero2":null,
+      "tipo":"Classico",
+      "conhecimento":"Cifra",
+      "interprete":"Grover Washington Jr.",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":259,
+      "musica":"Conselho",
+      "genero":"Samba",
+      "genero2":null,
+      "tipo":"Classico",
+      "conhecimento":"Cifra",
+      "interprete":"Grupo Revelação",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":260,
+      "musica":"Poeira da Estrada",
+      "genero":"Sertanejo",
+      "genero2":null,
+      "tipo":"Classico",
+      "conhecimento":"Cifra",
+      "interprete":"João Paulo e Daniel",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":261,
+      "musica":"Só Dá Você Na Minha Vida",
+      "genero":"Sertanejo",
+      "genero2":null,
+      "tipo":"Romantica",
+      "conhecimento":"Cifra",
+      "interprete":"João Paulo e Daniel",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":262,
+      "musica":"Bad Romance",
+      "genero":"Pop Internacional",
+      "genero2":null,
+      "tipo":"Animada",
+      "conhecimento":"Cifra",
+      "interprete":"Lady Gaga",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":263,
+      "musica":"Metal Contra As Nuvens",
+      "genero":"Rock",
+      "genero2":null,
+      "tipo":"Nacional",
+      "conhecimento":"Cifra",
+      "interprete":"Legião Urbana",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":264,
+      "musica":"The Next Time Around",
+      "genero":"Rock",
+      "genero2":null,
+      "tipo":"Indie",
+      "conhecimento":"Cifra",
+      "interprete":"Little Joy",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":265,
+      "musica":"Anna Júlia",
+      "genero":"Rock",
+      "genero2":null,
+      "tipo":"Animada",
+      "conhecimento":"Cifra",
+      "interprete":"Los Hermanos",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":266,
+      "musica":"Condicional",
+      "genero":"Rock",
+      "genero2":null,
+      "tipo":"Indie",
+      "conhecimento":"Cifra",
+      "interprete":"Los Hermanos",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":267,
+      "musica":"Corre Corre",
+      "genero":"Rock",
+      "genero2":null,
+      "tipo":"Indie",
+      "conhecimento":"Cifra",
+      "interprete":"Los Hermanos",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":268,
+      "musica":"Último Romance",
+      "genero":"Rock",
+      "genero2":null,
+      "tipo":"Indie",
+      "conhecimento":"Cifra",
+      "interprete":"Los Hermanos",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":269,
+      "musica":"This Love",
+      "genero":"Pop Internacional",
+      "genero2":null,
+      "tipo":"Animada",
+      "conhecimento":"Cifra",
+      "interprete":"Maroon 5",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":270,
+      "musica":"Clube da Esquina nº2",
+      "genero":"MPB",
+      "genero2":null,
+      "tipo":"Calma",
+      "conhecimento":"Cifra",
+      "interprete":"Milton Nascimento",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":271,
+      "musica":"Quem Sabe Isso Quer Dizer Amor",
+      "genero":"MPB",
+      "genero2":null,
+      "tipo":"Romantica",
+      "conhecimento":"Cifra",
+      "interprete":"Milton Nascimento",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":272,
+      "musica":"Sorri, Sou Rei",
+      "genero":"Reggae",
+      "genero2":null,
+      "tipo":"Nacional",
+      "conhecimento":"Cifra",
+      "interprete":"Natiruts",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":273,
+      "musica":"Um Sonho",
+      "genero":"MPB",
+      "genero2":null,
+      "tipo":"Calma",
+      "conhecimento":"Cifra",
+      "interprete":"Nação Zumbi",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":274,
+      "musica":"Cedo Ou Tarde",
+      "genero":"Hardcore",
+      "genero2":"Emocore",
+      "tipo":"Baladinha",
+      "conhecimento":"Cifra",
+      "interprete":"NX Zero",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":275,
+      "musica":"Time",
+      "genero":"Classic Rock",
+      "genero2":null,
+      "tipo":"Classico",
+      "conhecimento":"Cifra",
+      "interprete":"Pink Floyd",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":276,
+      "musica":"Equalize",
+      "genero":"Rock",
+      "genero2":null,
+      "tipo":"Baladinha",
+      "conhecimento":"Cifra",
+      "interprete":"Pitty",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":277,
+      "musica":"Mulher de Fases",
+      "genero":"Rock",
+      "genero2":null,
+      "tipo":"Hard Core Nacional",
+      "conhecimento":"Cifra",
+      "interprete":"Raimundos",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":278,
+      "musica":"Gita",
+      "genero":"Rock",
+      "genero2":null,
+      "tipo":"Nacional",
+      "conhecimento":"Cifra",
+      "interprete":"Raul Seixas",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":279,
+      "musica":"Retratos e Canções",
+      "genero":"MPB",
+      "genero2":null,
+      "tipo":"Romantica",
+      "conhecimento":"Cifra",
+      "interprete":"Sandra de Sá",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":280,
+      "musica":"Man! I Feel Like a Woman!",
+      "genero":"Pop Internacional",
+      "genero2":null,
+      "tipo":"Country",
+      "conhecimento":"Cifra",
+      "interprete":"Shania Twain",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":281,
+      "musica":"Here Comes The Sun",
+      "genero":"Classic Rock",
+      "genero2":null,
+      "tipo":"Baladinha",
+      "conhecimento":"Cifra",
+      "interprete":"The Beatles",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":282,
+      "musica":"Wherever You Will Go",
+      "genero":"Rock",
+      "genero2":null,
+      "tipo":"Romantica",
+      "conhecimento":"Cifra",
+      "interprete":"The Calling",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":283,
+      "musica":"Heaven knows I'm miserable now",
+      "genero":"Classic Rock",
+      "genero2":null,
+      "tipo":"Melancolica",
+      "conhecimento":"Cifra",
+      "interprete":"The Smiths",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":284,
+      "musica":"Epitáfio",
+      "genero":"Rock",
+      "genero2":null,
+      "tipo":"Nacional",
+      "conhecimento":"Cifra",
+      "interprete":"Titãs",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":285,
+      "musica":"10 Minutos Longe de Você (part. Henrique e Juliano)",
+      "genero":"Sertanejo",
+      "genero2":"Universitário",
+      "tipo":"Romantica",
+      "conhecimento":"Cifra",
+      "interprete":"Victor & Leo",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":286,
       "musica":"Pra Mudar Minha Vida",
-      "genero":null,
+      "genero":"Sertanejo",
       "genero2":null,
-      "tipo":null,
+      "tipo":"Romantica",
       "conhecimento":"Cifra",
-      "interprete":"Zezé Di Camargo & Luciano"
+      "interprete":"Zezé Di Camargo & Luciano",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
    {
+      "id":287,
       "musica":"Você Vai Ver",
-      "genero":null,
+      "genero":"Sertanejo",
+      "genero2":null,
+      "tipo":"Romantica",
+      "conhecimento":"Cifra",
+      "interprete":"Zezé Di Camargo & Luciano",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":288,
+      "musica":"Mina do condomínio",
+      "genero":"Pagode",
       "genero2":null,
       "tipo":null,
       "conhecimento":"Cifra",
-      "interprete":"Zezé Di Camargo & Luciano"
+      "interprete":"Seu Jorge",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
    },
-  {
-    "musica": "Mina do condomínio",
-    "genero": "Pagode",
-    "genero2": null,
-    "tipo": null,
-    "conhecimento": "Cifra",
-    "interprete": "Seu Jorge"
-  },
-  {
-    "musica": "Menina mulher da pele preta",
-    "genero": "Pagode",
-    "genero2": null,
-    "tipo": null,
-    "conhecimento": "Cifra",
-    "interprete": "Jorge Ben Jor"
-  },
-  {
-    "musica": "Tive razão",
-    "genero": "Pagode",
-    "genero2": null,
-    "tipo": null,
-    "conhecimento": "Cifra",
-    "interprete": "Seu Jorge"
-  },
-  {
-    "musica": "Essa tal liberdade",
-    "genero": "Pagode",
-    "genero2": null,
-    "tipo": null,
-    "conhecimento": "Cifra",
-    "interprete": "Só Pra Contrariar"
-  },
-  {
-    "musica": "Fulminante",
-    "genero": "Pagode",
-    "genero2": null,
-    "tipo": null,
-    "conhecimento": "Cifra",
-    "interprete": "Mumuzinho"
-  },
-  {
-    "musica": "Mina de fé",
-    "genero": "Pagode",
-    "genero2": null,
-    "tipo": null,
-    "conhecimento": "Cifra",
-    "interprete": "Sem Compromisso"
-  },
-  {
-    "musica": "Desliga e vem",
-    "genero": "Pagode",
-    "genero2": null,
-    "tipo": null,
-    "conhecimento": "Cifra",
-    "interprete": "Exaltasamba"
-  },
-  {
-    "musica": "O telefone tocou novamente",
-    "genero": "Pagode",
-    "genero2": null,
-    "tipo": null,
-    "conhecimento": "Cifra",
-    "interprete": "Jorge Ben Jor"
-  },
-  {
-    "musica": "Meu jeito de ser",
-    "genero": "Pagode",
-    "genero2": null,
-    "tipo": null,
-    "conhecimento": "Cifra",
-    "interprete": "Só Pra Contrariar"
-  },
-  {
-    "musica": "Nem de Graça",
-    "genero": "Pagode",
-    "genero2": null,
-    "tipo": null,
-    "conhecimento": "Cifra",
-    "interprete": "Pixote"
-  },
-  {
-    "musica": "Que se chama amor",
-    "genero": "Pagode",
-    "genero2": null,
-    "tipo": null,
-    "conhecimento": "Cifra",
-    "interprete": "Só Pra Contrariar"
-  },
-  {
-    "musica": "Pé na areia",
-    "genero": "Pagode",
-    "genero2": null,
-    "tipo": null,
-    "conhecimento": "Cifra",
-    "interprete": "Diogo Nogueira"
-  },
-  {
-    "musica": "Tempo de aprender",
-    "genero": "Pagode",
-    "genero2": null,
-    "tipo": null,
-    "conhecimento": "Cifra",
-    "interprete": "Soweto"
-  },
-  {
-    "musica": "Búzios e tarô",
-    "genero": "Pagode",
-    "genero2": null,
-    "tipo": null,
-    "conhecimento": "Cifra",
-    "interprete": "Belo"
-  },
-  {
-    "musica": "São gonça",
-    "genero": "Pagode",
-    "genero2": null,
-    "tipo": null,
-    "conhecimento": "Cifra",
-    "interprete": "Seu Jorge"
-  },
-  {
-    "musica": "Eternamente feliz",
-    "genero": "Pagode",
-    "genero2": null,
-    "tipo": null,
-    "conhecimento": "Cifra",
-    "interprete": "Art Popular"
-  }
+   {
+      "id":289,
+      "musica":"Menina mulher da pele preta",
+      "genero":"Pagode",
+      "genero2":null,
+      "tipo":null,
+      "conhecimento":"Cifra",
+      "interprete":"Jorge Ben Jor",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":290,
+      "musica":"Tive razão",
+      "genero":"Samba",
+      "genero2":"Samba rock",
+      "tipo":null,
+      "conhecimento":"Cifra",
+      "interprete":"Seu Jorge",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":291,
+      "musica":"Essa tal liberdade",
+      "genero":"Pagode",
+      "genero2":null,
+      "tipo":null,
+      "conhecimento":"Cifra",
+      "interprete":"Só Pra Contrariar",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":292,
+      "musica":"Fulminante",
+      "genero":"Pagode",
+      "genero2":null,
+      "tipo":null,
+      "conhecimento":"Cifra",
+      "interprete":"Mumuzinho",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":293,
+      "musica":"Mina de fé",
+      "genero":"Pagode",
+      "genero2":null,
+      "tipo":null,
+      "conhecimento":"Cifra",
+      "interprete":"Sem Compromisso",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":294,
+      "musica":"Desliga e vem",
+      "genero":"Pagode",
+      "genero2":"Anos 2000",
+      "tipo":"Baladinha",
+      "conhecimento":"Cifra",
+      "interprete":"Exaltasamba",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":295,
+      "musica":"O telefone tocou novamente",
+      "genero":"Pagode",
+      "genero2":null,
+      "tipo":null,
+      "conhecimento":"Cifra",
+      "interprete":"Jorge Ben Jor",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":296,
+      "musica":"Meu jeito de ser",
+      "genero":"Pagode",
+      "genero2":null,
+      "tipo":null,
+      "conhecimento":"Cifra",
+      "interprete":"Só Pra Contrariar",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":297,
+      "musica":"Nem de Graça",
+      "genero":"Pagode",
+      "genero2":null,
+      "tipo":null,
+      "conhecimento":"Cifra",
+      "interprete":"Pixote",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":298,
+      "musica":"Que se chama amor",
+      "genero":"Pagode",
+      "genero2":null,
+      "tipo":null,
+      "conhecimento":"Cifra",
+      "interprete":"Só Pra Contrariar",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":299,
+      "musica":"Pé na areia",
+      "genero":"Pagode",
+      "genero2":"Samba",
+      "tipo":"Classico",
+      "conhecimento":"Cifra",
+      "interprete":"Diogo Nogueira",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":300,
+      "musica":"Tempo de aprender",
+      "genero":"Pagode",
+      "genero2":null,
+      "tipo":null,
+      "conhecimento":"Cifra",
+      "interprete":"Soweto",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":301,
+      "musica":"Búzios e tarô",
+      "genero":"Pagode",
+      "genero2":"Anos 2000",
+      "tipo":"Baladinha",
+      "conhecimento":"Cifra",
+      "interprete":"Belo",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":302,
+      "musica":"São gonça",
+      "genero":"Pagode",
+      "genero2":null,
+      "tipo":null,
+      "conhecimento":"Cifra",
+      "interprete":"Seu Jorge",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":303,
+      "musica":"Eternamente feliz",
+      "genero":"Pagode",
+      "genero2":null,
+      "tipo":null,
+      "conhecimento":"Cifra",
+      "interprete":"Art Popular",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":304,
+      "musica":"Meu Erro",
+      "genero":"Rock",
+      "genero2":"Nacional",
+      "tipo":"Baladinha",
+      "conhecimento":"Memória",
+      "interprete":"Paralamas do Sucesso",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":305,
+      "musica":"Lanterna dos afogados",
+      "genero":"Rock",
+      "genero2":"Nacional",
+      "tipo":"Romantica",
+      "conhecimento":"Memória",
+      "interprete":"Paralamas do Sucesso",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":306,
+      "musica":"Mensagem de Amor",
+      "genero":"Rock",
+      "genero2":"Nacional",
+      "tipo":"Romantica",
+      "conhecimento":"Cifra",
+      "interprete":"Paralamas do Sucesso",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":307,
+      "musica":"Uma brasileira",
+      "genero":"Reggae",
+      "genero2":"Nacional",
+      "tipo":"Ska",
+      "conhecimento":"Memória",
+      "interprete":"Paralamas do Sucesso",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":308,
+      "musica":"A Novidade",
+      "genero":"Reggae",
+      "genero2":"Nacional",
+      "tipo":"Classico",
+      "conhecimento":"Memória",
+      "interprete":"Paralamas do Sucesso",
+      "conteudo":"",
+      "link":"https://www.youtube.com/watch?v=GLQHhfruKgM&list=RDGLQHhfruKgM&start_radio=1",
+      "linkKaraoke":""
+   },
+   {
+      "id":309,
+      "musica":"Palco",
+      "genero":"MPB",
+      "genero2":null,
+      "tipo":"Classico",
+      "conhecimento":"Cifra",
+      "interprete":"Gilberto Gil",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":310,
+      "musica":"SongBird",
+      "genero":"Rock",
+      "genero2":"Britanico",
+      "tipo":"Baladinha",
+      "conhecimento":"Cifra",
+      "interprete":"Oasis",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":311,
+      "musica":"Champagne SuperNova",
+      "genero":"Rock",
+      "genero2":"Britanico",
+      "tipo":"Calma",
+      "conhecimento":"Memória",
+      "interprete":"Oasis",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":312,
+      "musica":"Live Forever",
+      "genero":"Rock",
+      "genero2":"Britanico",
+      "tipo":"Calma",
+      "conhecimento":"Cifra",
+      "interprete":"Oasis",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":313,
+      "musica":"Dont look back in Anger",
+      "genero":"Rock",
+      "genero2":"Britanico",
+      "tipo":"Baladinha",
+      "conhecimento":"Cifra",
+      "interprete":"Oasis",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":314,
+      "musica":"Sad Song",
+      "genero":"Rock",
+      "genero2":"Britanico",
+      "tipo":"Melancolica",
+      "conhecimento":"Cifra",
+      "interprete":"Oasis",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":315,
+      "musica":"Slide Away",
+      "genero":"Rock",
+      "genero2":"Britanico",
+      "tipo":"Calma",
+      "conhecimento":"Cifra",
+      "interprete":"Oasis",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":316,
+      "musica":"Dont Go Away",
+      "genero":"Rock",
+      "genero2":"Britanico",
+      "tipo":"Melancolica",
+      "conhecimento":"Cifra",
+      "interprete":"Oasis",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":317,
+      "musica":"Teatro dos Vampiros",
+      "genero":"Rock",
+      "genero2":"Nacional",
+      "tipo":"Melancolica",
+      "conhecimento":"Cifra",
+      "interprete":"Legião Urbana",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":318,
+      "musica":"Eduardo e Monica",
+      "genero":"Rock",
+      "genero2":"Nacional",
+      "tipo":"Romantica",
+      "conhecimento":"Memória",
+      "interprete":"Legião Urbana",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":319,
+      "musica":"Ainda é cedo",
+      "genero":"Rock",
+      "genero2":"Nacional",
+      "tipo":"Melancolica",
+      "conhecimento":"Cifra",
+      "interprete":"Legião Urbana",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":320,
+      "musica":"Indios",
+      "genero":"Rock",
+      "genero2":"Nacional",
+      "tipo":"Melancolica",
+      "conhecimento":"Cifra",
+      "interprete":"Legião Urbana",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":321,
+      "musica":"Ha tempos",
+      "genero":"Rock",
+      "genero2":"Nacional",
+      "tipo":"Melancolica",
+      "conhecimento":"Cifra",
+      "interprete":"Legião Urbana",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":322,
+      "musica":"Quando o sol bater na janela do seu quarto",
+      "genero":"Rock",
+      "genero2":"Nacional",
+      "tipo":"Melancolica",
+      "conhecimento":"Cifra",
+      "interprete":"Legião Urbana",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":323,
+      "musica":"Meninos e Meninas",
+      "genero":"Rock",
+      "genero2":"Nacional",
+      "tipo":"Melancolica",
+      "conhecimento":"Cifra",
+      "interprete":"Legião Urbana",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":324,
+      "musica":"Que pais é esse",
+      "genero":"Rock",
+      "genero2":"Nacional",
+      "tipo":"Protesto",
+      "conhecimento":"Cifra",
+      "interprete":"Legião Urbana",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":325,
+      "musica":"Pra dizer adeus",
+      "genero":"Rock",
+      "genero2":"Nacional",
+      "tipo":"Baladinha",
+      "conhecimento":"Memória",
+      "interprete":"Titãs",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":326,
+      "musica":"Marvin",
+      "genero":"Rock",
+      "genero2":"Nacional",
+      "tipo":"Ska",
+      "conhecimento":"Cifra",
+      "interprete":"Titãs",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":327,
+      "musica":"Go Back",
+      "genero":"Rock",
+      "genero2":"Nacional",
+      "tipo":"Romantica",
+      "conhecimento":"Memória",
+      "interprete":"Titãs",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":328,
+      "musica":"Sonifera Ilha",
+      "genero":"Rock",
+      "genero2":"Nacional",
+      "tipo":"Animada",
+      "conhecimento":"Cifra",
+      "interprete":"Titãs",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":329,
+      "musica":"É preciso saber viver",
+      "genero":"Rock",
+      "genero2":"Nacional",
+      "tipo":"Baladinha",
+      "conhecimento":"Cifra",
+      "interprete":"Titãs",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":330,
+      "musica":"Homem primata",
+      "genero":"Rock",
+      "genero2":"Nacional",
+      "tipo":"Animada",
+      "conhecimento":"Cifra",
+      "interprete":"Titãs",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":331,
+      "musica":"Nao vou me adaptar",
+      "genero":"Rock",
+      "genero2":"Nacional",
+      "tipo":"Nacional",
+      "conhecimento":"Memória",
+      "interprete":"Titãs",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":332,
+      "musica":"Seu querer",
+      "genero":"Samba",
+      "genero2":null,
+      "tipo":"Classico",
+      "conhecimento":"Cifra",
+      "interprete":"Demonios da Garoa",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":333,
+      "musica":"Seculo da paz",
+      "genero":"Gakkai",
+      "genero2":null,
+      "tipo":"",
+      "conhecimento":"Cifra",
+      "interprete":"BSGI",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":334,
+      "musica":"Monarcas da Era da Paz",
+      "genero":"Gakkai",
+      "genero2":null,
+      "tipo":null,
+      "conhecimento":"Cifra",
+      "interprete":"BSGI",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":335,
+      "musica":"Majestoso Rio",
+      "genero":"Gakkai",
+      "genero2":null,
+      "tipo":null,
+      "conhecimento":"Cifra",
+      "interprete":"BSGI",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":337,
+      "musica":"Saudação a sensei",
+      "genero":"Gakkai",
+      "genero2":null,
+      "tipo":null,
+      "conhecimento":"Cifra",
+      "interprete":"BSGI",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":338,
+      "musica":"Mais um dia Feliz",
+      "genero":"Gakkai",
+      "genero2":null,
+      "tipo":null,
+      "conhecimento":"Cifra",
+      "interprete":"BSGI",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":339,
+      "musica":"Pilar da nação",
+      "genero":"Gakkai",
+      "genero2":null,
+      "tipo":null,
+      "conhecimento":"Cifra",
+      "interprete":"BSGI",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":340,
+      "musica":"Juntos com sensei",
+      "genero":"Gakkai",
+      "genero2":null,
+      "tipo":null,
+      "conhecimento":"Cifra",
+      "interprete":"BSGI",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":341,
+      "musica":"Novo amanhecer",
+      "genero":"Gakkai",
+      "genero2":null,
+      "tipo":null,
+      "conhecimento":"Cifra",
+      "interprete":"BSGI",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":342,
+      "musica":"De Sao Paulo a Belem",
+      "genero":"Sertanejo",
+      "genero2":null,
+      "tipo":"Animada",
+      "conhecimento":"Cifra",
+      "interprete":"Rio negro e Solimões",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":343,
+      "musica":"Dust in the wind",
+      "genero":"Rock",
+      "genero2":null,
+      "tipo":"hardrock",
+      "conhecimento":"Cifra",
+      "interprete":"Kansas",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":344,
+      "musica":"More Than Word",
+      "genero":"Pop Internacional",
+      "genero2":null,
+      "tipo":"Baladinha",
+      "conhecimento":"Cifra",
+      "interprete":"Extreme",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":345,
+      "musica":"Adeus Sofia",
+      "genero":"Hardcore",
+      "genero2":null,
+      "tipo":"Baladinha",
+      "conhecimento":"Memória",
+      "interprete":"Dance of Days",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   },
+   {
+      "id":346,
+      "musica":"Pele de maçã",
+      "genero":"Sertanejo",
+      "genero2":null,
+      "tipo":"Classico",
+      "conhecimento":"Cifra",
+      "interprete":"Matogrosso e Mathias",
+      "conteudo":"",
+      "link":"",
+      "linkKaraoke":""
+   }
+];
 
+const REPERTORIOS =
+[
+   {
+      "id":1,
+      "nome":"Barzinho - Pirituba",
+      "musicas":[89,79,308,41,92,40,111,108,102],
+      "link":""
+   },
+   {
+      "id":2,
+      "nome":"Monarca samba",
+      "musicas":[187,259,190,79,116,120,89,52,88,186,51,299,94,191,54,6,185,188,189,295,303,332],
+      "link":""
+   },
+   {
+      "id":3,
+      "nome":"Reuniao de palestra",
+      "musicas":[340,338,335,334,341,339,337,333],
+      "link":""
+   },
+   {
+      "id":4,
+      "nome":"Casamento Ro & Edvaldo",
+      "musicas":[252,89,131,28,29,27],
+      "link":""
+   },
+   {
+      "id":5,
+      "nome":"Karaoke",
+      "musicas":[252,7,245],
+      "link":""
+   }
 ];

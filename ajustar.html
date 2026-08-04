@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ajustar Intérpretes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#16322D;--paper:#FBF6EC;--ink:#1C2620;--gold:#C5A357;--wine:#9A3B3B;--ink-soft:#7B7164;--line:#E0D6C4;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;min-height:100vh;padding:24px;}
+h1{color:var(--paper);font-family:'Fraunces',serif;font-size:24px;margin-bottom:8px;}
+p.sub{color:rgba(251,246,236,0.55);font-family:'JetBrains Mono',monospace;font-size:12px;margin-bottom:24px;}
+.box{background:var(--paper);border-radius:20px;padding:24px;max-width:900px;margin:0 auto;}
+textarea{width:100%;height:200px;border:1px solid var(--line);border-radius:12px;padding:14px;font-family:'JetBrains Mono',monospace;font-size:12px;resize:vertical;background:#fff;color:var(--ink);}
+textarea:focus{outline:none;border-color:var(--gold);}
+.btn-row{display:flex;gap:12px;margin:16px 0;}
+.btn{padding:10px 24px;border-radius:100px;border:1px solid var(--line);background:var(--ink);color:var(--paper);font-family:'Inter',sans-serif;font-size:13px;font-weight:600;cursor:pointer;transition:all .15s;}
+.btn:hover{background:var(--gold);border-color:var(--gold);color:var(--ink);}
+.btn-outline{background:transparent;color:var(--ink);border:1px solid var(--line);}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold);}
+.results{margin-top:16px;}
+.results h2{font-family:'Fraunces',serif;font-size:18px;margin-bottom:12px;}
+.result-item{display:flex;align-items:center;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:14px;}
+.result-item:last-child{border-bottom:none;}
+.result-match{color:var(--gold);font-weight:600;min-width:24px;}
+.result-musica{font-weight:600;}
+.result-old{color:var(--ink-soft);text-decoration:line-through;}
+.result-new{color:var(--wine);font-weight:600;}
+.result-arrow{color:var(--ink-soft);}
+.empty{padding:40px;text-align:center;color:var(--ink-soft);font-size:14px;}
+.count{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--ink-soft);margin-bottom:8px;}
+</style>
+</head>
+<body>
+<h1>Ajustar Intérpretes</h1>
+<p class="sub">Cole um JSON com [{musica, interprete}] e ajuste os intérpretes do repertório.</p>
+
+<div class="box">
+  <textarea id="jsonInput" placeholder='[{"musica":"Take on me","interprete":"A-há"},{"musica":"Wonderwall","interprete":"Oasis"}]'></textarea>
+  <div class="btn-row">
+    <button class="btn" id="btnProcessar">Processar</button>
+    <button class="btn btn-outline" id="btnLimpar">Limpar</button>
+  </div>
+  <div id="status"></div>
+  <div class="results" id="results"></div>
+</div>
+
+<script src="data.js"></script>
+<script>
+document.getElementById('btnLimpar').addEventListener('click', () => {
+  document.getElementById('jsonInput').value = '';
+  document.getElementById('results').innerHTML = '';
+  document.getElementById('status').textContent = '';
+});
+
+function normalize(s){ return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim(); }
+function capitalize(s){ return (s||'').replace(/\b\w/g, c => c.toUpperCase()); }
+
+document.getElementById('btnProcessar').addEventListener('click', async () => {
+  const input = document.getElementById('jsonInput').value.trim();
+  const statusEl = document.getElementById('status');
+  const resultsEl = document.getElementById('results');
+
+  if(!input) { statusEl.textContent = 'Cole um JSON primeiro.'; return; }
+
+  let data;
+  try {
+    data = JSON.parse(input);
+    if(!Array.isArray(data)) data = [data];
+  } catch(e) {
+    statusEl.textContent = 'JSON inválido: ' + e.message;
+    return;
+  }
+
+  const adjusted = [];
+  const notFound = [];
+
+  data.forEach(item => {
+    const nome = normalize(item.musica);
+    const novoInterprete = (item.interprete || '').trim();
+    if(!nome) return;
+
+    const song = MUSICA.find(s => normalize(s.musica) === nome);
+    if(!song) {
+      notFound.push(nome);
+      return;
+    }
+
+    const antigo = song.interprete || '';
+    const musicaAntiga = song.musica;
+    song.musica = capitalize(song.musica);
+    if(novoInterprete && antigo.toLowerCase() !== novoInterprete.toLowerCase()) {
+      song.interprete = novoInterprete;
+      adjusted.push({ musica: song.musica, old: antigo, new: novoInterprete });
+    } else if(musicaAntiga !== song.musica) {
+      adjusted.push({ musica: song.musica, old: musicaAntiga, new: song.musica });
+    }
+  });
+
+  statusEl.textContent = `${adjusted.length} ajustado(s), ${notFound.length} não encontrado(s).`;
+
+  if(adjusted.length) {
+    resultsEl.innerHTML = `<h2>Ajustados</h2>` + adjusted.map(a =>
+      `<div class="result-item">
+        <span class="result-match">✓</span>
+        <span class="result-musica">${a.musica}</span>
+        <span class="result-old">${a.old || '—'}</span>
+        <span class="result-arrow">→</span>
+        <span class="result-new">${a.new}</span>
+      </div>`
+    ).join('');
+  } else {
+    resultsEl.innerHTML = '';
+  }
+
+  if(notFound.length) {
+    resultsEl.innerHTML += `<h2 style="margin-top:16px;">Não encontrados</h2>` +
+      notFound.map(n => `<div class="result-item"><span class="result-match" style="color:var(--wine)">✗</span><span class="result-musica">${n}</span></div>`).join('');
+  }
+
+  if(adjusted.length) {
+    const save = confirm(`${adjusted.length} música(s) ajustada(s). Salvar no servidor?`);
+    if(save) {
+      try {
+        const resp = await fetch('/save', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ file: 'data.js', content: generateDataJS() })
+        });
+        if(resp.ok) alert('Salvo com sucesso!');
+        else alert('Erro ao salvar.');
+      } catch(e) {
+        alert('Erro ao salvar: ' + e.message);
+      }
+    }
+  }
+});
+
+function generateDataJS(){
+  const lines = ['const MUSICA ='];
+  lines.push('[');
+  MUSICA.forEach((s, i) => {
+    const comma = i < MUSICA.length - 1 ? ',' : '';
+    lines.push('   {');
+    lines.push(`      "id":${s.id},`);
+    lines.push(`      "musica":${JSON.stringify(s.musica)},`);
+    lines.push(`      "genero":${JSON.stringify(s.genero)},`);
+    lines.push(`      "genero2":${JSON.stringify(s.genero2)},`);
+    lines.push(`      "tipo":${JSON.stringify(s.tipo)},`);
+    lines.push(`      "conhecimento":${JSON.stringify(s.conhecimento)},`);
+    lines.push(`      "interprete":${JSON.stringify(s.interprete)},`);
+    lines.push(`      "conteudo":${JSON.stringify(s.conteudo)},`);
+    lines.push(`      "link":${JSON.stringify(s.link || '')},`);
+    lines.push(`      "linkKaraoke":${JSON.stringify(s.linkKaraoke || '')}`);
+    lines.push(`   }${comma}`);
+  });
+  lines.push('];');
+  lines.push('');
+  lines.push('const REPERTORIOS =');
+  lines.push('[');
+  REPERTORIOS.forEach((r, i) => {
+    const comma = i < REPERTORIOS.length - 1 ? ',' : '';
+    lines.push('   {');
+    lines.push(`      "id":${r.id},`);
+    lines.push(`      "nome":${JSON.stringify(r.nome)},`);
+    lines.push(`      "musicas":${JSON.stringify(r.musicas)}`);
+    lines.push(`   }${comma}`);
+  });
+  lines.push('];');
+  return lines.join('\n');
+}
+</script>
+</body>
+</html>

@@ -1,121 +1,39 @@
-async function saveToFile(){
-  const content = generateDataJS();
-  try{
-    await fetch('/save', {
-      method:'POST',
-      headers:{'Content-Type':'application/json'},
-      body: JSON.stringify({ file:'data.js', content })
-    });
-  }catch(e){}
-}
+function capitalize(s){ return (s||'').replace(/\b\w/g, c => c.toUpperCase()); }
 
-function slugCifra(s){
-  return (s || '')
-    .toLowerCase()
-    .normalize('NFD').replace(/[\u0300-\u036f]/g,'')
-    .replace(/[^a-z0-9\s-]/g,'')
-    .replace(/\s+/g,'-')
-    .replace(/-+/g,'-')
-    .replace(/^-|-$/g,'');
-}
-
-function cifraUrl(interprete, musica){
-  const i = slugCifra(interprete);
-  const m = slugCifra(musica);
-  return `https://www.cifraclub.com.br/${i}/${m}/imprimir.html`;
-}
-
-function generateDataJS(){
-  const lines = ['const REPERTORIO ='];
-  lines.push('[');
-  REPERTORIO.forEach((s, i) => {
-    const comma = i < REPERTORIO.length - 1 ? ',' : '';
-    lines.push('   {');
-    lines.push(`      "musica":${JSON.stringify(s.musica)},`);
-    lines.push(`      "genero":${JSON.stringify(s.genero)},`);
-    lines.push(`      "genero2":${JSON.stringify(s.genero2)},`);
-    lines.push(`      "tipo":${JSON.stringify(s.tipo)},`);
-    lines.push(`      "conhecimento":${JSON.stringify(s.conhecimento)},`);
-    lines.push(`      "interprete":${JSON.stringify(s.interprete)}`);
-    lines.push(`   }${comma}`);
-  });
-  lines.push('];');
-  return lines.join('\n');
-}
-
-const state = { search: '', genero: new Set(), genero2: new Set(), tipo: new Set(), interprete: '' };
-
-function uniqueSorted(key){
-  const values = REPERTORIO.map(d => d[key]);
-  const filled = values.filter(Boolean).sort((a,b)=>a.localeCompare(b,'pt-BR'));
-  const hasNull = values.some(v => !v);
-  if(hasNull) filled.push('(vazio)');
-  return [...new Set(filled)];
-}
-
-const paletteGenero = ['#16322D','#9A3B3B','#3E6B5C','#B0722F','#4A5A8C','#7A4A6E','#2E6E6B','#8C5A2E','#5C4A8C','#6B7A2E','#8C2E4A'];
-function colorFor(name, list, palette){
-  const idx = list.indexOf(name);
-  return palette[idx % palette.length];
-}
-
-function buildChips(container, list, key, palette){
-  container.innerHTML = '';
-  list.forEach(name => {
-    const btn = document.createElement('button');
-    btn.className = 'chip' + (key === 'tipo' ? ' tipo' : '');
-    btn.type = 'button';
-    if(palette){ btn.style.setProperty('--chip-color', colorFor(name, list, palette)); }
-    if(state[key].has(name)) btn.classList.add('active');
-    btn.innerHTML = `<span class="dot"></span>${name}`;
-    btn.addEventListener('click', () => {
-      if(state[key].has(name)) state[key].delete(name);
-      else state[key].add(name);
-      btn.classList.toggle('active');
-      render();
-    });
-    container.appendChild(btn);
-  });
-}
-
-const interpreteSelect = document.getElementById('interpreteSelect');
+const filters = new SongFilters({
+  onFilter: render
+});
 
 function rebuildFilters(){
-  const generos = uniqueSorted('genero');
-  const generos2 = uniqueSorted('genero2');
-  const tipos = uniqueSorted('tipo');
-  const interpretes = uniqueSorted('interprete');
-
-  buildChips(document.getElementById('chipsGenero'), generos, 'genero', paletteGenero);
-  buildChips(document.getElementById('chipsGenero2'), generos2, 'genero2', paletteGenero);
-  buildChips(document.getElementById('chipsTipo'), tipos, 'tipo', null);
-
-  const prevInterprete = state.interprete;
-  interpreteSelect.innerHTML = '<option value="">Todos os intérpretes</option>';
-  interpretes.forEach(name => {
-    const opt = document.createElement('option');
-    opt.value = name;
-    opt.textContent = name;
-    interpreteSelect.appendChild(opt);
+  const cfg = filters.rebuild({
+    chipsGenero: document.getElementById('chipsGenero'),
+    chipsGenero2: document.getElementById('chipsGenero2'),
+    chipsTipo: document.getElementById('chipsTipo'),
+    interpreteSelect: document.getElementById('interpreteSelect'),
+    repertorioSelect: document.getElementById('repertorioSelect'),
+    datalists: {
+      genero: document.getElementById('generoList'),
+      genero2: document.getElementById('genero2List'),
+      tipo: document.getElementById('tipoList'),
+      interprete: document.getElementById('interpreteList')
+    }
   });
-  interpreteSelect.value = prevInterprete;
-  interpreteSelect.classList.toggle('active', !!state.interprete);
 
-  const genList = document.getElementById('generoList');
-  genList.innerHTML = generos.map(g => `<option value="${g}">`).join('');
-  const tipList = document.getElementById('tipoList');
-  tipList.innerHTML = tipos.map(t => `<option value="${t}">`).join('');
-  const intList = document.getElementById('interpreteList');
-  intList.innerHTML = interpretes.map(i => `<option value="${i}">`).join('');
-
-  document.getElementById('statGeneros').textContent = generos.length;
-  document.getElementById('statArtistas').textContent = interpretes.length;
-  document.getElementById('statTotal').textContent = REPERTORIO.length;
+  document.getElementById('statGeneros').textContent = cfg.generos.length;
+  document.getElementById('statGeneros2').textContent = cfg.generos2.length;
+  document.getElementById('statArtistas').textContent = cfg.interpretes.length;
+  document.getElementById('statTotal').textContent = MUSICA.length;
 }
 
-interpreteSelect.addEventListener('change', (e) => {
-  state.interprete = e.target.value;
-  interpreteSelect.classList.toggle('active', !!state.interprete);
+document.getElementById('interpreteSelect').addEventListener('change', (e) => {
+  filters.state.interprete = e.target.value;
+  document.getElementById('interpreteSelect').classList.toggle('active', !!filters.state.interprete);
+  render();
+});
+
+document.getElementById('repertorioSelect').addEventListener('change', (e) => {
+  filters.state.repertorio = e.target.value;
+  document.getElementById('repertorioSelect').classList.toggle('active', !!filters.state.repertorio);
   render();
 });
 
@@ -123,11 +41,15 @@ document.querySelectorAll('[data-clear]').forEach(btn => {
   btn.addEventListener('click', () => {
     const key = btn.dataset.clear;
     if(key === 'interprete'){
-      state.interprete = '';
-      interpreteSelect.value = '';
-      interpreteSelect.classList.remove('active');
+      filters.state.interprete = '';
+      document.getElementById('interpreteSelect').value = '';
+      document.getElementById('interpreteSelect').classList.remove('active');
+    } else if(key === 'repertorio'){
+      filters.state.repertorio = '';
+      document.getElementById('repertorioSelect').value = '';
+      document.getElementById('repertorioSelect').classList.remove('active');
     } else {
-      state[key].clear();
+      filters.state[key].clear();
     }
     rebuildFilters();
     render();
@@ -135,7 +57,7 @@ document.querySelectorAll('[data-clear]').forEach(btn => {
 });
 
 document.getElementById('searchInput').addEventListener('input', (e) => {
-  state.search = e.target.value.trim().toLowerCase();
+  filters.state.search = e.target.value.trim().toLowerCase();
   render();
 });
 
@@ -146,6 +68,7 @@ document.querySelectorAll('.tab').forEach(tab => {
     document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
     tab.classList.add('active');
     document.getElementById('panel' + tab.dataset.tab.charAt(0).toUpperCase() + tab.dataset.tab.slice(1)).classList.add('active');
+    if(tab.dataset.tab === 'repertorios') renderRepoList();
   });
 });
 
@@ -155,18 +78,28 @@ addForm.addEventListener('submit', async (e) => {
   e.preventDefault();
   const musica = document.getElementById('fMusica').value.trim();
   if(!musica) return;
-  REPERTORIO.push({
+  if(!confirm('Adicionar "' + musica + '" ao repertório?')) return;
+  const maxId = MUSICA.reduce((m, s) => Math.max(m, s.id || 0), 0);
+  MUSICA.push({
+    id: maxId + 1,
     musica,
     interprete: document.getElementById('fInterprete').value.trim() || null,
     genero: document.getElementById('fGenero').value.trim() || null,
     genero2: null,
     tipo: document.getElementById('fTipo').value.trim() || null,
     conhecimento: document.getElementById('fConhecimento').value || null,
+    conteudo: '',
+    link: document.getElementById('fLink').value.trim() || '',
+    linkKaraoke: document.getElementById('fLinkKaraoke').value.trim() || '',
   });
   await saveToFile();
   addForm.reset();
   rebuildFilters();
   render();
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.querySelector('[data-tab="filtrar"]').classList.add('active');
+  document.getElementById('panelFiltrar').classList.add('active');
 
   const msg = document.getElementById('addMsg');
   msg.textContent = `"${musica}" adicionada ao repertório.`;
@@ -175,44 +108,11 @@ addForm.addEventListener('submit', async (e) => {
 });
 
 function removeSong(index){
-  REPERTORIO.splice(index, 1);
+  if(!confirm('Remover esta música do repertório?')) return;
+  MUSICA.splice(index, 1);
   saveToFile();
   rebuildFilters();
   render();
-}
-
-function normalize(s){
-  return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-}
-
-function matches(d){
-  if(state.genero.size){
-    const match = state.genero.has(d.genero) || (state.genero.has('(vazio)') && !d.genero);
-    if(!match) return false;
-  }
-  if(state.genero2.size){
-    const match = state.genero2.has(d.genero2) || (state.genero2.has('(vazio)') && !d.genero2);
-    if(!match) return false;
-  }
-  if(state.tipo.size){
-    const match = state.tipo.has(d.tipo) || (state.tipo.has('(vazio)') && !d.tipo);
-    if(!match) return false;
-  }
-  if(state.interprete && d.interprete !== state.interprete) return false;
-  if(state.search){
-    const q = normalize(state.search);
-    const hay = normalize(d.musica + ' ' + (d.interprete||''));
-    if(!hay.includes(q)) return false;
-  }
-  return true;
-}
-
-function knowClass(c){
-  if(!c) return 'know-none';
-  const v = c.toLowerCase();
-  if(v.includes('mem')) return 'know-memoria';
-  if(v.includes('cifra')) return 'know-cifra';
-  return 'know-none';
 }
 
 // ---------- edit modal ----------
@@ -225,8 +125,11 @@ function openEdit(song){
   document.getElementById('eMusica').value = song.musica || '';
   document.getElementById('eInterprete').value = song.interprete || '';
   document.getElementById('eGenero').value = song.genero || '';
+  document.getElementById('eGenero2').value = song.genero2 || '';
   document.getElementById('eTipo').value = song.tipo || '';
   document.getElementById('eConhecimento').value = song.conhecimento || '';
+  document.getElementById('eLink').value = song.link || '';
+  document.getElementById('eLinkKaraoke').value = song.linkKaraoke || '';
   editOverlay.classList.add('open');
 }
 
@@ -237,17 +140,21 @@ function closeEdit(){
 
 document.getElementById('editClose').addEventListener('click', closeEdit);
 document.getElementById('editCancel').addEventListener('click', closeEdit);
-editOverlay.addEventListener('click', (e) => { if(e.target === editOverlay) closeEdit(); });
+
 
 editForm.addEventListener('submit', async (e) => {
   e.preventDefault();
   if(!editingSong) return;
+  if(!confirm('Salvar alterações?')) return;
 
   editingSong.musica = document.getElementById('eMusica').value.trim();
   editingSong.interprete = document.getElementById('eInterprete').value.trim() || null;
   editingSong.genero = document.getElementById('eGenero').value.trim() || null;
+  editingSong.genero2 = document.getElementById('eGenero2').value.trim() || null;  
   editingSong.tipo = document.getElementById('eTipo').value.trim() || null;
   editingSong.conhecimento = document.getElementById('eConhecimento').value || null;
+  editingSong.link = document.getElementById('eLink').value.trim() || '';
+  editingSong.linkKaraoke = document.getElementById('eLinkKaraoke').value.trim() || '';
 
   await saveToFile();
   closeEdit();
@@ -255,8 +162,44 @@ editForm.addEventListener('submit', async (e) => {
   render();
 });
 
+// ---------- conteudo modal ----------
+let conteudoSong = null;
+
+function openConteudo(index){
+  conteudoSong = MUSICA[index];
+  document.getElementById('cMusica').textContent = conteudoSong.musica;
+  document.getElementById('cConteudo').value = conteudoSong.conteudo || '';
+  document.getElementById('conteudoOverlay').classList.add('open');
+}
+
+function closeConteudo(){
+  document.getElementById('conteudoOverlay').classList.remove('open');
+  conteudoSong = null;
+}
+
+document.getElementById('conteudoClose').addEventListener('click', closeConteudo);
+document.getElementById('conteudoCancel').addEventListener('click', closeConteudo);
+
+
+document.getElementById('conteudoForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  if(!conteudoSong) return;
+  if(!confirm('Salvar conteúdo?')) return;
+  conteudoSong.conteudo = document.getElementById('cConteudo').value;
+  await saveToFile();
+  closeConteudo();
+  render();
+});
+
 function render(){
-  const filtered = REPERTORIO.filter(matches).sort((a,b)=>a.musica.localeCompare(b.musica,'pt-BR'));
+  let filtered = filters.getFiltered();
+  const sortKey = document.getElementById('sortSelect').value;
+  if(sortKey === 'idAsc') filtered.sort((a,b) => a.id - b.id);
+  else if(sortKey === 'idDesc') filtered.sort((a,b) => b.id - a.id);
+  else if(sortKey === 'musica') filtered.sort((a,b) => (a.musica||'').localeCompare(b.musica||'','pt-BR'));
+  else if(sortKey === 'interprete') filtered.sort((a,b) => (a.interprete||'').localeCompare(b.interprete||'','pt-BR'));
+  else if(sortKey === 'genero') filtered.sort((a,b) => (a.genero||'').localeCompare(b.genero||'','pt-BR'));
+  else if(sortKey === 'tipo') filtered.sort((a,b) => (a.tipo||'').localeCompare(b.tipo||'','pt-BR'));
   const list = document.getElementById('trackList');
   document.getElementById('resultCount').textContent = filtered.length;
 
@@ -266,7 +209,7 @@ function render(){
   }
 
   list.innerHTML = filtered.map((d, i) => {
-    const realIndex = REPERTORIO.indexOf(d);
+    const realIndex = MUSICA.indexOf(d);
     return `
     <div class="track" data-index="${realIndex}">
       <div class="track-num">${String(i+1).padStart(2,'0')}</div>
@@ -277,32 +220,296 @@ function render(){
       <div class="track-tags">
         ${d.genero ? `<span class="tag tag-genero">${d.genero}</span>` : ''}
         ${d.genero2 ? `<span class="tag tag-genero">${d.genero2}</span>` : ''}
-        ${d.tipo ? `<span class="tag tag-tipo">${d.tipo}</span>` : ''}
       </div>
+      <div class="track-tipo">${d.tipo ? `<span class="tag tag-tipo">${d.tipo}</span>` : ''}</div>
       <div class="track-know ${knowClass(d.conhecimento)}" title="${d.conhecimento || ''}"></div>
       <a class="track-cifra" href="${cifraUrl(d.interprete, d.musica)}" target="_blank" title="Abrir no Cifra Club" onclick="event.stopPropagation()">Cifra</a>
+      <button class="track-link ${d.link ? 'has-link' : ''}" title="Acompanhamento" onclick="event.stopPropagation(); ${d.link ? `window.open('${d.link}','_blank')` : ''}">⛓</button>
+      ${d.linkKaraoke ? `<button class="track-link has-link" title="Karaoke" onclick="event.stopPropagation(); window.open('${d.linkKaraoke}','_blank')">🎤</button>` : ''}
+      <button class="track-notepad" title="Conteúdo" onclick="event.stopPropagation(); openConteudo(${realIndex})"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></button>
+      <button class="track-edit" title="Editar" onclick="event.stopPropagation(); openEdit(MUSICA[${realIndex}])">✎</button>
       <button class="track-remove" title="Remover" onclick="event.stopPropagation(); removeSong(${realIndex})">×</button>
     </div>`;
   }).join('');
 
-  list.querySelectorAll('.track').forEach(el => {
-    el.addEventListener('click', () => {
-      const idx = parseInt(el.dataset.index);
-      openEdit(REPERTORIO[idx]);
-    });
-  });
 }
 
 rebuildFilters();
 render();
 
+document.getElementById('sortSelect').addEventListener('change', () => render());
+
+document.getElementById('btnExcel').addEventListener('click', () => {
+  const filtered = filters.getFiltered();
+  const headers = ['ID','Música','Intérprete','Gênero','Gênero 2','Tipo','Conhecimento','Link','Link Karaoke'];
+  const rows = filtered.map(s => [s.id, s.musica, s.interprete||'', s.genero||'', s.genero2||'', s.tipo||'', s.conhecimento||'', s.link||'', s.linkKaraoke||'']);
+  const csvContent = [headers, ...rows].map(r => r.map(v => '"' + String(v).replace(/"/g,'""') + '"').join(',')).join('\n');
+  const blob = new Blob(['\uFEFF' + csvContent], { type: 'text/csv;charset=utf-8;' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'repertorio.csv';
+  a.click();
+  URL.revokeObjectURL(url);
+  showToast('Download CSV concluído (' + filtered.length + ' músicas)');
+});
+
+document.getElementById('btnXlsx').addEventListener('click', () => {
+  const filtered = filters.getFiltered();
+  const data = [['ID','Música','Intérprete','Gênero','Gênero 2','Tipo','Conhecimento','Conteúdo','Link','Link Karaoke']];
+  filtered.forEach(s => data.push([s.id, s.musica, s.interprete||'', s.genero||'', s.genero2||'', s.tipo||'', s.conhecimento||'', s.conteudo||'', s.link||'', s.linkKaraoke||'']));
+  const ws = XLSX.utils.aoa_to_sheet(data);
+  ws['!cols'] = [{wch:6},{wch:30},{wch:25},{wch:18},{wch:18},{wch:15},{wch:12},{wch:40},{wch:30},{wch:30}];
+  const wb = XLSX.utils.book_new();
+  XLSX.utils.book_append_sheet(wb, ws, 'Repertório');
+  XLSX.writeFile(wb, 'repertorio.xlsx');
+  showToast('Download Excel concluído (' + filtered.length + ' músicas)');
+});
+
+// ---------- import modal ----------
+document.getElementById('btnImport').addEventListener('click', () => {
+  document.getElementById('importJson').value = '';
+  document.getElementById('importOverlay').classList.add('open');
+});
+document.getElementById('importClose').addEventListener('click', () => document.getElementById('importOverlay').classList.remove('open'));
+document.getElementById('importCancel').addEventListener('click', () => document.getElementById('importOverlay').classList.remove('open'));
+
+document.getElementById('importForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const raw = document.getElementById('importJson').value.trim();
+  if(!raw) return;
+  let data;
+  try { data = JSON.parse(raw); } catch(err) { alert('JSON inválido: ' + err.message); return; }
+  if(!Array.isArray(data)) data = [data];
+  const maxId = MUSICA.reduce((m, s) => Math.max(m, s.id || 0), 0);
+  let added = 0;
+  data.forEach((item, i) => {
+    const musica = (item.musica || '').trim();
+    if(!musica) return;
+    MUSICA.push({
+      id: maxId + i + 1,
+      musica: capitalize(musica),
+      interprete: item.interprete || null,
+      genero: item.genero || null,
+      genero2: item.genero2 || null,
+      tipo: item.tipo || null,
+      conhecimento: item.conhecimento || null,
+      conteudo: item.conteudo || '',
+      link: item.link || '',
+      linkKaraoke: item.linkKaraoke || ''
+    });
+    added++;
+  });
+  if(!added) return;
+  if(!confirm(`Importar ${added} música(s)?`)) return;
+  await saveToFile();
+  document.getElementById('importOverlay').classList.remove('open');
+  rebuildFilters();
+  render();
+});
+
 document.getElementById('btnPrint').addEventListener('click', () => {
   const params = new URLSearchParams();
-  if(state.genero.size) params.set('genero', [...state.genero].join(','));
-  if(state.genero2.size) params.set('genero2', [...state.genero2].join(','));
-  if(state.tipo.size) params.set('tipo', [...state.tipo].join(','));
-  if(state.interprete) params.set('interprete', state.interprete);
-  if(state.search) params.set('q', state.search);
+  if(filters.state.genero.size) params.set('genero', [...filters.state.genero].join(','));
+  if(filters.state.genero2.size) params.set('genero2', [...filters.state.genero2].join(','));
+  if(filters.state.tipo.size) params.set('tipo', [...filters.state.tipo].join(','));
+  if(filters.state.interprete) params.set('interprete', filters.state.interprete);
+  if(filters.state.repertorio) params.set('repertorio', filters.state.repertorio);
+  if(filters.state.search) params.set('q', filters.state.search);
   const qs = params.toString();
-  window.open('imprimir.html' + (qs ? '?' + qs : ''), '_blank');
+  window.open('imprimir.html', '_blank');
 });
+
+// ---------- repertorios ----------
+let activeRepoId = null;
+
+function renderRepoList(){
+  const list = document.getElementById('repoList');
+  if(!REPERTORIOS.length){
+    list.innerHTML = '<div class="empty-state"><div class="big">Nenhum repertório</div>Crie um novo repertório para começar.</div>';
+    return;
+  }
+  list.innerHTML = REPERTORIOS.map(r => {
+    const count = r.musicas.length;
+    return `
+    <div class="repo-card" data-id="${r.id}">
+      <div class="repo-card-name">${r.nome}</div>
+      <div class="repo-card-count">${count} música${count !== 1 ? 's' : ''}</div>
+      <button class="track-remove" title="Excluir" onclick="event.stopPropagation(); deleteRepo(${r.id})">×</button>
+    </div>`;
+  }).join('');
+
+  list.querySelectorAll('.repo-card').forEach(el => {
+    el.addEventListener('click', () => {
+      openRepoDetail(parseInt(el.dataset.id));
+    });
+  });
+}
+
+function deleteRepo(id){
+  const idx = REPERTORIOS.findIndex(r => r.id === id);
+  if(idx === -1) return;
+  if(!confirm('Excluir repertório "' + REPERTORIOS[idx].nome + '"?')) return;
+  REPERTORIOS.splice(idx, 1);
+  if(filters.state.repertorio === String(id)){
+    filters.state.repertorio = '';
+    document.getElementById('repertorioSelect').value = '';
+    document.getElementById('repertorioSelect').classList.remove('active');
+  }
+  saveToFile();
+  rebuildFilters();
+  renderRepoList();
+  render();
+}
+
+function openRepoDetail(id){
+  activeRepoId = id;
+  const repo = REPERTORIOS.find(r => r.id === id);
+  if(!repo) return;
+  document.getElementById('repoDetailTitle').textContent = repo.nome;
+  renderRepoDetailSongs(repo);
+  document.getElementById('repoDetailOverlay').classList.add('open');
+}
+
+function renderRepoDetailSongs(repo){
+  const list = document.getElementById('repoDetailList');
+  if(!repo.musicas.length){
+    list.innerHTML = '<div class="empty-state" style="padding:30px;"><div class="big">Vazio</div>Adicione músicas a este repertório.</div>';
+    return;
+  }
+  const songs = repo.musicas.map(id => MUSICA.find(s => s.id === id)).filter(Boolean);
+  list.innerHTML = songs.map((s, i) => `
+    <div class="repo-song">
+      <div class="repo-song-num">${String(i+1).padStart(2,'0')}</div>
+      <div class="repo-song-main">
+        <div class="repo-song-title">${s.musica}</div>
+        <div class="repo-song-artist">${s.interprete || '—'}</div>
+      </div>
+      <button class="track-remove" title="Remover do repertório" onclick="event.stopPropagation(); removeSongFromRepo(${repo.id}, ${s.id})">×</button>
+    </div>`).join('');
+}
+
+function removeSongFromRepo(repoId, songId){
+  if(!confirm('Remover música do repertório?')) return;
+  const repo = REPERTORIOS.find(r => r.id === repoId);
+  if(!repo) return;
+  repo.musicas = repo.musicas.filter(id => id !== songId);
+  saveToFile();
+  rebuildFilters();
+  renderRepoDetailSongs(repo);
+  renderRepoList();
+  render();
+}
+
+function closeRepoDetail(){
+  document.getElementById('repoDetailOverlay').classList.remove('open');
+  activeRepoId = null;
+}
+
+document.getElementById('repoDetailClose').addEventListener('click', closeRepoDetail);
+
+
+document.getElementById('repoDeleteBtn').addEventListener('click', () => {
+  if(!activeRepoId) return;
+  deleteRepo(activeRepoId);
+  closeRepoDetail();
+});
+
+// new repo modal
+document.getElementById('repoNewBtn').addEventListener('click', () => {
+  document.getElementById('repoNewName').value = '';
+  document.getElementById('repoNewOverlay').classList.add('open');
+});
+document.getElementById('repoNewClose').addEventListener('click', () => document.getElementById('repoNewOverlay').classList.remove('open'));
+document.getElementById('repoNewCancel').addEventListener('click', () => document.getElementById('repoNewOverlay').classList.remove('open'));
+
+
+document.getElementById('repoNewForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const nome = document.getElementById('repoNewName').value.trim();
+  if(!nome) return;
+  if(!confirm('Criar repertório "' + nome + '"?')) return;
+  const maxId = REPERTORIOS.reduce((m, r) => Math.max(m, r.id || 0), 0);
+  REPERTORIOS.push({ id: maxId + 1, nome, musicas: [] });
+  await saveToFile();
+  document.getElementById('repoNewOverlay').classList.remove('open');
+  rebuildFilters();
+  renderRepoList();
+});
+
+// song picker
+const pickerFilters = new SongFilters({ onFilter: renderRepoSongPickerFiltered });
+
+document.getElementById('repoAddSongBtn').addEventListener('click', () => {
+  document.getElementById('repoSongSearch').value = '';
+  pickerFilters.clearAll();
+  rebuildPickerFilters();
+  renderRepoSongPickerFiltered();
+  document.getElementById('repoSongPickerOverlay').classList.add('open');
+});
+document.getElementById('repoSongPickerClose').addEventListener('click', () => document.getElementById('repoSongPickerOverlay').classList.remove('open'));
+
+
+document.getElementById('repoSongSearch').addEventListener('input', (e) => {
+  pickerFilters.state.search = e.target.value.trim().toLowerCase();
+  renderRepoSongPickerFiltered();
+});
+
+document.getElementById('pickerInterpreteSelect').addEventListener('change', (e) => {
+  pickerFilters.state.interprete = e.target.value;
+  renderRepoSongPickerFiltered();
+});
+
+function rebuildPickerFilters(){
+  pickerFilters.rebuild({
+    chipsGenero: document.getElementById('pickerChipsGenero'),
+    chipsGenero2: document.getElementById('pickerChipsGenero2'),
+    chipsTipo: document.getElementById('pickerChipsTipo'),
+    interpreteSelect: document.getElementById('pickerInterpreteSelect')
+  });
+}
+
+function renderRepoSongPickerFiltered(){
+  const repo = REPERTORIOS.find(r => r.id === activeRepoId);
+  if(!repo) return;
+  const existing = new Set(repo.musicas);
+  let songs = MUSICA.filter(s => !existing.has(s.id));
+  songs = songs.filter(s => pickerFilters.matches(s));
+  songs.sort((a,b) => a.musica.localeCompare(b.musica, 'pt-BR'));
+  const list = document.getElementById('repoSongPickerList');
+  if(!songs.length){
+    list.innerHTML = '<div class="empty-state" style="padding:20px;">Nenhuma música encontrada.</div>';
+    return;
+  }
+  list.innerHTML = songs.map(s => `
+    <div class="repo-pick-song" onclick="addSongToRepo(${repo.id}, ${s.id})">
+      <div class="repo-song-title">${s.musica}</div>
+      <div class="repo-song-artist">${s.interprete || '—'}</div>
+    </div>`).join('');
+}
+
+async function addSongToRepo(repoId, songId){
+  if(!confirm('Adicionar música ao repertório?')) return;
+  const repo = REPERTORIOS.find(r => r.id === repoId);
+  if(!repo) return;
+  if(repo.musicas.includes(songId)) return;
+  repo.musicas.push(songId);
+  await saveToFile();
+  rebuildFilters();
+  renderRepoDetailSongs(repo);
+  renderRepoList();
+  render();
+  renderRepoSongPickerFiltered();
+}
+
+function showToast(msg){
+  let t = document.createElement('div');
+  t.className = 'toast';
+  t.textContent = msg;
+  document.body.appendChild(t);
+  requestAnimationFrame(() => t.classList.add('show'));
+  setTimeout(() => {
+    t.classList.remove('show');
+    setTimeout(() => t.remove(), 400);
+  }, 3000);
+}

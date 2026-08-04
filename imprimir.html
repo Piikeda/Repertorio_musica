@@ -133,7 +133,7 @@ select:hover{border-color:var(--gold);}
 .song-list{display:flex;flex-direction:column;}
 .song{
   display:grid;
-  grid-template-columns:40px 1fr auto auto;
+  grid-template-columns:40px 1fr auto auto auto auto auto;
   align-items:center;
   gap:16px;
   padding:12px 0;
@@ -152,6 +152,15 @@ select:hover{border-color:var(--gold);}
 .tag-genero{background:rgba(22,50,45,0.08);color:var(--bg);border:1px solid rgba(22,50,45,0.16);}
 .tag-tipo{background:rgba(154,59,59,0.09);color:var(--wine);border:1px solid rgba(154,59,59,0.2);}
 .song-know{width:8px;height:8px;border-radius:50%;justify-self:end;}
+.song-link{font-size:16px;justify-self:end;text-decoration:none;color:var(--ink-soft);}
+.song-link:hover{color:var(--gold);}
+.song-cifra{
+  font-family:var(--font-mono);font-size:10px;font-weight:600;letter-spacing:0.06em;
+  padding:4px 9px;border-radius:100px;
+  background:rgba(154,59,59,0.1);color:var(--wine);border:1px solid rgba(154,59,59,0.2);
+  text-decoration:none;cursor:pointer;justify-self:end;white-space:nowrap;
+}
+.song-cifra:hover{background:var(--wine);color:var(--paper);}
 .know-memoria{background:var(--gold);}
 .know-cifra{background:var(--ink-soft);}
 .know-none{background:transparent;}
@@ -213,6 +222,12 @@ select:hover{border-color:var(--gold);}
       <select id="interpreteSelect"><option value="">Todos</option></select>
     </div>
   </div>
+  <div class="filter-group">
+    <div class="filter-label">Repertório</div>
+    <div class="select-wrap">
+      <select id="repertorioSelect"><option value="">Todos</option></select>
+  </div>
+  </div>
 </div>
 
 <div class="results-bar">
@@ -226,81 +241,54 @@ select:hover{border-color:var(--gold);}
 </div>
 
 <script src="data.js"></script>
+<script src="filters.js"></script>
 <script>
 const params = new URLSearchParams(location.search);
-const state = {
-  search: params.get('q') || '',
-  genero: new Set(params.get('genero') ? params.get('genero').split(',') : []),
-  genero2: new Set(params.get('genero2') ? params.get('genero2').split(',') : []),
-  tipo: new Set(params.get('tipo') ? params.get('tipo').split(',') : []),
-  interprete: params.get('interprete') || ''
-};
 
-function normalize(s){return(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
-function knowClass(c){
-  if(!c)return'know-none';const v=c.toLowerCase();
-  if(v.includes('mem'))return'know-memoria';if(v.includes('cifra'))return'know-cifra';return'know-none';
-}
-function uniqueSorted(key){
-  const values=REPERTORIO.map(d=>d[key]);
-  const filled=values.filter(Boolean).sort((a,b)=>a.localeCompare(b,'pt-BR'));
-  const hasNull=values.some(v=>!v);
-  if(hasNull)filled.push('(vazio)');
-  return[...new Set(filled)];
-}
-function cifraUrl(interprete,musica){
-  const s=v=>(v||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9\s-]/g,'').replace(/\s+/g,'-').replace(/-+/g,'-').replace(/^-|-$/g,'');
-  return`https://www.cifraclub.com.br/${s(interprete)}/${s(musica)}/imprimir.html`;
-}
-
-function matches(d){
-  if(state.genero.size){
-    const match=state.genero.has(d.genero)||(state.genero.has('(vazio)')&&!d.genero);
-    if(!match)return false;
-  }
-  if(state.genero2.size){
-    const match=state.genero2.has(d.genero2)||(state.genero2.has('(vazio)')&&!d.genero2);
-    if(!match)return false;
-  }
-  if(state.tipo.size){
-    const match=state.tipo.has(d.tipo)||(state.tipo.has('(vazio)')&&!d.tipo);
-    if(!match)return false;
-  }
-  if(state.interprete && d.interprete !== state.interprete) return false;
-  if(state.search){const q=normalize(state.search);if(!normalize(d.musica+' '+(d.interprete||'')).includes(q))return false;}
-  return true;
-}
+const printFilters = new SongFilters({ onFilter: render });
+printFilters.state.search = params.get('q') || '';
+if(params.get('genero')) params.get('genero').split(',').forEach(v => printFilters.state.genero.add(v));
+if(params.get('genero2')) params.get('genero2').split(',').forEach(v => printFilters.state.genero2.add(v));
+if(params.get('tipo')) params.get('tipo').split(',').forEach(v => printFilters.state.tipo.add(v));
+printFilters.state.interprete = params.get('interprete') || '';
+printFilters.state.repertorio = params.get('repertorio') || '';
 
 const palette=['#16322D','#9A3B3B','#3E6B5C','#B0722F','#4A5A8C','#7A4A6E','#2E6E6B','#8C5A2E','#5C4A8C','#6B7A2E','#8C2E4A'];
 
-function buildChips(container,list,key,palette){
+function buildChips(container,list,key,pal){
   container.innerHTML='';
   list.forEach((name,i)=>{
     const btn=document.createElement('button');btn.className='chip';btn.type='button';
-    if(palette)btn.style.setProperty('--chip-color',palette[i%palette.length]);
-    if(state[key].has(name))btn.classList.add('active');
+    if(pal)btn.style.setProperty('--chip-color',pal[i%pal.length]);
+    if(printFilters.state[key].has(name))btn.classList.add('active');
     btn.innerHTML=`<span class="dot"></span>${name}`;
-    btn.addEventListener('click',()=>{state[key].has(name)?state[key].delete(name):state[key].add(name);btn.classList.toggle('active');render();});
+    btn.addEventListener('click',()=>{printFilters.state[key].has(name)?printFilters.state[key].delete(name):printFilters.state[key].add(name);btn.classList.toggle('active');render();});
     container.appendChild(btn);
   });
 }
 
 function rebuildFilters(){
-  const generos=uniqueSorted('genero'),generos2=uniqueSorted('genero2'),tipos=uniqueSorted('tipo'),interpretes=uniqueSorted('interprete');
+  const generos=printFilters.uniqueSorted('genero'),generos2=printFilters.uniqueSorted('genero2'),tipos=printFilters.uniqueSorted('tipo'),interpretes=printFilters.uniqueSorted('interprete');
   buildChips(document.getElementById('chipsGenero'),generos,'genero',palette);
   buildChips(document.getElementById('chipsGenero2'),generos2,'genero2',palette);
   buildChips(document.getElementById('chipsTipo'),tipos,'tipo',null);
   const sel=document.getElementById('interpreteSelect');
   sel.innerHTML='<option value="">Todos</option>';
   interpretes.forEach(n=>{const o=document.createElement('option');o.value=n;o.textContent=n;sel.appendChild(o);});
-  sel.value=state.interprete;
+  sel.value=printFilters.state.interprete;
+
+  const selRep=document.getElementById('repertorioSelect');
+  selRep.innerHTML='<option value="">Todos</option>';
+  REPERTORIOS.forEach(r=>{const o=document.createElement('option');o.value=r.id;o.textContent=r.nome+' ('+r.musicas.length+')';selRep.appendChild(o);});
+  selRep.value=printFilters.state.repertorio;
 }
 
-document.getElementById('searchInput').addEventListener('input',e=>{state.search=e.target.value.trim().toLowerCase();render();});
-document.getElementById('interpreteSelect').addEventListener('change',e=>{state.interprete=e.target.value;render();});
+document.getElementById('searchInput').addEventListener('input',e=>{printFilters.state.search=e.target.value.trim().toLowerCase();render();});
+document.getElementById('interpreteSelect').addEventListener('change',e=>{printFilters.state.interprete=e.target.value;render();});
+document.getElementById('repertorioSelect').addEventListener('change',e=>{printFilters.state.repertorio=e.target.value;render();});
 
 function render(){
-  const filtered=REPERTORIO.filter(matches).sort((a,b)=>a.musica.localeCompare(b.musica,'pt-BR'));
+  const filtered=printFilters.getFiltered();
   document.getElementById('resultCount').textContent=filtered.length;
   document.getElementById('footerCount').textContent=filtered.length+' música(s)';
   const list=document.getElementById('songList');
@@ -318,6 +306,9 @@ function render(){
         ${d.tipo?`<span class="tag tag-tipo">${d.tipo}</span>`:''}
       </div>
       <div class="song-know ${knowClass(d.conhecimento)}" title="${d.conhecimento||''}"></div>
+      <a href="${cifraUrl(d.interprete,d.musica)}" target="_blank" class="song-cifra" title="Cifra Club">Cifra</a>
+      ${d.link?`<a href="${d.link}" target="_blank" class="song-link" title="Acompanhamento">⛓</a>`:''}
+      ${d.linkKaraoke?`<a href="${d.linkKaraoke}" target="_blank" class="song-link" title="Karaoke">🎤</a>`:''}
     </div>`).join('');
 }
 

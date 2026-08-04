@@ -16,11 +16,45 @@
   <div class="hero-text">
     <div class="eyebrow">Caderno de repertório</div>
     <h1>O que a gente <em>toca</em></h1>
-    <p class="hero-sub">Busque por música, filtre por gênero e por clima da faixa — animada, calma, baladinha — pra montar a noite antes mesmo de chegar no palco.</p>
+    <p class="hero-sub">Busque por música, filtre por gênero e por clima da faixa pra montar a noite antes mesmo de chegar no palco.</p>
+    
     <div class="hero-stats">
       <div class="stat"><b id="statTotal">–</b><span>Músicas</span></div>
       <div class="stat"><b id="statGeneros">–</b><span>Gêneros</span></div>
+      <div class="stat"><b id="statGeneros2">–</b><span>Gêneros 2</span></div>
       <div class="stat"><b id="statArtistas">–</b><span>Intérpretes</span></div>
+      <div class="results-actions">
+      <select class="btn-print" id="sortSelect">
+        <option value="default">Ordenar</option>
+        <option value="idAsc">ID ↑</option>
+        <option value="idDesc">ID ↓</option>
+        <option value="musica">Música A-Z</option>
+        <option value="interprete">Intérprete A-Z</option>
+        <option value="genero">Gênero</option>
+        <option value="tipo">Tipo</option>
+      </select>
+   
+      <button class="btn-print" id="btnExcel" title="Baixar planilha CSV">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        CSV
+      </button>
+      <button class="btn-print" id="btnXlsx" title="Baixar planilha Excel">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        Excel
+      </button>
+      <button class="btn-print" id="btnPrint" title="Abrir versão para impressão">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        Imprimir
+      </button>
+      <button class="btn-print" id="btnImport" title="Importar músicas via JSON">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+        Importar
+      </button>
+    </div>
+  
+    </div>
+    <div class="results-head">    
+      <span><b id="resultCount">0</b> músicas encontradas ● dourado = sabe de memória · ● cinza = precisa de cifra</span>
     </div>
   </div>
 </section>
@@ -35,6 +69,10 @@
       </button>
       <button class="tab" data-tab="adicionar">
         <span class="tab-plus">+</span> Adicionar
+      </button>
+      <button class="tab" data-tab="repertorios">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        Repertórios
       </button>
     </div>
 
@@ -53,6 +91,17 @@
         </div>
       </div>
 
+      
+      
+      <div class="filter-block">
+        <div class="filter-label">Repertório <button class="clear-btn" data-clear="repertorio">limpar</button></div>
+        <div class="select-wrap">
+          <select id="repertorioSelect">
+            <option value="">Todos os repertórios</option>
+          </select>
+        </div>
+      </div>
+      
       <div class="filter-block">
         <div class="filter-label">Gênero <button class="clear-btn" data-clear="genero">limpar</button></div>
         <div class="chips" id="chipsGenero"></div>
@@ -67,16 +116,15 @@
         <div class="filter-label">Tipo / clima <button class="clear-btn" data-clear="tipo">limpar</button></div>
         <div class="chips" id="chipsTipo"></div>
       </div>
-
-     
     </div>
 
     <div class="tab-panel" id="panelAdicionar">
       <form class="add-form" id="addForm">
-        <label>Música<input type="text" id="fMusica" required placeholder="Nome da música"></label>
-        <label>Intérprete<input type="text" id="fInterprete" placeholder="Quem canta" list="interpreteList"></label>
-        <label>Gênero<input type="text" id="fGenero" placeholder="Ex: Forró" list="generoList"></label>
-        <label>Tipo / clima<input type="text" id="fTipo" placeholder="Ex: Animada" list="tipoList"></label>
+        <label>Música<br><input type="text" id="fMusica" required placeholder="Nome da música"></label>
+        <label>Intérprete<br><input type="text" id="fInterprete" placeholder="Quem canta" list="interpreteList"></label>
+        <label>Gênero<br><input type="text" id="fGenero" placeholder="Ex: Forró" list="generoList"></label>
+        <label>Gênero 2<br><input type="text" id="fGenero2" placeholder="Ex: Samba" list="genero2List"></label>
+        <label>Tipo / clima<br><input type="text" id="fTipo" placeholder="Ex: Animada" list="tipoList"></label>
         <label>Como sabemos<br>
           <select id="fConhecimento">
             <option value="">—</option>
@@ -84,32 +132,33 @@
             <option value="Cifra">Cifra</option>
           </select>
         </label>
+        <label>Link de acompanhamento<br><input type="text" id="fLink" placeholder="https://..."></label>
+        <label>Link karaoke<br><input type="text" id="fLinkKaraoke" placeholder="https://..."></label>
         <datalist id="interpreteList"></datalist>
         <datalist id="generoList"></datalist>
+        <datalist id="genero2List"></datalist>
         <datalist id="tipoList"></datalist>
         <button type="submit" class="add-submit">Adicionar ao repertório</button>
         <div class="add-msg" id="addMsg"></div>
       </form>
     </div>
+
+    <div class="tab-panel" id="panelRepertorios">
+      <div class="repo-header">
+        <button class="repo-new-btn" id="repoNewBtn">+ Novo repertório</button>
+      </div>
+      <div class="repo-list" id="repoList"></div>
+    </div>
   </div>
 </div>
 
 <div class="results-wrap">
-  <div class="results-head">
-    <span><b id="resultCount">0</b> músicas encontradas</span>
-    <div class="results-actions">
-      <span>● dourado = sabe de memória · ● cinza = precisa de cifra</span>
-      <button class="btn-print" id="btnPrint" title="Abrir versão para impressão">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
-        Imprimir
-      </button>
-    </div>
-  </div>
+
   <div class="track-list" id="trackList"></div>
 </div>
 </div>
 
-<footer>Repertório vivo — atualize a planilha, atualize o palco.</footer>
+<footer>Repertório vivo — atualize a planilha, atualize o palco. · <a href="ajustar.html" target="_blank" style="color:var(--gold);text-decoration:none;">Ajustar intérpretes</a></footer>
 
 <div class="edit-overlay" id="editOverlay">
   <div class="edit-modal">
@@ -121,6 +170,7 @@
       <label>Música<input type="text" id="eMusica" required></label>
       <label>Intérprete<input type="text" id="eInterprete" list="interpreteList"></label>
       <label>Gênero<input type="text" id="eGenero" list="generoList"></label>
+      <label>Gênero 2<input type="text" id="eGenero2" list="genero2List"></label>
       <label>Tipo / clima<input type="text" id="eTipo" list="tipoList"></label>
       <label>Como sabemos
         <select id="eConhecimento">
@@ -129,6 +179,8 @@
           <option value="Cifra">Cifra</option>
         </select>
       </label>
+      <label>Link de acompanhamento<input type="text" id="eLink" placeholder="https://..."></label>
+      <label>Link karaoke<input type="text" id="eLinkKaraoke" placeholder="https://..."></label>
       <div class="edit-actions">
         <button type="button" class="edit-cancel" id="editCancel">Cancelar</button>
         <button type="submit" class="edit-save">Salvar alterações</button>
@@ -137,7 +189,108 @@
   </div>
 </div>
 
+<div class="edit-overlay" id="conteudoOverlay">
+  <div class="edit-modal">
+    <div class="edit-header">
+      <h2>Conteúdo — <span id="cMusica"></span></h2>
+      <button class="edit-close" id="conteudoClose">×</button>
+    </div>
+    <form class="edit-form" id="conteudoForm">
+      <label>Conteúdo<textarea id="cConteudo" rows="16"></textarea></label>
+      <div class="edit-actions">
+        <button type="button" class="edit-cancel" id="conteudoCancel">Cancelar</button>
+        <button type="submit" class="edit-save">Salvar</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="edit-overlay" id="repoDetailOverlay">
+  <div class="edit-modal" style="max-width:700px;">
+    <div class="edit-header">
+      <h2 id="repoDetailTitle"></h2>
+      <button class="edit-close" id="repoDetailClose">×</button>
+    </div>
+    <div class="repo-detail-actions">
+      <button class="edit-save" id="repoAddSongBtn">+ Adicionar música</button>
+      <button class="edit-cancel" id="repoDeleteBtn" style="color:var(--wine);border-color:var(--wine);">Excluir repertório</button>
+    </div>
+    <div class="repo-detail-list" id="repoDetailList"></div>
+  </div>
+</div>
+
+<div class="edit-overlay" id="repoNewOverlay">
+  <div class="edit-modal" style="max-width:400px;">
+    <div class="edit-header">
+      <h2>Novo repertório</h2>
+      <button class="edit-close" id="repoNewClose">×</button>
+    </div>
+    <form class="edit-form" id="repoNewForm">
+      <label>Nome do repertório<input type="text" id="repoNewName" required placeholder="Ex: Samba Night"></label>
+      <div class="edit-actions">
+        <button type="button" class="edit-cancel" id="repoNewCancel">Cancelar</button>
+        <button type="submit" class="edit-save">Criar</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="edit-overlay" id="repoSongPickerOverlay">
+  <div class="edit-modal" style="max-width:900px;">
+    <div class="edit-header">
+      <h2>Adicionar música ao repertório</h2>
+      <button class="edit-close" id="repoSongPickerClose">×</button>
+    </div>
+    <div class="repo-picker-filters">
+      <div class="repo-picker-search">
+        <input type="text" id="repoSongSearch" placeholder="Buscar música...">
+      </div>
+      <div class="repo-picker-chips">
+        <div class="repo-picker-chip-group">
+          <div class="filter-label">Gênero</div>
+          <div class="chips" id="pickerChipsGenero"></div>
+        </div>
+        <div class="repo-picker-chip-group">
+          <div class="filter-label">Gênero 2</div>
+          <div class="chips" id="pickerChipsGenero2"></div>
+        </div>
+        <div class="repo-picker-chip-group">
+          <div class="filter-label">Tipo</div>
+          <div class="chips" id="pickerChipsTipo"></div>
+        </div>
+        <div class="repo-picker-chip-group">
+          <div class="filter-label">Intérprete</div>
+          <div class="select-wrap">
+            <select id="pickerInterpreteSelect">
+              <option value="">Todos</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="repo-picker-list" id="repoSongPickerList"></div>
+  </div>
+</div>
+
+<div class="edit-overlay" id="importOverlay">
+  <div class="edit-modal">
+    <div class="edit-header">
+      <h2>Importar músicas</h2>
+      <button class="edit-close" id="importClose">×</button>
+    </div>
+    <form class="edit-form" id="importForm">
+      <label>JSON<br><textarea id="importJson" rows="12" placeholder='[{"musica":"Nome","interprete":"Artista","genero":"Forró","genero2":"","tipo":"","conhecimento":"","conteudo":"","link":"","linkKaraoke":""}]'></textarea></label>
+      <div class="edit-actions">
+        <button type="button" class="edit-cancel" id="importCancel">Cancelar</button>
+        <button type="submit" class="edit-save">Importar</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
 <script src="data.js"></script>
+<script src="filters.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
