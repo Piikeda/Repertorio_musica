@@ -910,27 +910,42 @@
     .layout{ grid-template-columns:1fr; }
     .deck-wrap{ position:static; }
     .deck{ max-height:none; }
+    .track-list{ max-height:none; }
   }
 
   @media (max-width:640px){
-    .hero{ padding:44px 18px 28px; gap:26px; }
+    .hero{ padding:40px 18px 28px; gap:24px; }
     .disc{ width:88px; height:88px; }
     .disc::after{ width:30px; height:30px; }
-    .layout{ padding-left:14px; padding-right:14px; }
+    .hero-text{ min-width:0; }
+    h1{ font-size:clamp(34px, 11vw, 52px); }
+    .hero-stats{ gap:18px; margin-top:20px; }
+    .layout{ padding-left:14px; padding-right:14px; padding-bottom:60px; }
     .deck{ padding:20px 18px 16px; border-radius:16px; }
+    .tabs{ gap:4px; }
+    .tab{ font-size:12px; padding:9px 0; gap:5px; }
+    .results-actions{ flex-wrap:wrap; gap:8px; }
+    .btn-print{ padding:8px 14px; font-size:11px; }
     .track{
-      grid-template-columns:1fr auto auto auto;
+      display:flex;
+      flex-wrap:wrap;
       align-items:center;
-      grid-template-areas:
-        "main tags"
-        "main know";
-      row-gap:6px;
+      gap:8px 12px;
       padding:14px 16px;
     }
     .track-num{ display:none; }
-    .track-main{ grid-area:main; }
-    .track-tags{ grid-area:tags; }
-    .track-know{ grid-area:know; }
+    .track-main{ flex:1 1 100%; min-width:0; }
+    .track-tags{ flex:0 1 auto; flex-direction:row; justify-content:flex-start; align-items:center; }
+    .track-tipo{ flex:0 1 auto; flex-direction:row; justify-content:flex-start; align-items:center; }
+    .track-know{ margin-left:auto; align-self:center; }
+    .track-cifra{ margin-left:auto; }
+    .track .track-link,
+    .track .track-notepad,
+    .track .track-edit,
+    .track .track-remove{ justify-self:auto; }
+    .add-form input, .add-form select,
+    .edit-form input, .edit-form select,
+    .search-row input{ font-size:16px; }
   }
 
   .toast{
