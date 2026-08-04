@@ -48,12 +48,27 @@ document.querySelectorAll('[data-clear]').forEach(btn => {
       filters.state.repertorio = '';
       document.getElementById('repertorioSelect').value = '';
       document.getElementById('repertorioSelect').classList.remove('active');
+    } else if(key === 'karaoke'){
+      filters.state.karaoke = false;
+      document.getElementById('karaokeFilter').checked = false;
     } else {
       filters.state[key].clear();
     }
     rebuildFilters();
     render();
   });
+});
+
+document.querySelectorAll('.filter-block.collapsible > .filter-label').forEach(label => {
+  label.addEventListener('click', (e) => {
+    if(e.target.closest('.clear-btn')) return;
+    label.parentElement.classList.toggle('collapsed');
+  });
+});
+
+document.getElementById('karaokeFilter').addEventListener('change', (e) => {
+  filters.state.karaoke = e.target.checked;
+  render();
 });
 
 document.getElementById('searchInput').addEventListener('input', (e) => {
@@ -225,7 +240,7 @@ function render(){
       <div class="track-know ${knowClass(d.conhecimento)}" title="${d.conhecimento || ''}"></div>
       <a class="track-cifra" href="${cifraUrl(d.interprete, d.musica)}" target="_blank" title="Abrir no Cifra Club" onclick="event.stopPropagation()">Cifra</a>
       <button class="track-link ${d.link ? 'has-link' : ''}" title="Acompanhamento" onclick="event.stopPropagation(); ${d.link ? `window.open('${d.link}','_blank')` : ''}">⛓</button>
-      ${d.linkKaraoke ? `<button class="track-link has-link" title="Karaoke" onclick="event.stopPropagation(); window.open('${d.linkKaraoke}','_blank')">🎤</button>` : ''}
+      ${d.linkKaraoke ? `<a class="track-karaoke" href="${d.linkKaraoke}" target="_blank" title="Abrir karaoke" onclick="event.stopPropagation()">🎤</a>` : ''}
       <button class="track-notepad" title="Conteúdo" onclick="event.stopPropagation(); openConteudo(${realIndex})"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></button>
       <button class="track-edit" title="Editar" onclick="event.stopPropagation(); openEdit(MUSICA[${realIndex}])">✎</button>
       <button class="track-remove" title="Remover" onclick="event.stopPropagation(); removeSong(${realIndex})">×</button>
@@ -238,6 +253,14 @@ rebuildFilters();
 render();
 
 document.getElementById('sortSelect').addEventListener('change', () => render());
+
+document.getElementById('heroToggle').addEventListener('click', () => {
+  document.querySelector('.hero-collapse').classList.toggle('hidden');
+});
+document.getElementById('btnHeroToggle').addEventListener('click', () => {
+  document.querySelector('.hero-body').classList.toggle('hidden');
+  document.body.classList.toggle('hero-collapsed');
+});
 
 document.getElementById('btnExcel').addEventListener('click', () => {
   const filtered = filters.getFiltered();
@@ -335,6 +358,7 @@ function renderRepoList(){
     <div class="repo-card" data-id="${r.id}">
       <div class="repo-card-name">${r.nome}</div>
       <div class="repo-card-count">${count} música${count !== 1 ? 's' : ''}</div>
+      <button class="track-remove repo-edit-btn" title="Renomear" onclick="event.stopPropagation(); renameRepo(${r.id})">✎</button>
       <button class="track-remove" title="Excluir" onclick="event.stopPropagation(); deleteRepo(${r.id})">×</button>
     </div>`;
   }).join('');
@@ -360,6 +384,17 @@ function deleteRepo(id){
   rebuildFilters();
   renderRepoList();
   render();
+}
+
+function renameRepo(id){
+  const repo = REPERTORIOS.find(r => r.id === id);
+  if(!repo) return;
+  const novo = prompt('Novo nome do repertório:', repo.nome);
+  if(!novo || novo.trim() === '' || novo.trim() === repo.nome) return;
+  repo.nome = novo.trim();
+  saveToFile();
+  rebuildFilters();
+  renderRepoList();
 }
 
 function openRepoDetail(id){
@@ -457,6 +492,12 @@ document.getElementById('repoSongSearch').addEventListener('input', (e) => {
 
 document.getElementById('pickerInterpreteSelect').addEventListener('change', (e) => {
   pickerFilters.state.interprete = e.target.value;
+  document.getElementById('pickerInterpreteSelect').classList.toggle('active', !!pickerFilters.state.interprete);
+  renderRepoSongPickerFiltered();
+});
+
+document.getElementById('pickerKaraokeFilter').addEventListener('change', (e) => {
+  pickerFilters.state.karaoke = e.target.checked;
   renderRepoSongPickerFiltered();
 });
 

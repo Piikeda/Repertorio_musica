@@ -12,49 +12,61 @@
 <body>
 
 <section class="hero">
-  <div class="disc"></div>
-  <div class="hero-text">
-    <div class="eyebrow">Caderno de repertório</div>
-    <h1>O que a gente <em>toca</em></h1>
-    <p class="hero-sub">Busque por música, filtre por gênero e por clima da faixa pra montar a noite antes mesmo de chegar no palco.</p>
-    
-    <div class="hero-stats">
-      <div class="stat"><b id="statTotal">–</b><span>Músicas</span></div>
-      <div class="stat"><b id="statGeneros">–</b><span>Gêneros</span></div>
-      <div class="stat"><b id="statGeneros2">–</b><span>Gêneros 2</span></div>
-      <div class="stat"><b id="statArtistas">–</b><span>Intérpretes</span></div>
-      <div class="results-actions">
-      <select class="btn-print" id="sortSelect">
-        <option value="default">Ordenar</option>
-        <option value="idAsc">ID ↑</option>
-        <option value="idDesc">ID ↓</option>
-        <option value="musica">Música A-Z</option>
-        <option value="interprete">Intérprete A-Z</option>
-        <option value="genero">Gênero</option>
-        <option value="tipo">Tipo</option>
-      </select>
-   
-      <button class="btn-print" id="btnExcel" title="Baixar planilha CSV">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-        CSV
-      </button>
-      <button class="btn-print" id="btnXlsx" title="Baixar planilha Excel">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-        Excel
-      </button>
-      <button class="btn-print" id="btnPrint" title="Abrir versão para impressão">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
-        Imprimir
-      </button>
-      <button class="btn-print" id="btnImport" title="Importar músicas via JSON">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
-        Importar
-      </button>
-    </div>
-  
-    </div>
-    <div class="results-head">    
-      <span><b id="resultCount">0</b> músicas encontradas ● dourado = sabe de memória · ● cinza = precisa de cifra</span>
+  <div class="hero-header">
+    <button class="hero-toggle" id="heroToggle" title="Recolher cabeçalho">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012-2v5a2 2 0 01-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+    </button>
+    <button class="btn-print btn-hero-toggle" id="btnHeroToggle" title="Mostrar/esconder cabeçalho">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+    </button>
+  </div>
+  <div class="hero-body">
+    <div class="disc"></div>
+    <div class="hero-text">
+      <div class="hero-collapse">
+        <div class="eyebrow">Caderno de repertório</div>
+        <h1>O que a gente <em>toca</em></h1>
+        <p class="hero-sub">Busque por música, filtre por gênero e por clima da faixa pra montar a noite antes mesmo de chegar no palco.</p>
+      </div>
+      
+      <div class="hero-stats">
+        <div class="stat"><b id="statTotal">–</b><span>Músicas</span></div>
+        <div class="stat"><b id="statGeneros">–</b><span>Gêneros</span></div>
+        <div class="stat"><b id="statGeneros2">–</b><span>Gêneros 2</span></div>
+        <div class="stat"><b id="statArtistas">–</b><span>Intérpretes</span></div>
+        <div class="results-actions">
+        <select class="btn-print" id="sortSelect">
+          <option value="default">Ordenar</option>
+          <option value="idAsc">ID ↑</option>
+          <option value="idDesc">ID ↓</option>
+          <option value="musica">Música A-Z</option>
+          <option value="interprete">Intérprete A-Z</option>
+          <option value="genero">Gênero</option>
+          <option value="tipo">Tipo</option>
+        </select>
+
+        <button class="btn-print" id="btnExcel" title="Baixar planilha CSV">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          CSV
+        </button>
+        <button class="btn-print" id="btnXlsx" title="Baixar planilha Excel">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          Excel
+        </button>
+        <button class="btn-print" id="btnPrint" title="Abrir versão para impressão">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012-2v5a2 2 0 01-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          Imprimir
+        </button>
+        <button class="btn-print" id="btnImport" title="Importar músicas via JSON">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+          Importar
+        </button>
+      </div>
+
+      </div>
+      <div class="results-head">    
+        <span><b id="resultCount">0</b> músicas encontradas ● dourado = sabe de memória · ● cinza = precisa de cifra</span>
+      </div>
     </div>
   </div>
 </section>
@@ -82,39 +94,60 @@
         <input id="searchInput" type="text" placeholder="Buscar música ou intérprete…">
       </div>
 
-      <div class="filter-block">
+      <div class="filter-block collapsible">
         <div class="filter-label">Intérprete <button class="clear-btn" data-clear="interprete">limpar</button></div>
-        <div class="select-wrap">
-          <select id="interpreteSelect">
-            <option value="">Todos os intérpretes</option>
-          </select>
+        <div class="filter-body">
+          <div class="select-wrap">
+            <select id="interpreteSelect">
+              <option value="">Todos os intérpretes</option>
+            </select>
+          </div>
         </div>
       </div>
 
       
       
-      <div class="filter-block">
+      <div class="filter-block collapsible">
         <div class="filter-label">Repertório <button class="clear-btn" data-clear="repertorio">limpar</button></div>
-        <div class="select-wrap">
-          <select id="repertorioSelect">
-            <option value="">Todos os repertórios</option>
-          </select>
+        <div class="filter-body">
+          <div class="select-wrap">
+            <select id="repertorioSelect">
+              <option value="">Todos os repertórios</option>
+            </select>
+          </div>
         </div>
       </div>
       
-      <div class="filter-block">
+      <div class="filter-block collapsible collapsed">
         <div class="filter-label">Gênero <button class="clear-btn" data-clear="genero">limpar</button></div>
-        <div class="chips" id="chipsGenero"></div>
+        <div class="filter-body">
+          <div class="chips" id="chipsGenero"></div>
+        </div>
       </div>
 
-      <div class="filter-block">
+      <div class="filter-block collapsible collapsed">
         <div class="filter-label">Gênero 2 <button class="clear-btn" data-clear="genero2">limpar</button></div>
-        <div class="chips" id="chipsGenero2"></div>
+        <div class="filter-body">
+          <div class="chips" id="chipsGenero2"></div>
+        </div>
       </div>
 
-      <div class="filter-block">
+      <div class="filter-block collapsible collapsed">
         <div class="filter-label">Tipo / clima <button class="clear-btn" data-clear="tipo">limpar</button></div>
-        <div class="chips" id="chipsTipo"></div>
+        <div class="filter-body">
+          <div class="chips" id="chipsTipo"></div>
+        </div>
+      </div>
+
+      <div class="filter-block collapsible collapsed">
+        <div class="filter-label">Karaoke <button class="clear-btn" data-clear="karaoke">limpar</button></div>
+        <div class="filter-body">
+          <label class="karaoke-toggle">
+            <input type="checkbox" id="karaokeFilter">
+            <span class="karaoke-slider"></span>
+            <span class="karaoke-label">Só com link de karaoke</span>
+          </label>
+        </div>
       </div>
     </div>
 
@@ -245,26 +278,38 @@
       <div class="repo-picker-search">
         <input type="text" id="repoSongSearch" placeholder="Buscar música...">
       </div>
+      <div class="repo-picker-interprete">
+        <div class="select-wrap">
+          <select id="pickerInterpreteSelect">
+            <option value="">Todos os intérpretes</option>
+          </select>
+        </div>
+      </div>
       <div class="repo-picker-chips">
-        <div class="repo-picker-chip-group">
+        <div class="filter-block collapsible">
           <div class="filter-label">Gênero</div>
-          <div class="chips" id="pickerChipsGenero"></div>
-        </div>
-        <div class="repo-picker-chip-group">
-          <div class="filter-label">Gênero 2</div>
-          <div class="chips" id="pickerChipsGenero2"></div>
-        </div>
-        <div class="repo-picker-chip-group">
-          <div class="filter-label">Tipo</div>
-          <div class="chips" id="pickerChipsTipo"></div>
-        </div>
-        <div class="repo-picker-chip-group">
-          <div class="filter-label">Intérprete</div>
-          <div class="select-wrap">
-            <select id="pickerInterpreteSelect">
-              <option value="">Todos</option>
-            </select>
+          <div class="filter-body">
+            <div class="chips" id="pickerChipsGenero"></div>
           </div>
+        </div>
+        <div class="filter-block collapsible collapsed">
+          <div class="filter-label">Gênero 2</div>
+          <div class="filter-body">
+            <div class="chips" id="pickerChipsGenero2"></div>
+          </div>
+        </div>
+        <div class="filter-block collapsible collapsed">
+          <div class="filter-label">Tipo</div>
+          <div class="filter-body">
+            <div class="chips" id="pickerChipsTipo"></div>
+          </div>
+        </div>
+        <div class="repo-picker-chip-group">
+          <label class="karaoke-toggle">
+            <input type="checkbox" id="pickerKaraokeFilter">
+            <span class="karaoke-slider"></span>
+            <span class="karaoke-label">Só com karaoke 🎤</span>
+          </label>
         </div>
       </div>
     </div>

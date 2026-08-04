@@ -1,4 +1,23 @@
+const STORAGE_KEY = 'repertorio_musica_v1';
+
+function persistToStorage(){
+  try{
+    localStorage.setItem(STORAGE_KEY, JSON.stringify({ MUSICA, REPERTORIOS }));
+  }catch(e){}
+}
+
+function loadFromStorage(){
+  try{
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if(!raw) return;
+    const data = JSON.parse(raw);
+    if(Array.isArray(data.MUSICA)) MUSICA.splice(0, MUSICA.length, ...data.MUSICA);
+    if(Array.isArray(data.REPERTORIOS)) REPERTORIOS.splice(0, REPERTORIOS.length, ...data.REPERTORIOS);
+  }catch(e){}
+}
+
 async function saveToFile(){
+  persistToStorage();
   const content = generateDataJS();
   try{
     await fetch('/save', {
@@ -8,6 +27,8 @@ async function saveToFile(){
     });
   }catch(e){}
 }
+
+loadFromStorage();
 
 function slugCifra(s){
   return (s || '')
@@ -85,7 +106,8 @@ class SongFilters {
       genero2: new Set(),
       tipo: new Set(),
       interprete: '',
-      repertorio: ''
+      repertorio: '',
+      karaoke: false
     };
 
     this.palette = ['#16322D','#9A3B3B','#3E6B5C','#B0722F','#4A5A8C','#7A4A6E','#2E6E6B','#8C5A2E','#5C4A8C','#6B7A2E','#8C2E4A'];
@@ -185,6 +207,7 @@ class SongFilters {
       if(!match) return false;
     }
     if(this.state.interprete && d.interprete !== this.state.interprete) return false;
+    if(this.state.karaoke && !d.linkKaraoke) return false;
     if(this.state.repertorio){
       const repo = this.repertorios.find(r => r.id === parseInt(this.state.repertorio));
       if(repo && !repo.musicas.includes(d.id)) return false;
@@ -218,6 +241,7 @@ class SongFilters {
     this.state.tipo.clear();
     this.state.interprete = '';
     this.state.repertorio = '';
+    this.state.karaoke = false;
   }
 }
 

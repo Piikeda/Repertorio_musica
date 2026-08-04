@@ -56,6 +56,21 @@ document.getElementById('btnLimpar').addEventListener('click', () => {
   document.getElementById('status').textContent = '';
 });
 
+const STORAGE_KEY = 'repertorio_musica_v1';
+function persistToStorage(){
+  try{ localStorage.setItem(STORAGE_KEY, JSON.stringify({ MUSICA, REPERTORIOS })); }catch(e){}
+}
+function loadFromStorage(){
+  try{
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if(!raw) return;
+    const data = JSON.parse(raw);
+    if(Array.isArray(data.MUSICA)) MUSICA.splice(0, MUSICA.length, ...data.MUSICA);
+    if(Array.isArray(data.REPERTORIOS)) REPERTORIOS.splice(0, REPERTORIOS.length, ...data.REPERTORIOS);
+  }catch(e){}
+}
+loadFromStorage();
+
 function normalize(s){ return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim(); }
 function capitalize(s){ return (s||'').replace(/\b\w/g, c => c.toUpperCase()); }
 
@@ -122,8 +137,9 @@ document.getElementById('btnProcessar').addEventListener('click', async () => {
   }
 
   if(adjusted.length) {
-    const save = confirm(`${adjusted.length} música(s) ajustada(s). Salvar no servidor?`);
+    const save = confirm(`${adjusted.length} música(s) ajustada(s). Salvar?`);
     if(save) {
+      persistToStorage();
       try {
         const resp = await fetch('/save', {
           method: 'POST',
@@ -131,9 +147,9 @@ document.getElementById('btnProcessar').addEventListener('click', async () => {
           body: JSON.stringify({ file: 'data.js', content: generateDataJS() })
         });
         if(resp.ok) alert('Salvo com sucesso!');
-        else alert('Erro ao salvar.');
+        else alert('Salvo no navegador (localStorage). O servidor local não está disponível.');
       } catch(e) {
-        alert('Erro ao salvar: ' + e.message);
+        alert('Salvo no navegador (localStorage). O servidor local não está disponível.');
       }
     }
   }
