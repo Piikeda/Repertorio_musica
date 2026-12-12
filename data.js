@@ -1,3 +1,4 @@
+const SAVED_AT = 1794675786258;
 const MUSICA =
 [
    {
@@ -8,9 +9,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"A-há",
-      "conteudo":"",
+      "conteudo":"[Intro] Bm9  Bm  E  A  D  D/C#\n        Bm  E  A  D  D/C#\n        Bm  E  Bm  E\n\n[Primeira Parte]\n\n       Bm       E\nWe're talking away\nA                 D         D/C#\nI don't know what   I'm to say\n      Bm        E\nI'll say it anyway\n   A              D      D/C#\nToday is another day to find you\nBm          E\n   Shying away\nF#m                          D\n    I'll be coming for your love, ok?\n\n[Refrão]\n\n A   E/G#  F#m   D\nTake on   me   (take on me)\n A    E/G#  F#m  D\nTake me     on (take on me)\nA     E/G#  F#m  D\nI'll be    gone\n         A\nIn a day or two\n\n( E/G#  D  E )\n\n[Segunda Parte]\n    Bm             E\nSo needless to say\n    A             D           D/C#\nI'm odds and ends   but I'll be\n  Bm          E\nStumbling anyway\n  A                   D      D/C#\nSlowly learning that life is ok\n Bm        E\nSay after me\nF#m\n    It's no better to be\n D\nSafe than sorry\n\n[Refrão]\n\n A   E/G#  F#m   D\nTake on   me   (take on me)\n A    E/G#  F#m  D\nTake me     on (take on me)\nA     E/G#  F#m  D\nI'll be    gone\n         A\nIn a day or two\n\n( E/G#  D  E )\n( C#m  G  C#m )\n( G  Bm  E )\n\n[Terceira Parte]\n\n         Bm             E\nOh the things that you say\nA             D           D/C#\nIs it life or   just to play my\n Bm       E\nWorries away\n       A\nYou're all the things\n      D        D/C#\nI've got to remember\nBm                 E\n   You're shying away\nF#m                     D\n    I'll be coming for you anyway\n\n[Refrão]\n\n A   E/G#  F#m   D\nTake on   me   (take on me)\n A    E/G#  F#m  D\nTake me     on (take on me)\nA     E/G#  F#m  D\nI'll be    gone\n      A\nIn a day\n\n     E/G#  F#m   D\nTake on   me   (take on me)\n A    E/G#  F#m  D\nTake me     on (take on me)\nA     E/G#  F#m  D\nI'll be    gone\n     A     E/G#  F#m  D\nIn a   day\n\n[Final] A  E/G#  F#m  D\n        A  E/G#  F#m  D  A",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":2,
@@ -20,9 +22,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Alceu Valenca",
-      "conteudo":"",
+      "conteudo":"[Intro] G  Am  C\n        G  Am  C  G\n\n[Primeira Parte]\n\nNa bruma leve das paixões\n            Am\nQue vêm de dentro\n                          C\nTu vens chegando pra brincar\n            G\nNo meu quintal\n\nNo teu cavalo, peito nu\n           Am\nCabelo ao vento\n                         C\nE o Sol quarando nossas roupas\n      G\nNo varal\n\nNa bruma leve das paixões\n            Am\nQue vêm de dentro\n                          C\nTu vens chegando pra brincar\n            G\nNo meu quintal\n\nNo teu cavalo, peito nu\n           Am\nCabelo ao vento\n                         C\nE o Sol quarando nossas roupas\n      G\nNo varal\n\n[Refrão]\n\n       ↓                                           \n\n       ↓                                           \n\n       ↓                                      \n\n       ↓                                           \n\n    G        Em\nTu vens, tu vens\nF          C              G\n  Eu já escuto os teus sinais\n             Em\nTu vens, tu vens\nF          C              G\n  Eu já escuto os teus sinais\n\n[Segunda Parte]\n\n         (pausa)                  Am\nA voz do anjo sussurrou no meu ouvido\n                    C\nEu não duvido já escuto\n           G\nOs teus sinais\n                               Am\nQue tu virias numa manhã de domingo\n                     C            G\nEu te anuncio nos sinos das catedrais\n\n[Refrão]\n\n    G        Em\nTu vens, tu vens\nF          C              G\n  Eu já escuto os teus sinais\n             Em\nTu vens, tu vens\nF          C              G\n  Eu já escuto os teus sinais\n\n( Am  C  G )\n( Am  C  G )\n\n[Primeira Parte]\n\nNa bruma leve das paixões\n            Am\nQue vêm de dentro\n                          C\nTu vens chegando pra brincar\n            G\nNo meu quintal\n\nNo teu cavalo, peito nu\n           Am\nCabelo ao vento\n                         C\nE o Sol quarando nossas roupas\n      G\nNo varal\n\n[Refrão]\n\n    G        Em\nTu vens, tu vens\nF          C              G\n  Eu já escuto os teus sinais\n             Em\nTu vens, tu vens\nF          C              G\n  Eu já escuto os teus sinais\n\n[Segunda Parte]\n\n                                  Am\nA voz do anjo sussurrou no meu ouvido\n                    C\nEu não duvido já escuto\n           G\nOs teus sinais\n                               Am\nQue tu virias numa manhã de domingo\n                     C            G\nEu te anuncio nos sinos das catedrais\n\n[Refrão]\n\n    G        Em\nTu vens, tu vens\nF          C              G\n  Eu já escuto os teus sinais\n             Em\nTu vens, tu vens\nF          C              G\n  Eu já escuto os teus sinais\n\n[Final] Am  C  G\n        Am  C  G\n        Am  C  G\n        Am  C  G",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":3,
@@ -32,9 +35,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Alceu Valenca",
-      "conteudo":"",
+      "conteudo":"F7+    Gm            Am\nO que faz o beija - flor\nBb7+    C7/9      F7+  Gm\nTer vontade de voar?\nAm                 Bb7+  F/A\nVai e diz ao meu amor\nGm     C7/9         F7+\nO que viu do meu penar\nAm7                Bb7+      F/A\nVai dizer ao meu grande amor\n Gm      C7/9          F7+   Gm\nQue eu sempre vou tão só\nAm7               Bb7+      F/A\nDiz também para o meu amor\n   Gm     C7/9        F7+\nÉ só voltar, beija - flor\nF7+    Gm            Am7\nO que faz o beija - flor\n Bb7+   C7/9         F7+  Gm\nTer lampejos cor do mar?\nAm                    B7+\nQuando eu penso em você\nGm     C7/9       F7+  C7/9\nMeu desejo é navegar\nF7+    Gm            Am7\nO que faz o beija - flor\nBb7+      C7/9         F7+  Gm\nTer mais prata que o luar\nAm7               Bb7+\nFaz o mel da tua flor\nGm        C7/9      F7+\nSer mais doce ao paladar\nAm7                Bb7+     F/A\nVai dizer ao meu grande amor\nGm              C7/9          F7+   Gm\nQue eu sempre estou e vou tão só\nAm7               Bb7+     F/A\nDiz também para o meu amor\n   Gm    C7/9         Fm\nÉ só voltar, beija - flor\nC#      Eb       Cm7  Fm\nQuando riscas o céu\n                   Bbm7 Eb7\nÉs mais doce que o mel\n               Cm7  Fm\nQue tiras da flor\nC#       Eb    Cm7  Fm\nMais do que viver\n                Bbm7 Eb7        C#7+   C7/9\nSó te importa voar ... Beija - flor",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":4,
@@ -44,9 +48,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Alceu Valenca",
-      "conteudo":"",
+      "conteudo":"Intro C  Em  C  Em\n\nC    Em   C   Em\nAh, hei.. ah, hei\n\n(Am  Em  Am  Em)\n\nF   G              C   Em  C  Em\nAh,   La Belle de Jour\n\n( C  Em  C  Em )\n\nC    Em   C   Em\nAh, hei.. ah, hei\n\n    C\nEu lembro da moça bonita\n             Em\nDa praia de Boa Viagem\n     C\nE a moça no meio da tarde\n                Em\nDe um domingo azul\n  Am\nAzul era Belle de Jour\n               Em\nEra a bela da tarde\n     F\nSeus olhos azuis como a tarde\n    G\nNa tarde de um domingo azul\n             C   Em  C  Em\nLa Belle de Jour\n\n    C\nEu lembro da moça bonita\n             Em\nDa praia de Boa Viagem\n     C\nE a moça no meio da tarde\n                Em\nDe um domingo azul\n  Am\nAzul era Belle de Jour\n               Em\nEra a bela da tarde\n     F\nSeus olhos azuis como a tarde\n    G\nNa tarde de um domingo azul\n             C\nLa Belle de Jour\n\n          Am\nBelle de Jour\n          Em\nBelle de Jour\n\n    Am\nLa Belle de Jour\n\nEra a moça mais linda\n    Em\nDe toda a cidade\n   Am\nE foi justamente pra ela\n                                Em\nQue eu escrevi o meu primeiro blues\n     F\nMas Belle de Jour\n            Em\nNo azul viajava\n     F\nSeus olhos azuis como a tarde\n    G\nNa tarde de um domingo azul\n             C   Em\nLa Belle de Jour\n\nC    Em   C   Em\nAh, hei.. ah, hei\n\nC    Em   C   Em\nAh, hei.. ah, hei\n\n    C\nEu lembro da moça bonita\n             Em\nDa praia de Boa Viagem\n     C\nE a moça no meio da tarde\n                Em\nDe um domingo azul\n  Am\nAzul era Belle de Jour\n               Em\nEra a bela da tarde\n     F\nSeus olhos azuis como a tarde\n    G\nNa tarde de um domingo azul\n             C   Em\nLa Belle de Jour\n\n          Am\nBelle de Jour\n          Em\nBelle de Jour\n\n    Am\nLa Belle de Jour\n\nEra a moça mais linda\n    Em\nDe toda a cidade\n   Am\nE foi justamente pra ela\n                                Em\nQue eu escrevi o meu primeiro blues\n     F\nMas Belle de Jour\n            Em\nNo azul viajava\n     F\nSeus olhos azuis como a tarde\n    G\nNa tarde de um domingo azul\n             C   Em\nLa Belle de Jour\n\nC    Em   C   Em\nAh, hei.. ah, hei\nC    Em   C   Em\nAh, hei\n\n( C  Em  C  Em )\n( Am  Em  F  G )\n\n             C\nLa Belle de Jour\n\n          Am\nBelle de Jour\n          Em\nBelle de Jour\n\n    Am\nLa Belle de Jour\nEra a moça mais linda\n    Em\nDe toda a cidade\n   Am\nE foi justamente pra ela\n                                Em\nQue eu escrevi o meu primeiro blues\n     F\nMas Belle de Jour\n            Em\nNo azul viajava\n     F\nSeus olhos azuis como a tarde\n    G\nNa tarde de um domingo azul\n             C   Em  C  Em\nLa Belle de Jour\n\nC    Em   C   Em\nAh, hei.. ah, hei\n\n C     Em\nMar e Sol\n C\nGira, gira, gira\n                              Em\nGira, gira, gira, gira, girassol\n\n C     Em\nMar e Sol\n C\nGira, gira, gira\n                              Em\nGira, gira, gira, gira, girassol\n\nC                           Em\n  Um girassol nos teus cabelos\nC                       Em\n  Batom vermelho, girassol\n   F              Em\nMorena flor do desejo\nF         G               C  Em  C  Em\nAh, teu cheiro em meu lençol\n\n( C  Em  C  Em )\n\nC                           Em\n  Um girassol nos teus cabelos\nC                       Em\n  Batom vermelho, girassol\n   F              Em\nMorena flor do desejo\nF         G               C\nAh, teu cheiro em meu lençol\n\n Am             Em\nDesço pra rua, sinto saudade\n Am             Em\nGata selvagem, sou caçador\n   F              Em\nMorena flor do desejo\nF         G         C  Em  C  Em\nAh, teu cheiro matador\n\n C     Em\nMar e Sol\n C\nGira, gira, gira\n                              Em\nGira, gira, gira, gira, girassol\n\n C     Em\nMar e Sol\n C\nGira, gira, gira\n                              Em\nGira, gira, gira, gira, girassol\n\nC    Em   C   Em\nAh, hei.. ah, hei\nC    Em   C   Em\nAh, hei.. ah, hei\n\n( C  Em  C  Em )",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":5,
@@ -56,9 +61,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Almir Sater",
-      "conteudo":"",
+      "conteudo":"[Primeira Parte]\n\nG                                F9\n   Ando devagar porque já tive pressa\n\nE levo esse sorriso\n            C\nPorque já chorei demais\nG\n   Hoje me sinto mais forte\n                 F9\nMais feliz quem sabe\n\nEu só levo a certeza\n              C\nDe que muito pouco eu sei\n    G\nOu nada sei\n\n[Refrão]\n\nF9               Dm             F9\n    Conhecer as manhas e as manhãs\n             Dm             C\nO sabor das massas e das maçãs\nF9                Dm               F9\n    É preciso o amor pra poder pulsar\n           Dm               F9\nÉ preciso paz pra poder sorrir\n              C\nÉ preciso a chuva para florir\n\n[Segunda Parte]\n\n G\nPenso que cumprir a vida\n             F9\nSeja simplesmente\n\nCompreender a marcha\n                  C\nE ir tocando em frente\n G\nComo um velho boiadeiro\n             F9\nLevando a boiada\n\nEu vou tocando os dias\n               C\nPela longa estrada eu vou\n       G\nDe estrada eu sou\n\n[Refrão]\n\nF9               Dm             F9\n    Conhecer as manhas e as manhãs\n             Dm             C\nO sabor das massas e das maçãs\nF9                Dm               F9\n    É preciso o amor pra poder pulsar\n           Dm               F9\nÉ preciso paz pra poder sorrir\n              C\nÉ preciso a chuva para florir\n\n[Terceira Parte]\n\n G\nTodo mundo ama um dia\n             F9\nTodo mundo chora\n\nUm dia a gente chega\n                C\nNo outro vai embora\nG                                  F9\n   Cada um de nós compõe a sua história\n\nE cada ser em si\n                  C\nCarrega o dom de ser capaz\n    G\nDe ser feliz\n\n[Refrão]\n\nF9               Dm             F9\n    Conhecer as manhas e as manhãs\n             Dm             C\nO sabor das massas e das maçãs\nF9                Dm               F9\n    É preciso o amor pra poder pulsar\n           Dm               F9\nÉ preciso paz pra poder sorrir\n              C\nÉ preciso a chuva para florir\n\nG                                F9\n   Ando devagar porque já tive pressa\n\nE levo esse sorriso\n            C\nPorque já chorei demais\nG\n   Hoje me sinto mais forte\n                 F9\nMais feliz quem sabe\n\nEu só levo a certeza\n              C\nDe que muito pouco eu sei\n    G\nOu nada sei",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":6,
@@ -68,9 +74,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"art popular",
-      "conteudo":"",
+      "conteudo":"(intro) A7 D7/9\n\n           A7                            D7/9                  A7\nE a galera lá do Morro do Salgueiro e Vidigal, tá querendo balançar\n                                         D7/9                   A7\nA torcida do Corinthians e Flamengo tá também, tá querendo balançar\n                                          D7/9                  A7\nE o povo do Nordeste no chanchado quer o quê?, tá querendo balançar\n                                           D7/9                 A7\nA Bahia do batuque, da mandinga e coisa e tal, tá querendo balançar\n                       D7/9                      A7\nBrasileiro vive na raça, o pagode é o canto da massa\n                          D7/9                   A7\nTá plantando até bananeira, é José, é João, é Ferreira\n                                        D7/9\nMas ninguém me reconhece como grande cidadão\n                            A7\nÈ cidadão, é cidadão, é cidadão\n                                    D7/9\nNinguém me reconhece como grande cidadão\n                           A7\nÈ cidadão, é cidadão, é cidadão\n                                     D7/9\nNinguém me reconhece como grande cidadão\n                            A7\nÈ cidadão, é cidadão, é cidadão\n                                      D7/9\nNinguém me reconhece como grande cidadão\n                            E7/9        D7/9    D7/9       \nÉ cidadão, é cidadão, é cidadããããããão   Ah       Ah      Eh    \nD7/9   D7/9\nKedjendjen\nA7                           D7/9                  A7\n Requebra de cá, requebra de lá, tá querendo balançar\n                         D7/9                 A7\nUm olho daqui e outro acolá, tá querendo balançar\n                              D7/9                   A7\nNa palma da mão pro povo esquentar, tá querendo balançar\n                              D7/9                 A7\nE blá, blá, blá, e blá, blá, blá, tá querendo balançar\n     D7/9              A7\nAgamamou, love, love, love, jou, jou\n      D7/9              A7\nAgamamou, love, love, love, jou, jou",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":7,
@@ -80,9 +87,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Cifra",
       "interprete":"Bruno e Marrone",
-      "conteudo":"",
+      "conteudo":"[Intro] E\n\n[Primeira Parte]\n\n    E          G#m        C#m\nEu caminhei sozinho pela rua\n   A             G#            C#m\nFalei com as estrelas e com a lua\n    A                G#\nDeitei no banco da praça\n C#m              A\nTentando te esquecer\n  E         B            E  B\nAdormeci e sonhei com você\n\n[Pré-Refrão]\n\n    E          G#m       C#m\nNo sonho você veio provocante\n    A            G#            C#m\nMe deu um beijo doce e me abraçou\n   A           G#          C#m       A\nE bem na hora \"H\" no ponto alto do amor\n   E             B            E  B\nJá era dia e o guarda me acordou\n\n[Refrão]\n\n      E\nSeu guarda eu não sou vagabundo\n                  B\nEu não sou delinquente\n\nSou um cara carente\n              A             E   B\nEu dormi na praça pensando nela\n      E\nSeu guarda seja meu amigo\n             B\nMe bata me prenda faça tudo comigo\n            A               E   B\nMas não me deixe, ficar sem ela\n\n[Pré-Refrão]\n\n    E          G#m       C#m\nNo sonho você veio provocante\n    A            G#            C#m\nMe deu um beijo doce e me abraçou\n   A           G#          C#m       A\nE bem na hora \"H\" no ponto alto do amor\n   E             B            E  B\nJá era dia e o guarda me acordou\n\n[Refrão]\n\n      E\nSeu guarda eu não sou vagabundo\n                  B\nEu não sou delinquente\n\nSou um cara carente\n              A             E   B\nEu dormi na praça pensando nela\n      E\nSeu guarda seja meu amigo\n             B\nMe bata me prenda faça tudo comigo\n            A               E   B\nMas não me deixe, ficar sem ela\n\n      E\nSeu guarda eu não sou vagabundo\n                  B\nEu não sou delinquente\n\nSou um cara carente\n              A             E   B\nEu dormi na praça pensando nela\n      E\nSeu guarda seja meu amigo\n             B\nMe bata me prenda faça tudo comigo\n            A               E\nMas não me deixe, ficar sem ela",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":8,
@@ -92,9 +100,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Bruno e Marrone",
-      "conteudo":"",
+      "conteudo":"[Intro] C  G  Am\n        Em  F  G7\n        C  B  C  G\n\n        C                  F                 C\nNão me deixe fora da sua agenda do fim de semana\n                                    G\nNão esconda, telefona, não fuja de mim\n   Am                  Em\nInvente uma desculpa pro seus pais\n            F                    C\nQue vai na casa de uma amiga ou coisa assim\n     D7                                   G\nQue eu já pensei num programa pra gente sair\n\n             Am                Em\nEntre um sorvete e outro, um beijo na mão\n F               C\nE eu no seu coração\n    Am                    Em\nJá tenho as entradas de uma matinê\n     F                G   G7\nQue eu quero ver com você\n\n                     C            G             Am\nE quando a noite chegar, a gente vai a outro lugar\n           Em          F\nMatar o desejo de se amar\n     D7           G              G7\nFelicidade outra vez volta a sorrir\n                 C           G           Am\nDiga que vai dormir na sua amiga, é natural\n            Em              F\nE que seus pais não leve a mal\n            G7           C\nEu quero é ter você pra mim\n\n( C  G  Am )\n( Em  F  G7 )\n( C  B  C  A )\n\n           D                  G                 D\nNão me deixe fora da sua agenda do fim de semana\n                                    A\nNão esconda, telefona, não fuja de mim\n   Bm                  F#m\nInvente uma desculpa pro seus pais\n            G                    D\nQue vai na casa de uma amiga ou coisa assim\n     E7                                   A\nQue eu já pensei num programa pra gente sair\n\n             Bm               F#m\nEntre um sorvete e outro, um beijo na mão\n G               D\nE eu no seu coração\n    Bm                    F#m\nJá tenho as entradas de uma matinê\n     G                A   A7\nQue eu quero ver com você\n\n                     D            A             Bm\nE quando a noite chegar, a gente vai a outro lugar\n           F#m          G\nMatar o desejo de se amar\n     E7           A              A7\nFelicidade outra vez volta a sorrir\n                 D           A           Bm\nDiga que vai dormir na sua amiga, é natural\n            F#m              G\nE que seus pais não leve a mal\n            A7           D\nEu quero é ter você pra mim\n\n                     D            A             Bm\nE quando a noite chegar, a gente vai a outro lugar\n           F#m          G\nMatar o desejo de se amar\n     E7           A              A7\nFelicidade outra vez volta a sorrir\n                 D           A           Bm\nDiga que vai dormir na sua amiga, é natural\n            F#m              G\nE que seus pais não leve a mal\n            A7           D\nEu quero é ter você pra mim\n\n  D      Bm           G\nAqui, assim, pra mim, uô uô uô\n            A7           D\nEu quero é ter você pra mim\n  D      Bm           G\nAqui, assim, pra mim, uô uô uô\n  A7                     D\nEu quero é ter você pra mim\n     Bm               G\nAqui, assim, pra mim, uô uô uô\nG           A7           D\nEu quero é ter você pra mim\n\n A  Bm  F#m",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":9,
@@ -104,9 +113,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Capital Inicial",
-      "conteudo":"",
+      "conteudo":"[Intro] G  Bm7  Am  G  Bm7  Am\n        G  Bm7  Am  G  Bm7  Am\n\n[Primeira Parte]\n\nG         Bm7       Am\n  Eu não vou pro inferno\nG          Bm7     Am\n  Eu não iria tão longe por você\nG             Bm7   Am            G\n  Mas vai ser impossível não lembrar\n       Bm7    Am            Bm7\nVou estar em tudo que você vê\n\n[Refrão]\n\nG            Am\n  Nos seus  livros\nC           Am\n  Nos seus discos\n        G           Am\nVou entrar na sua  roupa\n  C       Am      C    F\nE onde você menos esperar\n          G  Bm7  Am\nEu vou estar\n\n( G  Bm7  Am )\n\nG         Bm7     Am\n  Eu não vou pro céu também\nG         Bm7     Am\n  Eu não sou tão bom assim\nG           Bm7         Am\n  E mesmo quando encontrar alguém\nG       Bm7      Am     Bm7\n  Você ainda vai ver a mim\n\n[Refrão]\nG            Am\n  Nos seus  livros\nC           Am\n  Nos seus discos\n        G           Am\nVou entrar na sua  roupa\n  C       Am      C    F\nE onde você menos esperar\n          G  Bm7  Am\nEu vou estar\n\n[Segunda Parte]\n\nBm7             Am\n    Embaixo da cama\nBm7                Am\n    Nos carros passando\nBm7               Am\n    No verde da grama\nBm7              Am\n    Na chuva chegando\n            Bm7\n Eu vou voltar\n\n[Refrão]\n\nG            Am\n  Nos seus  livros\nC           Am\n  Nos seus discos\n        G           Am\nVou entrar na sua  roupa\n  C       Am      C    F\nE onde você menos esperar\n          G  Bm7  Am\nEu vou estar\n          G  Am  C  Am\nEu vou estar...hum\n          G Am  C Am\nEu vou estar...hum\n\nG     Am   C     Am\n Nanarana Naranara\nG     Am   C     Am\n Nanarana Naranara\nG     Am   C     Am\n Nanarana Naranara",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":10,
@@ -116,9 +126,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Capital Inicial",
-      "conteudo":"",
+      "conteudo":"Introdução - (Am  F  C  G) 4x\n\n Am        F    C      G\n    Eu sou passageiro\n Am         F     C    G\n    Eu rodo sem parar\n Am         F       C          G\n    Eu rodo pelos subúrbios escuros\n Am           F        C            G\n    Eu vejo estrelas saírem do céu\n Am     F           C           G\n    É o claro e o vazio do céu\n Am          F          C        G    (Am  F  C   G)\n    Mas essa noite tudo soa tão bem\n Am       F      C      G\n    Entre no meu carro\n Am     F       C    G\n    Nós vamos rodar\n Am   F          C         G\n    Seremos passageiros à noite\n Am     F         C        G\n    E veremos a cidade em trapos\n Am     F         C       G\n    E veremos o vazio do céu\n Am        F           C             G\n    Sob os cacos dos subúrbios daqui\n Am          F          C        G    (Am  F  C )\n    Mas essa noite tudo soa tão bem\n\n  G          Am    F     C         G\n    Cantando la la la la la la la la\n    Am    F     C         G\n    La la la la la la la la\n    Am    F     C         G            (Am  F  C  G)\n    La la la la la la la la...  la la\n\n\n Am        F    C      G\n    Olha o passageiro\n Am       F        C     G\n    Como, como ele roda\n Am        F    C      G\n    Olha o passageiro\n Am      F     C    G\n    Roda sem parar\n Am     F      C     G\n    Ele olha pela janela\n Am         F   C    G\n    E o que ele vê?\n Am     F    C        G\n    Ele vê sinais no céu\n Am     F       C           G\n    Ele vê as estrelas que saem\n Am     F      C        G\n    Ele vê a cidade em trapos\n Am     F      C         G\n    Ele vê o caminho do mar\n Am      F        C          G       Am\n    Tudo isso foi feito prá mim e você\n         F        C          G       Am\n    Tudo isso foi feito prá mim e você\n           F        C        G       Am\n    Simplesmente pertence a mim e você\n          F       C      G          (Am   F  C )\n    Então vamos rodar e ver o que é meu\n\n  G          Am    F     C         G\n    La la la la la la la la\n             Am    F     C         G\n    La la la la la la la la\n             Am    F     C         G            (Am  F  C )\n    La la la la la la la la...  la la\n\n  G          Am    F     C         G\n    La la la la la la la la\n             Am    F     C         G\n    La la la la la la la la\n             Am    F     C         G            (Am  F  C   G) 5x\n    La la la la la la la la...  la la\n\nAm        F    C      G\n   Olha o passageiro\nAm        F    C      G\n   Que roda sem parar\nAm        F    C      G\n   Ele está seguro ali\nAm            F          C        G\n   Conhece o mundo pelo vidro do carro\nAm         F     C         G\n   E esse mundo sabe que é seu\nAm      F      C      G\n   Ele vê o vazio do céu\nAm        F         C      G\n   E ele vê cada estrela sair\nAm        F      C      G\n   E ele vê a cidade dormir\nAm        F       C     G\n   E tudo isso é meu e seu\nAm        F       C     G\n   E tudo isso é meu e seu\nAm        F       C       G\n   Então vamos rodar e rodar\n       Am       F       C      G\n   E rodar e rodar e rodar\n         Am    F     C         G\nCantando la la la la la la la la\n    Am    F     C         G\n    La la la la la la la la\n    Am    F     C         G           (Am  F  C  G)\n    La la la la la la la la...  la la\n         Am    F     C         G\nCantando la la la la la la la la\n    Am    F     C         G\n    La la la la la la la la\n    Am    F     C         G            (Am  F  C  G)\n    La la la la la la la la...  la la\nCantando...  (Am  F  C  G)\n    Am    F     C         G\n    La la la la la la la la\n    Am    F     C         G\n    La la la la la la la la\n    Am    F     C         G            (Am  F  C  G)\n    La la la la la la la la...  la la\n    Am    F     C         G\n    La la la la la la la la\n    Am    F     C         G\n    La la la la la la la la\n    Am    F     C         G            (Am  F  C  G)\n    La la la la la la la la...  la la\n\nA versão original da música termina em fade-out.",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":11,
@@ -128,9 +139,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Capital Inicial",
-      "conteudo":"",
+      "conteudo":"     Solo de introdução:\n\nIntro: G/C G/B G/Bb D G/C G/B G/Bb D  D4 D D9 D\n\nD               D4\nCai a noite na cidade\nD         D9\nVinda de lugar nenhum\nD             D4\nE o dia vai embora\nD         D9\nIndo pra lugar algum\nD          D4\nNão sentia fome\nD           D9\nNão sentia frio\nD          D4\nSentado num canto\n       D       D9\nDe um quarto vazio\n\nG/C               G/B\nQuando a chuva cai\nG/Bb           D\nNas noites mais solitárias\nG/C            G/B      G/Bb D D4 D D9 D\nLembre-se que sempre...\n\nD          D4\nSombras e pensamentos\n      D        D9\nDe um sonho só esperança\nD            D4\nNas paredes ecoavam\nD             D9\nO silêncio e a lembrança\nD           D4\nEntre ruas desertas\n      D          D9\nEle está só de passagem\nD          D4\nDa vertigem e tontura\n   D                  D9\nSurgiam todo tipo de imagens\n\nG/C             G/B\nQuando a chuva cai\nG/Bb        D\nNas noites mais solitárias\nG/C              G/B\nLembre-se que sempre\nG/Bb     D\nEstarei aqui\nG/C       G/B   G/Bb\nQuando a chuva cai\n                   D\nNas noites mais solitárias\nG/C         G/B      G/Bb D D4 D D9 D\nLembre-se que sempre...\n\n(Dm         D9)\nSe virou e alcançou o céu\nE a última estrela\nNada deixava passar\nTudo lembrava ela\n\nG/C             G/B\nQuando a chuva cai\nG/Bb           D\nNas noites mais solitárias\nG/C                    G/B\nLembre-se que sempre\nG/Bb    D\nEstarei aqui\nG/C      G/B   G/Bb\nQuando a chuva cai\n                   D\nNas noites mais solitárias\nG/C        G/B      G/Bb D\nLembre-se que sempre...\n\nG/C G/B G/Bb D G/C G/B G/Bb D G/C G/B G/Bb D G/C G/B G/Bb D",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":12,
@@ -140,9 +152,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Cazuza",
-      "conteudo":"",
+      "conteudo":"[Intro] G  D/G  C/G\n        G  D/G  C/G\n        G  D/G  C/G\n        G  D/G  C/G\n        G  D  C  G  D  C\n        G  D  C  G  D  C\n\n[Primeira Parte]\n\nG          D     C\n  Amor da minha vida\nG               D    C\n  Daqui até a eternidade\nEm                    D\n   Nossos destinos foram traçados\n    C          Am  Bm  D\nNa maternidade\n\nG                 D    C\n  Paixão cruel desenfreada\nG                 D      C\n  Te trago mil rosas roubadas\nEm                          D\n   Pra desculpar minhas mentiras\nB7\n   Minhas mancadas\n\n[Refrão]\n      C\nExagerado\n   D\nJogado aos teus pés\n        G      D   C\nEu sou mesmo exagerado\n  Em                D   C  Am  Bm  D\nAdoro um amor inventado\n\n[Segunda Parte]\n\nG                    D    C\n  Eu nunca mais vou respirar\nG              D    C\n  Se você não me notar\nEm                         D\n   Eu posso até morrer de fome\n      C\nSe você não me amar\n\n[Terceira Parte]\n\nEm                      Bm\n   E por você eu largo tudo\nF7M                   F#m7(5-)\n    Vou mendigar, roubar, matar\nEm                 Bm\n   Até nas coisas mais banais\nF7M\n    Prá mim é tudo\nF#m7(5-)           B7\n         Ou nunca mais\n\n[Refrão]\n\n      C\nExagerado\n   D\nJogado aos teus pés\n        G      D   C\nEu sou mesmo exagerado\n  Em                D   C  Am  Bm  D\nAdoro um amor inventado\n\n( G  D/G  C/G )\n( G  D/G  C/G )\n( G  D/G  C/G )\n( G  D/G  C/G )\n\n[Quarta Parte]\n\nEm                      Bm\n   E por você eu largo tudo\n    F7M          F#m7(5-)\nCarreira, dinheiro, canudo\nEm                 Bm\n   Até nas coisas mais banais\nF7M\n    Prá mim é tudo\nF#m7(5-)           B7\n         Ou nunca mais\n\n[Refrão]\n\n      C\nExagerado\n   D\nJogado aos teus pés\n        G      D   C\nEu sou mesmo exagerado\n  Em                D   C  Am  Bm  D\nAdoro um amor inventado\n\n   C\nJogado aos teus pés\nD                   G\n  Com mil rosas roubadas\nD     C\nExagerado\n     Em                D   C  Am  Bm  D\nEu adoro um amor inventado\n\n   C\nJogado aos teus pés\nD         G      D   C\n  Eu sou mesmo exagerado\n  Em                D\nAdoro um amor inventado\n\n[Final] C  Am  Bm  D  G",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":13,
@@ -152,9 +165,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Cesar Menotti e Fabiano",
-      "conteudo":"",
+      "conteudo":"[Intro] Dm  C\n\n      Dm\nSaia dessa paranóia\n\nDe dizer que tenho outra\nC\nPorque assim você vai ficar louca\nDm\nÉ uma barra o teu ciúme possessivo\nC\nNunca põe fé naquilo que eu digo\n    Gm\nMe liga toda hora pra saber\n                     Dm\nCom quem é que eu estou\n        Bb                Gm\nNo futebol com amigos ou em\n                       A  A7\nQualquer lugar que eu vou\n\n    D\nCiumenta\n                  Bm\nPara de ser tão ciumenta\n                             G\nDesse jeito nenhum homem te aguenta\nEm                        C  A\nAh eu já nem sei o que fazer\n   D\nCiumenta\n                 Bm\nPara de ser tão ciumenta\n                            G\nDesse jeito nenhum homem te aguenta\nEm                         C  A\nSe liga ou você vai me perder\n\n      Dm\nSaia dessa paranóia\nDe dizer que tenho outra\nC\nPorque assim você vai ficar louca\nDm\nÉ uma barra o teu ciúme possessivo\nC\nNunca põe fé naquilo que eu digo\n    Gm\nMe liga toda hora pra saber\n                     Dm\nCom quem é que eu estou\n        Bb                Gm\nNo futebol com amigos ou em\n                       A  A7\nQualquer lugar que eu vou\n\n    D\nCiumenta\n                  Bm\nPara de ser tão ciumenta\n                            G\nDesse jeito nenhum homem te aguenta\nEm                        C  A\nAh eu já nem sei o que fazer\n   D\nCiumenta\n                 Bm\nPara de ser tão ciumenta\n                            G\nDesse jeito nenhum homem te aguenta\nEm                         C  A\nSe liga ou você vai me perder\n\n   D\nCiumenta\n                 Bm\nPara de ser tão ciumenta\n                            G\nDesse jeito nenhum homem te aguenta\nEm                         C  A\nSe liga ou você vai me perder\n   D\nCiumenta",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":14,
@@ -164,9 +178,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Cesar Menotti e Fabiano",
-      "conteudo":"",
+      "conteudo":"[Intro] G  C9  G  C9  G  C9  G\n\n[Primeira Parte]\n\n        G    C9  G\nComo um anjo\n                        D\nVocê apareceu na minha vida\n            Am\nUh, como um anjo\n               C          D\nRepleto de ternura de paixão\n\nOh, oh, oh, oh\n\n        G    C9  G\nComo um anjo\n                             D\nEncanto e sedução, doce aventura\n              Am\nHuum, que loucura\n              C            D      D#º\nVocê desabrochando no meu coração\n\n[Segunda Parte]\n\n         Em\nLinda menina, com olhar inocente\n                        D\nMalícia, desejo e tentação\n\nQue me cobre de amor e carícia\n                C\nVencendo a solidão\n C  G/B  Am  G       D\nSó vo___cê pra me fazer feliz\n\nAi ai ai ai ai ai\n\n[Refrão]\nG                             Em\nAnjo, a luz do sol tá me acordando\n                          C\nNão vá embora, estou te amando\n       Am          D\nPor favor, não me deixe só\n\nAi ai ai ai ai ai\n\nG                         Em\nAnjo não quero abrir meus olhos\n                         C\nQuero seguir vivendo um sonho\n           D        G  D\nDe sermos só você e eu\n\n[Segunda Parte]\n\n         Em\nLinda menina, com olhar inocente\n                        D\nMalícia, desejo e tentação\n\nQue me cobre de amor e carícia\n                C\nVencendo a solidão\n C  G/B  Am  G       D\nSó vo___cê pra me fazer feliz\n\nAi ai ai ai ai ai\n\n[Refrão]\n\nG                             Em\nAnjo, a luz do sol tá me acordando\n                          C\nNão vá embora, estou te amando\n       Am          D\nPor favor, não me deixe só\n\nAi ai ai ai ai ai\n\nG                          Em\nAnjo, não quero abrir meus olhos\n                         C9\nQuero seguir vivendo um sonho\n           D9       C9\nDe sermos só você e eu\n\n[Final] D9  D#9  F9  G",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":15,
@@ -176,9 +191,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Cesar Menotti e Fabiano",
-      "conteudo":"",
+      "conteudo":"[Intro] F#\n\n[Primeira Parte]\n\n         F#\nEstou à beira da loucura\n     C#9\nNinguém mais me segura\n    B9                     F#\nTô fora da sua vida eu já fui\n\n[Segunda Parte]\n\n         C#9\nQuero a minha liberdade\n        A#m          D#m\nPosso até sentir saudades\n         B9                  C#9\nSei que custa dominar o coração\n\n[Pré-Refrão]\n\n                     G#m\nMas meu amor não dá mais\n                B9\nPra você tanto faz\n                  F#\nEu me entrego já fui\n                  G#m\nEu quero a felicidade\n             B9                 C#9\nSaber na verdade quem gosta de mim\n\n[Refrão]\n\n                    C#9\nEu vou fazer um leilão\n                           B9\nQuem dá mais pelo meu coração\n                     F#\nMe ajude voltar a viver\n                       C#9\nEu prefiro que seja você\n\nEu vou fazer um leilão\n                           B9\nQuem dá mais pelo meu coração\n                     F#\nMe ajude voltar a viver\n                C#9          B9         D#m\nEstou aqui tão perto me arremate pra você\n\n[Primeira Parte]\n\n         F#\nEstou à beira da loucura\n     C#9\nNinguém mais me segura\n    B9                     F#\nTô fora da sua vida eu já fui\n\n[Segunda Parte]\n\n         C#9\nQuero a minha liberdade\n        A#m          D#m\nPosso até sentir saudades\n         B9                  C#9\nSei que custa dominar o coração\n\n[Pré-Refrão]\n\n                     G#m\nMas meu amor não dá mais\n                B9\nPra você tanto faz\n               F#\nEu me entrego já fui\n                  G#m\nEu quero a felicidade\n             B9                 C#9\nSaber na verdade quem gosta de mim\n\n[Refrão Final]\n                    C#9\nEu vou fazer um leilão\n                           B9\nQuem dá mais pelo meu coração\n                     F#\nMe ajude voltar a viver\n                       C#9\nEu prefiro que seja você\n\nEu vou fazer um leilão\n                          B9\nQuem dá mais pelo meu coração\n                     F#\nMe ajude voltar a viver\n                C#9          B9         F#\nEstou aqui tão perto me arremate pra você\n\nEu vou fazer um leilão\n\nQuem dá mais pelo meu coração\n\nMe ajude voltar a viver\n\nEu prefiro que seja você\n\nEu vou fazer um leilão\n\nQuem dá mais pelo meu coração\n\nMe ajude voltar a viver\n\nEstou aqui tão perto me arremate pra você\n\n                    C#9\nEu vou fazer um leilão\n                           B9\nQuem dá mais pelo meu coração\n                     F#\nMe ajude voltar a viver\n                       C#9\nEu prefiro que seja você\n\n( F#        B  C )    C#9\n  Eu vou fazer um leilão\n                           B9\nQuem dá mais pelo meu coração\n                     F#\nMe ajude voltar a viver\n                C#9          B9         F#\nEstou aqui tão perto me arremate pra você",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":16,
@@ -188,9 +204,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Chapman",
-      "conteudo":"",
+      "conteudo":"D\nSorry\nA4/7          A7         Em7\nIs all that you can say\n A4/7      A7      D\nYears gone by and still\nA4/7                Em7\nWords don't come easily\n       G         A7           A4/7   A7\nLike sorry like sorry\n\nD\nForgive me\nA4/7        A7          Em7\nIs all that you can say\nA4/7        A7         D\nYears gone by and still\nA4/7               Em7\nWords don't come easily\n       G                 A7            A4/7    A7\nLike forgive me forgive me\n\n[Refrão]\n                D\nBut you can say baby\n Em7            G       D\nBaby, can I hold you tonight.\n Em7         G           Bm\nBaby, if I told you the right words,\n         A7\nAt the right time\n          D      Em7   G\nYou'd be mine.\n\nD\nI love you\n      A4/7    A7        Em7\nIs all that you can say\nA4/7         A7        D\nYears gone buy and still\nA4/7         A7       Em7\nWords don't come easily\n       G           A7\nLike I love you I love you\n\n[Refrão]\n                D\nBut you can say baby\n Em7            G       D\nBaby, can I hold you tonight.\n Em7         G           Bm\nBaby, if I told you the right words,\n         A7\nAt the right time\n          D      Em7   G\nYou'd be mine.",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":17,
@@ -200,9 +217,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Charlie Brown",
-      "conteudo":"",
+      "conteudo":"Introdução: F C A#m G#\n\nEb                A#\n  Ela achou meu cabelo engraçado\nCm             G#\n  Proibida pra mim NO WAY !\nEb                A#\n  Disse que nao podia ficar,\nCm                     G#\n  mas levou a serio o que eu falei\n\nEb                      A#\n  Eu vou fazer de tudo que eu puder\nCm                    G#\n  Eu vou roubar essa mulher pra mim\nEb                      A#\n  Eu posso te ligar a qualquer hora\nCm            G#\n  Mas eu nem sei seu nome\n\n[Refrão] Eb                    A#\n  Se nao eu quem vai fazer voce feliz ?\nCm                    G#\n  Se nao eu quem vai fazer voce feliz ?\n\nEb\n  Yehea\n\n( A#   Cm   G# )\n\nEb                 A#\n  Eu me flagrei pensando em voce ,\nCm                        G#\n  em tudo o que eu queria te dizer\nEb                  A#\n  Numa noite especialmente boa ,\nCm                             G#\n  Nao a nada mais que a gente possa fazer\n\nEb                      A#\n  Eu vou fazer de tudo que eu puder\nCm                    G#\n  Eu vou roubar essa mulher pra mim\nEb                      A#\n  Eu posso te ligar a qualquer hora\nCm            G#\n  Mas eu nem sei seu nome\n\n[Refrão]Eb                    A#\n  Se nao eu quem vai fazer voce feliz ?\nCm                    G#\n  Se nao eu quem vai fazer voce feliz ? (2x)\n\n\n\nF  C  A#m  G#",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":18,
@@ -212,9 +230,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Charlie Brown",
-      "conteudo":"",
+      "conteudo":"(acordes na forma de E) 3/CAPO>\n\nIntro:\n\nRiff 1:\n\n(C#m7  A9)\n\n[Verso 1]\n  C#m        A9\nAgora eu sei\n  E\nExatamente o que fazer\n C#m            E        B4\nBom recomeçar, poder contar com você\n                      C#m\nPois eu me lembro de tudo, irmão\nA9         E\nEu estava lá também\n   F#m\nO homem quando está em paz\n      E/G#  A9\nNão quer  guerra com ninguém\n\n  C#m                   A9\nEu   segurei minhas lágrimas\n             E\nPois não queria demonstrar a emoção\n C#m                        E\nJá que estava ali só pra observar\n        B4\nE aprender um pouco mais\n\nSobre a percepção\n      C#m\nEles dizem que é impossível\n            A9\nEncontrar o amor\n        E\nSem perder a razão\nF#m\n    Mas pra quem tem pensamento forte\nE/G#    A9\nO impossível é só questão de opinião\n\n[Refrão]\n            C#m      A9  E\nE disso os loucos sabem\n       C#m      E  B4\nSó os loucos sabem\n          C#m      A9  E\nDisso os loucos sabem\n       F#m      E/G#  A9\nSó os loucos sabem\n\n(Repete Intro)\n\n[Verso 2]\n        C#m     A9        E\nToda a positividade eu desejo a você\n           C#m      E      B4\nPois precisamos disso nos dias de luta\n   C#m             A9\nO medo cega os nossos sonhos\n   E\nO medo cega os nossos sonhos\n F#m                 E/G#  A9\nMenina linda, eu quero  morar\n\nNa sua rua\n\n     C#m         A9   E\nVocê     deixou sau__dade\n     C#m         E  B4\nVocê     deixou saudade\n          C#m\nQuero te ver outra vez\n  A9      E\nQuero te ver outra vez\n   F#m       E/G#  A9\nVocê deixou sau___dade\n\nRiff 2 (2x):\n\n( E5  E7M  E5  E7M  E5 ) 2x\n\n[Verso 1]\n  C#m        A9\nAgora eu sei\n  E\nExatamente o que fazer\n C#m            E        B4\nBom recomeçar, poder contar com você\n                      C#m\nPois eu me lembro de tudo, irmão\nA9         E\nEu estava lá também\n   F#m\nO homem quando está em paz\n      E/G#  A9\nNão quer  guerra com ninguém\n\n(Repete Intro)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":19,
@@ -224,9 +243,10 @@ const MUSICA =
       "tipo":"Ska",
       "conhecimento":"Memória",
       "interprete":"Charlie Brown",
-      "conteudo":"",
+      "conteudo":"Intro C#m  G#m\n\n[Verso 1]\n                  C#m\nTirou a roupa entrou no mar\n                     G#m\nPensei meu Deus que bom que fosse\n    C#m\nTu me apresenta essa mulher\n       G#m                C#m\nMeu irmão te dava até um doce\n                   G#m\nSem roupa ela é demais\n                     C#m\nTambém por isso eu creio em Deus\n\nMeu Bom, Meu Deus\n     G#m\nMeu Bom, me trás\n\n              C#m\nAinda bem que eu trouxe\n             G#m\nAté meu guarda-sol\n       C#m\nTenho toda tarde\n         G#m\nTenho a vida inteira\n             C#m\nJá se foi aquele tempo\n              G#m\nDa ladeira irmão\n                 C#m\nJá que se foi aquele tempo\n              G#m\nDa ladeira irmão\n\n[Pré-Refrão]\n                  C#m\nMeu escritório é na praia\n              B5(9)\nEu tô sempre na área\n                   C#m         B5(9)\nMas eu não sou da tua láia não\n                  C#m\nMeu escritório é na praia\n              B5(9)\nEu tô sempre na área\n                   C#m       B5(9)\nMas eu não sou daquela láia não então...\n\n\n[Refrão]\n    C#m          B5(9)\nDeixe viver, deixe ficar\n      C#m             B5(9)\nDeixe estar como está\n    C#m          B5(9)\nDeixe viver, deixe ficar\n      C#m             B5(9)\nDeixe estar como está\n\n(segunda parte: (C#m B5(9))\n\n(Baixo)\n\n(Meu Deus me dê um motivo\nPois eu pago tanto mico\nEla me ignora\nNa esperança eu ainda fico\nEu tô fritando aqui eu vou entregar\nNão aguento mais\nMas se eu não falar hoje\nTalvez nunca a veja mais)\n\n(O dia passa horas se estendem\nAs pessoas ao redor nunca me entendem\nO dia passa horas se estendem\nAs pessoas ao redor nunca me entendem, então...)\n\n[Refrão]\n    C#m          B5(9)\nDeixe viver, deixe ficar\n      C#m             B5(9)\nDeixe estar como está\n    C#m          B5(9)\nDeixe viver, deixe ficar\n      C#m             B5(9)\nDeixe estar como está\n\n   C#m          B5(9)\nDeixe viver, deixe ficar\n      C#m             B5(9)\nDeixe estar como está\n    C#m          B5(9)\nDeixe viver, deixe ficar\n      C#m             B5(9)\nDeixe estar como está\n     C#m   B5(9)\nAiêêêê...\n\nSolo (C#m B5(9))\n\n(Bateria e voz)\n\n(O dia passa horas se estendem as\nPessoas ao redor nunca me entendem\nO dia passa horas se estendem as\nPessoas ao redor nunca me entendem...)\n\n[Verso 1]\n                 C#m\nTirou a roupa entrou no mar\n                     G#m\nPensei meu Deus que bom que fosse\n    C#m\nTu me apresenta essa mulher\n       G#m                C#m\nMeu irmão te dava até um doce\n                   G#m\nSem roupa ela é demais\n                     C#m\nTambém por isso eu creio em Deus\n\nMeu Bom, Meu Deus\n     G#m\nMeu Bom, me trás\n\n              C#m\nAinda bem que eu trouxe\n             G#m\nAté meu guarda-sol\n       C#m\nTenho toda tarde\n         G#m\nTenho a vida inteira\n             C#m\nJá se foi aquele tempo\n              G#m\nDa ladeira irmão\n                 C#m\nJá que se foi aquele tempo\n              G#m\nDa ladeira irmão\n\n[Pré-Refrão]\n                  C#m\nMeu escritório é na praia\n              B5(9)\nEu tô sempre na área\n                   C#m         B5(9)\nMas eu não sou da tua láia não\n                  C#m\nMeu escritório é na praia\n              B5(9)\nEu tô sempre na área\n                   C#m       B5(9)\nMas eu não sou daquela láia não então...\n\n[Refrão]\n    C#m          B5(9)\nDeixe viver, deixe ficar\n      C#m             B5(9)\nDeixe estar como está\n    C#m          B5(9)\nDeixe viver, deixe ficar\n      C#m             B5(9)\nDeixe estar como está\n\n    C#m          B5(9)\nDeixe viver, deixe ficar\n      C#m             B5(9)\nDeixe estar como está\n    C#m          B5(9)\nDeixe viver, deixe ficar\n      C#m             B5(9)\nDeixe estar como está\n     C#m   B5(9) (4x)\nAiêêêê...\n\nC#m G#m...",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":20,
@@ -236,9 +256,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Chico Buarque",
-      "conteudo":"",
+      "conteudo":"Am                     Am7M            Am7\nE nada como um tempo após um contratempo\n           Am6\nPro meu coração\n              F            F#º\nE não vale a pena ficar, apenas ficar\n  Am                         E7\nChorando, resmungando, até quando, não, não\n\n   Am            Am7M      Am7\nE como já dizia Jorge Maravilha\n           Am6\nPrenhe de razão\n               F        F#º\nMais vale uma filha na mão\n             E7\nDo que dois pais voando\n\n                   D7                 Am7\nVocê não gosta de mim, mas sua filha gosta\n                   D7                 Am7\nVocê não gosta de mim, mas sua filha gosta\n              D         C         F      E7           Am\nEla gosta do tango, do dengo, do mengo, domingo e de Cosca\n               D        C        F           E7           Am\nEla pega e me pisca, belisca, petisca, me arrisca e me enrosca\n                   D7                 Am7\nVocê não gosta de mim, mas sua filha gosta\n                   D7                 Am7\nVocê não gosta de mim, mas sua filha gosta\n\n   Am                Am7M        Am7\nE nada como um dia após o outro dia\n           Am6\nPro meu coração\n              F            F#º\nE não vale a pena ficar, apenas ficar\n  Am                        E7\nChorando, resmungando até quando, na na na não, não, não\n   Am            Am7M      Am7\nE como já dizia Jorge Maravilha\n           Am6\nPrenhe de razão\n               F        F#º                       E7\nMais vale uma filha na mão do que dois pais sobrevoando\n\n                   D7                 Am7\nVocê não gosta de mim, mas sua filha gosta\n                   D7                 Am7\nVocê não gosta de mim, mas sua filha gosta\n                   D7                 Am7\nVocê não gosta de mim, mas sua filha gosta\n                   D7                 Am7\nVocê não gosta de mim, mas sua filha gosta",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":21,
@@ -248,9 +269,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Chitaozinho e xororo",
-      "conteudo":"",
+      "conteudo":"[Intro] E  E5+  A  F#m  A/B\n        E  E5+  A  E/G#  F#m\n        A/B  E  A/B\n\n[Primeira Parte]\n\n           E                  B/D#\nQuando eu digo que deixei de te amar\n         C#m7    E7(9)  E6  E7\nÉ porque eu te amo\n           A\nQuando eu digo que não quero\n      C#7\nMais você\n   F#m\nÉ porque eu te quero\n          B7\nEu tenho medo de te dar meu\n Cº\nCoração\n         C#m7\nE confessar que eu estou\n         C#m7/B\nEm tuas mãos\n         F#         E/G#\nMas não posso imaginar\n           F#/A#\nO que vai ser de mim\n             B      A/C#  B/D#\nSe eu te perder um dia\n\n[Segunda Parte]\n\n        E\nEu me afasto e me defendo\n    B/D#\nDe você\n       C#m          E7(9)  E6  E7\nMas depois me entrego\n      A\nFaço tipo, falo coisas que\n    C#7\nEu não sou\n     F#m\nMas depois eu nego\n          B7\nMas a verdade é que eu sou\n       Cº\nLouco por você\n         C#m\nE tenho medo de pensar\n          Am\nEm te perder\n       E                       A/B\nEu preciso aceitar que não dá mais\n                E4     E    E4  E  A/B\nPra separar as nossas vidas\n\n[Refrão]\n\nE\nE nessa loucura de dizer\n\nQue não te quero\n       G#\nVou negando as aparências\n\nDisfarçando as evidências\n          A\nMas pra que viver fingindo\n           F#m\nSe eu não posso enganar\n         B7\nMeu coração\n    F#m       B7\nEu sei que te amo\n\n  E\nChega de mentiras\n\nDe negar o meu desejo\n        G#\nEu te quero mais que tudo\n\nEu preciso do seu beijo\n       A\nEu entrego a minha vida\n       F#m\nPra você fazer o que quiser\n    B7\nDe mim\n     F#m          B7\nSó quero ouvir você dizer\n     E\nQue sim\n              E5+\nDiz que é verdade que tem\n    A   E/G#\nSaudade\n    F#m         B7\nQue ainda você pensa muito\n    E\nEm mim\n              E5+\nDiz que é verdade que tem\n    A   E/G#\nSaudade\n    F#m          B7\nQue ainda você quer viver\n\nPra mim\n\n[Segunda Parte]\n\n        E\nEu me afasto e me defendo\n    B/D#\nDe você\n       C#m          E7(9)  E6  E7\nMas depois me entrego\n      A\nFaço tipo, falo coisas que\n    C#7\nEu não sou\n     F#m\nMas depois eu nego\n          B7\nMas a verdade é que eu sou\n       Cº\nLouco por você\n         C#m\nE tenho medo de pensar\n          Am\nEm te perder\n       E                       A/B\nEu preciso aceitar que não dá mais\n                E4     E    E4  E  A/B\nPra separar as nossas vidas\n\n[Refrão]\n\nE\nE nessa loucura de dizer\n\nQue não te quero\n       G#\nVou negando as aparências\n\nDisfarçando as evidências\n          A\nMas pra que viver fingindo\n           F#m\nSe eu não posso enganar\n         B7\nMeu coração\n    F#m       B7\nEu sei que te amo\n\n  E\nChega de mentiras\n\nDe negar o meu desejo\n        G#\nEu te quero mais que tudo\n\nEu preciso do seu beijo\n       A\nEu entrego a minha vida\n       F#m\nPra você fazer o que quiser\n    B7\nDe mim\n     F#m          B7\nSó quero ouvir você dizer\n     E\nQue sim\n              E5+\nDiz que é verdade que tem\n    A   E/G#\nSaudade\n    F#m         B7\nQue ainda você pensa muito\n    E\nEm mim\n              E5+\nDiz que é verdade que tem\n    A   E/G#\nSaudade\n    F#m          B7\nQue ainda você quer viver\n     E\nPra mim\n              E5+\nDiz que é verdade que tem\n    A   E/G#\nSaudade\n    F#m          B7\nQue ainda você quer viver\n     E\nPra mim",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":22,
@@ -260,9 +282,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"CPM22",
-      "conteudo":"",
+      "conteudo":"1 voz:\n D                A                              Em\n Em muitas vezes procurei tentar achar onde eu errei\n                   G          D\nem coisas que nem tem porque.\n                    A\nnaquela vez que eu perguntei\n                  Em\n você não soube responder\n                 G         D\n o que eu tinha feito pra você\n\n(daki até o refrão a 2ª guitarra toca o SOLO 1)\n\n   A              Em\n agora como vou saber\n      G                  D\n tem horas que é melhor esquecer\n   A               Em\n espera o dia amanhecer\n     G                       D\n pra ver o que a gente vai fazer\n[Refrão]                         A\n 2 voz: Não me importa mais\n                       Em\n        não tem como voltar\n                       G\n 1 voz: É eu não vou mais me importar!\n         D              A\n 2 Voz: Qualquer coisa faz\n                    Em\n        Sua idéia mudar\n                                G\n 1 Voz: A gente ainda pode se entender\nD                    A                              Em\nEm muitas vezes eu pensei tentar falar o que eu nem sei\n                    G\nde coisas que eu já quis saber\n                       D\n 2 Voz: Mas somente avisei!\n                         A\n 1 Voz: Naquela vez te perguntei você não soube\n    Em\n responder\n                     G       D\n  O que eu tinha feito pra você!\n\n(daki até o refrão a 2ª guitarra toca o SOLO 1)\n\n     A               Em\n  Agora como eu vou saber?\n       G                    D\n  Tem horas que é melhor esquecer!\n       A            Em\n  Espera o dia amanhecer\n       G                  D\n  Pra ver o que a gente vai fazer\n\nREFRÃO\n                         A                    Em\n  2 Voz: Não me importa mais, até quando esperar\n                         G         D\n  1 Voz:  eu não vou mais me importar!\n                          A              Em\n  2 Voz: Qualquer coisa faz sua idéia mudar\n                            G         D\n  1 Voz: quem sabe a gente pode se entender\n\nA E                G        D\n  Daqui a pouco é tarde demais!\nA Em      G                D\n  mas isso é entre eu e você!",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":23,
@@ -272,9 +295,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Cristhian e Ralf",
-      "conteudo":"",
+      "conteudo":"[Intro: ]G  D  Am  C  G 2x\n\nAm           C           G\nEssa é a história de um novo herói\nAm          C         G\nCabelos compridos a rolar no vento\nAm       C          G\nPela estrada no seu caminhão\nAm          C                G\nCravado no peito a sombra de um dragão\n\nC                     G\nTinha um sonho ir pra Nova York\nG\nlevar a namorada\nC                   G\nFazer seu caminhão voar nas nuvens\nC                 G\nMas enquanto isso na estrada\n        Am\nSaudade vai, vai, vai\n         C          D       G\nSaudade vem, vem, vem te buscar\n\n(Solo) D  Am  C  G",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":24,
@@ -284,9 +308,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Daniel",
-      "conteudo":"",
+      "conteudo":"Eu me amarrei\nEu me amarrei\nEu me amarrei no seu coração\nEu me amarrei\n\nEu me amarrei\nEu me amarrei\nTô amarrado nessa paixão\n\nEla me agarra num chamego tão gostoso\nE o meu corpo pega fogo\nÉ demais essa mulher\nChora a sanfona e eu aqui grudado nela\nA noite inteira um rela-rela\nE é isso que ela quer\n\nEu me amarrei\nEu me amarrei\nEu me amarrei no seu coração\nEu me amarrei\n\nEu me amarrei\nEu me amarrei\nTô amarrado nessa paixão\n\nEu ganho um beijo num cantinho escondidinho\nEla fala bem baixinho\nSeu desejo de mulher\nSuor pingando feito tampa de panela\nXonado, gamado nela\nE é isso que ela quer\n\nEu me amarrei\nEu me amarrei\nEu me amarrei no seu coração\nEu me amarrei\nEu me amarrei\nEu me amarrei\nTô amarrado nessa paixão",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":25,
@@ -296,9 +321,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"David Bowie",
-      "conteudo":"",
+      "conteudo":"Intro: Fmaj7 Em Fmaj7 Em\n\nC                       Em\nGround control to Major Tom\nC                       Em\nGround control to Major Tom\n\nAm        Am7/G             D7\nTake your protein pills and put your helmet on\n\nC                       Em  C                              Em\nGround control to Major Tom, commencing countdown engine's on\n\nAm      Am7/G          D7\nCheck ignition and may God's love be with you\n\nC                               E7                           F\nThis is ground control to Major Tom, you've really made the grade!\n\n        Fm             C/E                   F\nAnd the papers want to know whose shirts you wear,\n\n         Fm               C/E            F\nNow it's time to leave the capsule if you dare\n\nC                              E7                             F\nThis is Major Tom to ground control, I'm stepping through the door\n\n        Fm              C/E           F\nAnd I'm floating in a most peculiar way\n\n        Fm              C/E         F\nand the stars look very different today\n\n    Fmaj7       Em7                   Fmaj7          Em7\nFor here am I sitting in a tin can,   far above the world\n\nBb              Am               G             F\nPlanet Earth is blue and there's nothing I can do\n\nInstrumental: C  F  G  A    (2X)  Fmaj7  Em7  A  C  D  E\n\nC                                      E7                       F\nThough I'm passed one hundred thousand miles, I'm feeling very still\n\n      Fm                 C/E                F\nAnd I think my spaceship knows which way to go,\n\n        Fm              C/E           F\nTell my wife I love her very much she knows\n\nG                 E7\nGround control to Major Tom:\n\n     Am                      Am7/G\nYour circuit's dead, there's something wrong\n\n        D7                         C/G\nCan you hear me Major Tom, can you hear me Major Tom?\n\n        G\nCan you hear me Major Tom? Can you...\n\nFmaj7      Em7                        Fmaj7             Em7\nHere am I floating round my tin can,  far    above the moon\n\nBb              Am               G             F\nPlanet Earth is blue and there's nothing I can do.\n\nInstrumental: C F G A   C F G A     F7M",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":26,
@@ -308,9 +334,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Djavan",
-      "conteudo":"",
+      "conteudo":"[Primeira Parte]\n\n   D       G7M     A7      A#°\n\n   Bm      Bm7M    Bm7     Bm6\n\n   F#m7    B7(9-)  E7(9)   A7(4)\n\nD       G7M                  A7\n  Assim     que o dia amanheceu\n       A#°         Bm    Bm7M\nLá no mar alto da paixão\nBm7           Bm6          Am7  D7(9)\n    Dava pra ver o tempo ruir\nGm7         C7(9)       F#m7\n    Cadê você, que solidão\nB7(9-)       E7(9)   A7(4)\n       Esquecerá de mim\n\nD       G7M                    A7\n  Enfim,    de tudo que há na terra\n        A#°              Bm  Bm7M\nNão há nada em lugar nenhum\nBm7                Bm6            Am7  D7(9)\n    Que vá crescer     sem você chegar\nGm7           C7(9)     F#m7\n    Longe de ti tudo parou\nB7(9-)          E7(9)            A7(4)\n       Ninguém sabe o que eu sofri\n\n[Refrão]\n\n  Dm7     C7(4/9) F7M    Em7(5-) A7(13-)\n\n  Dm7     C7(4/9) F7M    Gm7   Am7\n  Bb7M    Em7(9)   A7(13-)\n\nDm7          C7(4/9)        F7M\nAmar é um deserto e seus temores\n\n( Em7(5-)  A7(13-) )\n\n Dm7             C7(4/9)     F7M\nVida que vai na sela dessas dores\n     Gm7     Am7     Bb7M\nNão sabe voltar me dá teu\n             Em7(9)  A7(13-)\nMe dá teu calor\n\n Dm7            C7(4/9)         F7M\nVem me fazer feliz porque eu te amo\n\n( Em7(5-) A7(13-) )\n\n Dm7             C7(9)      F7M\nVocê deságua em mim e eu oceano\n       Gm7       Am7    Bb7M\nMe esqueço que amar é quase uma dor\n\n( Em7(5-)  A7(13-) )\n\n D  F7M G7M  C   D  F7M  G7M  C   D\nSó sei vi___ver se for  por  vo__cê\n\n[Final] F7M  G7M  C  D",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":27,
@@ -320,9 +347,10 @@ const MUSICA =
       "tipo":"Jazz",
       "conhecimento":"Memória",
       "interprete":"Djavan",
-      "conteudo":"",
+      "conteudo":"[Intro] E7M  Gº  G#m7  C#7(9)\n        E7M  Gº  G#m7  B7(13)  B7(2)\n        E7M  Gº  G#m7  C#7(9)\n        E7M  Gº  G#m7  B7(9)\n        E7M  Gº  G#m7  C#7(9)\n        E7M  Gº  G#m7  B7(13)  B7(2)\n        E7M  Gº  G#m7  C#7(9)\n        E7M  Gº  G#m7  B7(9)\n\n   E7M       G°          G#m7      C#7(9)\n\n   E7M       G°          G#m7      B7(9)\n\nParte 2 de 2 - Variação 1\n   E7M       G°          G#m7      B7(13) B7(2)\n\nParte 2 de 2 - Variação 2\n   E7M       G°          G#m7    C#7(13) B7(13)\n\n[Primeira Parte]\n\n   E7M       G°          G#m7      C#7(9)\n\n   E7M       G°          G#m7      B7(9)\n\nParte 2 de 2 - Variação 1\n   E7M       G°          G#m7      B7(13) B7(2)\n\nParte 2 de 2 - Variação 2\n   E7M       G°          G#m7    C#7(13) B7(13)\n\nE7M    Gº  G#m7            C#7(9)\n    Ai...       quanto querer\nE7M              Gº  G#m7  B7(9)\n    Cabe em meu coração\nE7M    Gº  G#m7            C#7(9)\n    Ai...       me faz sofrer\nE7M             Gº\n    Faz que me mata\n          G#m7  B7(13)  B7(2)\nE se não mata  fere\n\n( E7M  Gº  G#m7  C#7(9) )\n( E7M  Gº  G#m7  C#7(13)  B7(13) )\n\nE7M     Gº  G#m7           C#7(9)\n    Vai...       sem me dizer\nE7M          Gº    G#m7  B7(9)\n    Na casa da paixão\nE7M     Gº  G#m7              C#7(9)\n    Sai...       quando bem quer\nE7M            Gº\n    Traz uma praga\n       G#m7     B7(13)  B7(2)\nE me afaga a pele\n\n( E7M  Gº  G#m7  C#7(9) )\n( E7M  Gº  G#m7  C#7(13)  B7(13) )\n\n[Segunda Parte]\n\n   E7M       G°          G#m7      C#7(9)\n\n   A7M     G7M     F#m7\nParte 2 de 6 (variação)\n   A7M     G7M     F#m7     B7(9)\n\n   E7M       G°          G#m7      C#7(9)\n\n   A7M            A#m7(5-)   D#7(9-)\n\n   E7M       G°          G#m7      C#7(9)\n\n   E7M       G°          G#m7    C#7(13) B7(13)\n\nE7M         Gº      G#m7\n    Crescei    luar      pra\n      C#7(9)\nIluminar\n     A7M   G7M    F#m7  B7(9)\nAs trevas fundas da paixão\nE7M      Gº       G#m7\n    Eu quis lutar      contra\n     C#7(9)\nO poder do amor\nA7M                      A#m7(5-)\n    Caí nos pés do vencedor\n                  D#7(9-)\nPara ser um serviçal\n           E7M  Gº\nDe um samurai\nG#m7            C#7(9)\n     Mas eu tô tão feliz\nE7M               Gº    G#m7\n    Dizem que o amor atrai\n\n[Final] C#7(13)  B7(13)\n        E7M  Gº  G#m7  C#7(9)\n        E7M  Gº  G#m7  B7(13)  B7(2)\n        E7M  Gº  G#m7  C#7(9)\n        E7M  Gº  G#7(4/9)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":28,
@@ -332,9 +360,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Djavan",
-      "conteudo":"",
+      "conteudo":"[Intro] A  D  F#m7(11)  E\n        A  D  F#m7(11)  E\n        A  D  F#m7(11)  E\n        A  D  F#m7(11)  E\n\n[Primeira Parte]\n\n      A         D           F#m7\nVocê disse que não sabe se não\n        A              D        C#m7\nMas também não tem certeza que sim\nD7M(9)         G#m7  F#m7      B7\n       Quer saber? Quando é assim\n       D   C#m7  Bm7    E4/7(9)  G7M(6/9)\nDeixa vir do    coração\n\n      A           D             F#m7\nVocê sabe que eu só penso em você\n      A         D              C#m7\nVocê diz que vive pensando em mim\nD7M(9)       G#m7\n       Pode ser\n F#m7   B7\nSe é assim\n\n[Pré-Refrão]\n\n      D                C#m7\nVocê tem que largar a mão do não\n D                    C#m7\nSoltar essa louca, arder de paixão\n        D             C#m7\nNão há como doer pra decidir\n      Bm7\nSó dizer sim ou não\n     D   C#m7  Bm7  E4/7(9)  A\nMas você a____do___ra um    se\n\n( D  F#m7(11)  E )\n\n[Refrão]\nA         D              F#m7(11)   E\n  Eu levo a sério mas você disfarça\nA       D                  F#m7(11)    E\n  Você me diz à beça e eu nessa de horror\nA       D                  F#m7(11)  E\n  E me remete ao frio que vem lá do sul\nA         D                    F#m7(11)  E\n  Insiste em zero a zero e eu quero um a um\n\nA               D           F#m7(11)  E\n  Sei lá o que te dá, não quer meu calor\nA         D                    F#m7(11)   E\n  São Jorge, por favor, me empresta o dragão\nA               D          F#m7(11)  E\n  Mais fácil aprender japonês em   braille\nA         D            F#m7(11)  E\n  Do que você decidir se dá ou  não\n\n( A  D  F#m7(11)  E )\n( A  D  F#m7(11)  E )\n\n[Primeira Parte]\n\n      A         D           F#m7\nVocê disse que não sabe se não\n        A              D        C#m7\nMas também não tem certeza que sim\nD7M(9)         G#m7  F#m7      B7\n       Quer saber? Quando é assim\n       D   C#m7  Bm7    E4/7(9)  G7M(6/9)\nDeixa vir do    coração\n\n      A           D             F#m7\nVocê sabe que eu só penso em você\n      A         D              C#m7\nVocê diz que vive pensando em mim\nD7M(9)       G#m7\n       Pode ser\n F#m7   B7\nSe é assim\n\n[Pré-Refrão]\n\n      D                C#m7\nVocê tem que largar a mão do não\n D                    C#m7\nSoltar essa louca, arder de paixão\n        D             C#m7\nNão há como doer pra decidir\n      Bm7\nSó dizer sim ou não\n     D   C#m7  Bm7  E4/7(9)  A\nMas você a____do___ra um    se\n\n( D  F#m7(11)  E )\n\n[Refrão]\n\nA         D              F#m7(11)   E\n  Eu levo a sério mas você disfarça\nA       D                  F#m7(11)    E\n  Você me diz à beça e eu nessa de horror\nA       D                  F#m7(11)  E\n  E me remete ao frio que vem lá do sul\nA         D                    F#m7(11)  E\n  Insiste em zero a zero e eu quero um a um\n\nA               D           F#m7(11)  E\n  Sei lá o que te dá, não quer meu calor\nA         D                    F#m7(11)   E\n  São Jorge, por favor, me empresta o dragão\nA               D          F#m7(11)  E\n  Mais fácil aprender japonês em   braille\nA         D            F#m7(11)  E\n  Do que você decidir se dá ou  não\n\nA         D              F#m7(11)   E\n  Eu levo a sério mas você disfarça\nA       D                  F#m7(11)    E\n  Você me diz à beça e eu nessa de horror\nA       D                  F#m7(11)  E\n  E me remete ao frio que vem lá do sul\nA         D                    F#m7(11)  E\n  Insiste em zero a zero e eu quero um a um\n\nA               D           F#m7(11)  E\n  Sei lá o que te dá, não quer meu calor\nA         D                    F#m7(11)   E\n  São Jorge, por favor, me empresta o dragão\nA               D          F#m7(11)  E\n  Mais fácil aprender japonês em   braille\nA         D            F#m7(11)  E\n  Do que você decidir se dá ou  não",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":29,
@@ -344,9 +373,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Djavan",
-      "conteudo":"",
+      "conteudo":"[Intro] A  D/A  A  D/A\n        A  D/A  A  D/A\n        A  D/A  A  D/A\n        A  D/A  A  D/A\n\n[Primeira Parte]\n\n         A                       G#m7(11)    C#7(9-)\n\n         D7M                     D#º\n\nA            D/A\n  Pai e mãe,     ouro de mina\nA          G#m7(11)           C#7(9-)\n  Coração,          desejo e sina\nF#m7            C#m7               D7M\n     Tudo mais,      pura rotina, jazz\n     D#°                      A\nTocarei seu nome prá poder falar de amor\nD/A                 A\n    Minha princesa,   art-nouveau\nG#m7(11)       C#7(9-)  F#m7\n         Da natureza,        tudo o mais\nC#m7               D7M  D#°\n     Pura beleza, jazz\n\n[Segunda Parte]\n\n         E4(7/9)\nA luz de um grande prazer\n  D4(7/9)  D7(9)  C#7(9+)  C#7(9-/13-)  F#m7\nÉ irre____medi____ável   neon\n           E4(7/9)            D4(7/9)   E4(7/9)\nQuando o grito do prazer açoitar o ar, reveillon\n\n[Refrão]\n\n         A                       G#m7(11)    C#7(9-)\n\n         D7M                     E4(7/9)\nA               D/A\n  O luar, estrela do mar\n           A                 G#m7(11)\nO sol e o dom, quiçá, um dia          a fúria\n C#7(9-)  F#m7\nDesse   front virá lapidar\nC#m7                      D7M\n     O sonho até gerar o som\n                E4(7/9)            A\nComo querer Caetanear o que há de bom\n\n              D/A\nO luar, estrela do mar\n           A                 G#m7(11)\nO sol e o dom, quiçá, um dia          a fúria\n C#7(9-)  F#m7\nDesse   front virá lapidar\nC#m7                      D7M\n     O sonho até gerar o som\n                E4(7/9)\nComo querer Caetanear o que há de bom\n\n[Interlúdio] A  D/A  A  D/A\n             A  D/A  A  D/A\n             A  D/A  A  D/A\n             A  D/A  A  D/A\n             A  D/A  A  D/A\n             A  D/A  A  D/A\n             A  D/A\n\n[Primeira Parte]\n\nA            D/A\n  Pai e mãe,     ouro de mina\nA          G#m7(11)           C#7(9-)\n  Coração,          desejo e sina\nF#m7            C#m7               D7M\n     Tudo mais,      pura rotina, jazz\n     D#°                      A\nTocarei seu nome prá poder falar de amor\nD/A                 A\n    Minha princesa,   art-nouveau\nG#m7(11)       C#7(9-)  F#m7\n         Da natureza,        tudo o mais\nC#m7               D7M  D#°\n     Pura beleza, jazz\n[Segunda Parte]\n\n         E4(7/9)\nA luz de um grande prazer\n  D4(7/9)  D7(9)  C#7(9+)  C#7(9-/13-)  F#m7\nÉ irre____medi____ável   neon\n           E4(7/9)            D4(7/9)   E4(7/9)\nQuando o grito do prazer açoitar o ar, reveillon\n\n[Refrão]\n\nA               D/A\n  O luar, estrela do mar\n           A                 G#m7(11)\nO sol e o dom, quiçá, um dia          a fúria\n C#7(9-)  F#m7\nDesse   front virá lapidar\nC#m7                      D7M\n     O sonho até gerar o som\n                E4(7/9)            A\nComo querer Caetanear o que há de bom\n\n              D/A\nO luar, estrela do mar\n           A                 G#m7(11)\nO sol e o dom, quiçá, um dia          a fúria\n C#7(9-)  F#m7\nDesse   front virá lapidar\nC#m7                      D7M\n     O sonho até gerar o som\n                E4(7/9)\nComo querer Caetanear o que há de bom\n\n[Final] A  D/A  A  D/A\n        A  D/A  A  D/A\n        A  D/A  A  D/A\n        A  D/A  A  D/A",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":30,
@@ -356,9 +386,10 @@ const MUSICA =
       "tipo":"Calma",
       "conhecimento":"Memória",
       "interprete":"Djavan",
-      "conteudo":"",
+      "conteudo":"Intro: D7M(9)  Bm7(9/11)  G7M  Em7  A7(4/9) (2x)\n\nD7M(9)                               Bm7(9/11)\n      Teus  sinais me confundem da cabeça     aos pés\n                       G7M   Em7  A7(4/9)\nmas por dentro eu te devoro\n\nD7M(9)                           Bm7(9/11)\n      Teu olhar não me diz exato quem      tu és\n                    G7M   Em7       A7(4/9)\nmesmo assim eu te devoro, te    devoraria\n\n  D7M(9)                             Bm7(9/11)\nA qualquer preço porque te ignoro ou te       conheço\n                       G7M      Em7  A7(4/9)\nquando chove ou quando faz frio\n\nD7M(9)                          Bm7(9/11)\n      Noutro plano te devoraria tal       Caetano\n              G7M\na Leonardo di Caprio\n\nC7(9)     A7(4/9)\nÉ    um milagre\n\nBm7           Bm7/A                G7M\nTudo que Deus criou pensando em     você\n      Bm7          Bm7/A          G\nFez a Via-Láctea, fez os dinossauros\n\n       Bm7         Bm7/A               G7M\nSem pensar em nada fez a minha vida\nF#m7        G7M\nE    te deu\n\n       Bm7          Bm7/A          G7M\nSem contar os dias que me faz morrer\n      Bm7          Bm7/A        G7M\nSem saber de ti jogado à solidão\n\n       Bm7              A6          G7M\nMas se quer saber se eu quero outra vida...\n      F#m7    G7M\nNão, não\n\n         ( Repete tudo )\n\nD7M(9)                         Bm7(9/11)\n       Eu quero mesmo é viver, pra       esperar, esperar\n    G7M      Em7  A7(4/9)\ndevorar você\n\nD7M(9)                         Bm7(9/11)\n       Eu quero mesmo é viver, pra       esperar, esperar\n    G7M       Em7  A7(4/9)\ndevorar você\n\nD7M(9)       Bm7(9/11)       G7M     Em7  A7(4/9)\n       Meu viver       é esperar você\n\n D7M(9)                         Bm7(9/11)\n       Eu quero mesmo é viver, pra       esperar, esperar\n    G7M       Em7  A7(4/9)\ndevorar você\n\nD7M(9)                         Bm7(9/11)\n       Eu quero mesmo é viver, pra       esperar, esperar\n    G7M      Em7  A7(4/9)\ndevorar você\n\nD7M(9)       Bm7(9/11)       G7M     Em7  A7(4/9)\n       Meu viver       é esperar você\n\nD7M(9)       Bm7(9/11)       G7M      A4(b9)\n       Meu viver       é esperar você",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":31,
@@ -368,9 +399,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Djavan",
-      "conteudo":"",
+      "conteudo":"[Intro] C7M(9)  Fm6\n        C7M(9)  Fm6\n\n[Primeira Parte]\n\n   C7M(9)\nValei-me, Deus!\n            Bm7(5-)   E7(13-)\nÉ o fim do nosso amor\n         Am7(9)   D7(13)\nPerdoa, por favor\n             Gm7         C7(9)\nEu sei que o erro aconteceu\n            F#m7(5-)  B7(9-)\nMas não sei o que fez\n        Bb7M      A7(13-)\nTudo mudar de vez\n             F#m7(5-)  B7(9-)\nOnde foi que eu errei?\n                Em7(9)    A7(13-)\nEu só sei que amei, que amei\n      D7(9)     G7(4/9)  G7(9-)\nQue amei, que amei\n\n   C7M(9)              Bm7(5-)  E7(13-)\nSerá talvez, que minha ilusão\n             Am7(9)  D7(13)\nFoi dar meu coração\n          Gm7\nCom toda força\n          C7(9)     F#m7(5-)  B7(9-)\nPra essa moça me fazer feliz\n          Bb7M       A7(13-)\nE o destino não quis\n          F#m7(5-)  B7(9-)\nMe ver como raiz\n         Em7(9)    A7(13-)\nDe uma flor de lis\n\n[Pré-Refrão]\n                    Am6\nE foi assim que eu vi\n        Fm6     C7M(9)  E7(9+)\nNosso amor na poeira, poeira\n Am7(9)           E/G#     Gm7\nMorto na beleza fria de Maria\n\n[Refrão]\n\n     C7(9)         F7M\nE o meu jardim da vida\n      Bb7(9)  Em7(9)\nRessecou, morreu\n    A7(13-)         D7(9)\nDo pé que brotou Maria\n     G7(4/9)  G7(9-)  Gm7\nNem mar__garida   nasceu\n\n     C7(9)         F7M\nE o meu jardim da vida\n      Bb7(9)  Em7(9)\nRessecou, morreu\n    A7(13-)         D7(9)\nDo pé que brotou Maria\n     G7(4/9)  G7(9-)  C6(9)  G7(13-)\nNem mar__garida   nasceu\n\n[Interlúdio] C7M(9)  Fm6\n             C7M(9)  Fm6\n\n[Primeira Parte]\n\n   C7M(9)\nValei-me, Deus!\n            Bm7(5-)   E7(13-)\nÉ o fim do nosso amor\n         Am7(9)   D7(13)\nPerdoa, por favor\n             Gm7         C7(9)\nEu sei que o erro aconteceu\n            F#m7(5-)  B7(9-)\nMas não sei o que fez\n        Bb7M      A7(13-)\nTudo mudar de vez\n             F#m7(5-)  B7(9-)\nOnde foi que eu errei?\n                Em7(9)    A7(13-)\nEu só sei que amei, que amei\n      D7(9)     G7(4/9)  G7(9-)\nQue amei, que amei\n\n   C7M(9)              Bm7(5-)  E7(13-)\nSerá talvez, que minha ilusão\n             Am7(9)  D7(13)\nFoi dar meu coração\n          Gm7\nCom toda força\n          C7(9)     F#m7(5-)  B7(9-)\nPra essa moça me fazer feliz\n          Bb7M       A7(13-)\nE o destino não quis\n          F#m7(5-)  B7(9-)\nMe ver como raiz\n         Em7(9)    A7(13-)\nDe uma flor de lis\n\n[Pré-Refrão]\n\n                    Am6\nE foi assim que eu vi\n        Fm6     C7M(9)  E7(9+)\nNosso amor na poeira, poeira\n Am7(9)           E/G#     Gm7\nMorto na beleza fria de Maria\n\n[Refrão]\n\n     C7(9)         F7M\nE o meu jardim da vida\n      Bb7(9)  Em7(9)\nRessecou, morreu\n    A7(13-)         D7(9)\nDo pé que brotou Maria\n     G7(4/9)  G7(9-)  Gm7\nNem mar__garida   nasceu\n\n     C7(9)         F7M\nE o meu jardim da vida\n      Bb7(9)  Em7(9)\nRessecou, morreu\n    A7(13-)         D7(9)\nDo pé que brotou Maria\n     G7(4/9)  G7(9-)  Gm7\nNem mar__garida   nasceu\n\n     C7(9)         F7M\nE o meu jardim da vida\n      Bb7(9)  Em7(9)\nRessecou, morreu\n    A7(13-)         D7(9)\nDo pé que brotou Maria\n     G7(4/9)  G7(9-)  Gm7\nNem mar__garida   nasceu\n\n     C7(9)         F7M\nE o meu jardim da vida\n      Bb7(9)  Em7(9)\nRessecou, morreu\n    A7(13-)         D7(9)\nDo pé que brotou Maria\n     G7(4/9)  G7(9-)  C7M(9)\nNem mar__garida   nasceu\n\n[Final] C7M(9)  Fm6\n        C7M(9)  Fm6  C6(9)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":32,
@@ -380,9 +412,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Djavan",
-      "conteudo":"",
+      "conteudo":"[Intro] Am7(9)  Cm6  Bm7  Bbº(13-)\n        Am7(9)  Cm6  G7M  E7(13-)\n\n            Am7(9)          Cm6                   Bm7        Bbº(13-)\nVenha me beijar   de uma vez    você pensa demais pra decidir\n               Am7(9)       Cm6                          Bm7\nVenha a mim de corpo e alma     libera e deixa o que for    nos unir\nBbº(13-)  Bbm6              Am7(9)         Cm6                     Bm7\n               Não vá fugir mais   uma vez     vença a falta de ar\n                        Bbº(13-)\nQue a flor do medo traz         tente pensar\n             Am7(9)       Cm6                             G7M\nPode até ser mal    e tal     mas pode até ser que seja demais\nDm7                Em7                  Dm7\n    Tudo vai mudar     posso pressentir     você vai lembrar e rir\nAm7(9)  Cm7        F7(9)               Bb7M        Eb7(9)\n            Alguma dor   que não vai matar ninguém\n         Am7(9)            G#º(13-)                     A7(9)\nPode ser vista  nos rondar          não precisa se assustar\n     Cm6            G7M  E7(13-)\nIsso é   clamor de amor\n\n            Am7(9)            Cm6                   Bm7        Bbº(13-)\nVenha me beijar    de uma vez     feito nuvem no ar sem aflição\n               Am7(9)        Cm6                     Bm7     Bbº(13-)\nVenha a mim de corpo  e alma     libera a paz do meu coração\nBbm6              Am7(9)          Cm6                  Bm7\n     Não vá se perder    outra vez    nesse mesmo lugar    por onde\n          Bbº(13-)                           Am7(9)       Cm6\nJá passou          tente pensar pode até ser sonho  e tal\n                            G7M  E7(13-)  Am7(9)  Cm6  Bm7\nMas pode até ser que seja o amor\n\n( Bbº(13-)  Am7(9)  Cm6  Bm7  Bbº(13-)  Bbm6 )\n( Am7(9)  Cm6  Bm7  Bbº(13-)  Am7(9)  Cm6  G7M )\n\nDm7                Em7                  Dm7\n    Tudo vai mudar     posso pressentir     você vai lembrar e rir\nAm7(9)  Cm7        F7(9)               Bb7M        Eb7(9)\n            Alguma dor   que não vai matar ninguém\n         Am7(9)            G#º(13-)                     Am7(9)\nPode ser vista  nos rondar          não precisa se assustar\n     Cm6            G7M  E7(13-)\nIsso é   clamor de amor\n\n            Am7(9)            Cm6                   Bm7        Bbº(13-)\nVenha me beijar    de uma vez     feito nuvem no ar sem aflição\nBbm6                Am7(9)        Cm6                     Bm7\n     Venha a mim de corpo  e alma     libera a paz do meu coração\nBbº(13-)  Bbm6              Am7(9)          Cm6                   Bm7\n               Não vá se perder    outra vez    nesse mesmo lugar\n                   Bbº(13-)                           Am7(9)       Cm6\nPor onde já passou          tente pensar pode até ser sonho  e tal\n                            G7M\nMas pode até ser que seja o amor\n\n( Am7(9)  Cm6  Bm7  Bbº(13-)  G7M  E7(13-)  Bbm6 )\n( Dm7  Em7  Cm7  F7(9)  Bb7M  Eb7(9)  G#°(13-) )",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":33,
@@ -392,9 +425,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Elvis Presley",
-      "conteudo":"",
+      "conteudo":"D       F#m  Bm         G      D      A\nWise men say, only fools rush in,\n    G  A    Bm    Em             D    A       D\nbut I can't help, falling in love with you.\n\nD       F#m   Bm                 G    D  A\nShall I         stay, would it be   a sin,\n    G    A     Bm   Em          D       A    D\nIf  I, I can't help falling in love with you.\n\nF#m            C#      F#m              C#\nLike a river flows, surely to the sea,\nF#m              C#     F#m     Bm                         Em  A7\ndarling so it goes, somethings are meant to be\n\nD       F#m  Bm         G      D      A\nTake my hand, take my whole life too,\n         G  A    Bm    Em             D    A       D\nfor I, I can't help falling in love with you\n\nG A\n\nLike a river...\n\nTake my hand...\n\n   G    A     Bm   Em          D    A    D\nNo I, I can't help, falling in love with you....\n\nD A D",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":34,
@@ -404,9 +438,10 @@ const MUSICA =
       "tipo":"Calma",
       "conhecimento":"Memória",
       "interprete":"Engenheiros",
-      "conteudo":"",
+      "conteudo":"Intr.: Em C G D D#°\n\nEm\nEu que não fumo queria um cigarro\nC\nEu que não amo você\n        G                        D\nEnvelheci dez anos ou mais nesse último mês\n\nAm             G\nSenti saudade, vontade de voltar\nAm                   G\nFazer a coisa certa: aqui é o meu lugar\nEm                             A\nMas, sabe como é difícil encontrar\nAm        C                          G\nA palavra certa, a hora certa de voltar\nAm        C                        D\nA porta aberta, a hora certa de chegar\n\nEm\nEu que não fumo queria um cigarro\nC\nEu que não amo você\n        G                        D         D#°\nEnvelheci dez anos ou mais nesse último mês\nEm                               C\nEu que não bebo pedi um conhaque pra enfrentar o inverno\n    G                                            D\nQue entra pela porta que você deixou aberta ao sair\n\nAm                      G\nO certo é que eu dancei sem querer dançar\nAm               G\nAgora já nem sei qual é o meu lugar\nEm                                       A\nDia e noite sem parar procurei sem encontrar\nAm         C                         G\nA palavra certa, a hora certa de voltar\nAm        C                        D\nA porta aberta, a hora certa de chegar\n\nEm\nEu que não fumo queria um cigarro\nC\nEu que não amo você\n        G                        D         D#°\nEnvelheci dez anos ou mais nesse último mês\nEm                               C\nEu que não bebo pedi um conhaque pra enfrentar o inverno\n    G                                           D D#°\nQue entra pela porta que você deixou aberta ao sair\n(Em\nEu que não fumo queria um cigarro\nC\nEu que não amo você)\n\nSolo Am G 2x Em A Am C G\nAm C D Em\n\nEm\nEu que não fumo pedi um cigarro\nC\nEu que não amo você\n        G                        D         D#°\nEnvelheci dez anos ou mais nesse último mês\nEm                               C\nEu que não bebo pedi um conhaque pra enfrentar o inverno\n    G                                           D D#°\nQue entra pela porta que você deixou aberta ao sair\n\nEm C G D D#° (repeat) Em\n\n\n(Solo: 17 15 13 10 13 17 15 13 10 13 17 17 17 17 15 13 17\n10 13 10 17 17 100 18 17 13 17 13 15 23 23 17 17 15)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":35,
@@ -416,9 +451,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Faith no More",
-      "conteudo":"",
+      "conteudo":"Intro 2x: G  Bm  Am  D7\n\nDedilhado Intro:\n\n                        ↓                     \n\nPrimeira Parte:\n\nG                 Bm\n  Know it sounds funny\n                   Am           D7\nBut I just can't stand the pain\nG           Bm               Am  D7\n  Girl I'm leaving you tomorrow\nG           Bm\n  Seems to me girl you know\n          Am        D7\nI've done all I can\nG            Bm               Am\n  You see I beg, stole and I borrowed\n      C/D\nYeah,     uh..\n\nDedilhado Primera Parte:\n\n     ↓        ↓        ↓          ↓           \n\n     ↓        ↓        ↓      ↓ ↓ ↓ ↓ ↓       \n\n     ↓        ↓        ↓          ↓           \n\n     ↓        ↓        ↓   ↓    ↓   ↓         \n\nRefrão:\n\n               G    Bm  Am\nThat's why I'm easy\n     D7               G      Bm  Am  D7\nI'm easy like sunday morning\n             G  Bm  Am\nIt's why I'm easy\n D7               F7M  C/E  C/D  G\nEasy like sunday mor____________ning\n\nDedilhado Refrão:\nParte 1 (2x)\n\n     ↓        ↓        ↓          ↓           \n\n     ↓        ↓        ↓          ↓           \n\n  F7M  C/E  C/D    G\n                   ↓                           \n\nSegunda Parte:\n\n            F     C/E  Dm\nI wanna be high, so   high\n      C/E    F\nI wanna be free\n                        C/E  Dm\nTo know the things I do are right\n      C/E    F\nI wanna be free\n C/E  Dm        Bb9  F  Bb/D  C\nJust me, oh, babe\n\nBase Solo – Dedilhado Primeira Parte:\n\n(G  Bm  Am  D7) 3x\n\n(G  Bm  Am  C/D)\n\nRefrão:\n\n               G    Bm  Am\nThat's why I'm easy\n     D7               G      Bm  Am  D7\nI'm easy like sunday morning\n             G  Bm  Am\nIt's why I'm easy\n D7               F7M  C/E  C/D  G\nEasy like sunday mor____________ning",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":36,
@@ -428,9 +464,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Falamansa",
-      "conteudo":"",
+      "conteudo":"intro.: G7+ Bm7 C Cm (2x)\n      tchôrôôôô tchorô ôôô (2x)\n\nG7+     Bm7           C\nFlor de liz, não vá dizer\n      Cm              G7+\nSe o vento tem compaixão\n\n    Bm7        C\nPra te ver, te fazer esquecer\n   Cm         G7+\nDa dor no coração\n  Bm7\nEu sei que o farol\n   C\nTe faz relembrar\n       Cm           G7+\nDas noites com girassol\n   Bm7               C\nTalvez se você não chorar\n       Cm            G7+\nSe você me deixar ajudar\n   Bm7           C\nTe tocar no coração\n   Cm                    G7+\nSaber que mais forte que a dor\n     Bm7             C\nÉamor que bate por ti\n     o Cm                G7+\nAmor do tão bom beija-flor.\n\nG7+ Bm7 C Cm\ntchôrôôôô tchorô ôôô (2x)\n\nG7+     Bm7           C\nFlor me diz, o que fazer\n      Cm                   G7+\nSe um beijo seu eu não posso ter\n    Bm7             C\nSe não fiz, por merecer\n     Cm                 G7+\nQuem sabe se eu te disser\n   Bm7             C\nMas duro é o amor de partir\n   Cm              G7+\nSe fica a olhar ele ir\n    Bm7                C\nMas puro é o amor que está aqui\n  Cm                  G7+\nÉ só você se deixar sentir\n   Bm7          C\nNão temer só sorrir\n   Cm                 G7+\nDizer que só quer ser feliz\n   Bm7             C\nPoder ver o pôr-do-sol\n   Cm\nCom o beija-flor\n                 G7+\nNão mais com o girassol.\n\nG7+ Bm7 C Cm (2x)\n\nDedicada ao grupo Iniciativa de curitiba ;D\npagodinho fera !\ne a todos que nos apoiam desde o começo ...\n\nGil, Spit, Lucas, Thyagão, Tui\nCairo, Pimenta, Caio, Ricardo e eu.. Gui\n\nabraassss\n\" pra todas as horas ! tamo aí \"",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":37,
@@ -440,9 +477,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Falamansa",
-      "conteudo":"",
+      "conteudo":"[Intro] G  D  Am  C\n        G  D  Am  C\n\n[Primeira Parte]\n\nG            D        Am\nEscrevi seu nome na areia\n   G                   D\nO sangue que corre em mim\n            Am\nSai da tua veia\n\nG       D          Em\n  Veja só você é a única\n                 C  D7\nQue não me dá valor\nG                  D\n  Então por que será que este valor\n            Am\nÉ o que eu ainda quero ter\n\nG                 D\n  Tenho tudo nas mãos\n               Em\nMas não tenho nada\n   C\nEntão melhor ter nada\n         D              G\nE lutar pelo que eu quiser\n\n[Segunda Parte]\n\n       D\nÊ, ma pera aê\n         Am\nOuço forró tocando\n         C     D\nE muita gente aê\nG        D           Am\n  Não é hora pra chorar\n[Pré-Refrão]\n\nBm\n   Porém, não é pecado\n                 Am\nSe eu falar de amor\nBm\n   Se eu canto sentimento\n               Am\nSeja ele qual for\n\nBm\n   Me leva onde eu quero ir\nC\n  Se quiser também pode vir\nBm\n   Escuta o meu coração\n     C                     D           G\nQue bate no compasso da Zabumba de paixão\n\n[Refrão]\n\n       D                     Am\nÊ pra surdo ouvir, pra cego ver\n                     C      D7   G\nQue esse xote faz milagre acontecer\n       D                     Am\nÊ pra surdo ouvir, pra cego ver\n                     C      D7   G\nQue esse xote faz milagre acontecer\n\n       D                     Am\nÊ pra surdo ouvir, pra cego ver\n                     C      D7   G\nQue esse xote faz milagre acontecer\n       D                     Am\nÊ pra surdo ouvir, pra cego ver\n                 C      D7   G\nFalamansa faz milagre acontecer\n\n( G  D  Am  C  D7 )\n( G  D  Am  C  D7 )\n( G  D  Am  C  D7 )\n( G  D  Am  C  D7 )\n\n[Primeira Parte]\nG            D        Am\nEscrevi seu nome na areia\n   G                   D\nO sangue que corre em mim\n            Am\nSai da tua veia\n\nG       D          Em\n  Veja só você é a única\n                 C  D7\nQue não me dá valor\nG                  D\n  Então por que será que este valor\n            Am\nÉ o que eu ainda quero ter\n\nG                 D\n  Tenho tudo nas mãos\n               Em\nMas não tenho nada\n   C\nEntão melhor ter nada\n         D              G\nE lutar pelo que eu quiser\n\n[Segunda Parte]\n\n       D\nÊ, ma péra aê\n         Am\nOuço forró tocando\n         C     D\nE muita gente aê\nG        D           Am\n  Não é hora pra chorar\n\n[Pré-Refrão]\n\nBm\n   Porém, não é pecado\n                 Am\nSe eu falar de amor\nBm\n   Se eu canto sentimento\n               Am\nSeja ele qual for\nBm\n   Me leva onde eu quero ir\nC\n  Se quiser também pode vir\nBm\n   Escuta o meu coração\n     C                     D           G\nQue bate no compasso da Zabumba de paixão\n\n[Refrão]\n\n       D                     Am\nÊ pra surdo ouvir, pra cego ver\n                     C      D7   G\nQue esse xote faz milagre acontecer\n       D                     Am\nÊ pra surdo ouvir, pra cego ver\n                     C      D7   G\nQue esse xote faz milagre acontecer\n\n       D                     Am\nÊ pra surdo ouvir, pra cego ver\n                     C      D7   G\nQue esse xote faz milagre acontecer\n       D                     Am\nÊ pra surdo ouvir, pra cego ver\n                    C      D7   G\nVocê canta e faz milagre acontecer",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":38,
@@ -452,9 +490,10 @@ const MUSICA =
       "tipo":"Forró",
       "conhecimento":null,
       "interprete":"Gilberto Gil",
-      "conteudo":"",
+      "conteudo":"[Intro] B2  E  B2  E\n        B2  E  B2  E\n\n[Primeira Parte]\n\n                             B2\nAinda me lembro do seu caminhar\n                                  E\nSeu jeito de olhar, eu me lembro bem\n                             B2\nFico querendo sentir o seu cheiro\n                         E\nÉ daquele jeito que ela tem\n\n                               B2\nO tempo todo eu fico feito tonto\n                                E\nSempre procurando, mas ela não vem\n                           B2\nE esse aperto no fundo do peito\n\nDesses que o sujeito\n               E\nNão pode aguentar, ah\n                             B2\nE esse aperto aumenta meu desejo\n                                 E\nEu não vejo a hora de poder lhe falar\n\n( A  E )\n\n[Refrão]\n\n                    F°   F#m         B7\nPor isso eu vou na casa dela, ai, ai\n                      G#m      C#m\nFalar do meu amor pra ela, vai\n                      F#m         B7\nTá me esperando na janela, ai, ai\n                   E      F°\nNão sei se vou me segurar\n\n                         F#m         B7\nPor isso eu vou na casa dela, ai, ai\n                      G#m      C#m\nFalar do meu amor pra ela, vai\n                      F#m         B7\nTá me esperando na janela, ai, ai\n                   E      A  E\nNão sei se vou me segurar\n\n[Primeira Parte]\n\n                             B2\nAinda me lembro do seu caminhar\n                                  E\nSeu jeito de olhar, eu me lembro bem\n                             B2\nFico querendo sentir o seu cheiro\n                         E\nÉ daquele jeito que ela tem\n\n                               B2\nO tempo todo eu fico feito tonto\n                                E\nSempre procurando, mas ela não vem\n                           B2\nE esse aperto no fundo do peito\n\nDesses que o sujeito\n               E\nNão pode aguentar, ah\n                             B2\nE esse aperto aumenta meu desejo\n                                 E\nEu não vejo a hora de poder lhe falar\n( A  E )\n\n[Refrão]\n\n                    F°   F#m         B7\nPor isso eu vou na casa dela, ai, ai\n                      G#m      C#m\nFalar do meu amor pra ela, vai\n                      F#m         B7\nTá me esperando na janela, ai, ai\n                   E      F°\nNão sei se vou me segurar\n\n                         F#m         B7\nPor isso eu vou na casa dela, ai, ai\n                      G#m      C#m\nFalar do meu amor pra ela, vai\n                      F#m         B7\nTá me esperando na janela, ai, ai\n                   E      A  E\nNão sei se vou me segurar\n\n[Refrão Final]\n\n             F°          F#m        B7\nPor isso eu vou na casa dela, ai, ai\n                      G#m      C#m\nFalar do meu amor pra ela, vai\n                      F#m         B7\nTá me esperando na janela, ai, ai\n                   E       F°\nNão sei se vou me segurar\n\n                         F#m        B7\nPor isso eu vou na casa dela, ai, ai\n                      G#m      C#m\nFalar do meu amor pra ela, vai\n                      F#m         B7\nTá me esperando na janela, ai, ai\n                   E      A  E\nNão sei se vou me segurar",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":39,
@@ -464,9 +503,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Gilberto Gil",
-      "conteudo":"",
+      "conteudo":"[Intro] C11+  B11+  A11+  B11+\n        C11+  B11+  A11+  B11+\n        C11+  B11+  A11+  B11+\n        C11+  B11+  C11+\n\n      C11+   B11+   A11+   B11+\n\n      C11+   B11+   C11+\n\n[Primeira Parte]\n\n G\nMarmelada de banana\n E7\nBananada de goiaba\n A9/G\nGoiabada de marmelo\n\n( B9/A  D9/C )\n\n[Refrão]\n\n G7        A7        D9/C\nSítio do Pica-Pau amarelo\n G7        G6(5-/#9) D/A\nSítio do Pica-Pau amarelo\n( A#6(5-/#9)  Bm  D9/C )\n( C11+  B11+  A11+  B11+ )\n( C11+  B11+  A11+  B11+ )\n( C11+  B11+  A11+  B11+ )\n( C11+  B11+  C11+ )\n\n[Segunda Parte]\n\n G\nBoneca de pano é gente\n E7\nSabugo de milho é gente\nA9/G\nO sol nascente é tão belo\n\n( B9/A  D9/C )\n\n[Refrão]\n\n G7        A7        D9/C\nSítio do Pica-Pau amarelo\n G7        G6(5-/#9) D/A\nSítio do Pica-Pau amarelo\n\n( A#6(5-/#9)  Bm  D9/C )\n( C11+  B11+  A11+  B11+ )\n( C11+  B11+  A11+  B11+ )\n( C11+  B11+  A11+  B11+ )\n( C11+  B11+  C11+ )\n\n[Terceira Parte]\n\nG\n  Rios de prata, pirata\n E7\nVôo sideral na mata\nA9/G\nUniverso paralelo\n\n( B9/A  D9/C )\n\n[Refrão]\n\n G7        A7        D9/C\nSítio do Pica-Pau amarelo\n G7        G6(5-/#9) D/A\nSítio do Pica-Pau amarelo\n( A#6(5-/#9)  Bm  D9/C )\n( C11+  B11+  A11+  B11+ )\n( C11+  B11+  A11+  B11+ )\n( C11+  B11+  A11+  B11+ )\n( C11+  B11+  C11+ )\n\n[Quarta Parte]\n\n G\nNo país da fantasia\n E7\nNum estado de euforia\n A9/G\nCidade polichinelo\n\n( B9/A  D9/C )\n\n[Refrão]\n\n G7        A7        D9/C\nSítio do Pica-Pau amarelo\n G7        G6(5-/#9) D/A\nSítio do Pica-Pau amarelo\n\n( A#6(5-/#9)  Bm  D9/C )\n( C11+  B11+  A11+  B11+ )\n( C11+  B11+  A11+  B11+ )\n( C11+  B11+  A11+  B11+ )\n( C11+  B11+  A11+  B11+ )\n\n[Final]\n\n C11+  B11+    A11+     B11+  C11+  B11+  A11+  B11+\nSítio do    pica  pau amarelo\n C11+  B11+    A11+     B11+  C11+  B11+  A11+  B11+\nSítio do    pica  pau amarelo\n C11+  B11+    A11+     B11+  C11+  B11+  A11+  B11+\nSítio do    pica  pau amarelo\n C11+  B11+    A11+     B11+  C11+  B11+  A11+  B11+\nSítio do    pica  pau amarelo\n\n C11+  B11+    A11+     B11+  C11+  B11+  A11+  B11+\nSítio do    pica  pau amarelo\n C11+  B11+    A11+     B11+  C11+  B11+  A11+  B11+\nSítio do    pica  pau amarelo\n C11+  B11+    A11+     B11+  C11+  B11+  A11+  B11+\nSítio do    pica  pau amarelo\n C11+  B11+    A11+     B11+  C11+  B11+  A11+  B11+\nSítio do    pica  pau amarelo\n C11+  B11+    A11+     B11+  C11+  B11+  A11+\nSítio do    pica  pau amarelo",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":40,
@@ -476,9 +516,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Gilberto Gil",
-      "conteudo":"",
+      "conteudo":"[Intro] A  Bm  A  Bm\n        A  Bm  A  Bm\n\nA       Bm      A    Bm\nUh-uuuuuuhh ah-ahhhh\n A      Bm      A    Bm\nUh-uuuuuuhh ah-ahhhh\n\n   A                    Bm        A                  Bm\nA novidade veio dar à praia, na qualidade rara de sereia\n   A                   Bm    A                      Bm\nMetade o busto de uma deusa Maia, metade um grande rabo de baleia\n   A              Bm             A              Bm\nA novidade era o máximo, do paradoxo estendido na areia\n                       A         Bm\nAlguns a desejar seus beijos de deusa\n              A             Bm\nAlguns a desejar seu rabo pra ceia\n\nC#m7            D7M     C#m7         D7M   C#m7   Bm7  E\n   Ó mundo tão desigual, tudo é tão desigual, ô ô  ô ô ô\nC#m7            D7M     C#m7           D7M   C#m7    Bm7   E\n   De um lado este carnaval, de outro a fome total, ô ô  ô ô ô\n\n     A            Bm       A                  Bm\nE a novidade que seria um sonho, o milagre risonho da sereia\n A                      Bm      A                       Bm\nVirava um pesadelo tão medonho, ali naquela praia, ali na areia\n     A             Bm                   A          Bm\nA novidade era a guerra entre o feliz poeta e o esfomeado\n         A         Bm                    A              Bm\nEstraçalhando uma sereia bonita, despedaçando o sonho pra cada lado\n\nC#m7            D7M     C#m7         D7M   C#m7    Bm7  E\n   Ó mundo tão desigual, tudo é tão desigual, ô ô   ô ô ô\nC#m7            D7M     C#m7           D7M   C#m7    Bm7   E\n   De um lado este carnaval, de outro a fome total, ô ô  ô ô ô\n\nA       Bm      A    Bm\nUh-uuuuuuhh ah-ahhhh\n A      Bm      A    Bm\nUh-uuuuuuhh ah-ahhhh",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":41,
@@ -488,9 +529,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Gilberto Gil",
-      "conteudo":"",
+      "conteudo":"[Intro] D  E  F#m\n        D  E  F#m\n        D  E  F#m\n        D  E\n\n[Primeira Parte]\n\n         A\nVamos fugir\n         E\nDeste lugar, baby\n         F#m\nVamos fugir\n       D\nTô cansado de esperar\n  E                  F#m\nQue você me carregue\n\n         A\nVamos fugir (gimme your love)\n             E\nPra outro lugar, baby (gimme your love)\n         F#m\nVamos fugir\n           D\nPra onde quer que você vá\n  E                  F#m\nQue você me carregue\n\n[Refrão]\n\n                A\nPois diga que irá\n    E      D\nIrajá, Irajá\n\nPra onde eu só veja você\n                 A\nVocê veja a mim só\n     E       D\nMarajó, Marajó\nQualquer outro lugar comum\n                  A\nOutro lugar qualquer\n\n      E        D\nGuaporé, Guaporé\n\nQualquer outro lugar ao sol\n                A\nOutro lugar ao sul\n      E         D\nCéu azul, céu azul\n\nOnde haja só meu corpo nu\n\nJunto ao seu corpo nu\n\nE         D\nUh, uh uh uh, uh\nE         D\nUh, uh uh uh, uh\n\n[Segunda Parte]\n\n         A\nVamos fugir (gimme your love)\n             E\nPra outro lugar, baby (gimme your love)\n         F#m\nVamos fugir (gimme gimme, gimme gimme, ah)\n          D\nPra onde haja um tobogã\nE                       F#m\nOnde a gente escorregue\n\n[Terceira Parte]\n\n         A\nVamos fugir (gimme your love)\n         E\nDeste lugar, baby (gimme your love)\n             F#m\nAh! Vamos fugir (gimme gimme, gimme gimme, ah)\n    D\nTô cansado de esperar\n  E                  F#m\nQue você me carregue\n\n[Refrão]\n\n                A\nPois diga que irá\n    E      D\nIrajá, Irajá\n\nPra onde eu só veja você\n                 A\nVocê veja a mim só\n     E       D\nMarajó, Marajó\n\nQualquer outro lugar comum\n                  A\nOutro lugar qualquer\n\n      E        D\nGuaporé, Guaporé\n\nQualquer outro lugar ao sol\n                A\nOutro lugar ao sul\n      E         D\nCéu azul, céu azul\n\nOnde haja só meu corpo nu\n\nJunto ao seu corpo nu\n\nE         D\nUh, uh uh uh, uh\nE         D\nUh, uh uh uh, uh\n\n[Final]\n\n         A\nVamos fugir (gimme your love)\n             E\nPra outro lugar, baby (gimme your love)\n         F#m\nVamos fugir (gimme gimme, gimme gimme, ah)\n          D\nPra onde haja um tobogã\nE                       F#m\nOnde a gente escorregue\n      D\nTodo dia de manhã\n  E                      F#m\nFlores que a gente regue\n     D\nUma banda de maçã\nE                     F#m\nOutra banda de reggae\n    D\nTô cansado de esperar\n\n(Gimme gimme, gimme gimme, your love)\n  E                  F#m\nQue você me carregue\n\n(Gimme gimme, gimme gimme)\n           D\nPra onde quer que você vá\n\n(Gimme gimme, gimme gimme, your love)\n       E             F#m\nQue você me carregue\n\n(Gimme gimme, gimme gimme)\n          D\nPra onde haja um tobogã\n\n(Gimme gimme, gimme gimme, your love)\n              E         F#m\nOnde a gente escorregue\n\n(Gimme gimme, gimme gimme)\n      D\nTodo dia de manhã\n\n(Gimme gimme, gimme gimme, your love)\n  E                      F#m\nFlores que a gente regue\n(Gimme gimme, gimme gimme)\n     D\nUma banda de maçã\n\n(Gimme me, gimme gimme, your love)\nE                     F#m\nOutra banda de reggae\n\n(Gimme gimme, gimme gimme)\n    D\nTô cansado de esperar\n\n(Gimme gimme, gimme gimme, your love)\n  E                  F#m\nQue você me carregue\n\n(Gimme gimme, gimme gimme)\n           D\nPra onde quer que você vá\n\n(Gimme gimme, gimme gimme, your love)\n       E             F#m\nQue você me carregue",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":42,
@@ -500,9 +542,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Guns n Roses",
-      "conteudo":"",
+      "conteudo":"Tuning Eb: (Eb-Ab-Db-Gb-Bb-Eb)\n\nIntro: G D C (4x)\n\nG        D              Am\nMama take this badge from me\nG       D         C\nI cant use it anymore\nG              D         Am\nIs getting dark to dark to see\nG                       D          C\nFeels like i'm knockin on heavens door\n\nG5                            D5         C5\nKnockin, knockin, knockin on heavens door\nG5                            D5         C5\nKnockin, knockin, knockin on heavens door\n G5                             D5       C5\nKnockin, knockin, knockin on heavens door\nG5                             D5        C5\nKnockin, knockin, knockin on heavens door\n\nSolo G D C\n\nG         D             Am\nMama put um guns in ground\nG         D             C\nI can't shoot them anymore\nG                    D       Am\nA cold black cloud is comin down\nG                       D           C\nFeels like i'm knockin on heavens door\n\nG5                            D5         C5\nKnockin, knockin, knockin on heavens door\nG5                            D5         C5\nKnockin, knockin, knockin on heavens door\nG5                             D5        C5\nKnockin, knockin, knockin on heavens door\nG5                             D5        C5\nKnockin, knockin, knockin on heavens door\n\nSolo G D C\n\n(G D C)\n\nG5                            D5         C5\nKnockin, knockin, knockin on heavens door\nG5                            D5         C5\nKnockin, knockin, knockin on heavens door\nG5                             D5        C5\nKnockin, knockin, knockin on heavens door\nG5                             D5        C5\nKnockin, knockin, knockin on heavens door...",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":43,
@@ -512,9 +555,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Guns n Roses",
-      "conteudo":"",
+      "conteudo":"[Violão 1]\n\n[Intro] C  G/B  A  D\n        C  G/B  A  D\n        C  G  C  Em  C  G  D\n\n[Violão 2]\n\n[Intro] C/G  G  A  D\n        C/G  G  A  D\n        C  G  Em  D\n\n[Primeira Parte]\n\nC\n  Shed a tear cause I'm missing you\nG/B\n    I'm still alright to smile\nA                               D\n  Girl I think about you every day now\n\nC\n  Was a time when I wasn't sure\n        G/B\nBut you     set my mind at easy\nA                                 D\n  There is no doubt you're in my heart now\n[Refrão]\n\nC               G\n  Said, woman, take it slow\n           C               Em\nAnd it'll work itself out fine\nC               G\nAll we need is just a little\n D       D4(9)  D  D4  D  D4(9)  D\nPatience\n\nC               G\n  Said, sugar, make it slow\n           C             Em\nAnd we'll come together fine\nC               G\nAll we need is just a little\n D       D4(9)  D  D4  D  D4(9)  D\nPatience\n\n( D  D4(9)  D  D4  D  D4(9)  D )\n( D  D4(9)  D  D4  D  D4(9)  D )\n( D  D4(9)  D  D4  D  D4(9)  D )\n\n[Segunda Parte]\n\nC\n  I sit here on the stairs\n          G/B\nCause I'd     rather be alone\n   A                                D\nIf I can't have you right now I'll wait dear\n\nC\n  Sometimes I get so tense\n       G/B\nBut I can't speed up the time\n     A\nBut you know love\n                              D\nThere's one more thing to consider\n\n[Refrão]\n\nC             G\n  Said woman take it slow\n      C                  Em\nAnd things will be just fine\n C                G\nYou and I'll just use a little\n D       D4(9)  D  D4  D  D4(9)  D\nPatience\n\nC             G\n  Said sugar take the time\n           C                   Em\nCause the lights are shining bright\n C                 G\nYou and I've got what it takes to\n D  D4(9)  D  D4  D  D4(9)  D\nMake it\n          D  D4(9) D   D4  D  D4(9)  D\nWe won't fake it\n                 D  D4(9)  D  D4  D  D4(9)  D\nOh, I'll never break it\n               D  D4(9)  D   D4  D  D4(9)  D\nCause I can't take it\n\n[Terceira Parte]\n\n( D  D/F#  G )\n( D  D/F#  G )\n\nD  D/F#         G       D  D/F#  G\n        Little patience\n               D       D/F#  G\nNeed a little patience\n               D       D/F#  G\nJust a little patience\n\nD                          D/F#\n  I've been walking the streets tonight\nG\n  Just trying to get it right\nD                           D/F#\n  It's hard to see with so many around\n      G\nYou know, I don't like being stuck in the crowd\n           D                      D/F#\nAnd the streets don't change but baby the names\nG\n  I ain't got time for the game\n         D\nCause I need you\n D/F#       G\nYeah but I need you\n       F\nOh, I need you\n       G\nOh, I need you\n          D   D/F#  G  D\nOh, this time",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":44,
@@ -524,9 +568,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Guns n Roses",
-      "conteudo":"",
+      "conteudo":"D\nshe's got smile that it seems to me\n   C\nreminds me of childhood memories,\n       G                                          D\nwhere everything was as fresh as the bright blue sky\nD\nnow and then when I see her face\n     C\nshe takes me away to that special place,\n           G\nand if I stared too long,\n                            D\ni'd probably break down and cry\n\n| A5          C5                    D5\n|woah, woah, woah, sweet child o' mine\n| A5           C5                  D5\n|woah, oh, oh, oh, sweet love of mine\n\n\n(Solo 1) -> base (D C G)\n\nD\nshe's got eyes of the bluest skies,\n   C\nas if they thought of rain\n   G\ni hate to look into those eyes\n     D\nand see anounce of pain\nD\nher hair reminds me of a warm safe place\n      C\nwhere as a child i'd hide,\n     G\nand pray for the thunder and the rain\n     D\nto quietly pass me by\n\n| A5          C5                    D5\n|wah, woah, woah, sweet child o' mine\n| A5           C5                  D5\n|woah, oh, oh, oh, sweet love o' mine\n\n\n(Solo 2) -> base (D C G)\n\n| A5          C5                    D5\n|woah, oh, oh, oh, sweet child o' mine\n| A5           C5                  D5\n|wah, oh, oh, oh, sweet love o' mine\n| A5          C5                    D5\n|woah, oh, oh, oh, sweet child o' mine\n| A5           C5                  D5\n|woah, oh, oh, oh, sweet love o' mine\n\n\n(Solo 3) -> base (E C B A) 4x (E G A C D) 4x\n\nEm               G5\nWere do we go? where do we go now?\nA5              C5  D5\nwhere do we go?\nEm               G5\nwhere do we go? where do we go?\nA5              C5  D5\nwhere do we go now?\nEm               G5\nwhere do we go? sweet child, where do we go now?\nA5              C5  D5\nwhere do we go?\nEm               G5\nwhere do we go? where do we go now?\nA5              C5  D5\nwhere do we go?\nEm               G5\nwhere do we go? where do we go?\nA5              C5  D5\nwhere do we go now?\n\n\nE5  D5  B5  A5  G5  F#5  Em\nno, no, no, no, no, no, no\n       G5           A5   C5  D5        Em\nsweet child, sweet chiiiiiiiiiiiiiiild o mine",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":45,
@@ -536,9 +581,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Imagine Dragons",
-      "conteudo":"",
+      "conteudo":"[Intro] Am  C  G  D\n        Am  C  G  D\n        Am  C  G  D\n\n[Primeira Parte]\n\nAm           C              G\n  I'm waking up to ash and dust\n            D                  Am\nI wipe my brow and I sweat my rust\n              C            G\nI'm breathing in the chemicals\nAm             C           G\n  I'm breaking in, shaping up\n              D\nThen checking out on the prison bus\nAm        C             G\n  This is it, the apocalypse\n\nWhoa\n\n[Refrão]\n\nD            Am            C\n  I'm waking up, I feel it in my bones\n  G                D\nEnough to make my systems blow\n Am                     C\nWelcome to the new age,   to the new age\n G                      D\nWelcome to the new age,   to the new age\nAm         C\n   Whoa-oh,  whoa\n    G               D\nI'm   radioactive, radioactive\nAm         C\n   Whoa-oh,  whoa\n    G               D\nI'm   radioactive, radioactive\n\n( Am  C  G  D )\n( Am  C  G  D )\n\n[Repete Primeira Parte]\n\nAm                  C          G\n   I raise my flags,  dye my clothes\n          D              Am\nIt's a revolution, I suppose\n                  C              G\nWe're painted red   to fit right in\n     D\nWhoa\n\nAm                 C         G\n   I'm breaking in,  shaping up\n              D                     Am\nThen checking out on the prison bus\n           C           G\nThis is it,  the apocalypse\n\nWhoa\n\n[Refrão]\n\nD            Am            C\n  I'm waking up, I feel it in my bones\n  G                D\nEnough to make my systems blow\n Am                     C\nWelcome to the new age,   to the new age\n G                      D\nWelcome to the new age,   to the new age\nAm         C\n   Whoa-oh,  whoa\n    G               D\nI'm   radioactive, radioactive\nAm         C\n   Whoa-oh,  whoa\n    G               D\nI'm   radioactive, radioactive\n\n[Segunda Parte]\nAm          C    G           D\nAll systems go, sun hasn't died\n Am         C        G             D\nDeep in my bones, straight from inside\n\n[Repete Refrão]\n\n           Am            C\nI'm waking up, I feel it in my bones\n  G                D\nEnough to make my systems blow\n Am                     C\nWelcome to the new age,   to the new age\n G                      D\nWelcome to the new age,   to the new age\nAm         C\n   Whoa-oh,  whoa\n    G               D\nI'm   radioactive, radioactive\nAm         C\n   Whoa-oh,  whoa\n    G               D          Am\nI'm   radioactive, radioactive",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":46,
@@ -548,9 +594,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"John Lennon",
-      "conteudo":"",
+      "conteudo":"[Intro] A  F#m  D/A  E7  A\n\n[Primeira Parte]\n\n                        A4  A\nWhen the night has come\nF#m\n    And the land is dark\n         D/A        E7          A        A4  A\nAnd the moon is the only light we'll see\n\n[Pré-Refrão]\n\n       A\nNo, I won't be afraid\n      F#m\nNo, I     won't be afraid\n         D/A          E7          A\nJust as long as you stand, stand by me\n\n[Refrão]\n\n                        A\nAnd, darling, darling stand by me, oh now now\nF#m\n    Stand by me\nD/A             E7           A\n    Stand by me,   stand by me\n\n[Segunda Parte]\n\n         A\nIf the sky that we look upon\nF#m\n    Should tumble and fall\n         D/A               E7            A\nAnd the mountains should crumble to the sea\n\nI won't cry, I won't cry\n      F#m\nNo, I     won't shed a tear\n         D/A          E7          A\nJust as long as you stand, stand by me\n\n[Refrão]\n\n                        A\nAnd, darling, darling stand by me, oh now now\nF#m\n    Stand by me\nD/A             E7             A\n    Stand by me,   stand by me   stand by me\n\n       F#m  D/A  E7  A\n\n(Guitarra 1)\n\n(Guitarra 2 - Segunda Repetição)\n\n[Refrão Final]\n\n                                       A\nWhenever you're in trouble won't you stand by me?\n             F#m\nOh, now, now,    stand by me\n           D/A     E7           A\nOh, stand by me, stand by me, stand by me\n\nDarlin', darlin', stand by me\nF#m\n    Stand by me\n           D/A     E7           A\nOh, stand by me, stand by me, stand by me",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":47,
@@ -560,9 +607,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Johnny Rivers",
-      "conteudo":"",
+      "conteudo":"Tom : G\nIntrodução : G Am G Am\n\n       G               Am\nDo you wanna dance and hold my hand?\nG         Am\n  Tell me that I'm your man\nG Em C         D     G     Am   Bm  Am\nBaby,   do you wanna dance?\n       G           Am\nDo you wanna dance under the moonlight\nG                     Am\n  Squeeze and kiss me all through the night?\nG Em C         D     G     Em  C  D\nBaby,   do you wanna dance?\n       G                       Am\nDo you wanna dance, girl , and hold my hand?\nG         Am\n  Tell me that I'm your man\nG Em C         D     G     Am  Bm  Am\nBaby,   do you wanna dance?\n       G           Am\nDo you wanna dance under the moonlight\nG              Am\n  Love me girl all through the night?\nG Em C         D     G     Em  C  D\nBaby,   do you wanna dance?\nG                              Am\nDo you, do you ,do you, do you wanna dance?\nG                              Am\nDo you ,do you, do you, do you wanna dance?\nG Em   C         D     G         D#7\nDo you,   do you wanna dance?\n       G#             A#m\nDo you wanna dance and hold my hand?\nG#       A#m\n  Tell me that I'm your man\nG# Fm C#        D#    G#           A#m  Cm  A#m\nBaby,    do you wanna dance?\n       G#          A#m\nDo you wanna dance under the moonlight\nG#                    A#m\n  Squeeze and kiss me all through the night?\nG# Fm C#       D#    G#    Fm  C# D#\nBaby,   do you wanna dance?\nG#                             A#m\nDo you, do you ,do you, do you wanna dance?\nG#                             A#m\nDo you ,do you, do you, do you wanna dance?\nG# Fm   C#       D#    G#      Fm\nDo you,   do you wanna dance?\nC#           D#    G#\nOh,   do you wanna dance?\n        Fm   C#        D#    G#      Fm\nHold my hand,   do you wanna dance?\n  C#           D#     G#\nBaby,   do you wanna dance?\nFm     C#         D#    G#\nHey hey,   do you wanna dance?\n      Fm    C#      D#    G#\nAll night,   do you wanna dance?\n           Fm       C#        D#    G#      Fm  C# D#\nUnder the moonlight,   do you wanna dance?...",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":48,
@@ -572,9 +620,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Johnny Rivers",
-      "conteudo":"",
+      "conteudo":"[Intro] Em  C  A  C\n        Em  C  A  C\n\n  Em                 Am              Em\nThere's a man who leads a life of danger\n      Em                            B7\nTo everyone he meets, he stays a stranger\n      Em                      Am\nWith every move he makes, another chance he takes\n  Em                Am            Em\nOdds are he won't live to see tomorrow\n\n  Em       Bm  Em     Em      Bm   Em\nSecret   agent man, secret   agent man\n\n              C                   B7              Em\n(They've) given you a number and take away your name\n\n  Em                 Am              Em\nBeware of pretty faces that you find\n        Em                         B7\nA pretty face can hide an evil mind\n           Em                       Am\nAh, be carefull what you say, or you'll give yourself away\n  Em                 Am              Em\nOdds are you won't live to see tomorrow\n\n  Em              Am              Em\nSwinging on the Riviera one day\n          Em                          B7\nAnd then laying in the Bomb-bay a-la next day\n               Em                       Am\nAh know you let the wrong word slip, while kissing persuasive lips\n  Em                     Am              Em\nThe odds are you won't live to see tomorrow\n\n  Em\nSecret agent man",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":49,
@@ -584,9 +633,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Jorge Ben Jor",
-      "conteudo":"",
+      "conteudo":"[Intro] Em7  D  C  D7\n        Em7  D  C  D7\n\nEm7  D  C       D7        Em7\nMoro      num país tropical\nD  C       D7        Em7\n     Abençoado por Deus\nD      C        D7   Em7\n  E bonito por natureza\n      D    C\nMas que beleza\n    D7   Em7   D  C\nEm fevereiro\n D7        Em7  D  C\nTem carnaval\n             D7\nEu tenho um fusca\n         Em7      D\nE um violão\n        C\nSou Flamengo\n         D7             Em7     D  C  D7\nE tenho uma nega chamada Tereza\n\n[Primeira Parte]\n\nC7\nSambaby\n\nSambaby\n                                 G7\nSou um menino de mentalidade mediana\n                   C7\nPois é, mas assim mesmo\n\nFeliz da vida, contente\n                     G7\nPois não devo nada a ninguém\n         C7\nPois é, pois eu sou feliz\n                    D7\nMuito feliz comigo mesmo\n\n[Refrão]\n\n Em7  D  C       D7        Em7\nMoro      num país tropical\nD  C       D7        Em7\n     Abençoado por Deus\nD      C        D7   Em7\n  E bonito por natureza\n      D    C\nMas que beleza\n    D7   Em7   D  C\nEm fevereiro\n D7        Em7  D  C\nTem carnaval\n             D7\nEu tenho um fusca\n        Em7   D\nE um violão\n        C\nSou Flamengo\n         D7             Em7     D  C  D7\nE tenho uma nega chamada Tereza\n\n[Segunda Parte]\n\n    C7\nSambaby\n\nSambaby\n                          G7\nEu posso não ser um band leader\n                   C7\nPois é, mas assim mesmo lá em casa todos amigos\n                         G7\nMeus camaradinhas me respeitam\n        C7\nPois é, essa é a razão da simpatia\n                   D7\nDo poder, do algo mais e da alegria\n\n[Primeira Parte]\n\nEm7             C     D9        Em7 C D9 Em7\nE novamente ele chegou com inspiração,  com muito amor\nC          D9   Em7     C  D9\n  E emoção com explosão, em gol\n  Em7                   C D9     Em7                C\nSacudindo a torcida aos 33 minutos do segundo tempo\n D9 Em7                 C        Em7  C  D9\nDepois de fazer uma jogada celestial, em gol\n\n  Em7                      C    D9       Em7\nTabelou, driblou dois zagueiros, deu  um toque driblou\n       C  D9\nO goleiro\nEm7                        C          D9     Em7\nSó não entrou com bola e tudo porque teve humildade\n       C  D9\nEm gol\nEm7                         C     D9          Em7\nFoi um gol de classe onde ele mostrou sua malícia e\n         C  D9\nSua raça\n\n   Em7                    C               D9     Em7\nFoi um gol de anjo um verdadeiro gol de placa que a\n              C                D9\nGalera agradecida se encantava\n  Em7                   C                D9\nFoi um gol de anjo um verdadeiro gol de placa que a\nEm7              C                D9\nGalera agradecida se encantava\n\n[Refrão]\n\nEm7          Am7     Bm7        Em7  Am7  Bm7\nFio maravilha, nós gostamos de você\nEm7          C         D9           Em7  C  D9\nFio maravilha faz mais um pra gente ver\nEm7          Am7     Bm7        Em7  Am7  Bm7\nFio maravilha, nós gostamos de você\nEm7          C         D9           Em7  C  D9\nFio maravilha faz mais um pra gente ver\n\n       Am7  Bm7  Em\nTaj Mahal        Taj Mahal\n       Am7  Bm7  Em\nTaj Mahal        Taj Mahal\n\nAm7  Bm7  Em\nTê tê teteretete\nAm7  Bm7  Em\nTê tê teteretete\n\n       Am7  Bm7  Em\nTaj Mahal        Taj Mahal\n       Am7  Bm7  Em\nTaj Mahal        Taj Mahal\n\nAm7  Bm7  Em\nTê tê teteretete\nAm7  Bm7  Em\nTê tê teteretete\n\n Am7                 Bm7      Em\nFoi a mais linda história de amor\n Am7       Bm7          Em\nQue até hoje eu já ouvi contar\nAm7                 Bm7      Em\nFoi a mais linda história de amor\n Am7       Bm7          Em\nQue até hoje eu já ouvi contar\n     Am7                 Bm7          Em\nDo amor do príncipe Xá-Jehan, pela princesa Nunts Mahal\n     Am7                 Bm7          Em\nDo amor do príncipe Xá-Jehan, pela princesa Nunts Mahal\n\n[Refrão]\n\nAm7  Bm7  Em\nTê tê teteretete\nAm7  Bm7  Em\nTê tê teteretete\n\nAm7  Bm7  Em\nTê tê teteretete\nAm7  Bm7  Em\nTê tê teteretete",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":50,
@@ -596,9 +646,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Jorge Ben Jor",
-      "conteudo":"",
+      "conteudo":"(riff)\n\n(riff)          (riff)\nUmbabarauma, homem gol\nUmbabarauma, homem gol\nUmbabarauma, homem gol\nUmbabarauma, homem gol\n\nA/C#             C          (riff 2x)\nJoga bola, joga bola, jogador.\nA/C#             C          (riff 2x)\nJoga bola, joga bola, corocondô\nA/C#                                     C                    (riff 2x)\nPula, cai, levanta, mete gol, vibra, abre espaço, chuta e agradece\n\nA/C#                                     C                          \nOlha que a cidade toda ficou vazia nessa tarde de domingo só para \n        (riff 2x)\nlhe ver jogar.\n\n(riff)          (riff)\nUmbabarauma, homem gol\nUmbabarauma, homem gol\nUmbabarauma, homem gol\nUmbabarauma, homem gol\n\nJoga bola, jogador.\nJoga bola, corocondô. (2x)\n\nRererere, jogador\nRererere, corocondô\nRererere, jogador\nRererere, corocondô\n\nTererê, Tererê, Tererê, Tererê, Tererê, Homem Gol\nTererê, Tererê, Tererê, Tererê, Tererê, Homem Gol\n\n(riff)          (riff)\nUmbabarauma, homem gol\nUmbabarauma, homem gol\nUmbabarauma, homem gol\nUmbabarauma, homem gol\n\nJoga bola, joga bola, jogador\nJoga bola, joga bola, corocondô.\n\nRererere, jogador\nRererere, corocondô\nRererere, jogador\nRererere, corocondô\n\nTererê, Tererê, Tererê, Tererê, Tererê, Homem Gol\nTererê, Tererê, Tererê, Tererê, Tererê, Homem Gol\n\n(falado)\nEssa é a história de Umbabarauma, um ponta de lança africano\nUm ponta de lança decidido\nUmbabarauma\nBaba baba baba baba bara ra umbabauma ae babá (...)\n\n(variações da letra na gravação MTV Acústico, ao vivo)\n\nUmbabarauma quero ver você jogar\nUmbabarauma quero ver você marcar\nUmbabarauma quero ver você jogar\nUmbabarauma quero ver você marcar\n\nA galera quer sorrir, a galera que cantar\nA galera tá feliz, ela quer comemorar\n\nUmbabarauma\nUmbabarauma\nUmbabarauma quero ver você jogar\nUmbabarauma quero ver você marcar\nUmbabarauma quero ver você jogar\nUmbabarauma quero ver você marcar\n\nArerê, Arerê, Arerê Bapá\nArerê, Arerê, Arerê Bapá\nArerê, Arerê, Arerê Bapá\nArerê, Arerê, Arerê Bapá\n\nPonta de lança africano, quero ver a rede balançar\nA galera quer sorrir, a galera que cantar\nA galera tá feliz, ela quer comemorar\n\nUmbabarauma, homem gol\nUmbabarauma, homem gol\nUmbabarauma, homem gol\nUmbabarauma, homem gol\n(em cima!)\nUmbabarauma, homem gol",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":51,
@@ -608,9 +659,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Jorge Ben Jor",
-      "conteudo":"",
+      "conteudo":"Dm9    Gm7  A7#5  Dm9  G7  Dm9  A7#5\nOhhh..ooooo...aiaaaaaioooo....oba oba oba!\n        Dm9\nMas que nada\n              Em9                   Fm\nSai da minha frente que eu quero passar\n        C7           Fm\nPois o samba está animado\n        Gm7/5-    C7  Fm\nO que eu quero é sambar\n     Bbm         Eb7           Ab7M C#7M\nEste samba que é misto de maracatu\n                Dm7/5-   C7            Fm  C7\nÉ samba de preto veioo Samba de preto tu\n        Fm   C7                      Fm\nMas que nada Um samba como esse tão legal\n C7             Fm        Gm7/5-    C7   Fm\nVocê não vai querer Que ele chegue no final",
       "link":"https://www.youtube.com/watch?v=xQOCfau91xM",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":52,
@@ -620,9 +672,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Jorge Ben Jor",
-      "conteudo":"",
+      "conteudo":"[Intro] C#m  G#m11  C#m  G#m11\n\nC#m                                G#m7\n      Essa menina mulher, da pele preta\nC#m                                G#m7\n     Dos olhos azuis, do sorriso branco\nC#m                                G#m7\n     Não está me deixando dormir sossegado\nC#m                                G#m7\n    Será que ela não sabe, que eu fico acordado\nC#m                              G#m7\n    Pensando nela, todo dia toda hora\nC#m                                           G#m7\n    Passando pela minha janela, todo dia toda hora\n\n                         A         C#m\nSabendo que eu fico a olhar, com malícia\n             A           C#m\nA sua pele preta, com malícia\n             A            C#m\nSeus olhos azuis, com malícia\n             A            C#m\nSeu sorriso branco, com malícia\n                  A          C#m\nSeu corpo todo enfim, com malícia\n        G#m7\nCom malícia\n\nC#m                                G#m7\n    Será que quando, eu fico acordado\nC#m                                      G#m7\n    Pensando nela, ela pensa um pouco em mim?\n            A            C#m\nUm pouco em mim, com malícia\n            A            C#m\nUm pouco em mim, com malícia\n            A            C#m\nUm pouco em mim, com malícia",
       "link":"https://www.youtube.com/watch?v=xQOCfau91xM",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":53,
@@ -632,9 +685,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Jorge Ben Jor",
-      "conteudo":"",
+      "conteudo":"Intro: G C G C\n      Bb A G Bb A G\n(G C)\nEla é minha menina\nE eu sou o menino dela\nEla é o meu amor\nE eu sou o amor todinho dela\nG                      A\nA lua prateada se escondeu\nB          C        G\nE o sol dourado apareceu\n                    A\nAmanheceu um lindo dia\n              B\nCheirando alegria\n          C\nPois eu sonhei e acordei\n         D\nPensando nela\n(G C)\nPois ela é minha menina\nE eu sou o menino dela\nEla é o meu amor\nE eu sou o amor todinho dela\nG                 A\nA roseira já deu rosa\nB         C                 G\nE a rosa que eu ganhei foi ela\n                         A\nPor ela eu ponho meu coração\n           B\nNa frente da razão\n           C\nPois vou dizer pra todo mundo\n           D\nComo gosto dela\n(G C)\nPorque ela é minha menina\nE eu sou o menino dela\nEla é o meu amor\nE eu sou o amor todinho dela\nMinha menina\nMinha menina",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":54,
@@ -644,9 +698,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Jorge Ben Jor",
-      "conteudo":"",
+      "conteudo":"\"     Em7              Bm7\nO telefone tocou novamente\n         Em7                  Bm7\nFui atender e não era o meu amor\n         Em7                             Bm7\nSerá que ela ainda está muito zangada comigo\n     Am7   D7(9)\nQue pena há,há,há\n    Em7\nQue pena\n     Am7  D7(9)\nQue pena há,há,há\n     Em7\nQue pena\n   Em7                           Bm7\nPois só ela / me entende e me acode\n                  Em7\nNa queda ou na ascensão\n                      Bm7\nEla é a paz da minha guerra\n                       Em7\nEla é meu estado de espírito\n                 Bm7\nEla é a minha proteção\n     Am7  D7(9)\nQue pena há,há,ha\n     Em7\nQue pena\n     Am7  D7(9)\nQue pena há,há,ha\n     Em7\nQue pena\n\n D7                      Em7\nCom ela eu sou mais eu\nD7                      Em7\n   Com ela eu sou um anjo\nD7                     Em7\nCom ela eu sou criança\nC7\nEu sou a paz\nEu sou o amor\n          B7\nE a esperança\n     Em7\nO telefone, tocou novamente\"",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":55,
@@ -656,9 +711,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Jota Quest",
-      "conteudo":"",
+      "conteudo":"[Intro] G  D/F#  F  C\n        G  D/F#  F  C\n        G  D/F#  F  C\n        G  D/F#  F  C\n\n[Primeira Parte]\n\n G          D/F#\nTudo é tão bom\n    C                Bm\nE azul e calmo como sempre\n   C                    Bm        Am\nOs olhos piscaram de repente, um sonho\n    G            D/F#\nAs coisas são assim\nC                  Bm\n  Quando se está amando\n    C                          Bm\nAs bocas não se deixam e um segundo\n     Am\nNão tem fim\n\n[Pré-Refrão]\n\nEm           Bm      C             G\n   Um dia feliz, as vezes é muito raro\nEm                Bm           C     C/D\n   Falar é complicado, quero uma canção\n\n[Refrão]\n\n G                   D/F#\nFácil, extremamente fácil\n       F              C\nPra você e eu e todo mundo\n\nCantar junto\n\n G                   D/F#\nFácil, extremamente fácil\n       F              C\nPra você e eu e todo mundo\n\nCantar junto\n\n[Primeira Parte]\n\n G              D/F#\nTudo se torna claro\nC                Bm\n  Pateticamente pálido\n     C            Bm\nE o coração dispara\n                  Am\nSe eu vejo o teu carro\n\n   G          D/F#\nA vida é tão simples\nC                   Bm\n  Mas dá medo de tocar\n    C                Bm\nAs mãos se procuram sós\n              Am\nComo a gente mesmo quis\n\n[Pré-Refrão]\n\nEm           Bm      C             G\n   Um dia feliz, as vezes é muito raro\nEm                Bm           C     C/D\n   Falar é complicado, quero uma canção\n\n[Refrão]\n\n G                   D/F#\nFácil, extremamente fácil\n       F              C\nPra você e eu e todo mundo\n\nCantar junto\n\n G                   D/F#\nFácil, extremamente fácil\n       F              C\nPra você e eu e todo mundo\n\nCantar junto\n G                   D/F#\nFácil, extremamente fácil\n       F              C\nPra você e eu e todo mundo\n\nCantar junto\n\n G                   D/F#\nFácil, extremamente fácil\n       F              C\nPra você e eu e todo mundo\n\nCantar junto\n\n( G  D/F#  F  C )\n( G  D/F#  F  C )\n( G  D/F#  F  C )\n( G  D/F#  F  C )\n\n[Pré-Refrão]\n\nEm           Bm      C             G\n   Um dia feliz, as vezes é muito raro\nEm                Bm           C     C/D\n   Falar é complicado, quero uma canção\n\n[Refrão]\n\n G                   D/F#\nFácil, extremamente fácil\n       F              C\nPra você e eu e todo mundo\n\nCantar junto\n\n G                   D/F#\nFácil, extremamente fácil\n       F              C\nPra você e eu e todo mundo\n\nCantar junto\n\n G                   D/F#\nFácil, extremamente fácil\n       F              C\nPra você e eu e todo mundo\nCantar junto\n\n G                   D/F#\nFácil, extremamente fácil\n       F              C\nPra você e eu e todo mundo\n\nCantar junto\n\n[Final] G  D/F#  F  C\n        G  D/F#  F  C",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":56,
@@ -668,9 +724,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Leandro e Leonardo",
-      "conteudo":"",
+      "conteudo":"[Intro] A  E  F#m  D\n        A  E  A/E  E7\n\n[Primeira Parte]\n\n  A                E\nChuva no telhado, vento no portão\n  D                  A  E7\nE eu aqui nesta solidão\n A                   E\nFecho a janela, tá frio o nosso quarto\n  D                    A\nE eu aqui sem o teu abraço\n\n[Segunda Parte]\n\n D                     E\nDoido pra sentir seu cheiro\n Fº                   F#m\nDoido pra sentir seu gosto\n D                    E\nLouco pra beijar seu beijo\n            D\nMatar a saudade\n              A\nE esse meu desejo\n\n D                E\nVê se não demora muito\n Fº         F#m\nCoração tá reclamando\n  D                 E\nTraga logo o seu carinho\n           D\nTô aqui sozinho\n           A    E7\nTô te esperando\n\n[Refrão]\n\n          A\nQuando você chegar\nE/G#                     F#m  D\n     Tire essa roupa molhada\n              A    E\nQuero ser a toalha\n              A   E7\nE o seu cobertor\n\n          A\nQuando você chegar\nE/G#                  F#m  D\n     Mando a saudade sair\n          A           E\nVai trovejar vai cair\n                 D  E7\nUm temporal de amor\n\n(Guitarra 1)\n\n(Guitarra 2)\n\n[Segunda Parte]\n\n D                     E\nDoido pra sentir seu cheiro\n Fº                   F#m\nDoido pra sentir seu gosto\n D                    E\nLouco pra beijar seu beijo\n            D\nMatar a saudade\n              A\nE esse meu desejo\n\n D                E\nVê se não demora muito\n Fº         F#m\nCoração tá reclamando\n  D                 E\nTraga logo o seu carinho\n           D\nTô aqui sozinho\n           A    E7\nTô te esperando\n\n[Refrão]\n\n          A\nQuando você chegar\nE/G#                     F#m  D\n     Tire essa roupa molhada\n              A    E\nQuero ser a toalha\n              A   E7\nE o seu cobertor\n\n          A\nQuando você chegar\nE/G#                  F#m  D\n     Mando a saudade sair\n          A           E\nVai trovejar vai cair\n                 D  E7\nUm temporal de amor\n\n          A\nQuando você chegar\nE/G#                     F#m  D\n     Tire essa roupa molhada\n              A    E\nQuero ser a toalha\n              A   E7\nE o seu cobertor\n\n          A\nQuando você chegar\nE/G#                  F#m  D\n     Mando a saudade sair\n          A           E\nVai trovejar vai cair\n                 D  E7\nUm temporal de amor\n\n                 A  E7\nUm temporal de amor\n                 A\nUm temporal de amor\n\n[Final] A  E  F#m  D\n        A  E  A/E  E7  A",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":57,
@@ -680,9 +737,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Capital Inicial",
-      "conteudo":"",
+      "conteudo":"[Intro] Bm  G  D  A\n        Bm  G  D  A\n        Bm  G  D  A\n        Bm  G  D  A\n\n[Primeira Parte]\n\nBm         G  D\nEla dormiu\n      A             Bm   G  D  A\nNo calor dos meus braços\n  Bm         G        D\nE eu acordei    sem saber\n   A       Bm   G  D  A\nSe era um sonho\n   Bm             G  D\nAlgum tempo atrás\n    A           Bm  G  D  A\nPensei em te dizer\n        Bm       G\nQue eu nunca caí\n     D        A          Bm  G  D  A\nNas suas armadilhas de amor\n\n[Refrão]\n\n Bm          G  D\nNaquele amor\n   A     Bm   G  D  A\nÀ sua maneira\n    Bm               G  D\nPerdendo o meu tempo\n   A       Bm   G  D  A\nA noite inteira\n\n[Primeiro Solo] Bm  G  D  A\n                Bm  G  D  A\n                Bm  G  D  A\n                Bm  G  D  A\n\n[Segunda Parte]\n\n Bm          G  D\nNão mandarei\n A         Bm   G  D  A\nCinzas de rosas\n     Bm             G  D\nNem penso em contar\n    A         Bm   G  D  A\nOs nossos segredos\n\n[Refrão]\n\n Bm          G  D\nNaquele amor\n   A     Bm   G  D  A\nÀ sua maneira\n    Bm               G  D\nPerdendo o meu tempo\n   A       Bm   G  D  A\nA noite inteira\n\n[Segundo Solo] Bm  G  D  A\n               Bm  G  D  A\n               Bm  G  D  A\n               Bm  G  D  A\n\n[Primeira Parte]\n\nBm\nEla dormiu\n\nNo calor dos meus braços\n\nE eu acordei sem saber\n                G  D  A\nSe era um sonho\n   Bm             G  D\nAlgum tempo atrás\n    A           Bm  G  D  A\nPensei em te dizer\n        Bm       G\nQue eu nunca caí\n     D        A          Bm  G  D  A\nNas suas armadilhas de amor\n\n[Refrão]\n Bm          G  D\nNaquele amor\n   A     Bm   G  D  A\nÀ sua maneira\n    Bm               G  D\nPerdendo o meu tempo\n   A       Bm   G  D  A\nA noite inteira\n\n Bm          G  D\nNaquele amor\n   A     Bm   G  D  A\nÀ sua maneira\n    Bm               G  D\nPerdendo o meu tempo\n   A       Bm   G  D\nA noite inteira\n   A       Bm   G  D\nA noite inteira\n   A       Bm   G  D\nA noite inteira\n   A       Bm   G  D\nA noite inteira\n   A       Bm   G  D\nA noite inteira\n\n[Final] Bm  G  D  A\n        Bm  G  D  A\n        Bm  G  D  A\n        Bm  G  D  A",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":58,
@@ -692,9 +750,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Legião Urbana",
-      "conteudo":"",
+      "conteudo":"Intro: G Am G/B C D\n\n G      Am7       G/B\nEla passou do meu lado\n      C             D\n'Oi amor' eu lhe falei\n  G     Am7      G/B\n'Você está tão sozinha'\n       C              D\nEla entao sorriu pra mim\nB7                 Em\nfoi assim que eu a conheci\nC            G/B\nNaquele dia  junto ao mar\nC        D          G      Em\nAs ondas vinham beijar a  praia\n   C      D        G       Em\nO sol brilhava de tanta emoção\n    C    D       G       Em       C    D       G Am G/B C D\nUm rosto lindo como o verão E um beijo  aconteceu\n G        Am      G/B\nNos encontramos à noite\n      C        D\nPasseamos por aí\nG     Am        G/B\nEm um lugar escondido\n      C            D\nOutro beijo lhe pedi\nB7     Em        C\nLua de prata no céu\n               G/B\nO brilho das estrelas no chão\nC         D         G     Em\nTenho certeza, que não sonhava\n  C     D        G    Em\nA noite linda continuava\n     C      D\nE a voz tão doce\n G    Em\nque me falava\n    C     D          G           G D G D\n'O mundo pertence a nós'\nC                   G\nE hoje a noite não tem luar\nD               G\nE eu estou sem ela\nC                 G\nJá não sei onde procurar\nD                  G\nNão sei onde ela está\nC                 G\nHoje a noite não tem luar\nD              G\nE eu estou sem ela\nC                  G\nJá não sei onde procurar\nD                 G\nOnde está o meu amor\n\n\nC   G   D   G",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":59,
@@ -704,9 +763,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Legião Urbana",
-      "conteudo":"",
+      "conteudo":"Quem é que ja trocou fralda de bebê aqui?\nQuem é que ja foi bebé aqui?\nQuem é que ja foi uma criança pequenininha?\n\nEstátuas e cofres e paredes pintadas\nNinguém sabe o que aconteceu\nEla se jogou da janela do quinto andar\nNada é fácil de entender\n\nDorme agora\nÉ só o vento lá fora\n\nQuero colo! Vou fugir de casa\nPosso dormir aqui com vocês?\nEstou com medo, tive um pesadelo\nSó vou voltar depois das três\n\nMeu filho vai ter nome de santo\nQuero o nome mais bonito\n\nÉ preciso amar as pessoas\nComo se não houvesse amanhã\nPorque se você parar pra pensar\nNa verdade não há\n\nMe diz, por que que o céu é azul?\nExplica a grande fúria do mundo\nSão meus filhos\nQue tomam conta de mim\n\nEu moro com a minha mãe\nMas meu pai vem me visitar\nEu moro na rua, não tenho ninguém\nEu moro em qualquer lugar\n\nJá morei em tanta casa\nQue nem me lembro mais\nEu moro com os meus pais\n\nÉ preciso amar as pessoas\nComo se não houvesse amanhã\nPorque se você parar pra pensar\nNa verdade não há\n\nSou uma gota d'água\nSou um grão de areia\nVocê me diz que seus pais não te entendem\nMas você não entende seus pais\n\nVocê culpa seus pais por tudo, isso é absurdo\nSão crianças como você\nO que você vai ser\nQuando você crescer\n\nWhen the night has come\nAnd the land is dark\nNo I won't be afraid, no I won't be afraid\nJust as long as you stand, stand by me\nSo darling, darling\nStand by me, oh, stand by me\nOh stand, stand by me\nStand by me\n\nSou uma gota d'água\nSou um grão de areia\nVocê me diz que seus pais não te entendem\nMas você não entende seus pais\n\nVocê culpa seus pais por tudo, isso é absurdo\nSão crianças como você\nO que você vai ser\nQuando você crescer",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":60,
@@ -716,9 +776,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Legião Urbana",
-      "conteudo":"",
+      "conteudo":"INTRO: G C D (2x)\n\nG         Am7    C    D   G\n  Tenho andado distraído\n      Am7     C    D\nImpaciente e indeciso\n   G             Am7\nE ainda estou confuso\n       C           D\nSó que agora é diferente\nG            Am7\nEstou tão tranquilo\n   C      D\nE tão contente\nC         D\nQuantas chances\n    C  D G\nDesperdicei\n                 Em     Bm  Am7\nQuando o que eu mais queria\n\nEra provar pra todo o mundo\n\nQue eu não precisava\n        C          D\nProvar nada pra ninguém\n\n    G            Am7\nMe fiz em mil pedaços\n C          D\nPra você juntar\n      G            Am\nE queria sempre achar\n        C                  D\nExplicação p'ro que eu sentia\n        G      Am7\nComo um anjo caído\n         C          D\nFiz questão de esquecer\n        G           Am7\nQue mentir para si mesmo\n         C          D\nÉ sempre a pior mentira\nC   D   C   D   G\n  Mas não sou mais\n Em    Bm Am7           C    D\nTão criança a ponto de saber tudo\n\n[Refrão] F           C\nJá não me preocupo\n           G       C\nSe eu não sei porquê\n F                C\nÀs vezes o que eu vejo\n       G       C\nQuase ninguém vê\n      F            C\nE eu sei que você sabe\n       G       C\nQuase sem querer\n F                   C    G\nQue eu vejo o mesmo que você\n\nC G\n       Am7    C       D\nTão correto e tão bonito\n       G          Am7\nO infinito é realmente\n        C           D\nUm dos deuses mais lindos\n G               Am7\nSei que às vezes uso\n   C          D\nPalavras repetidas\n      G             Am7\nMas quais são as palavras\n     C         D     C\nQue nunca são ditas?\n       D      C  D G\nMe disseram que você\n   Em      Bm   Am7\nEstava chorando\n\nE foi então que percebi\n          C    D\nComo te quero tanto\n\n[Refrão]\n F              C\nJá não me preocupo\n           G       C\nSe eu não sei porquê\n F                 C\nÀs vezes o que eu vejo\n       G       C\nQuase ninguém vê\n      F              C\nE eu sei que você sabe\n       G       C\nQuase sem querer\n F                  C     G\nQue eu vejo o mesmo que você\n\n\n\nSequência Final: F G (2x)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":61,
@@ -728,9 +789,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Legião Urbana",
-      "conteudo":"",
+      "conteudo":"[Intro] C  G  Am  F\n        C  G  Am  F\n\n[Primeira Parte]\n\nC            G       Am\n  Tire suas mãos de mim\n           F         C\nEu não pertenço a você\n              G       Am\nNão é me dominando assim\n          F           C\nQue você vai me entender\n                  G\nEu posso estar sozinho\nAm                    F\n   Mas, eu sei muito bem aonde estou\nAm                Em\n   Você pode até duvidar\nF                   G\n  Acho que isso não é amor\n\n( C  F  G )\n( C  F  G )\n( C  F  G )\n( C  F  G )\n\n[Refrão]\n\n G              Dm\nSerá só imaginação\n G                  Dm\nSerá que nada vai acontecer\n G                       Dm\nSerá que é tudo isso em vão\n G                   Dm      Am\nSerá que vamos conseguir vencer\n  F       G\nÔ ô ô ô ô ô\n\n( C  F  G )\n( C  F  G )\n( C  F  G )\n( C  F  G )\n\n[Segunda Parte]\n\nC                       G\n  Nos perderemos entre monstros\nAm                    F\n   Da nossa própria criação\nC                 G\n  Serão noites inteiras\nAm                      F\n   Talvez por medo da escuridão\nC                G\n  Ficaremos acordados\nAm                    F\n   Imaginando alguma solução\nAm                       Em\n   Pra que esse nosso egoísmo\nF                    G\n  Não destrua nosso coração\n\n( C  F  G )\n( C  F  G )\n( C  F  G )\n( C  F  G )\n\n[Refrão]\n\n G              Dm\nSerá só imaginação\n G                  Dm\nSerá que nada vai acontecer\n G                       Dm\nSerá que é tudo isso em vão\n G                   Dm      Am\nSerá que vamos conseguir vencer\n  F       G\nÔ ô ô ô ô ô\n\n[Terceira Parte]\n\n    C                 G/B\nBrigar pra quê, se é sem querer\n     Gm/Bb           Dm\nQuem é que vai nos proteger\n   C                    G/B\nSerá que vamos ter que responder\n      Gm/Bb\nPelos erros a mais\nDm\nEu e você\n\n[Final] G  F  G\n        F  G  F",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":62,
@@ -740,9 +802,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Legião Urbana",
-      "conteudo":"",
+      "conteudo":"[Intro] C7M  Am7  Bm7  Em\n        C  Am7  Bm7  Em\n\n   C7M\n\n[Primeira Parte]\n          C                 Am7\nTodos os dias quando acordo\nBm                   Em\n   Não tenho mais o tempo que passou\n           C          Am7\nMas tenho muito tempo\n       Bm              Em\nTemos todo o tempo do mundo\nC               Am7\n  Todos os dias antes de dormir\n Bm                          Em\nLembro e esqueço como foi o dia\n C               Am7\nSempre em frente\n     Bm               Em\nNão temos tempo a perder\n        C          Am7\nNosso suor sagrado\n            Bm\nÉ bem mais belo que esse\n         Em\nSangue amargo\n       C    Am7\nE tão sério\n\n      Bm  Em\nE selva__gem\n      Bm  Em\nE selva__gem\n      Bm   (passagem)\nE selvagem\n\n      H.N.     . . . .                       \n\n[Segunda Parte]\n\n C                   Am7         Bm\nVeja o sol dessa manhã tão cinza\n         Em                  C\nA tempestade que chega é da cor\n               Am7\nDos teus olhos\n    Bm  Em\nCasta_nhos\n            C         Am7\nEntão me abraça forte\n   Bm\nE diz mais uma vez\n          Em       C         Am7\nQue já estamos distantes de tudo\n\n Bm                  Em\nTemos nosso próprio tempo\n Bm                  Em\nTemos nosso próprio tempo\n Bm                  Em\nTemos nosso próprio tempo\n\n[Terceira Parte]\n\n     C         Am7           Bm\nNão tenho medo     do escuro\n          Em          C        Am7\nMas deixe    as luzes   acesas\n  Bm  Em\nAgo__ra\n\n       C                  Am7\nO que foi escondido é o que se escondeu\n         Bm\nE o que foi prometido\n     Em\nNinguém prometeu\n         C            Am7\nNem foi tempo perdido\n           Bm  Em\nSomos tão jo__vens\n     Bm  Em        Bm   (passagem)\nTão jo__vens, tão jovens",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":63,
@@ -752,9 +815,10 @@ const MUSICA =
       "tipo":"Indie",
       "conhecimento":"Memória",
       "interprete":"Los Hermanos",
-      "conteudo":"",
+      "conteudo":"Intro 4x: A7M D5(6/9)\nDedilhado na Segunda Repetição:\n\nPrimeira Parte:\nA7M                A6         D7M\n    Posso ouvir o vento passar\n           D6      C#m7\nAssistir a onda bater\n          Cº       Bm7\nMas o estrago que faz\n          E7        A7M\nA vida é curta pra ver\n\nA6     D7M\nEu pensei\n      D6          C#m7\nQue quando eu morrer\n         Cº         Bm7\nVou acordar para o tempo\n          E7\nE para o tempo parar\n\nSegunda parte:\nD7M     D6         C#m7\n    Um século, um mês\n      Cº      Bm7\nTrês vidas e mais\n    E7         A7M  A6\nUm passo pra trás\n\nD7M            C#\n    Por que será?\n\nTerceira Parte:\n( F#m7 Bm7 D7M E7 ) (2x)\n               Vou pensar\n\nPrimeira Parte com Variação:\nA7M               A6     D7M\n    Como pode alguém sonhar?\n              D6        C#m7\nO que é impossível   saber\n          Cº           Bm7\nNão te dizer o que eu penso\n         E7       A7M\nJá é pensar em dizer\n\nA6        D7M          D6  C#m7\nE isso eu vi, o vento leva!\n     Cº      Bm7      E7         Bm7\nNão sei mas sinto que é como sonhar\n         E7            Bm7\nQue o esforço pra lembrar\n        E7           A7M Bbº Bm7\nÉ a vontade de esquecer\n            E7  E7(9-)\nE isso porque? diz mais !\n\nA7M   A6                        D7M  D6  C#m7\n    Uh... Se a gente já não    sabe mais\n          Cº          Bm7\nRir um do outro, meu bem\n             E7         A7M\nEntão o que resta é chorar\nA6    D7M     D6           C#m7\nE talvez, se tem que durar\n        Cº         Bm7\nVem, renascido o amor\n          E7     D7M\nBento de lágrimas\n\nSegunda Parte com Variação na Letra:\n    D6        C#m7\nUm século,  três\n       Cº      Bm7\nSe as vidas atrás\n     E7          A7M    A6\nSão parte de nós\nD7M           C#\n    E como será?\nF#m7          Bm7                 D7M    E7\n     O vento vai dizer, lento o que virá\n               F#m7\nE se chover demais\n         Bm7              D7M         E7\nA gente vai saber, claro de um trovão\n                     A7M    D5(6/9)  D5(7M/9) D5(6/9) (2x)   A7M  \nSe alguém depois sorrir em paz\nD5(6/9)  (2x)\n\nSó de encontrar...\n\nahh!",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":64,
@@ -764,9 +828,10 @@ const MUSICA =
       "tipo":"Irreverente",
       "conhecimento":"Memória",
       "interprete":"Mamonas",
-      "conteudo":"",
+      "conteudo":"Intro: C (C7) G7 C\n\n                   C\n  Um tanto quanto másculo,\n             G\n  Com \"M\" maiúsculo,\n                       G\n  Vejam só os meus músculos\n                     C\n  Que com amor cultivei.\n\n                         C\n  Minha pistola é de plástico\n                  G\n  E em formato cilíndrico\n                         G\n  Sempre me chamam de cínico,\n                       C\n  Mas o porquê eu não sei.\n\n                       C\n  O meu bumbum era flácido,\n                          G\n  Mas esse assunto é tão místico,\n                     G\n  Devido ao ato cirúrgico\n                      C\n  Hoje eu me transformei\n\n                    C\n  O meu andar é erótico,\n                    G\n  Com movimentos atômicos\n                    G\n  Sou um amante robótico\n                   C\n  Com direito a replay\n\n                      C\n  Um ser humano fantástico\n                G\n  Com poderes titânicos\n                      G\n  Foi um moreno simpático\n                     C\n  Por quem me apaixonei\n\n                        C\n  E hoje estou tão eufórico\n                     G\n  Com mil pedaços biônicos\n                     G\n  Ontem eu era católico\n                      C5\n  Ai, hoje eu sou um gay!!!\n\n  C G Am F (Guitar: C5 G5 A5 F5)\n\n            C5\n  Abra sua mente,\n                G5\n  Gay também é gente\n               A5\n  Baiano fala oxente\n             F5\n  E come vatapá\n\n                C5\n  Você pode ser gótico\n                   G5\n  Ser punk ou skinhead\n                    A5\n  Tem gay que é Muhamed\n                F5\n  Tentando camuflar\n\n  (Allah, meu bom Allah)\n\n              C5\n  Faça bem a barba\n                 G5\n  Arranque seu bigode\n                A5\n  Gaúcho também pode\n                     F5\n  Não tem que disfarçar\n\n             C5\n  Faça uma plástica\n                 G5\n  Ai entre na ginástica\n              A5\n  Boneca cibernética\n              F5\n  Um robocop gay\n\n              C5\n  Um robocop gay\n              G5\n  Um robocop gay\n                A5\n  Ai eu sei, eu sei\n              F5  C5\n  Um robocop gay\n\n  Ai como dói",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":65,
@@ -776,9 +841,10 @@ const MUSICA =
       "tipo":"Irreverente",
       "conhecimento":"Memória",
       "interprete":"Mamonas",
-      "conteudo":"",
+      "conteudo":"Intro: (E B7)\n\n   E\n  Raios!\n\n  (E5 D#5 C#5 B5 /// B5 C#5 D#5 E5)\n\n   (Guitar: E5 B5)\n\n             E                B7\n  Fui convidado pra uma tal suruba\n          B7                       E\n  Não pude ir, Maria foi no meu lugar\n                    E                  B7\n  Depois de uma semana ela voltou pra casa\n                B7                   E\n  Toda arregaçada, não podia nem sentar\n                E                B7\n  Quando vi aquilo fiquei assustado\n               B7                      E\n  Maria, chorando, começou a me explicar\n       E7                 A\n  Aí então eu fiquei aliviado\n                  B7                           E\n  E dei graças a Deus porque ela foi no meu lugar\n\n[Refrão]\n               B7\n  Roda, roda e vira\n                  E\n  Solta a roda e vem\n                       B7\n  Me passaram a mão na bunda\n                       E\n  E ainda não comi ninguém\n               B7\n  Roda, roda e vira\n                  E\n  Solta a roda e vem\n                  A\n  Neste raio de suruba\n                          B7\n  Já me passaram a mão na bunda\n                         (E5 D#5 C#5 B5 /// B5 C#5 D#5 E5)\n  E ainda não comi ninguém\n\n        E                     B7\n  Ô Manoel, olha cá como eu estou\n               B7                   E\n  Tu não imaginas como eu estou sofrendo\n              E                  B7\n  Uma teta minha um negão arrancou\n          B7                    E\n  E a outra que sobrou está doendo\n         E                      B7\n  Ô Maria, vê se larga de frescura\n               B7                   E\n  Que eu te levo no hospital pela manhã\n       E7                   A\n  Tu ficaste tão bonita monoteta\n                  B7                     E\n  Mais vale um na mão do que dois no sutiã\n\n  [Refrão]\n               B7\n  Roda, roda e vira\n                  E\n  Solta a roda e vem\n                       B7\n  Me passaram a mão na bunda\n                       E\n  E ainda não comi ninguém\n               B7\n  Roda, roda e vira\n                  E\n  Solta a roda e vem\n                  A\n  Neste raio de suruba\n                          B7\n  Já me passaram a mão na bunda\n                         (E5 D#5 C#5 B5 /// B5 C#5 D#5 E5)\n  E ainda não comi ninguém\n\n         E                   B7\n  Oh! Maria essa suruba me excita\n         B7               E\n  Arrebita, arrebita, arrebita\n           E                      B7\n  Então vá fazer amor com uma cabrita\n          B7                E\n  Arrebita, arrebita, arrebita\n           E                        B7\n  Mas Maria isto é bom que te exercita\n           B7                  E\n  Bate o pé, arrebita, arrebita\n      E7                  A\n  Manoel tua cabeça tem titica\n               B7                     E\n  Larga de putaria e vá cuidar da padaria\n\n  [Refrão]\n               B7\n  Roda, roda e vira\n                  E\n  Solta a roda e vem\n                       B7\n  Me passaram a mão na bunda\n                       E\n  E ainda não comi ninguém\n               B7\n  Roda, roda e vira\n                  E\n  Solta a roda e vem\n                  A\n  Neste raio de suruba\n                          B7\n  Já me passaram a mão na bunda\n                         (E5 D#5 C#5 B5 /// B5 C#5 D#5 E5)\n  E ainda não comi ninguém",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":66,
@@ -788,9 +854,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Matogrosso e Mathias",
-      "conteudo":"",
+      "conteudo":"[Intro] G  C9  D  G  C9  D\n\n[Primeira Parte]\n\n           G             C9      D2\nAh, como quero te encontrar novamente\n         G          C9      D2\nEstou sozinho procurando você\n           G           C9       D2\nAh, como quero te abraçar loucamente\n       Am7            F\nOlhar dentro dos teus olhos\n     D2                  G  C9  D2\nE dizer: não vivo sem você\n[Pré-Refrão]\n\n         G            C9        D\nO tempo passa, cai a noite e o dia vem\n          G                C9      D\nTento fingir, mas não dá pra esconder\n           G              C9\nAh, eu sonhei nas noites vagas\n     D\nCom teu amor\n            Em                  D  C/D\nProvei teu beijo, magoei minha dor\n\n[Refrão]\n\n    D           G   C9      D\nTentei te esquecer,    não deu\n            G             C9\nPensei que fosse mais forte\n           D\nQue esse amor\n            G   C9      D\nÓ minha paixão,    sou teu\n                  G\nPor mais que eu queira\n    C9            D\nDisfarçar como estou\n         D#º Em                C9  G/B\nO meu cora__ção se nega a aceitar\n         Am7\nPassa o tempo eu não\n    D          G\nEsqueço de te amar\n\n[Pré-Refrão]\n\n         G            C9        D\nO tempo passa, cai a noite e o dia vem\n          G                C9      D\nTento fingir, mas não dá pra esconder\n           G              C9\nAh, eu sonhei nas noites vagas\n     D\nCom teu amor\n            Em                  D  C/D\nProvei teu beijo, magoei minha dor\n\n[Refrão]\n\n    D           G   C9      D\nTentei te esquecer,    não deu\n            G             C9\nPensei que fosse mais forte\n           D\nQue esse amor\n            G   C9      D\nÓ minha paixão,    sou teu\n                  G\nPor mais que eu queira\n    C9            D\nDisfarçar como estou\n         D#º Em                C9  G/B\nO meu cora__ção se nega a aceitar\n         A\nPassa o tempo eu não\n    D          G\nEsqueço de te amar\n\n                G   C9      D\nTentei te esquecer,    não deu\n            G             C9\nPensei que fosse mais forte\n           D\nQue esse amor\n            G   C9      D\nÓ minha paixão,    sou teu\n                  G\nPor mais que eu queira\n    C9            D\nDisfarçar como estou\n         D#º Em                C9  G/B\nO meu cora__ção se nega a aceitar\n         Am7\nPassa o tempo eu não\n    D          G   D/F#  Em  Em/D\nEsqueço de te amar\n         C9\nPassa o tempo eu não\n    C/D    (Frase Final)  G\nEsqueço de te a__________mar",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":67,
@@ -800,9 +867,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Morrisey",
-      "conteudo":"",
+      "conteudo":"[Intro: ]A  Bm  G  D  A  Bm  G  D\n         E  E4  E  E9 E  E4\n\n\nE    E9        D       D4  D  D9 D  D4  D  D9\nWhy do you come here\nE  E4  E  E9 E  E4\nwhy......\nE    E9       D         D4  D  D9 D  D4  D  D9\nwhy do you hang around\nF#m E  D     E D\nI'm   so sorry, I....\nF#m E  D\nI'm   so sorry\nA               Bm\nWhy do you come here\n              G\nwhen you know it makes\n       D\nthings hard for me\n          A\nwhen you know,\n Bm              G      D  E  E4  E  E9 E  E4\nOh, why do you come?\nE      E9     D        D4  D  D9 D  D4  D  D9\nWhy do you telephone?\n    E    E4  E  E9 E  E4\nand why...\nE       E9  D        D4  D  D9 D  D4  D  D9\n   send me silly notes?\nF#m E  D     E D\nI'm   so sorry, I....\nF#m E  D\nI'm   so sorry\nA                Bm\nWhy do you come here\n           G\nwhen you know it makes\n        D\nthings hard for me\n           A\nwhen you know,\n  Bm              G      D\nOh, why do you come?\n\n\nE  E4  E  E9 E  E4\nE             E9        D       D4\n  You had to sneak into my room\nD     D9         D     D4  D  D9\n'just' to read my diary\n E        E4   E             E9\nwas it just to see, just to see\nE       E4            E\nAll the things you knew\n E9         D              D4\nI'd written about you?\nD  D9       D      D4 D         D9\n     and...so many illustrations of it\nF#m E     D             E   D\nI'm   so very sickened, Ohh..\nF#m E             D\nI am so sickened now\n   A                     Bm\nIt was good lay, good lay\n     G                    D\nIt was a good lay, good lay\n      A                   Bm\nOh, it was good lay good lay.\n     G   D\nOh, oh..\n    A                   Bm\nIt was good lay, good lay\n    G                     D\nIt was a good lay, good lay\n       A                   Bm\nOh, it was good lay good lay.\n     G   D  A\nOh, oh..",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":68,
@@ -812,9 +880,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Nando Reis",
-      "conteudo":"",
+      "conteudo":"C#m7           G#m7\nPreciso demonstrar pra ela\nF#m7            B          C#m7\nQue mereço seu tempo pra dizer\n                 A7M\nUm pouco das idéias novas\nF#m7           B\nDos lugares de onde viajei\nC#m7     G#m7              F#m7\nSe ela botar fé na minha história\n                             B\nQue é de rocha e vem do coração\n(que é louca mas não é besteira não)\nC#m7         G#m7         F#m7\nVou estender o pano mais bonito\n               B\nFeito na Ilha de Madagascar\nG#m7       C#7                  F#m7\nUm Bob, um Djavan, um Jimmi na viola\n                 B                    C#m7\nCom humildade de quem sabe onde quer chegar\n       G#m7               F#m7\nReparei a flor no seu vestido\n               B                 C#m7\nSó guerreiro de aura boa pode merecer\n  G#m7                 F#m7\nE ela parou, olhou, sorriu\n        B               C#m7     G#m7\nMe deu um beijo e foi embora\n   F#m7                B              C#m7        G#m7          F#m7      B\nNão vi mais a gata mais tenho minha gaita pra me consolar\nC#m7    G#m7    F#m7          B\nAn   -   dei    só      pela noite\nC#m7      A7M                      F#m7      B\nCantei um reggae pros cachorros da rua\nC#m7    G#m7    F#m7          B\nAn   -     dei    só     pela noite\nC#m7    A7M             F#m7            B\nCantei um verso daquele velho samba pra lua\nC#m7    G#m7    F#m7          B\nAn   -     dei    só     pela noite\n C#m7    A7M              F#m7    B\n(tudo bem a vida continua)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":69,
@@ -824,9 +893,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Nando Reis",
-      "conteudo":"",
+      "conteudo":"            C\nDesculpe estou um pouco atrasado\n       G\nMas espero que ainda de tempo\n      Dm                          F\nDe dizer que andei errado e eu entendo\n\n          C\nAs suas queixas tão justificáveis\n            G\nE a falta que eu fiz nessa semana\nDm                              F\nCoisas que pareceriam óbvias até pra uma criança\n\n    C\nPor onde andei\n            G\nEnquanto você me procurava\n   Bb                     F\nSerá que eu sei que você mesmo é tudo aquilo que me\n    C G Dm F\nfaltava?\n\n         C\nAmor eu sinto a sua falta\n             G\nE a falta é morte da esperança\n        Dm\t\t\t\t    F\nComo o dia em que roubaram o seu carro, deixou uma lembrança\n\nC\nQue a vida é mesmo coisa muito frágil\nG\nUma bobagem uma irrelevância\nDm\t                   F\nDiante da eternidade do amor, de quem se ama\n\n[Refrão]\nC\nPor onde andei\n            G\nEnquanto você me procurava\nBb \t\t\t     F\nE o que eu te dei, foi muito pouco ou quase nada\n\nC\t\t\t G\nE que eu deixei, algumas roupas penduradas\nBb \t\t\t   F\nSerá que eu sei que você é mesmo tudo aquilo que me faltava?\n\nC      G       Dm\nAh Ah Ah Ah Ah Ah\nF\nUh Uh Uh Uh\n\nC      G       Dm\nAh Ah Ah Ah Ah Ah\nF\nUh Uh Uh Uh\n\n          C\nAmor eu sinto a sua falta\n            G\nE a falta é morte da esperança\n        Dm\t\t\t\t    F\nComo o dia em que roubaram o seu carro, deixou uma lembrança\n\nC\nQue a vida é mesmo coisa muito frágil\nG\nUma bobagem uma irrelevância\nDm\t                   F\nDiante da eternidade do amor, de quem se ama\n\n[Refrão]\nC\nPor onde andei\n            G\nEnquanto você me procurava\nBb \t\t\t     F\nE o que eu te dei, foi muito pouco ou quase nada\n\nC\t\t\t G\nE que eu deixei, algumas roupas penduradas\nBb \t\t\t   F\nSerá que eu sei que você é mesmo tudo aquilo que me faltava?\n\nC      G       Dm\nAh Ah Ah Ah Ah Ah\nF\nUh Uh Uh Uh\nC      G       Dm\nAh Ah Ah Ah Ah Ah\nF\nUh Uh Uh Uh\n\n[Refrão]\nC\nPor onde andei\n            G\nEnquanto você me procurava\nBb \t\t\t     F\nE o que eu te dei, foi muito pouco ou quase nada\n\nC\t\t\t G\nE que eu deixei, algumas roupas penduradas\nBb \t\t\t   F\nSerá que eu sei que você é mesmo tudo aquilo que me faltava?\n\nC      G       Dm\nAh Ah Ah Ah Ah Ah\nF\nUh Uh Uh Uh\nC      G       Dm\nAh Ah Ah Ah Ah Ah\nF\nUh Uh Uh Uh",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":70,
@@ -836,9 +906,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Natiruts",
-      "conteudo":"",
+      "conteudo":"[Intro] Bm  Cm  C#m7  Cm  Bm\n        Bm  Cm  C#m7  Cm  Bm  Dm7\n\n[Refrão]\n\nA       C#m7                 Bm7  Dm7\n  Liberdade pra dentro da cabeça\nA       C#m7                 Bm7  Dm7\n  Liberdade pra dentro da cabeça\nA       C#m7                 Bm7  Dm7\n  Liberdade pra dentro da cabeça\nA       C#m7                 Bm7  Dm7\n  Liberdade pra dentro da cabeça\n\n[Primeira Parte]\n\nC#m7         Bm7\n     Quando você for embora\nC#m7         Bm7\n     Não precisa me dizer\nC#m7                Bm7\n     O que eu não quero jogo fora\nC#m7       Bm7\n     Você pode entender\nC#m7          Bm7\n     Desigualdades e a luta\nC#m7                Bm7\n     Afim de encontrar\nC#m7         Bm7\n     A liberdade e a paz\nC#m7            Bm7\n     Que a alma\n         C#m7\nPrecisa ter\nBm7          C#m7  Bm7\n    Oh, Baby\n\n[Segunda Parte]\n\nC#m7\n     Estar com você\nBm7                  C#m7\n    Na virada do sol\n              Bm7\nÉ compreender\n\nQue o que há de melhor\n       C#m7          Bm7\nTá na vida, na transformação\n        C#m7         Bm7\nDa natureza que me traz a noção\n       C#m7        Bm7\nNa verdade eu não vou chorar\n      C#m7         Bm7\nHoje sei, o que o terra veio me ensinar\n          C#m7              Bm7\nSobre as coisas que vêm do coração\n            C#m7\nPra que eu possa trazer\n      Bm7         Dm7\nPara mim e pra você\n\n[Refrão]\n\nA       C#m7                 Bm7  Dm7\n  Liberdade pra dentro da cabeça\nA       C#m7                 Bm7  Dm7\n  Liberdade pra dentro da cabeça\nA       C#m7                 Bm7  Dm7\n  Liberdade pra dentro da cabeça\nA       C#m7                 Bm7  Dm7\n  Liberdade pra dentro da cabeça\n\n[Segunda Parte]\n\nC#m7\n     Estar com você\nBm7                  C#m7\n    Na virada do sol\n              Bm7\nÉ compreender\n\nQue o que há de melhor\n       C#m7          Bm7\nTá na vida, na transformação\n        C#m7         Bm7\nDa natureza que me traz a noção\n       C#m7        Bm7\nNa verdade eu não vou chorar\n      C#m7         Bm7\nHoje sei, o que o terra veio me ensinar\n          C#m7              Bm7\nSobre as coisas que vêm do coração\n            C#m7\nPra que eu possa trazer\n      Bm7         Dm7\nPara mim e pra você\n\n[Refrão Final]\n\nA       C#m7                 Bm7  Dm7\n  Liberdade pra dentro da cabeça\nA       C#m7                 Bm7  Dm7\n  Liberdade pra dentro da cabeça\nA       C#m7                 Bm7  Dm7\n  Liberdade pra dentro da cabeça\nA       C#m7                 Bm7\n  Liberdade pra dentro da cabeça",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":71,
@@ -848,9 +919,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Nenhum de nos",
-      "conteudo":"",
+      "conteudo":"Am                                  G\n A lua inteira agora é um manto negro\n O fim das vozes no meu rádio\nD                       D7               G   Bb C\n São quatro ciclos no escuro deserto do céu\nAm\n Quero um machado pra quebrar o gelo\nG\n Quero acordar do sonho agora mesmo\nD                       D7               B A\n Quero uma chance de tentar viver sem dor\n          G\n Sempre estar lá\n   Em\n E ver ele voltar\n     Bm\n Não era mais o mesmo\n       D7\n Mas estava em seu lugar\n          G\n Sempre estar lá\n   Em\n E ver ele voltar\n   Bm\n O tolo teme a noite\n        D           D7\n Como a noite vai temer o fogo\nC\n Vou chorar sem medo\nG       Em\n Vou lembrar do tempo\nAm          D7\nDe onde eu via o mundo azul\n\nAm\n A trajetória escapa o risco nu...\nG\n As nuvens queimam o céu, nariz azul...\nD                         D7                G  Bb C\n Desculpe estranho, eu voltei mais puro do céu\nAm\n Na lua o lado escuro é sempre igual...\nG\n No espaço a solidão é tão normal...\nD                         D7                B  A\n Desculpe estranho, eu voltei mais puro do céu\n          G\n Sempre estar lá\n   Em\n E ver ele voltar\n     Bm\n Não era mais o mesmo\n       D\n Mas estava em seu lugar\n          G\n Sempre estar lá\n   Em\n E ver ele voltar\n   Bm\n O tolo teme a noite\n        D           D7\n Como a noite vai temer o fogo\nC       Cm\n Vou chorar sem medo\nG       Em\n Vou lembrar do tempo\nAm          D7         (C-SOLO)\nDe onde eu via o mundo azul\n\nSOLO FINAL:\n(C G D G C G D G C G)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":72,
@@ -860,9 +932,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Nenhum de nos",
-      "conteudo":"",
+      "conteudo":"[Intro] D\n\n[Primeira Parte]\n\n   D9\nDepois da última noite de festa\n    Em                      G          D9\nChorando e esperando amanhecer, amanhecer\n\nAs coisas aconteciam\n       Em                     G           D9\nCom alguma explicação, com alguma explicação\n\nDepois da última noite de chuva\n    Em                      G          D\nChorando e esperando amanhecer, amanhecer\nÀs vezes peço a ele\n          Em.     G.         D9\nQue vá embora, que vá embora, oh\n\n[Refrão]\n\n   C       Bm      Am7\nCamila, Camila, Camila\n\n[Segunda Parte]\n\nG\nE eu que tenho medo até de suas mãos\nF\nMas o ódio cega e você não percebe\nBm            C\nMas o ódio cega\n\nG\nE eu que tenho medo até do seu olhar\nF\nMas o ódio cega e você não percebe\nBm             C\nMas o ódio cega\n\n( D9  Em  G  D9 ) 2X\n\nD9\nA lembrança do silêncio\n          Em               G     D9\nDaquelas tardes, daquelas tar...des\n\nNa vergonha  do espelho\n          Em          G   D9\nNaquelas marcas daquelas marcas\n\nHavia algo de insano\n         Em              G   D9\nNaqueles olhos, olhos insanos\n\nOs olhos que passavam o dia\n        Em           G     D9\nA me vigiar, a me vigiar, oh\n\n[Refrão]\n   C      Bm      Am7\nCamila, Camila, Camila\n   C      Bm      Am7\nCamila, Camila, Camila\n\n  C\nE eu que tinha apenas dezessete anos\n    Bm\nBaixava minha cabeça pra tudo\n         Am7\nE era assim que as coisas aconteciam\n    Am7\nE era assim que eu via tudo acontecer\n\n  C\nE eu que tinha apenas dezessete anos\n    Bm\nBaixava minha cabeça pra tudo\n         Am7\nE era assim que as coisas aconteciam\n   Am7\nE era assim que eu via tudo acontecer\n\n[Refrão]\n\n   C       Bm  Am7\nCamila, Camila\n   C       Bm      Am7\nCamila, Camila, Camila\n\n[Final] D9  Em  G\n        D9  Em  G  D9",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":73,
@@ -872,9 +945,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"NX Zero",
-      "conteudo":"",
+      "conteudo":"[INTRO: ]Eb5 Bb5 C5 Bb5\n\n    Riff 1\n\nDb5\n\nRiff 2\n\nsolo do gee junto com a base do fi\n\nG!-7-7-7/8-8-8-8--7-7-7--8-8-8-8--12-12--8-8-8-8--10101010-8--7-7-7--\nD!-x-x-x-x-x-x-x--x-x-x--x-x-x-x--x--x---x-x-x-x--x-x-x-x--x--x-x-x--\nA!-5-5-5/6-6-6-6--5-5-5--6-6-6-6--10-10--6-6-6-6--8-8-8-8--6--5-5-5--\n\nEb                     Bb/D\nDizer o que eu posso dizer\n                    Cm\nSe estou cantando agora pra você\n             Bb\nOuvir com outra pessoa\nEb                          Bb/D\nÉ que as vezes acho que não sou o melhor pra você\nCm                           Bb  Bb9\nMas as vezes acho que poderíamos ser o melhor pra\nFm                       Gm  Ab9\nNós dois só quero que saiba\n                                     Deixa soar\n\nCm                 Ab\nEntre razões e emoções a saída\n\nEb        Bb\nÉ fazer valer a pena\n\nCm                Ab\nSe não agora depois não importa\n\nEb         Bb\nPor você posso esperar.\n\nINTRO: Eb Bb/D Cm Bb - com o riff 2 junto\n\nEb                      Bb/D\nSentir o que eu posso sentir\n                 Cm\nSe em um segundo tudo acabar\n         Bb\nNão vou ter como fugir\nEb                          Bb/D\nÉ que as vezes acho que não sou o melhor pra você\nCm                          Bb   Bb9\nMas as vezes acho que poderíamos ser o melhor pra\n\nFm\nnós dois\n                Gm  Ab9\nSó quero que saiba\n\n    refrão com o dedilhado\n\nEntre razões e emoções a saída\nÉ fazer valer a pena\nSe não agora depois não importa\nPor você posso esperar.\n\nRefrão 2x - na segunda vez entra o backing vocal (isso vai passar....... tudo vai melhorar!)\n\nCm                 Ab\nEntre razões e emoções a saída\nEb        Bb\nÉ fazer valer a pena\nCm                Ab\nSe não agora depois não importa\nEb         Bb\nPor você posso esperar.\nAb\nposso esperar\nAb9\nposso esperar\nAb9\nposso esperar\nAb9\nposso esperar\n\nAb9\nG!-3-\nD!-1-\nA!-3-\nE!-4-",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":74,
@@ -884,9 +958,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"O Rappa",
-      "conteudo":"",
+      "conteudo":"[Primeira Parte]\n\nAm                       G\n   Se meus joelhos não doessem mais\nAm\n   Diante de um bom motivo\n         G\nQue me traga fé, que me traga fé\n\n[Segunda Parte]\n\nAm\n   Se por alguns segundos\n   G\nEu observar, e só observar\n  Am\nA isca e o anzol, a isca e o anzol\n  G\nA isca e o anzol, a isca e o anzol\n Am\nAinda assim estarei\n  G\nPronto pra comemorar\n       Am\nSe eu me tornar menos faminto\n     G\nQue curioso, que curioso\n   Am                      G\nO mar escuro trará o medo lado a lado\n               Am         G\nCom os corais mais coloridos\n\n[Refrão]\n\n   C\nValeu a pena, eh eh\n   Am\nValeu a pena, eh eh\n          G\nSou pescador de ilusões\nSou pescador de ilusões\n\n   C\nValeu a pena, eh eh\n   Am\nValeu a pena, eh eh\n          G\nSou pescador de ilusões\n\nSou pescador de ilusões\n\n[Quarta Parte]\n\nAm\n   Se eu ousar catar\n    G\nNa superfície de qualquer manhã\nAm\nAs palavras de um livro\n G\nSem final, sem final\n Am                      G\nSem final, sem final, final\n\n[Refrão]\n\n   C\nValeu a pena, eh eh\n   Am\nValeu a pena, eh eh\n          G\nSou pescador de ilusões\n\nSou pescador de ilusões\n\n   C\nValeu a pena, eh eh\n   Am\nValeu a pena, eh eh\n          G\nSou pescador de ilusões\n\nSou pescador de ilusões\n\n[Quarta Parte]\nAm\n   Se eu ousar catar\n    G\nNa superfície de qualquer manhã\nAm\nAs palavras de um livro\n G\nSem final, sem final\n Am                      G\nSem final, sem final, final\n\n[Refrão Final]\n\n   C\nValeu a pena, eh eh\n   Am\nValeu a pena, eh eh\n          G\nSou pescador de ilusões\n\n   C\nValeu a pena, eh eh\n   Am\nValeu a pena, eh eh\n          G\nSou pescador de ilusões\n\nSou pescador de ilusões\n\n   C\nValeu a pena\n   Am\nValeu a pena\n          G\nSou pescador de ilusões\n\n   C\nValeu a pena\n   Am\nValeu a pena\n          G\nSou pescador de ilusões\n\nSou pescador de ilusões\n\n   C         Am  G  C  Am  G\nValeu a pena",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":75,
@@ -896,9 +971,10 @@ const MUSICA =
       "tipo":"Calma",
       "conhecimento":"Cifra",
       "interprete":"Oasis",
-      "conteudo":"",
+      "conteudo":"[Intro] Em7  G  D4  A7(4)\n        Em7  G  D4  A7(4)\n        Em7  G  D4  A7(4)\n        Em7  G  D4  A7(4)\n\n[Primeira Parte]\n\nEm7           G\n    Today is gonna be the day\n             D4\nThat they're gonna\n                  A7(4)\nThrow it back to you\nEm7              G\n    By now you should've somehow\n   D4                   A7(4)\nRealized what you gotta do\nEm7                  G\nI don't believe that anybody\n D4              A7(4)\nFeels the way I do\n           C9  D4  A7(4)\nAbout you now\n\nEm7                G\n   Backbeat, the word was on the street\n         D4                   A7(4)\nThat the fire in your heart is out\nEm7                  G\n   I'm sure you've heard it all before\n        D4                 A7(4)\nBut you never really had a doubt\nEm7                  G\nI don't believe that anybody\nD4              A7(4)\nFeels the way I do\n           Em7  G  D4  A7(4)\nAbout you now\n\nParte 1 de 3 - 2x\n\n   ↓       ↓          ↓\n\n   ↓     ↓         ↓\n\n   ↓        ↓       ↓       ↓       ↓\n\n    C9\nAnd all the roads\n    D                Em7\nWe have to walk are winding\n   C9\nAnd all the lights\n      D                  Em7\nThat lead us there are blinding\n C9             D\nThere are many things that I\n      G       D11/F#  Em7\nWould like to say to  you\n       G          A7(4)\nBut I don't know how\n\n[Refrão]\n\n         C9   Em7  G\nBecause maybe\n        Em7\nYou're gonna be the one\n      C9      Em7  G\nThat saves me\n   Em7   C9  Em7  G\nAnd after all\n           Em7   C9  Em7  G  Em7  A7(4)\nYou're my wonderwall\n\n[Segunda Parte]\n\nEm7            G\n    Today was gonna be the day\n            D4                     A7(4)\nBut they'll never throw it back to you\nEm7              G\n    By now you should've somehow\n   D4                       A7(4)\nRealized what you're not to do\nEm7                  G\nI don't believe that anybody\nD4              A7(4)\nFeels the way I do\n           Em7  G  D4  A7(4)\nAbout you now\n\n[Pré-Refrão]\n\n    C9\nAnd all the roads\n      D                   Em7\nThat lead you there were winding\n    C9\nAnd all the lights\n      D                  Em7\nThat light the way are blinding\n C9             D\nThere are many things that I\n      G       D11/F#  Em7\nWould like to say to  you\n       G          A7(4)\nBut I don't know how\n\n[Refrão]\n\n       C9   Em7  G\nI said maybe\n        Em7\nYou're gonna be the one\n      C9      Em7  G\nThat saves me\n   Em7   C9  Em7  G\nAnd after all\n           Em7   C9  Em7  G  Em7\nYou're my wonderwall\n\n       C9   Em7  G\nI said maybe\n        Em7\nYou're gonna be the one\n      C9      Em7  G\nThat saves me\n   Em7   C9  Em7  G\nAnd after all\n           Em7   C9  Em7  G  Em7\nYou're my wonderwall\n\n       C9   Em7  G\nI said maybe\n        Em7\nYou're gonna be the one\n      C9      Em7  G\nThat saves me\n        Em7\nYou're gonna be the one\n      C9      Em7  G\nThat saves me\n       Em7\nYou're gonna be the one\n      C9      Em7  G\nThat saves me\n\n[Final] C9  Em7  G  Em7\n        C9  Em7  G  Em7\n        C9  Em7  G  Em7\n        C9  Em7  G  Em7",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":76,
@@ -908,9 +984,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Pearl Jam",
-      "conteudo":"",
+      "conteudo":"[Intro] E  A2\n        E  A2\n        E  A2  E\n\n   ↓  ↓   ↑ ↓ ↑ ↓ ↑ ↓   ↑  ↓ ↑ ↓ ↑ ↓ ↑\n\n   ↓  ↓   ↓  ↑ ↓ ↑  ↓   ↓   ↑  ↓  ↑ ↓ ↑ ↓\n\n   ↓           ↓ ↑ ↓ ↑  ↓   ↓    ↓  ↑  ↓ ↑\n\n   ↓  ↓                 ↓ ↑ ↓\n\n[Primeira Parte]\n\n(Guitarra 2 - Primeira Estrofe)\n\n  E              A2\nSheets of empty canvas\n       E                 A2\nUntouched sheets of clay\n      E                 A2\nWere laid spread out before me\n       E\nAs her   body once did\n\n[Guitarra 2 - Segunda Estrofe]\n\n            A2\nAll five horizons\n         E                 A2\nRevolved   around her soul\n\nAs the Earth to the Sun\n E             A2\nNow the air I tasted and breathed\n E\nHas taken a turn\n\n[Pré-Refrão]\n\n(Guitarra 2)\n\n    C                                 Em\nOh,   and all I taught her was everything\n    C                               Em\nOh,   I know she gave me all that she wore\n\n(Passagem - Guitarra 1)\n\n[Primeiro Refrão]\n\n(Guitarra 2)\n\n            D\nAnd now my bitter hands\n         C\nChafe beneath the clouds\n                   Em\nOf what was everything\n\n(Guitarra 2)\n\n         D\nOh, the pictures have\n          C\nAll been washed in black\n                Em\nTattooed everything\n\n[Segunda Parte]\n\n(Guitarra 2)\n\nE               A2\n  I take a walk    outside\n        E               A2\nI'm surrounded by some kids at play\nE                 A2\nI can feel their laughter\n   E\nSo   why do I sear\n\n[Pré-Refrão]\n\n(Guitarra 2)\n\n    C\nOh,   and twisted thoughts that spin\n       Em\nRound my head\n                        C\nI'm spinning, oh, I'm spinning\n                              Em\nHow quick the Sun can, drop away\n\n(Guitarra 1 - Passagem)\n\n[Segundo Refrão]\n\n(Guitarra 2)\n\n            D\nAnd now my bitter hands\n         C\nCradle broken glass\n                   Em\nOf what was everything\n\n(Guitarra 2)\n\n         D\nAll the pictures have\n          C\nAll been washed in black\n                Em\nTattooed everything\n\n(Guitarra 2)\n\n         D\nAll the love gone bad\n           C\nTurned my world to black\n             D\nTattooed all I see\n         C\nAll that I am\n             Em  D  C   Em  D  C\nAll I'll be,    yeah\n\nEm\nI know someday you'll have a beautiful life\nD\nI know you'll be a star\n    C                    Em             D\nIn somebody else's sky, but why, why, why\n          C               Em\nCan't it be, can't it be mine\n\n( D  C  Em )\n( D  C  Em )\n( D  C  Em )\n( D  C  Em )\n( D  C  Em )\n( D  C  D  C  Em )\n( D  C  Em )\n( D  C  Em )\n( D  C  Em )\n( D  C  Em )\n\n(Frase 1)\n\n(Frase 2)\n\n(Frase 3)\n\n(Frase 4)\n\n(Frase 5)\n\n(Frase 6)\n\n(Frase 7)\n\n(Frase 8)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":77,
@@ -920,9 +997,10 @@ const MUSICA =
       "tipo":"Irreverente",
       "conhecimento":"Memória",
       "interprete":"Pedra Leticia",
-      "conteudo":"",
+      "conteudo":"[Refrão] (2x):\nC         C7             F\nComo cocê pôde abandoná eu\n   G                   C\nSe nóis foi sempre siliz\n      C7               F\nEsse moço nunca te mereceu\n      G                   C\nE eu sou o que ocê sempre quis!\n\nC C7 F G C\n\"Essa musica, eu escrevi pra uma ex-namorada\nC C7 F G C\nque de tão safada\nC C7 F G C\nme abandonou\nC C7 F G C\nme trocou por alguém\nC C7 F G C\nesse alguém sabe quem...\nC C7 F G C\ne eu nunca entendi...\nC C7 F G C\neu era tão bom pra ela\nC C7 F G C\nesperava na janela\nC C7 F G C\nporque quer rima mais fácil que \"ela\" com \"janela\"?\nC C7 F G C\nmas um dia ela me deixou\"\n\nC             C7                    F\nAqueles óio verde eu garanto que é lente\n        G                   C\nO meu é vesgo mais é natural\n           C7                 F\nE aquele volume olhando de frente\n     G                        C\nÉ enchimento, aquilo não é normal\n\nC                  F\nO BMW deve ser roubado\n          G                   C\nJá meu Belinão ocê me viu comprá\n                C7                       F\nForam quinze prestação que eu paguei atrasado\n            G                    C\nMas só farta duas, e eu vou quitar!\n\nAm                 F\nAgora é que eu quero ver\n              G               C\nVocê sofrer na mão daquele mané\n          Am               F\nEu nunca fiz a sua xana doer\n       G               C\nE o apelido dele é tripé!\n\n[Refrão]C       C7             F\nComo cocê pôde abandoná eu\n   G                   C\nSe nóis foi sempre siliz\n      C7                 F\nEsse moço nunca te mereceu\n      G                   C\nE eu sou o que ocê sempre quis!\n\n  C                              F\nSe ele faz direito eu faço enfermage\n          G                  C\nSe luta Jiu-Jitsu eu jogo dominó\n            C7                  F\nSe ele só bebe whisky Johnnie Walker\n        G                    C\nEu só bebo Drurys e Schincariol\n\nC                                F\nSe nas férias dele vai pra Nova Yorque\n            G                   C\nPegue um avião embarque e desembarque\n         C7                F\nMuito mió é lá em Caldas Novas\n      G                                 C\nQuero ver ter água quente lá no Central Park\n\nAm                 F\nAgora é que eu quero ver\n              G               C\nVocê sofrer na mão daquele mané\n          Am               F\nEu nunca fiz a sua xana doer\n       G               C\nE o apelido dele é tripé!\n\n[Refrão]C       C7             F\nComo cocê pôde abandoná eu\n   G                   C\nSe nóis foi sempre siliz\n      C7                 F\nEsse moço nunca te mereceu\n      G                   C\nE eu sou o que ocê sempre quis!\n\nC                                F\nFicar sem você, não sei se eu consigo\n           G                    C\nVocê foi embora e me deixou chorando\n            C7                     F\nBeijo a calcinha que você deixou comigo\n                   G                 C\nE no meu Philco-Hitachi tá rolando Wando\n\nC                               F\nE pra terminar ouça o que eu te digo\n           G                        C\nO que esse home qué é aproveitar docê\n        C7                F\nFica comigo, aceite meu pedido\n                    G                          C\nNem que seja uma só noite, que é pra nóis meter!\n\n[Refrão]C       C7             F\nComo cocê pôde abandoná eu\n   G                   C\nSe nóis foi sempre siliz\n      C7                 F\nEsse moço nunca te mereceu\n      G                   C\nE eu sou o que ocê sempre quis!",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":78,
@@ -932,9 +1010,10 @@ const MUSICA =
       "tipo":"Calma",
       "conhecimento":"Memória",
       "interprete":"Peninha",
-      "conteudo":"",
+      "conteudo":"[Intro] F6(9)  Em7  A7(4)\n\nD6(9)         A9/C#      Bm7\nÀs vezes no silêncio da noite\nEm           Em/D       A9/C#  A7\nEu fico imaginando nós dois\nD6(9)         A9/C#      Bm7\nEu fico ali sonhando acordado   juntando\nEm        Em/D        A9/C#   A7\nO antes o agora e o depois\nBm              F#m7      G7M\nPor que você me deixa tão solto?\nBm               F#m7    D/E\nPor que você não cola em mim?\nBm            F#m7     G7M\nTô me sentindo muito sozinho\nD6(9)            A9/C#       Bm7\nNão sou nem quero ser o seu dono\nEm                  Em/D      A9/C#  A7\nÉ que um carinho às vezes cai bem\nD6(9)             A9/C#     Bm7\nEu tenho os meus desejos e planos   secretos\nEm          Em/D        A9/C#  A7\nSó abro pra você mais ninguém\nBm              F#m7     G7M\nPorque você me esquece e some\nBm7            F#m7         D11\nE se eu me interessar por alguém\nBm            F#m7     G7M\nE se ela de repente me ganha\nD6(9)                  A9/C#              Bm7\nQuando a gente gosta é claro que a gente cuida\nEm             Em/D                  C\nFala que me ama só que é da boca pra fora\nD                A9/C#           Bm7  G\nOu você me engana ou não está madura\nA7(9)/11         D6(9)\nOnde está você agora\n\n( F7M  Em7  A7(4) )\nD7M              A/C#       Bm7\n Às vezes no silêncio da noite\nEm7                      A7\n Eu fico imaginando nós dois\nD7M             A/C#     Bm7\n Eu fico ali sonhando acordado, juntando\nEm7                   A7\n O antes, o agora e o depois\nBm7              F#m7         G7M\n Por que você me deixa tão solto?\nBm7               F#m7      Em7\n Por que você não cola em mim?\nBm7             F#m7      G7M\n Tô me sentindo muito sozinho\nD7M                  A/C#         Bm7\n Não sou nem quero ser o seu dono\nEm7                            A7\n É que um carinho às vezes cai bem\nD7M                  A/C#     Bm7\n Eu tenho os meus segredos e planos secretos\nEm7                      A7\n Só abro pra você mais ninguém\nBm7               F#m7     G7M\n Porque você me esquece e some?\nBm7               F#m7       Em7\n E se eu me interessar por alguém?\nBm7            F#m7      G7M\n E se ela de repente me ganha?\nD7M                       A/C#             G7M\nQuando a gente gosta é claro que a gente cuida\nEm              Em/D                  C   A7\nFala que me ama só que é da boca pra fora\nD                  A/C#           Bm7   G7M\nOu você me engana ou não está madura\nG/A              D7M  A7(4)\nOnde está você agora?\nD7M                       A/C#                G7M\nQuando a gente gosta é claro que a gente cuida\nEm              Em/D                  C\nFala que me ama só que é da boca pra fora\nD                  A/C#             Bm7                 G7M\nOu você me engana ou não está madura, iê, iê, iê, iê, iê\nG/A              D7M\nOnde está você agora?",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":79,
@@ -946,7 +1025,8 @@ const MUSICA =
       "interprete":"Raça Negra",
       "conteudo":"F#m\n   Cheia de manias\nE\n  Toda dengosa\nF#m\n   Menina bonita\nE\n  Sabe que é gostosa\nF#m\n   Com esse seu jeito\n                   E\nFaz o que quer de mim\n                  F#m\nDomina o meu coração\n\nEu fico sem saber o que fazer\nE\n  Quero te deixar\n           F#m       E\nVocê não quer, não quer\n\n[Refrão]\n\n           F#m\nEntão me ajude a segurar\n      E\nEssa barra que é gostar de você\n           F#m\nEntão me ajude a segurar\n      E                       \nEssa barra que é gostar de você\n\n  F#m\nHiê!\n              E\nDidididididiê\n            F#m\nDidididididiê ê ê\n              E\nDidididididiê\n\n[Segunda Parte]\n\nF#m                              \n   Estou na sua casa quero ir pro \n   E\nCinema você não gosta\nF#m                            E\n   Um motelzinho você fecha a porta\n\n[Refrão]\n\n           F#m\nEntão me ajude a segurar\n      E\nEssa barra que é gostar de você\n           F#m\nEntão me ajude a segurar\n      E                      \nEssa barra que é gostar de você\n\n  F#m\nHiê!\n              E\nDidididididiê\n            F#m\nDidididididiê ê ê\n              E\nDidididididiê",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":80,
@@ -956,9 +1036,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Raul Seixas",
-      "conteudo":"",
+      "conteudo":"[Intro].: (C  D/F#  G/B  Em C  D/F#  G) X2\n\n  G\nMamãe não quero ser prefeito\nBm\nPode ser que eu seja eleito\n     G            Em           D\nE alguém pode querer me assassinar\n    C                D/F#\nEu não preciso ler jornais\n    G/B             Em\nMentir sozinho eu sou capaz\n    C                  D/F#           G\nNão quero ir de encontro ao azar\n  G\nPapai não quero provar nada\n   Bm\nEu já servi a Pátria amada\n  G           Em             D\nE todo mundo cobra a minha luz\nC                D/F#\nOh, coitado, foi tão cedo\n G/B                Em\nDeus me livre, eu tenho medo\n   C          D/F#               G/B\nMorrer dependurado numa cruz\n63   50  52     C         D/F#              G/B\nEu não sou besta pra tirar onda de herói\n        Em          C\nSou vacinado, sou cowboy\n    D/F#          G/B\ncowboy fora-da-lei\n 63   50  52  C       D         G\nDu..ran..go kid só existe no gibi\n         Em             C\nE quem quiser que fique aqui\n               D            G\nentrar pra história é com vocês\n   G\nMamãe não quero ser prefeito\nBm\nPode ser que eu seja eleito\n      G         Em           D\nE alguém pode querer me assassinar\n    C             D/F#\nEu não preciso ler jornais\n   G/B              Em\nMentir sozinho eu sou capaz\n    C                   D/F#           G\nNão quero ir de encontro ao azar\n  G\nPapai não quero provar nada\n        Bm\nEu já servi à Pátria amada\n   G                 Em           D\nE todo mundo cobra minha luz, minha luz\nC                 D/F#\nOh, coitado, foi tão cedo\n G/B               Em\nDeus me livre eu tenho medo\n    C        D/F#               G/B\nMorrer dependurado numa cruz\n 63  50   52    C         D/F#\nEu não sou besta pra tirar onda\n            G/B\n       de herói\n        Em          C\nsou vacinado, sou cowboy\n  D/F#              G/B\nCowboy fora-da-lei\n 63   50  52  C       D         G\nDu..ran..go kid só existe no gibi\n         Em                C\nE quem quiser que fique aqui\n             D              G\nEntrar pra história é com vocês\n 63   50  52    C          D/F#\nEu não sou besta pra tirar onda\n          G/B\n      de herói\n       Em             C\nSou vacinado, sou cowboy\n   D/F#           G/B\ncowboy fora-da-lei\n 63   50  52  C      D           G\nDu..ran..go kid só existe no gibi\n         Em              C\nE quem quiser que fique aqui\n              D             G\nEntrar pra história é com vocês",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":81,
@@ -968,21 +1049,23 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Raul Seixas",
-      "conteudo":"",
+      "conteudo":"[Intro] E  G  A  E\n\n[Primeira Parte]\n\nE          D  A\n  Eu calço é 37\n E          D   A\nMeu pai me dá  36\n E           D      A   E\nDói, mas no dia seguinte\n  G     A           E\nAperto o meu pé outra vez\n    G            A        E\nEu aperto o meu pé outra vez\n\nE             D        A\nPai, eu já  tô crescidinho\nE           D            A\nPague pra ver, que eu aposto\nE          D         A   E\nVou escolher meu sapa__to\nG         A          E\nE andar do jeito que eu gosto\nG         A            E\nE andar do jeito que eu gosto\n[Refrão]\n\n     C\nPorque cargas d'água você\n                  Bm\nAcha que tem o direito\n Em\nDe afogar tudo aquilo\n                     A\nQue eu sinto em meu peito\n C\nVocê só vai ter o respeito que quer\n         Bm\nNa realidade\n    Em\nNo dia em que você souber respeitar\n            A\nA minha vontade\n C   B   C   B\nMeu pai, meu pai\n  E           D          A\nPai, eu já tô indo-me embo_ra\nE         D       A\nQuero partir sem brigar\nE                 D        A   E\nPois eu já escolhi meu sapa__to\n  G          A           E\nQue não vai mais me apertar\n  G          A           E\nQue não vai mais me apertar\n\n     C\nPorque cargas d'água você\n                  Bm\nAcha que tem o direito\n Em\nDe afogar tudo aquilo\n                     A\nQue eu sinto em meu peito\n C\nVocê só vai ter o respeito que quer\n         Bm\nNa realidade\n    Em\nNo dia em que você souber respeitar\n            A\nA minha vontade\n C   B   C   B\nMeu pai, meu pai\n  E           D          A\nPai, eu já tô indo-me embo_ra\nE         D       A\nQuero partir sem brigar\nE                 D        A   E\nPois eu já escolhi meu sapa__to\n  G          A           E\nQue não vai mais me apertar\n  G          A           E\nQue não vai mais me apertar\n  G          A           E\nQue não vai mais me apertar\n\n[Final] B  F#/A#",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":82,
-      "musica":"creep 1",
+      "musica":"creep",
       "genero":"Rock",
       "genero2":null,
       "tipo":null,
       "conhecimento":null,
       "interprete":"readiohead",
-      "conteudo":"",
+      "conteudo":"Intro: G B C Cm\n\n[Verso 1]\n                     G                              B\nWhen you were here before, couldn't look you in the eyes\n                    C                         Cm\nYou're just like an angel, your skin makes me cry\n                 G                      B\nYou float like a feather in a beautiful world\n             C                          Cm\nI wish I was special, you're so ______ special\n\n[Refrão]\n          G            B\nBut I'm a creep, I'm a weirdo\n                         C               Cm\nWhat the hell am I doing here? I don't belong here\n\n[Verso 2]\n                   G                      B\nI don't care if it hurts, I wanna have control\n                 C                      Cm\nI want a perfect body, I want a perfect soul\n              G                    B\nI want you to notice when I'm not around\n                  C                     Cm\nYou're so ______ special, I wish I was special\n\n\n[Refrão]\n          G            B\nBut I'm a creep, I'm a weirdo\n                         C               Cm\nWhat the hell am I doing here? I don't belong here\n\n[Ponte]\n            G                     B\nOooh, oooh, she's running out the door...\nC                      Cm\nShe's running out, she run, run, run...\nG     B\nRuuuuuuuun...\nC     Cm\nRuuuuuuuuuuun...\n\n[Verso 3]\n                   G                   B\nWhatever makes you happy, whatever you want\n                  C                     Cm\nYou're so ______ special, I wish I was special\n\n[Refrão]\n          G            B\nBut I'm a creep, I'm a weirdo\n                         C               Cm\nWhat the hell am I doing here? I don't belong here\n          G\nI don't belong here",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":83,
@@ -992,9 +1075,10 @@ const MUSICA =
       "tipo":"Irreverente",
       "conhecimento":null,
       "interprete":"Reginaldo Rossi",
-      "conteudo":"",
+      "conteudo":"[Intro] Gm  A7  Dm  A7\n\n[Primeira Parte]\n\n    Dm                      Gm\nGarçom, aqui nessa mesa de bar\n                       A7\nVocê já cansou de escutar\n                       Dm  A7\nCentenas de casos de amor\n\n    Dm                         Gm\nGarçom, no bar todo mundo é igual\n                         A7\nMeu caso é mais um, é banal\n                           Dm  D7\nMas preste atenção, por favor\n\n[Refrão]\n\n Gm                      C\nSaiba que o meu grande amor\n               F\nHoje vai se casar\n            Bb              Em7(5-)\nMandou uma carta pra me avisar\n             A7              Dm  D7\nDeixou em pedaços o meu coração\n\nGm                    C\n   E pra matar a tristeza\n            F\nSó mesa de bar\n             Bb\nQuero tomar todas\n              Em7(5-)\nVou me embriagar\n                A7\nSe eu pegar no sono\n       Dm        A7\nMe deite no chão\n[Segunda Parte]\n\n    Dm\nGarçom, eu sei\n                  Gm\nEu tô enchendo o saco\n                      A7\nMas todo bebum fica chato, valente\n                Dm  A7\nE tem toda a razão\n\n    Dm                      Gm\nGarçom, mas eu só quero chorar\n                      A7\nEu vou minha conta pagar\n                        Dm    D7\nPor isso, eu lhe peço atenção\n\n[Refrão Final]\n\n Gm                      C\nSaiba que o meu grande amor\n               F\nHoje vai se casar\n              Bb              Em7(5-)\nE mandou uma carta pra me avisar\n             A7              Dm  D7\nDeixou em pedaços o meu coração\n\nGm                    C\n   E pra matar a tristeza\n            F\nSó mesa de bar\n             Bb\nQuero tomar todas\n              Em7(5-)\nVou me embriagar\n                A7\nSe eu pegar no sono\n       Dm        D7\nMe deite no chão\n\n Gm                      C\nSaiba que o meu grande amor\n               F\nHoje vai se casar\n              Bb              Em7(5-)\nE mandou uma carta pra me avisar\n             A7              Dm  D7\nDeixou em pedaços o meu coração\n\nGm                    C\n   E pra matar a tristeza\n            F\nSó mesa de bar\n             Bb\nQuero tomar todas\n              Em7(5-)\nVou me embriagar\n                A7\nSe eu pegar no sono\n              Dm  Gm\nMe deite no chão\n              Dm\nMe deite no chão",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":84,
@@ -1004,9 +1088,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Roberto Carlos",
-      "conteudo":"",
+      "conteudo":"Intro: A Bb B E7\n\n     A     D             A     E7\nSe você, demora, mais um pouco\n        A          D           E  E7\nEu fico louco, esperando por você\n  A                    F#m\nE digo, que não me preocupa\n               D                         E\nProcuro uma desculpa, mas que todo mundo vê\n    E7  A               F#m            D              E7 (A Bb B E7)\nQue é ciúme, ciúme de você, ciúme de você, ciúme de você\n     A        D             A    E7\nSe você, põe aquele, seu vestido\nA              D          E  E7\nLindo e alguém olha pra você\n   A                      F#m\nEu digo, que já não gosto dele\n                    D                    E7\nQue você não vê que ele está ficando demodê\n        A               F#m            D              E7 (A Bb B E7)\nMas é ciúme, ciúme de você, ciúme de você, ciúme de você\n                      A\nEsse telefone que não para de tocar\n  E7                           A\nEstá sempre ocupado, quando eu penso em lhe falar\nF#m                          Bm\nQuero então saber logo, quem lhe telefonou\n      B7                      E\nO que disse, o que queria e o que você falou\n   E7   A               F#m            D              E7 (A Bb B E7)\nSó de ciúme, ciúme de você, ciúme de você, ciúme de você\n\nInstrumental: A E7 A E7\n\n     A      D              A   E7\nSe você, me diz, que vai sair\n   A            D          E  E7\nSozinha, eu não deixo você ir\n  A                  F#m\nEntenda, que o meu coração\n           D                         E7\nTem amor demais meu bem e essa é a razão\n         A               F#m            D              E7 (A Bb B E7)\nDo meu ciúme, ciúme de você, ciúme de você, ciúme de você\n         A               F#m            D              E7 (A Bb B E7)\nDo meu ciúme, ciúme de você, ciúme de você, ciúme de você\n         A               F#m            D              E7 (A Bb B E7 A)\nDo meu ciúme, ciúme de você, ciúme de você, ciúme de você...",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":85,
@@ -1016,9 +1101,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Roberto Carlos",
-      "conteudo":"",
+      "conteudo":"Intro: D D7\n\n           G\nSe você pretende, saber quem eu sou\n         D\nEu posso lhe dizer\n              Em\nEntre no meu carro na estrada de Santos\n              G        (G Am Bm C)\nE você vai me conhecer\n                    Cm\nVocê vai pensar que eu\n                       G   (D7 Eb7 E7)\nNão gosto nem mesmo de mim\n                A7\nE que na minha idade só a velocidade\n             D   D7\nAnda junto a mim\n          G\nSó ando sozinho e no meu caminho\n                D\nOo tempo é cada vez menor\n            Em\nPreciso de ajuda, por favor me acuda\n        G        (G Am Bm C)\nEu vivo muito só\n                Cm\nE se acaso numa curva\n                    G     (D7 Eb7 E7)\nEu me lembro do meu mundo\n              A7\nEu piso mais fundo, corrijo num segundo\n            D   D7\nNão posso parar\n               G\nEu prefiro as curvas, da estrada de Santos\n              D\nOnde eu tento esquecer\n               Em\nUm amor que eu tive e vi pelo espelho\n             G         (G Am Bm C)\nNa distância se perder\n                        Cm\nMas se o amor que eu perdi\n                  G    (D7 Eb7 E7)\nEu novamente encontrar\n              A7                    D7\nAs curvas se acabam e na estrada de Santos\n               G\nNão vou mais passar\n             D7\nNão, não vou mais passar, Oh !\n\nInstrumental: Am D G Em Am F D D7\n\n               G\nEu prefiro as curvas, da estrada de Santos\n              D\nOnde eu tento esquecer\n               Em\nUm amor que eu tive e vi pelo espelho\n             G         (G Am Bm C)\nNa distância se perder\n                        Cm\nMas se o amor que eu perdi\n                  G    (D7 Eb7 E7)\nEu novamente encontrar\n              A7                    D7\nAs curvas se acabam e na estrada de Santos\n                  G\nEu não vou mais passar\n                    E7\nNão, não, não, não, não\n              A7                    D7\nNa estrada de Santos, as curvas se acabam\n                    G\nE eu não vou mais passar\n          E7\nNão, não, não oh !\n              A7                    D7\nNa estrada de Santos, as curvas se acabam\n                    G\nE eu não vou mais passar...",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":86,
@@ -1028,9 +1114,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Roberto Carlos",
-      "conteudo":"",
+      "conteudo":"                       Bm7/9\nFoi tanto que eu te amei\nEm7    Bm7/9\n          E não sabia\nEm7                       Bm7/9      G7+\n         Que pouco a pouco eu\nD 7+/F#     Em7  A7\nEu te perdia\n         D7+\nEu te amo\n          Em7        Bm7/9\n          E aquele louco amor\n          Em7        Bm7/9\n          Inesquecível\nEm7                 Bm7/9  G7+\n          Tirar do coração\nD 7+/F#  Em7 A7\nÉ impossível\n          D7+ F#7\nEu te amo\nBm7/9          F#m7\nTe amei demais\nBm7/9          F#m7\nEnlouqueci\nBm7/9     C7/9 B7/9-\nBrigas banais\n     Em7 A7\nTe perdi\nEm7                  Bm7/9\n         O tempo já passou\nEm7                  Bm7/9\n         E eu não consigo\nEm7                  Bm7/9  G7+\n         Calar meu coração\n D7+/F#         Em7\nE às vezes digo\n        D7+\nEu te amo\n\n(SOLO)\n\n        G#7+    A#7             D#7+    G/A    F#7\n\nBm7/9        F#m7\nTe amei de mais.................",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":87,
@@ -1040,21 +1127,23 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Roupa Nova",
-      "conteudo":"",
+      "conteudo":"E7\nFoi numa festa, gelo e cuba libre\nE na vitrola whisky a go go\nÀ meia luz ao som de Jonnhy Rivers\nNaquele tempo que você sonhou\n\n          A7\nSenti na pele tua energia\n            E7\nQuando peguei de leve a tua mão\n          A7\nA noite inteira passa num segundo\n        E7\nO tempo voa mais do que a canção\n\n          B7                A7                   E7\nQuase no fim da festa um beijo então você se rendeu\n          B7         A7          E7     B7\nA minha fantasia, o mundo era você e eu\n\nE7                     C#m7\nEu perguntava  do you wanna dance?\nE7                     C#m7\nE te abraçava  do you wanna dance?\n     A7          B7                   E7      B7\nLembrar você, um sonho a mais não faz mal\n\nE7\nFoi numa festa, gelo e cuba libre\nE na vitrola whisky a go go\nÀ meia luz ao som de Jonnhy Rivers\nNaquele tempo que você sonhou\n\n          A7\nSenti na pele tua energia\n            E7\nQuando peguei de leve a tua mão\n          A7\nA noite inteira passa num segundo\n        E7\nO tempo voa mais do que a canção\n\n          B7                A7                   E7\nQuase no fim da festa um beijo então você se rendeu\n          B7         A7          E7     B7\nA minha fantasia, o mundo era você e eu\n\nE7                     C#m7\nEu perguntava  do you wanna dance?\nE7                     C#m7\ne te abraçava  do you wanna dance?                 (2x)\n     A7          B7                   E7      B7\nLembrar você, um sonho a mais não faz mal\n\nE7\neeeeeee eeeeeee eieiei eieiei\nA7\nooooow oooooow oooooow ooooow\nE7       B7   A7   E7       B7\neieieiei ouou eiei ououieie\n\nE7                     C#m7\nEu perguntava  do you wanna dance?\nE7                     C#m7\ne te abraçava  do you wanna dance?    (2x)\n     A7          B7                   E7   C#m7\nLembrar você, um sonho a mais não faz mal        (2x)\n\nA7               B7                   E7\nLembrar você, um sonho a mais não faz mal",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":88,
-      "musica":"Bruguesinha",
+      "musica":"Burguesinha",
       "genero":"MPB",
       "genero2":"Samba",
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Seu Jorge",
-      "conteudo":"",
+      "conteudo":"[Intro] A7M  D7M  A7M  D7M\n        A7M  D7M  A7M  D7M\n        A7M  D7M  A7M  D7M\n        A7M  D7M  A7M  D7M\n        A7M  D7M\n\n[Primeira Parte]\n\n              A7M\nVai no cabelereiro\n          D7M\nNo esteticista\n               A7M\nMalha o dia inteiro\n           D7M\nVida de artista\n\n[Segunda Parte]\n\n         C#m7\nSaca dinheiro\n\nVai de motorista\n                 Bm7\nCom seu carro esporte\n             E7(9)\nVai zoar na pista\n\n[Primeira Parte]\n\n            A7M\nFinal de semana\n             D7M\nNa casa de praia\n              A7M\nSó gastando grana\n              D7M\nNa maior gandaia\n\n[Segunda Parte]\n           C#m7\nVai pra balada\n\nDança bate estaca\n            Bm7\nCom a sua tribo\n             E7(9)\nAté de madrugada\n\n[Refrão]\n\n       A7M\nBurguesinha, burguesinha, burguesinha\n                    D7M\nBurguesinha, burguesinha\n\nSó no filé\n       A7M\nBurguesinha, burguesinha, burguesinha\n                    D7M\nBurguesinha, burguesinha\n\nTem o que quer\n\n       A7M\nBurguesinha, burguesinha, burguesinha\n                    D7M\nBurguesinha, burguesinha\n\nUm croassaint\n       A7M\nBurguesinha, burguesinha, burguesinha\n                    D7M\nBurguesinha, burguesinha\n\nSuquinho de maçã\n       A7M\nBurguesinha, burguesinha, burguesinha\n                    D7M\nBurguesinha, burguesinha\n\n[Primeira Parte]\n\n              A7M\nVai no cabelereiro\n          D7M\nNo esteticista\n               A7M\nMalha o dia inteiro\n           D7M\nVida de artista\n\n[Segunda Parte]\n\n         C#m7\nSaca dinheiro\n\nVai de motorista\n                 Bm7\nCom seu carro esporte\n             E7(9)\nVai zoar na pista\n\n[Primeira Parte]\n\n            A7M\nFinal de semana\n             D7M\nNa casa de praia\n              A7M\nSó gastando grana\n              D7M\nNa maior gandaia\n\n[Segunda Parte]\n\n           C#m7\nVai pra balada\n\nDança bate estaca\n            Bm7\nCom a sua tribo\n             E7(9)\nAté de madrugada\n\n[Refrão]\n\n       A7M\nBurguesinha, burguesinha, burguesinha\n                    D7M\nBurguesinha, burguesinha\n\nSó no filé\n       A7M\nBurguesinha, burguesinha, burguesinha\n                    D7M\nBurguesinha, burguesinha\n\nTem o que quer\n\n       A7M\nBurguesinha, burguesinha, burguesinha\n                    D7M\nBurguesinha, burguesinha\n\nUm croassaint\n\n       A7M\nBurguesinha, burguesinha, burguesinha\n                    D7M\nBurguesinha, burguesinha\n\nSuquinho de maçã\n       A7M\nBurguesinha, burguesinha, burguesinha\n                    D7M\nBurguesinha, burguesinha\n\nSó no filé\n\n       A7M\nBurguesinha, burguesinha, burguesinha\n                    D7M\nBurguesinha, burguesinha\n\nTem o que quer\n\n       A7M\nBurguesinha, burguesinha, burguesinha\n                    D7M\nBurguesinha, burguesinha\n\nUm croassaint\n\n       A7M\nBurguesinha, burguesinha, burguesinha\n                    D7M\nBurguesinha, burguesinha\n\nSuquinho de maçã\n       A7M                           D7M\nBurguesinha, é burguesinha, é burguesinha\n       A7M\nBurguesinha, burguesinha, burguesinha\n                    D7M\nBurguesinha, burguesinha\n         A7M                       D7M\nÉ burguesinha, é burguesinha, burguesa, burguesa\n       A7M\nBurguesinha, burguesinha, burguesinha\n                    D7M\nBurguesinha, burguesinha\n\n[Final] A7M  D7M  A7M  D7M\n        A7M  D7M  A7M  D7M\n        A7M  D7M  A7M  D7M\n        A7M  D7M  A7M  D7M",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":89,
@@ -1066,7 +1155,8 @@ const MUSICA =
       "interprete":"Seu Jorge",
       "conteudo":"Intro: E7(9+)   A7(13)\n\nE7(9+)                    \n  Carolina é uma menina bem \n                   A7(13)\ndifícil de esquecer.\nAndar bonito e um brilho no \nE7(9+)\nolhar\nTem um jeito adolescente que me \n         A7(13)\nfaz enlouquecer\nE um molejo que não vou te \n  E7(9+)\nenganar\nMaravilha feminina, meu docinho \n  A7(13)\nde pavê\n                          E7(9+)\nInteligente ela é muito sensual\nTe confesso que estou apaixonado\n    A7(13)\n por você\n\n                        G7(13)\nCarolina isso é muito natural\n                         F#7(13)\nO Carolina eu preciso de você\n       F7(13)                   \nO Carolina não vou suportar não \n    E7(9+)\nte ver\n\nF7(9+) E7(9+)  G7(13)\n                         F#7(13)\nO Carolina eu preciso te falar\n      F7(13)           ( E7(9+)   \nO Carolina eu vou amar você\nF7(9+)  ) 2x\n\n\nE7(13)                    \n  De segunda a segunda fico \n            A7(13)\nlouco pra te ver\nQuando eu te ligo você quase \n     E7(9+)\nnunca está\nIsso era outra coisa que eu \n         A7(13)\nqueria te dizer\nNão temos tempo então melhor \n        E7(9+)\ndeixar pra lá\nA princípio no Domingo o que \n         A7(13)\nvocê quer fazer?\nFaça um pedido que eu irei \n   E7(9+)\nrealizar\nOlha aí amigo eu digo que ela só\n       A7(13)\n me dá prazer\n\n\n                         G7(13)\nEssa mina Carolina é de abalar  \n(ôôii)\nPágina 1 / 2\n                         F#7(13)\nO Carolina eu preciso de você\n       F7(13)                   \nO Carolina não vou suportar não \n    E7(9+)\nte ver\n\nF7(9+) E7(9+)  G7(13)\n                         F#7(13)\nO Carolina eu preciso te falar\n      F7(13)           ( E7(9+)   \nO Carolina eu vou amar você.\nF7(9+)  ) 3x\n\n\nE7(9+)\n\n     C7M                      \nCarolina eu preciso te \nBm7(11)\nencontrar\n     Am7(11)             Em7(9)\nCarolina me sinto muito só\n     C7M               Bm7(11)\nCarolina preciso te dizer\n       Am7(11)              \nO Carolina eu só quero amar \n   Em7(9)\nvocê.\n\n(  C7M  Bm7  Am7(11)  Em7(9) )\nCarol, Carol, Carol,\nCarol, Carol, Carol, Carol\n",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":90,
@@ -1076,9 +1166,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Seu Jorge",
-      "conteudo":"",
+      "conteudo":"Intro 4x:  Em7(9) Dm7(9) G4(7/9) C7M B7(11)\n\nEm7(9)       Dm7(9) G4(7/9)\n  Tive razão   posso falar\nC7M                B7(11)\n   Não foi legal, não pegou bem\nEm7(9)              Dm7(9) G4(7/9)\n   Que vontade de chorar  dói\nC7M           B7(11)\n  Em pensar que ela não vem, só dói\nEm7(9)                 Dm7(9)        G4(7/9)\n  Mas pra mim tá tranquilo, eu vou zoar\n                 C7M                       B7(11)\nO clima é de partida, vou dar sequência a minha vida\n        Em7(9)\nE de bobeira é que eu não estou,\n     Dm7(9)      G4(7/9)  C7M\nE você sabe como é, eu vou\n B7(11)                            Em7(9)\nMas poderei voltar quando você quiser.\n Dm7(9) G4(7/9) C7M B7(11)\nô ô ô ô ô ô ô ô, lá lá lá...\n\nEm7(9)       Dm7(9) G4(7/9)\n  Tive razão   posso falar\nC7M                B7(11)\n   Não foi legal, não pegou bem\nEm7(9)              Dm7(9) G4(7/9)\n   Que vontade de chorar  dói\nC7M           B7(11)\n  Em pensar que ela não vem, só dói\nEm7(9)                 Dm7(9)        G4(7/9)\n  Mas pra mim tá tranquilo, eu vou zoar\n                 C7M                       B7(11)\nO clima é de partida, vou dar sequência a minha vida\n        Em7(9)\nE de bobeira é que eu não estou,\n     Dm7(9)      G4(7/9)  C7M\nE você sabe como é, eu vou\n B7(11)                            Em7(9)\nMas poderei voltar quando você quiser.\n Dm7(9) G4(7/9) C7M B7(11)\nô ô ô ô ô ô ô ô, lá lá lá...",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":91,
@@ -1088,9 +1179,10 @@ const MUSICA =
       "tipo":"Irreverente",
       "conhecimento":null,
       "interprete":"Sidney Magal",
-      "conteudo":"",
+      "conteudo":"C#m         G#\nTeu, todo teu\nG#           C#m\nMinha, toda minha\nC#m           G#\nJuntos, essa noite\nG#7                      C#m\nQuero te dar todo meu amor\n\nC#m           G#\nToda, Minha vida\n(siiiiimm)\nG#           C#m   G#\nEu, te procurei\n(nanananana)\nC#m          G#    G#7                           C#m\nHoje, sou feliz, com você que é tudo o que sonhei\n\nRefrão:\nC#m            G#\nAhhhh, eu te amo\nG#7             C#m\nAhhhh, eu te amo meu amor\nC#m            G#\nAhhhh, eu te amo\nG#7               G#         C#m\nE o meu sangue ferve por você\n\nC#m            G#\nVocê me enlouquece\nG#             C#m\nVocê é o que quero\nC#m             G#\neu sou, prisioneiro\nG#7                     C#m\nPrisioneiro desse seu amor\n\nC#m           G#\nToda, Minha vida\n(sim sim sim sim)\nG#           C#m\nEu, te procurei\nC#m          G#    G#7                            C#m\nHoje, sou feliz, com você que é tudo o que sonhei\n\n[Refrão]\n\nC#m            G#\nAhhhh, eu te amo\nG#7            C#m       G#\nAhhhh, eu te amo meu amor\nC#m            G#\nAhhhh, eu te amo\nG#7              G#          C#m\nE o meu sangue ferve por você\n\nC#m            G#\nAhhhh, eu te amo\nG#7            C#m       G#\nAhhhh, eu te amo meu amor\nC#m            G#\nAhhhh, eu te amo\nG#7              G#          C#m\nE o meu sangue ferve por você",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":92,
@@ -1100,9 +1192,10 @@ const MUSICA =
       "tipo":"Ska",
       "conhecimento":"Memória",
       "interprete":"Skank",
-      "conteudo":"",
+      "conteudo":"[Intro: ]( C F C F )\n\n   C                         F\nFunk lá no morro da Mangueira\n           C                    F\nEssa menina tá dizendo, sim eu sei\nC                        F\nNoite bamba, tudo à beça\n   C                      F\nBaião na rampa do Cruzeiro\n            C                        F\nEssa menina tá dizendo don't  worry\n                  C                   F\nCause everything is gonna be all right\n              C                       F            C  F\nEverything, every tune will be played by night  oh yeh eh oh oh\n               C              F\nSeu nome é Jackie, Jackie ooo,\n      C    F\nTequila\n              C                F\nSeu nome é Jaqueline Misty iê ô\n      C    F   ( C F C F )4X\nTequila\n\n      C                  F\nReggae lá no rádio do café\n           C                    F\nRapaziada que estiver afim vai lá\n       C                  F\nEu vou ficar com Jackie oh\n   C                  F\nSe é que Jackie vai pra lá\n              C       F\nE se não for, já foi\n        C                     F\nO bonde do desejo segue rumo\n    C               F\nCaixa, bumbo e sexo\n        C                     F\nSaudade na rampa do mundo oo\n               C          F\nSeu nome é Jackie, Jackie,\n      C    F\nTequila\n              C         F\nSeu nome é Jaqueline Misty iê ô\n      C    F ( C F C F )\nTequila\n       C                          F\nJackie foi nascer numa cabana em Noa Noa\n        C             F\nSol do Taiti na pele,now boa\n           C                       F\nSeu pai cruzou o mar, duas filhas na canoa\n     C                 F\nCôco pra beber e leite de leoa\n          C                     F\nJackie é uma menina tão bonita que enjoa\n\n  C                       F\nEnjôo de vertigem, viagem de avião\n       C                     F\nHálito de virgem, dois olhos de amêndoa\n  C                    F\nVaca, cadela, macaca, gazela\n   C              F\nLinda toda, toda linda ela\n  C                 F\nToda beleza se reconhece nela\n    C               F\nJackie Tequila coca-cola e água\n  C                  F\nÉgua, língua, mingua minha mágoa oh oh yeh ( C F C F )",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":93,
@@ -1112,9 +1205,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Skank",
-      "conteudo":"",
+      "conteudo":"[Primeira Parte]\n\nG                      G5+\n  Bem mais que o tempo,   que nós perdemos\nC9                           Eb\n   Ficou pra trás também o que nos juntou\nG              G5+\n  Ainda lembro,   que eu estava lendo\nC9                     Eb\n   Só pra saber o que você achou\n     Em        Em7M\nDos versos que eu fiz\n   C6              G\nE ainda espero resposta\n\n( G  G4  G  G9  C9 )\n( G  G4  G  G9  C9 )\n\n[Segunda Parte]\n\nG                G5+\n  Desfaz o vento,    o que há por dentro\nC9                         Eb\n   Desse lugar que ninguém    mais pisou\nG                 G5+\n  Você está vendo,   o que está acontecendo?\nC9                        Eb\n   Nesse caderno sei que ainda estão\n\n[Pré-Refrão]\n\n    Em     Em7M      C6\nOs versos seus, tão meus que peço\n     Em     Em7M      C6\nNos versos meus, tão seus, que esperem\n\n[Refrão]\n\n         G\nQue os aceite\n            Am\nEm paz, eu digo o que eu sou\n     C9                   G\nO antigo do que vai adiante\n              Am\nSem mais, eu fico onde estou\n    C9                   G\nPrefiro continuar distante\n\n( G  G4  G  G9  C9 )\n( G  G4  G  G9  C9 )\n\n[Primeira Parte]\n\nG                      G5+\n  Bem mais que o tempo,   que nós perdemos\nC9                           Eb\n   Ficou pra trás também o que nos juntou\nG              G5+\n  Ainda lembro,   que eu estava lendo\nC9                     Eb\n   Só pra saber o que você achou\n\n[Pré-Refrão]\n\n     Em     Em7M      C6\nDos versos seus, tão meus que peço\n     Em     Em7M      C6\nNos versos meus, tão seus, que esperem\n\n[Refrão]\n\n         G\nQue os aceite\n            Am\nEm paz, eu digo o que eu sou\n     C9                   G\nO antigo do que vai adiante\n              Am\nSem mais, eu fico onde estou\n    C9                   G\nPrefiro continuar distante\n\n            Am\nEm paz, eu digo o que eu sou\n     C9                   G\nO antigo do que vai adiante\n              Am\nSem mais, eu fico onde estou\n    C9                   G\nPrefiro continuar distante\n\n( G  G4  G  G9  C9 )\n( G  G4  G  G9  C9 )\n\n[Segunda Parte]\n\nG                G5+\n  Desfaz o vento,    o que há por dentro\nC9                         Eb\n   Desse lugar que ninguém    mais pisou\nG                 G5+\n  Você está vendo,   o que está acontecendo?\nC9                        Eb\n   Nesse caderno sei que ainda estão\n\n[Pré-Refrão]\n\n    Em     Em7M      C6\nOs versos seus, tão meus que peço\n     Em     Em7M      C6\nNos versos meus, tão seus, que esperem\n\n[Refrão]\n\n         G\nQue os aceite\n            Am\nEm paz, eu digo o que eu sou\n     C9                   G\nO antigo do que vai adiante\n              Am\nSem mais, eu fico onde estou\n    C9                   G\nPrefiro continuar distante\n\n            Am\nEm paz, eu digo o que eu sou\n     C9                   G\nO antigo do que vai adiante\n              Am\nSem mais, eu fico onde estou\n    C9                   G\nPrefiro continuar distante\n            Am\nEm paz, eu digo o que eu sou\n     C9                   G\nO antigo do que vai adiante\n              Am\nSem mais, eu fico onde estou\n    C9                   G\nPrefiro continuar distante\n\n[Final] G  Am  C9\n        G  Am  C9\n        G  Am  C9\n        G  Am  C9  G",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":94,
@@ -1124,21 +1218,23 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Só pra Contrariar",
-      "conteudo":"",
+      "conteudo":"[Intro] G7M  Bm7  C7M  Cm7\n        G7M  Bm7  C7M  Cm7\n\nG                  Bm                   C\n   Como é que uma coisa assim machuca tanto\n      D7                    G\nE toma conta de todo o meu ser\n               Bm                      C\nÉ uma saudade imensa que partiu meu coração\n            D7                         G\nÉ a dor mais funda que a pessoa pode ter\n                  Bm                C\nÉ um vírus que se pega com mil fantasias\n   D7                     G\nNum simples toque  de olhar\n               Bm                          C\nMe sinto tão carente em consequência desta dor\n           D7                         G\nQue não tem dia e nem tem hora para acabar\n          Bm                   C\nAí eu me afogo num copo de cerveja\n         D7                G\nQue nela esteja minha solução\n                  Bm                   C\nEntão eu chego em casa todo dia embriagado\n                D7                         G\nVou enfrentar o quarto e dormir com a solidão\n           Bm\nMeu Deus não\n       C                    D7\nEu não posso enfrentar essa dor\n\n[Refrāo]\n\n              G    Bm  C\nQue se chama amor\n     D7            G     Bm  C\nTomou conta do meu   ser\n      D7           G\nDia-a-dia pouco a pouco\n     Bm           C\nJá estou ficando louco\n       D7        G    Bm   C  D7\nSó por causa de você\n\n       G7M  Bm7  C7M  Cm7\n\n( G7M  Bm7  C7M  Cm7 )\n( G7M  Bm7  C7M  Cm7 )\n\nG                  Bm                   C\n   Como é que uma coisa assim machuca tanto\n      D7                    G\nE toma conta de todo o meu ser\n               Bm                      C\nÉ uma saudade imensa que partiu meu coração\n            D7                         G\nÉ a dor mais funda que a pessoa pode ter\n                  Bm                C\nÉ um vírus que se pega com mil fantasias\n   D7                     G\nNum simples toque  de olhar\n               Bm                          C\nMe sinto tão carente em consequência desta dor\n           D7                         G\nQue não tem dia e nem tem hora para acabar\n          Bm                   C\nAí eu me afogo num copo de cerveja\n         D7                G\nQue nela esteja minha solução\n                  Bm                   C\nEntão eu chego em casa todo dia embriagado\n                D7                         G\nVou enfrentar o quarto e dormir com a solidão\n           Bm\nMeu Deus não\n       C                    D7\nEu não posso enfrentar essa dor\n\n[Refrāo]\n\n              G    Bm  C\nQue se chama amor\n     D7            G     Bm  C\nTomou conta do meu   ser\n      D7           G\nDia-a-dia pouco a pouco\n     Bm           C\nJá estou ficando louco\n       D7        G    Bm   C  D7\nSó por causa de você\n\nD7              G     Bm  C\n    Que se chama amor\n     D7            G    Bm    C\nTomou conta do meu   ser\n     D7            G\nDia-a-dia pouco a pouco\n     Bm         C\nJá estou ficando louco\n        D7         G      Bm   C\nSó por causa  de você",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":95,
-      "musica":"creep 2",
+      "musica":"creep",
       "genero":"Rock",
       "genero2":null,
       "tipo":null,
       "conhecimento":null,
       "interprete":"Stone Temple Pilots",
-      "conteudo":"",
+      "conteudo":"[Intro] C  B7  Em7\n\n Em7           C    B7                Em7\nForward yesterday, makes me want to stay\n  Em7               C     B7               Em7\nWhat they said was real, makes me want to steal\n Em7          C         B7             Em7\nLiving under house, yes I'm living I'm a mouse\nEm7           C            B7             Em7\nAll I got is time, got no meaning just a rhyme\n\n G                 A9                     Em7\nTake time with a wounded hand, cause It likes to heal\n G                A9                    Em7\nTake time with a wounded hand, guess I like to steal\n G                A9                     C                D\nTake time with a wounded hand, cause it likes to heal,I  like to steal\n\n[Refrão]\n\nRiff 1\n\n[Riff 3]\n\n[Refrão] Em  D/F#  G  A\n\n[Riff 1]\n\nI'm half the man I used to be\n\n[Riff 2]\n\n(Because I feel as the dawn. It fades to gray.)\n\n[Riff 1) Riff 2]\n\nWell, I'm half the man I used to be, half the man I used to be\n\n[Riff 3]\n\n Em7          C      B7                 Em7\nFeeling Uninspired, think I'll start a fire\nEm7        C    B7            Em7\nEverybody run, Bobby's got a gun\n  Em7                C              B7              Em7\nThink you're kind'a neat, then she tells me I'm a creep\n  Em7                  C                 B7             Em7\nFriends don't mean a thing, guess I'll leave it up to me\n\n[Riff 1]\n\nI'm half the man I used to be\n\n[Riff 2]\n\n(Because I feel as the dawn. It fades to gray)\n\n[Riff 1]\n\nWell, I'm half the man I used to be\n\n[Riff 2]\n(Because I feel as the dawn. It fades to gray.)\n\n[Riff 1]\n\nWell, I'm half the man I used to be\n\n[Riff 2]\n\n(Because I feel as the dawn. It fades to gray.)\n\n[Riff 1) Riff 2]\n\nWell, I'm half the man I used to be, half the man I used to be",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":96,
@@ -1148,9 +1244,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"the beatles",
-      "conteudo":"",
+      "conteudo":"F                       C\nYou were mine yeah I always knew\n        Am                      G\nFrom the moment I first laid my eyes on you\nF                       C                       G\nYour blue eyes sparkled a perfect match for your dress\nF                               C\nYou know I love it when your hair's messed up\n        Am                              G\nAnd the tightness in your eyes when you first wake up\n        F                       C                       G\nLet's play hide and seek in the comfort of blankets and sheets\n\n\n\n        F               C\nAnd all of my love for the rest of my life\n        Am              G                    F\nWill be only for you 'til the day that I die\nC               G\n'Til the day that I die\n\n\n\n        F                       C\nDid you know I can still taste our first kiss?\n        Am                      G\nThe warmth of your breath, the cool of your lips\n        F               C                       G\nThe softness of your fingertips on the back of my neck\n        F               C\nAnd darling I still hear the words\n        Am              G\n(To have and to hold until we grow old)\nF               C               G\nChoking back tears of joy, tears of joy\n\n\n\n        F               C\nAnd all of my love for the rest of my life\n        Am              G                    F\nWill be only for you 'til the day that I die\nC               G\n'Til the day that I die\n        F               C\nAnd all of my world it revolves around you\n        Am                      G              F\nThere is no part of me that exists without you\nC                       G\nYeah I'm lost without you\n\n\n\nF    G  C     F              G\nHold me tightly in your arms\n        C  F\nIn your arms\nF       G   C   F         G\nBreathe in deeply my love\n      C  F\nMy love\n\nF    G  C     F              G\nHold me tightly in your arms\n        C  F\nIn your arms\nF       G   C   F         G\nBreathe in deeply my love\n      C  F\nMy love\n\n\n\nF                      C\nI was yours from the start\nAm              G\nEvery breath and beat of my heart\nF                       C\nForever and always you'll be\n        G\nForever with me",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":97,
@@ -1160,9 +1257,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"the beatles",
-      "conteudo":"",
+      "conteudo":"G Am7 G/B  .  G\n\n G        Am7            G/B       G\n Blackbird singing in the dead of night,\n  C          C#º     D       D#º       Em Em7M\n Take these broken wings and learn to fly.\n D   C#º    C  Cm\n All your life,\n  G/B             A7             D7        G\n You were only waiting for this moment to arise.\n\n  C G/B A7 Dsus G\n\n  G        Am7            G/B       G\n Blackbird singing in the dead of night,\n  C          C#º     D       D#º       Em Em7M\n Take these sunken eyes and learn to see.\n D   C#º    C  Cm\n All your life,\n   G/B             A7             D7        G\n You were only waiting for this moment to be free.\n\n F    C/E  Dm   C    Bb6   C\n Black   -   bird,   fly.\n F    C/E  Dm   C    Bb6  A7\n Black  -   bird,   fly...\n           Dsus                    G\n Into the light of a dark, black night.\n  G  Am7  G/B .  G .   C C#º  D D#º .Em Em7M\n  D   C#º    C  Cm .   G/B  A7 . D7sus G\n\n  G  Am7  G/B .  G.....   G  Am7  G/B . C  G/B  A7 . D7sus\n\n  G        Am7            G/B       G\n Blackbird singing in the dead of night,\n  C          C#º     D       D#º       Em Em7M\n Take these broken wings and learn to fly.\n D   C#º    C  Cm\n All your life,\n G/B             A7             D7        G\n You were only waiting for this moment to arise.\n  C       G/B   A7 .          D7sus         G\n You were only waiting for this moment to arise.\nC       G/B   A7 .            D7sus         G\n You were only waiting for this moment to arise.",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":98,
@@ -1172,9 +1270,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"the beatles",
-      "conteudo":"",
+      "conteudo":"[Intro]\n\n Bm\nHelp, I need somebody\n G\nHelp, Not just anybody\n E\nHelp, You know, I need someone\n A\nHelp!\n\n[Primeira Parte]\n\nA\n   When I was younger (When I was younger)\n         C#m\nSo much younger than today (I never needed)\nF#m\n   I never needed anybody's\n D      G    A\nHelp in any way\n\nA\n   But now these days are gone (now these days are gone)\n     C#m\nI'm not so self-assured (Now I find)\n\nF#m\n   Now I find I've changed my mind,\n    D      G       A\nI've opened up the doors\n\n[Refrão]\n\n Bm\nHelp me if you can\nI'm feeling down\n       G\nAnd I do appreciate\nYou're being'round\n E\nHelp me get my feet\nBack on the ground\n            A\nWon't you please\nPlease help me?\n\n[Segunda Parte]\n\nAnd now my life has changed in (Now my life has changed)\nC#m\nOh, so many ways\n\nF#m\n   My independence seems (My independence)\n    D     G       A\nTo vanish in the haze (Vanish in the haze)\n\nA\n   But every now and then (But every now and then)\n   C#m\nI feel so insecure\nF#m\n   I know that I just need you like\n   D     G      A\nI never done before\n( I know that I )    (never done before)\n\n[Refrão]\n\n Bm\nHelp me if you can\nI'm feeling down\n       G\nAnd I do appreciate\nYou're being'round\n E\nHelp me get my feet\nBack on the ground\n            A\nWon't you please\nPlease help me?\n\n[Primeira Parte]\n\nA\n   When I was younger (When I was younger)\n         C#m\nSo much younger than today (I never needed)\n\nF#m\n   I never needed anybody's\n D      G    A\nHelp in any way\n\nA\n   But now these days are gone (now these days are gone)\n     C#m\nI'm not so self-assured (Now I find)\n\nF#m\n   Now I find I've changed my mind\n    D      G       A\nAnd opened up the doors\n\n[Refrão]\n Bm\nHelp me if you can\nI'm feeling down\n       G\nAnd I do appreciate\nYou're being'round\n E\nHelp me get my feet\nBack on the ground\n            A\nWon't you please,\nPlease help me?\n\n[Final]\n\nF#m               A\n   Help me, help me, ooh",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":99,
@@ -1184,9 +1283,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"the beatles",
-      "conteudo":"",
+      "conteudo":"Intro:\nC C D\n(Oh  yeah ...)\n\n[Verso 1]\n         G             D\nOh yeah, I'll tell you something\nEm                   B7\n I think you'll understand\n     G          D\nWhen I say that something\nEm                 B7\n I wanna hold your hand\n\n[Refrão]\nC        D         G     Em\n I wanna hold your hand\nC        D         G\n I wanna hold your hand\n\n[Verso 2]\n   G              D\nOh please, say to me\nEm                     B7\n You'll let me be your man\n    G              D\nAnd please, say to me\nEm                       B7\n You'll let me hold yout hand\n\n[Refrão]\nC           D         G  Em\n Now let me hold your hand\nC        D         G\n I wanna hold your hand\n\n[Ponte]\nDm7         G                C       Am\n And when I touch you I feel happy inside\nDm7          G               C\n It's such a feeling that my love\nC C     D      C C     D      C C     D\nI can't hide - I can't hide - I can't hide\n\n[Verso 3]\n      G             D\nYeah, you, got that something\nEm                    B7\n I think you'll understand\n     G          D\nWhen I say that something\nEm                 B7\n I wanna hold your hand\n\n[Refrão]\nC        D         G   Em\n I wanna hold your hand\nC        D         G\n I wanna hold your hand\n\n[Ponte]\nDm7         G                C       Am\n And when I touch you I feel happy inside\nDm7          G               C\n It's such a feeling that my love\nC C     D      C C     D      C C     D\nI can't hide - I can't hide - I can't hide\n\n[Verso 3]\n      G            D\nYeah, you got that something,\nEm                   B7\n I think you'll understand\n     G           D\nWhen I feel that something\nEm                 B7\n I wanna hold your hand\n\n[Refrão]\nC        D         G   Em\n I wanna hold your hand\nC        D         B7\n I wanna hold your hand\nC        D         C   G\n I wanna hold your ha--and",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":100,
@@ -1196,9 +1296,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"the beatles",
-      "conteudo":"",
+      "conteudo":"Ebm                                             D\nIf I fell in love with you. Would you promise to be true\n         Db        Bbm                         Ebm\nAnd help me understand. 'Cos I've been in love before\n           D                                          Em7                  Asus4  A\nAnd found that love is more. Than just holding hands\n       D    Em F#m  Fdim Em\nIf I give my heart    to      you\n  Asus4  A                        D Em F#m\nI must    be sure from the very  start\nFdim Em          Asus4 A                 D   Gm  A\nThat you would love me more than her\n      D    Em F#m Fdim Em               Asus4   A\nIf I trust in   you. Oh     please, don't run and hide\n        D   Em  F#m  Fdim Em            Asus4   A                  D7/9\nIf I love  you  too.   Oh    please, don't hurt    my pride like her\n             D7/9    Am7 D7/9     G\n I couldn't stand the pain\n         Gm                                    D              A7\nAnd I would be sad if our new love was in vain\n        D      Em     F#m\nSo I hope you'll   see\nFdim Em        Asus4 A\nThat    I would love    to love you\nD     Em F#m Fdim Em\nAnd that she   will     cry\n          Asus4 A                D7/9\nWhen she    learns we are two\n             D7/9    Am7 D7/9     G\n I couldn't stand the pain\n       Gm                                      D                A7\nAnd I would be sad if our new love was in vain\n         D    Em     F#m\nSo I hope you'll  see\nFdim Em      Asus4   A\nThat I would love to love you\nD   Em   F#m Fdim Em\nAnd that she    will    cry\n           Asus4 A                 D7/9\nWhen she learns we are two\n     Gm                     D     Gm D\nIf I fell in love with you",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":101,
@@ -1208,9 +1309,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"the beatles",
-      "conteudo":"",
+      "conteudo":"[Intro] G  D  G  D\n\n[Primeira Parte]\n\n   G         D5/F#   Em      F5-(9/13)\n\n   G         D5/F#   Em      F5-(9/13)\n\n                              ↑   ↑  ↓  ↑\n\n            G    D5/F#   Em    F5-(9/13)\nThere are places I'll remember\n        C  Cm        G\nAll my li_fe though some have changed\n              D5/F#   Em    F5-(9/13)\nSome forever not for better\n           C  Cm       G\nSome have go__one and some remain\n            Em              C\nAll these places had their moments\n      F                     G\nWith lovers and friends I still can recall\n          Em                A7\nSome are dead and some are living\n    C  Cm              G\nIn my     life I've loved them all\n\n( G  D )\n\n       G           D5/F#      Em    F5-(9/13)\nBut of all these friends and lovers\n          C Cm      G\nThere is no one compares with you\n                    D5/F#         Em   F5-(9/13)\nAnd these memories lose their meaning\n         C       Cm      G\nWhen I think of love as something new\n           Em                    C\nThough I know I'll never lose affection\n     F                      G\nFor people and things that went before\n    Em                              A7\nI know I'll often stop and think about them\n    C  Cm            G\nIn my     life I'll love you more\n\n( G  D )\n\n    C  Cm                     G\nIn my     life I'll love you more",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":102,
@@ -1220,9 +1322,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"the beatles",
-      "conteudo":"",
+      "conteudo":"[Intro] G  C  G  C\n        G  C  G\n\n[Primeira Parte]\n G             C\nLove, love me do\n      G          C\nYou know I love you\n     G           C\nI'll always be true\n                   G\nSo please love me do\nC         G         C\n  Oh-oh, love me do\n\n G             C\nLove, love me do\n      G          C\nYou know I love you\n     G           C\nI'll always be true\n                   G  Riff 1\nSo please love me do\nC         G         Riff 2\n  Oh-oh, love me do\n\n[Refrão]\n\n D                C        G\nSomeone to love, somebody new\n D                C            G\nSomeone to love, someone like you\n\n[Primeira Parte]\n\n G             C\nLove, love me do\n      G          C\nYou know I love you\n     G           C\nI'll always be true\n                   G  Riff 1\nSo please love me do\nC         G         Riff 2\n  Oh-oh, love me do\n\n[Final]\n G             C\nLove, love me do\n      G          C\nYou know I love you\n     G           C\nI'll always be true\n                   G  Riff 1\nSo please love me do\nC         G\n  Oh-oh, love me do\n      G         C\nYes, love me do\n        G       C\nOh-oh, love me do",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":103,
@@ -1232,9 +1335,10 @@ const MUSICA =
       "tipo":"Country",
       "conhecimento":"Memória",
       "interprete":"the beatles",
-      "conteudo":"",
+      "conteudo":"Intro: G C G D7\n\nG         C       G\nLove Is A Burning Thing\nG               C      G\nAnd It Makes A Fiery Ring\n         C    G\nBound By Wild Desire\n              D       G\nI Fell Into A Ring Of Fire\n\n[Refrão]\nD             C               G\nI Fell Into A Burning Ring Of Fire\n       D\nI Went Down, Down, Down\n        C           G\nAnd The Flames Went Higher\n\nAnd It Burns, Burns, Burns\n    C       G\nThe Ring Of Fire\n    D       G\nThe Ring Of Fire\n\n\nRepeat INTRO Twice\n\nRepeat CHORUS\n\nG             C       G\nThe Taste Of Love Is Sweet\n                 D     G\nWhen Hearts Like Ours Meet\n               C      G\nI Fell For You Like A Child\n             D          G\nOhh, But The Fire Went Wild\n\nRepeat CHORUS\n\nG\nAnd It Burns, Burns, Burns\n    D       G\nThe Ring Of Fire\n    D       G\nThe Ring Of Fire",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":104,
@@ -1244,9 +1348,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"the beatles",
-      "conteudo":"",
+      "conteudo":"[Intro]\n\n     Em\nShe loves you, yeah, yeah, yeah\n     A7\nShe loves you, yeah, yeah, yeah\n     C                            G   [Riff 1]\nShe loves you, yeah, yeah, yeah, yeah\n\n[Primeira Parte]\n\n      G                     Em\nYou think you've lost your love\n         Bm            D\nWell, I saw her yesterday\n      G                 Em\nIt's you she's thinking of\n         Bm              D\nAnd she told me what to say\n\n[Pré-Refrão]\n\n              G\nShe says she loves you\n                            Em  [Riff 2]\nAnd you know that can't be bad\n          Cm\nYes, she loves you\n                             D  [Riff 1]\nAnd you know you should be glad\n\n[Segunda Parte]\n\n     G                Em\nShe said you hurt her so\n       Bm            D\nShe almost lost her mind\n     G                 Em\nBut now she says she knows\n       Bm               D\nYou're not the hurting kind\n\n[Pré-Refrão]\n\n              G\nShe says she loves you\n                            Em  [Riff 2]\nAnd you know that can't be bad\n          Cm\nYes, she loves you\n                             D\nAnd you know you should be glad\n\n[Refrão]\n\n     Em\nShe loves you, yeah, yeah, yeah\n     A7\nShe loves you, yeah, yeah, yeah\n        Cm\nWith a love like that\n      D                  G  [Riff 1]\nYou know you should be glad\n\n[Terceira Parte]\n\n      G              Em\nYou know it's up to you\n    Bm             D\nI think it's only fair\n  G                  Em\nPride can hurt you, too\n  Bm          D\nApologize to her\n\n[Ponte]\n\n             G\nBecause she loves you\n                           Em  [Riff 2]\nAnd you know that can't be bad\n     Cm\nShe loves you\n                             D\nAnd you know you should be glad, ooh\n\n[Refrão]\n\n     Em\nShe loves you, yeah, yeah, yeah\n     A7\nShe loves you, yeah, yeah, yeah\n        Cm\nWith a love like that\n      D                  G  [Riff 3]  Em\nYou know you should be glad\n        Cm\nWith a love like that\n      D                  G  [Riff 3]  Em\nYou know you should be glad\n        Cm\nWith a love like that\n     D7\nYou know you should\n\n[Final]\n\n     G\nBe glad\n Em\nYeah, yeah, yeah\n C                 G\nYeah, yeah, yeah, yeah",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":105,
@@ -1256,9 +1361,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"the beatles",
-      "conteudo":"",
+      "conteudo":"Intro: Am Am/G Am/F# Am/F\n      Am G D/F# E\n\n   Am            Am/G        Am/F#                 Am/F\nI look at you all see the love there that's sleeping\nAm                   G               D/F#        E\n    While my guitar gently weeps\n   Am            Am/G          Am/F#           Am/F\nI look at the floor and I see it needs sweeping\nAm                  Am/G         C        E\n      Still my guitar gently weeps\n\nA               C#m  F#m  C#m     Bm                   E (E/F#-E/G#-E/A)\n   I don't know why nobody told you how to unfold your love\nA               C#m  F#m         C#m\n    I don't know how someone controlled you\nBm                           E (E/F#-E/G#-E/A)\n    They bought and sold you\n\n    Am             Am/G       Am/F#         Am/F\nI look at the world and I notice it's turning\nAm                     G                     D/F#               E\n      While my guitar gently       weeps\n        Am      Am/G             Am/F#        Am/F\nWith every mistake we must surely be learning\nAm                   G               C E\n      Still my guitar gently weeps\n\nSolo  Am Am/G Am/F# Am/F\n      Am G D/F# E\n      Am Am/G Am/F# Am/F\n      Am G C E\n\nA              C#m  F#m      C#m  Bm                       E (E/F#-E/G#-E/A)\n    I don't know how you were diverted you were perverted too\nA                C#m F#m      C#m\n    I don't know how you were inverted\nBm                  E (E/F#-E/G#-E/A)\n    No one alerted you\n\n  Am             Am/G        Am/F#                    Am/F\nI look at you all see the love there that's sleeping\nAm                     G                 D/F#        E\n      While my guitar  gently weeps\n  Am           Am/G Am/F#  Am/F\nLook at you all...\nAm                   G               C E\n    Still my guitar gently weeps\n\nSolo  Am Am/G Am/F# Am/F\n      Am G D/F# E\n      Am Am/G Am/F# Am/F\n      Am G C E...",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":106,
@@ -1268,9 +1374,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"the beatles",
-      "conteudo":"",
+      "conteudo":"G          D                 F9          G      C                                 F9  C\nHere I stand with head in hand turn my face to the wall.\nG           D          F9           G   C                           F9 C   D\nIf she's gone I can't go on feeling two foot small.\nG          D       F9          G      C                        F9   C\nEverywhere people stare each and every day\nG       D              F9           G   C                           F9 C D D/C D/B D/A\nI can see them laugh at me, and I hear them say\n\n  G                               C                         Dsus4   D Dsus2 D\n‘Hey,  you've got to hide your love away\n G                              C                         Dsus4   D Dsus2  D\nHey,  you've got to hide your love away’\n\n G            D F9     G   C                   F9   C\nHow can I even try I can never win.\n G           D           F9       G      C                        F9   C   D\nHearing them,  seeing them in the state I'm in.\n G                 D    F9       G     C                            F9   C\nHow could she say to me \"Love will find a way\" ?\n G          D          F9          G          C                          F9 C D D/C D/B D/A\nGather 'round, all you clowns, let me hear you say\n\n G                                C                         Dsus4   D Dsus2  D\n‘Hey,  you've got to hide your love away\n G                               C                        Dsus4   D Dsus2  D\nHey,  you've got to hide your love away’",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":107,
@@ -1280,9 +1387,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"The Cure",
-      "conteudo":"",
+      "conteudo":"[Intro] A  E  A  D\n        A  E  A  D\n        A  D  A  D\n        A  D  A  D\n        Bm  E  Bm  E\n        A  D  A  D\n        A  D  A  D\n\n[Primeira Parte]\n\nA           D          A                   D\nYesterday I got so old I felt like I could die\nA           D          A                  D\nYesterday I got so old it made me want to cry\n   A               D\nGo on, go on, just walk away\n   A               D\nGo on, go on, your choice is made\n   A              D\nGo on, go on, and disappear\n   A           D\nGo on, go on, away from here\n      Bm                      E\nAnd I know I was wrong when I said it was true\n        Bm                    E\nThat it couldn't be me and be her in between\n    A           D\nWithout you\n    A           D\nWithout you\n\n A  D\n A  D\n\n[Segunda Parte]\n\nA           D          A                   D\nYesterday I got so scared I shivered like a child\nA           D          A                  D\nYesterday away from you it froze me deep inside\n   A               D\nCome back, come back, don't walk away\n   A               D\nCome back, come back, come back today\n   A              D\nCome back, come back, why can't you see\n   A           D\nCome back, come back, come back to me\n      Bm                      E\nAnd I know it was wrong when I said it was true\n        Bm                    E\nThat it couldn't be me and be her in between\n    A           D\nWithout you\n    A           D\nWithout you\n    A           D\nWithout you\n\n A  D\n A  D\n A  D\n\n    A           D\nWithout you\n    A           D\nWithout you\n    A           D\nWithout you\n    A           D\nWithout you",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":108,
@@ -1292,9 +1400,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"The Doors",
-      "conteudo":"",
+      "conteudo":"Introdução: E\n\nPrimeira Parte:\n\nE\n  Love me two times, babe\n\nLove me twice today\n                    A\nLove me two times, girl\n            E\nI'm goin' away\n\n                    D7(9)\nLove me two times, girl\n\nOne for tomorrow\n                   C7\nOne just for today\n\nPrimeiro Refrão:\n\n G           D7(9)\nLove me two times\nC7      B7     E\n   I'm goin' away\n\nSegunda Parte:\n\nE\n  Love me one time\n\nI could not speak\n                 A\nLove me one time\n                    E\nYeah, my knees got weak\n\n                    D7(9)\nLove me two times, girl\n                              C7\nLast me, all through the week\n\nSegundo Refrão:\n\nG              D7(9)\n  Love me two times\nC7      B7     E7(9+)\n   I'm goin' away\n\nG              D7(9)\n  Love me two times\nC7      B7     E\n   I'm goin' away\n\n      G  D7(9)  C7  B7  E7(9+)\n      G  D7(9)  C7  B7\n      E\n\n   E7(9+)\n\nTerceira Parte:\n\nE\n  Love me one time\n\nI could not speak\n                   A\nLove me one time, babe\n                    E\nYeah, my knees got weak\n\n                    D7(9)\nLove me two times, girl\n                             C7\nLast me all through the week\n\nTerceiro Refrão:\n\nG              D7(9)\n  Love me two times\nC7      B7     E\n   I'm goin' away\n\nQuarta Parte:\n\nE\n  Love me two times, babe\n\nLove me twice today\n                    A\nLove me two times, babe\n                  E\nCause I'm goin' away\n                    D7(9)\nLove me two times, girl\n\nOne for tomorrow\n                   C7\nOne just for today\n\nRefrão Final:\n\nG              D7(9)\n  Love me two times\nC7      B7     E7(9+)\n   I'm goin' away\n\nG              D7(9)\n  Love me two times\nC7      B7     E7(9+)\n   I'm goin' away\n\nG              D7(9)\n  Love me two times\nC7      B7     E7(9+)\n   I'm goin' away",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":109,
@@ -1304,9 +1413,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"The Luminiers",
-      "conteudo":"",
+      "conteudo":"    introduÃ§Ã£o: C F\n\nC                               F C\nI've been trying to do it right\nC                               F C\nI've been living a lonely life\nC                               F C\nI've been sleeping here instead\nC                               F Am\nI've been sleeping in my bed\nAm                   G       C\n sleeping in my bed\n\nC                                   F C\nSo show me family\nC                             F          C\nAnd all the blood that I'd bleed\nC                                   F C\nI don't know where I belong\nC                                   F Am\nI don't know where I went wrong\nAm               G           C\nBut I can write a song.\n\n[Refrão]           Am                  G                   C\nI belong with you, you belong with me, you're my sweetheart\n              Am                  G                   C\nI belong with you, you belong with me, you're my sweet\n\nC                                          F C\nI don't think you're right for him\nC                                          F C\nThink of what it might've been if you\nC                                          F C\nTook a bus to Chinatown\nC                                          F Am\nI'd be standing on Canal...and Bowery\nAm                      G        C\nAnd she'd be standing next to me\n\n[Refrão]           Am                  G                   C\nI belong with you, you belong with me, you're my sweetheart\n              Am                  G                   C\nI belong with you, you belong with me, you're my sweetheart\n\n      F      G\nAnd love, we need it now\n      F           G\nLet's hope for some\n      F          G\nCuz oh, we're bleeding out\n\n[Refrão]           Am                  G                   C\nI belong with you, you belong with me, you're my sweetheart\n              Am                  G                   C\nI belong with you, you belong with me, you're my sweet",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":110,
@@ -1316,9 +1426,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"The Smiths",
-      "conteudo":"",
+      "conteudo":"Intro:  Am F G\n\n\nAm Am/G     Am Am/G   F    C G\n   Take me out tonight\n\n              Am                Am/G\nwhere there's music and there's people\n\n        Am        Am/G F  C G\nwho are young and alive\n\n\nAm      Am/G       Am  Am/G\nDriving in your car\n\n  F                      C\nI never never want to go home\n\nG                 Am      Am/G Am Am/G\nbecause I haven't got one\n\n   F    C G\nanymore\n\n\nAm Am/G       Am Am/G   F    C G\n   Take me out tonight\n\n          Am          Am/G\nbecause I want to see people and I\n\nAm          Am/G      F C G\nwant to see lights\n\n\nAm      Am/G       Am  Am/G\nDriving in your car\n\n   F                    C\noh please don't drop me home\n\nG                Am            Am/G\nbecause it's not my home, it's their\n\n              Am         Am/G     F C G\nhome, and I'm welcome no more\n\n\nChorus:\n\n  Am F G\n\n          C             Am\n  And if a double-decker bus\n\n  F               G\n  crashes into us\n\n            C\n  to die by your side\n\n         F               G\n  such a heavenly way to die\n\n\n           C         Am\n  And if a ten ton truck\n\n  F                    G\n  kills the both of us\n\n            C\n  to die by your side\n\n      F                         G\n  the pleasure the privilege is mine\n\n\nAm Am/G       Am Am/G   F    C G\n   Take me out tonight\n\n           Am                Am/G    Am Am/G F C G\noh take me anywhere, I don't care\n\n\n           Am       Am/G    Am\nAnd in the darkened underpass\n\n  Am/G          F                               C G\nI thought Oh God, my chance has come at last\n\n            Am           Am/G\n(but then a strange fear gripped me and I\n\nAm            Am/G    F C G\njust couldn't ask)\n\n\nAm Am/G       Am Am/G   F    C G\n   Take me out tonight\n\n        Am                Am/G    Am Am/G F C G\ntake me anywhere, I don't care\n\n\n     Am      Am/G       Am  Am/G\nJust driving in your car\n\n  F                      C\nI never never want to go home\n\nG                 Am      Am/G Am Am/G\nbecause I haven't got one\n\n          F       C G\nI haven't got one\n\n\nChorus\n\n\nAm         Am/G            Am         Am/G\nThere is a light and it never goes out\n\nF                       C          G\nThere is a light and it never goes out",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":111,
@@ -1328,9 +1439,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"The Talking Heads",
-      "conteudo":"",
+      "conteudo":"Intro:\nAm   Am-G-Am   Am (repeated)\n\n Am                                                          G\nI can't seem to face up to the facts\nAm                                                           G\nI'm tense and nervous - can't relax\nAm                                                           G\nCan't sleep -  bed's on fire\nAm\nDon't touch me I'm a real live wire\n\n[Refrão]F               G\n  Psycho killer, qu'est-ce que c'est\nAm\n  Fa fa fa fa fa fa fa  better\nF             G                C\n  Run run run run run run run away\nF               G\n  Psycho killer, qu'est-ce que c'est\nAm\n  Fa fa fa fa fa fa fa  better\nF             G                C\n  Run run run run run run run away\nF         G\nOh______  ayayayay\nYou start a conversation, you can't even finish it\nYou're talking a lot - but you're not saying anything\nWhen I have nothing to say, my lips are sealed\nSay something once - why say it again?\n\nCHORUS\n\nBm                        G\nCe que j'ai fait, ce soir-là\nBm                        G\nCe qu'elle a dit, ce soir-là\nA\nRéalisant mon espoir\nG\nJe me lance vers la gloire\nA             G\nOkaaaaaaaay_________\nA                G\nAyayayayayayayaya\nA                             G\nWe are vain and we are blind\nA                                      G\nI hate people when they're not polite\n\nCHORUS",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":112,
@@ -1340,9 +1452,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"The Verve",
-      "conteudo":"",
+      "conteudo":"Intro: A G D E A G D A G D A G D A\n\n           G    D                   A\nEu prefiro ser,    essa metamorfose ambulante\n           G    D                   A         G\nEu prefiro ser,    essa metamorfose ambulante\n                  D                     A          G\nDo que ter aquela velha opinião formada sobre tudo\n                  D                     A\nDo que ter aquela velha opinião formada sobre tudo\n\nInstrumental\n\nG A C A G E G E G E A\n           G    D                       A\nEu quero dizer,   agora o oposto do que disse antes\n           G    D                  A         G\nEu prefiro ser,   essa metamorfose ambulante\n                  D                     A          G\nDo que ter aquela velha opinião formada sobre tudo\n                  Bb                    A       F\nDo que ter aquela velha opinião formada sobre tudo\n            C                   D\nSobre o que é o amor, sobre que eu nem sei quem sou\n                           C\nSe hoje eu sou estrela, amanhã já se apagou\n   D                    C\nSe hoje eu te odeio, amanhã lhe tenho amor\n    D               C\nLhe tenho amor, lhe tenho horror\n    D             C            A\nLhe faço amor, eu sou um ator\n           G    D                A\nÉ chato chegar,    a um objetivo num instante\n           G    D                    A         G\nEu quero viver,    nessa metamorfose ambulante\n                  D                     A          G\nDo que ter aquela velha opinião formada sobre tudo\n                  Bb                    A       F\nDo que ter aquela velha opinião formada sobre tudo\n            C                   D\nSobre o que é o amor, sobre que eu nem sei quem sou\n                           C\nSe hoje eu sou estrela, amanhã já se apagou\n   D                    C\nSe hoje eu te odeio, amanhã lhe tenho amor\n    D               C\nLhe tenho amor, lhe tenho horror\n    D             C            A\nLhe faço amor, eu sou um ator\n            G    D                         A\nEu vou desdizer,    aquilo tudo que eu lhe disse antes\n           G    D                  A         G\nEu prefiro ser,   essa metamorfose ambulante\n                  D                     A          G\nDo que ter aquela velha opinião formada sobre tudo\n                  D                     A          G\nDo que ter aquela velha opinião formada sobre tudo\n                  D                     A          G\nDo que ter aquela velha opinião formada sobre tudo\n                  D                     A          G\nDo que ter aquela velha opinião formada sobre tudo\n                  D                     A          G\nDo que ter aquela velha opinião formada sobre tudo\n                  D                     A          G D A G D A G D A\nDo que ter aquela velha opinião formada sobre tudo...",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":113,
@@ -1352,9 +1465,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Memória",
       "interprete":"Thiago Brava",
-      "conteudo":"",
+      "conteudo":"Intro: B F# G#m E\n\n    Intro:\n\n      B\nMe desculpe vir aqui desse jeito\n     F#\nMe perdoe o traje de maloqueiro\n           G#m\nDe camisa larga e boné pra trás\n        E\nBem na hora da novela que a senhora gosta mais\n\n          B\nFaz três dias que eu não durmo direito\n     F#\nSua filha me deixou desse jeito\n                 G#m\nE o que ela mais fala é que a senhora é brava\n             E\nMas hoje eu não vou aceitar levar um (não) pra casa\n\n[Refrão]    B\nDona Maria\n                        F#\nDeixa eu namorar a sua filha\n                      G#m\nVai me desculpando a ousadia\n                             E\nEssa menina é um desenho no céu\n       B\nDona Maria\n                       F#\nDeixa eu namorar a sua filha\n                      G#m\nVai me desculpando a ousadia\n                             E\nEssa menina é um desenho no céu\n           F#                    B\nQue Deus pintou e jogou fora o pincel",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":114,
@@ -1364,9 +1478,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Tim Maia",
-      "conteudo":"",
+      "conteudo":"[Primeira Parte]\n\nA7M  Bm7\nAh,      se o mundo inteiro\n      C#m7\nMe pudesse ouvir\n              Bm7\nTenho muito pra contar\nE7(4/9)                 A7M  E7(4/9)\n        Dizer que aprendi\n\nA7M  Bm7\nE        na vida a gente\n        C#m7\nTem que entender\n               Bm7\nQue um nasce pra sofrer\nE7(4/9)                   A7M\n        Enquanto o outro ri\n\n         Bm7  D7M  E7\n\n[Segunda Parte]\n\n A7M  Bm7\nMas       quem sofre\n                 C#m7\nSempre tem que procurar\n            Bm7\nPelo menos vir a achar\nE7(4/9)               A7M  E7(4/9)\n        Razão para viver\n\n A7M  Bm7\nVer       na vida algum motivo\n  C#m7\nPra sonhar\n              Bm7\nTer um sonho todo azul\nE7(4/9)                 A7M  E7(4/9)\n        Azul da cor do mar\n\n         Bm7  E7(4/9)\n         A7M  E7(4/9)\n         A7M  Bm7  C#m7\n         Bm7  E7(4/9)  A7\n\n         Bm7  D7M  E7\n\n A7M  Bm7\nMas       quem sofre\n                 C#m7\nSempre tem que procurar\n            Bm7\nPelo menos vir a achar\nE7(4/9)               A7M  E7(4/9)\n        Razão para viver\n\n A7M  Bm7\nVer       na vida algum motivo\n  C#m7\nPra sonhar\n              Bm7\nTer um sonho todo azul\nE7(4/9)                 A7M  E7(4/9)\n        Azul da cor do mar\n\n[Final] A7M  Bm7  C#m7\n        Bm7  E7(4/9)\n        A7M  E7(4/9)\n        A7M  Bm7  C#m7\n        Bm7  E7(4/9)\n        A7M  E7(4/9)\n        A7M  Bm7  C#m7\n        Bm7  E7(4/9)\n        A7M  E7(4/9)  A7M",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":115,
@@ -1376,9 +1491,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Tim Maia",
-      "conteudo":"",
+      "conteudo":" E              A\nToda vez que eu olho\n E                A7M\nToda vez que eu chamo\n E               F#m7         G#m7  A6\nToda vez que eu penso em lhe dar\n        G#m7 A6         G#m\nO meu amor,    meu coração\n                          A6\n(Pensa que não vai ser possível)\n              G#m7\nDe lhe encontrar\n                           A6\n(Pensa que não vai ser possível)\n         G#m7\nDe lhe amar\n                           A6\n(Pensa que não vai ser possível)\n           G#   C#\nTe conquista-la\n          F#m7      G#m7\nEu amo você, menina\n          F#m7  G#m7\nEu amo você\n          F#m7      G#m7\nEu amo você, menina\n          F#m7  B7\nEu amo você\n\n( E7  A7  E7  A )\n\n E              A\nToda vez que eu olho\n E                A7M\nToda vez que eu chamo\n E               F#m7         G#m7  A6\nToda vez que eu penso em lhe dar\n        G#m7 A6         G#m\nO meu amor,    meu coração\n                          A6\n(Pensa que não vai ser possível)\n              G#m7\nDe lhe encontrar\n                           A6\n(Pensa que não vai ser possível)\n         G#m7\nDe lhe amar\n                           A6\n(Pensa que não vai ser possível)\n           G#  C#\nTe conquista-la\n          F#m7      G#m7\nEu amo você, menina\n          F#m7  G#m7\nEu amo você\n          F#m7       G#m7\nEu amo você, menina\n          F#m7  B7\nEu amo você",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":116,
@@ -1388,9 +1504,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Tim Maia",
-      "conteudo":"",
+      "conteudo":"[Intro] A7M  E7(4/9)  A7M  E7(4/9)\n\n[Primeira Parte]\n\nA7M                          Bm7\n    Não sei por que você se foi\n                        C#m7\nQuantas saudades eu senti\n                      Bm7\nE de tristezas vou viver\n                         A7M\nE aquele adeus não pude dar\n\n                      Bm7\nVocê marcou na minha vida\n                           C#m7\nViveu, morreu na minha história\n                       Bm7\nChego a ter medo do futuro\n\nE da solidão\n              A7M       E7(4/9)\nQue em minha porta bate\n\n[Refrão]\n\n  A7M\nE eu\nE7(4/9)                     A7M\n        Gostava tanto de você\nE7(4/9)                     C#m7  Bm7\n        Gostava tanto de você\n\n[Segunda Parte]\n\nA7M                       Bm7\n    Eu corro, fujo desta sombra\n                        C#m7\nEm sonho, vejo este passado\n                     Bm7\nE na parede do meu quarto\n                     C#m7\nAinda está o seu retrato\n\n                           Bm7\nNão quero ver pra não lembrar\n                    A7M\nPensei até em me mudar\n                         E7(4/9)\nLugar qualquer que não exista\n                   A7M  E7(4/9)\nO pensamento em você\n\n[Refrão]\n\n  A7M\nE eu\nE7(4/9)                     A7M\n        Gostava tanto de você\nE7(4/9)                     C#m7  Bm7\n        Gostava tanto de você\n\n[Primeira Parte]\n\nC#m7                          Bm7\n     Não sei por que você se foi\n                        A7M\nQuantas saudades eu senti\n                      Bm7\nE de tristezas vou viver\n                    C#m7\nE aquele adeus não pude dar\n\n                      Bm7\nVocê marcou em minha vida\n                           A7M\nViveu, morreu na minha história\n                       Bm7\nChego a ter medo do futuro\n\nE da solidão\n              C#m7      E7(4/9)\nQue em minha porta bate\n\n[Refrão]\n\n  C#m7\nE eu\nBm7                     A7M  E7(4/9)\n    Gostava tanto de você\n                    A7M  E7(4/9)\nGostava tanto de você\n\n[Segunda Parte]\n\nA7M                       E7(4/9)\n    Eu corro, fujo desta sombra\n                        A7M\nEm sonho, vejo este passado\n                    E7(4/9)\nE na parede do meu quarto\n              A7M\nAinda está o seu retrato\n\n                           E7(4/9)\nNão quero ver pra não lembrar\n                    A7M\nPensei até em me mudar\n                         E7(4/9)\nLugar qualquer que não exista\n                   A7M  E7(4/9)\nO pensamento em você\n\n[Refrão]\n\n  A7M\nE eu\nE7(4/9)                     A7M\n        Gostava tanto de você\nE7(4/9)                     C#m7  Bm7\n        Gostava tanto de você\n\n[Final] E7(4/9)  A7M  E7(4/9)  A7M",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":117,
@@ -1400,9 +1517,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Tim Maia",
-      "conteudo":"",
+      "conteudo":"[Intro] A\n\n[Primeira Parte]\n\nA                  F#m\n  Vou pedir pra você voltar\nA                  F#m\n  Vou pedir pra você ficar\n      E4                A  E4\nEu te amo, eu te quero bem\nA                  F#m\n  Vou pedir pra você gostar\nA                  F#m\n  Vou pedir pra você me amar\n      Dm                       E4  A7(4)  A7\nEu te amo, eu te adoro, meu amor\n\n[Refrão]\n\n            D                 E/D\nA semana inteira, fiquei esperando\n               C#m                  F#m\nPra te ver sorrindo, pra te ver cantando\n               Bm                    E4\nQuando a gente ama, não pensa em dinheiro\n             A                           A7(4)\nSó se quer amar, se quer amar, se quer amar\n A7         D                   E/D\nDe jeito maneira, não quero dinheiro\n               C#m                  F#m\nQuero amor sincero, isto é o que espero\n                  Bm\nGrito ao mundo inteiro\n              E4                 A   E4\nNão quero dinheiro eu só quero amar\n\n[Segunda Parte]\n\nA                 F#m\n  Te espero para ver se você vem\nA                     F#m\n  Não te troco nesta vida\n                         E4\nPor ninguém porque eu te amo\n             A  E4\nEu te quero bem\nA                  F#m\n  Acontece que na vida a gente tem\nA                     F#m\n  Ser feliz por ser amado por alguem\n             Dm                      E4  A7(4)  A7\nPorque eu te amo, eu te adoro, meu amor\n\n[Refrão]\n\n            D                 E/D\nA semana inteira, fiquei esperando\n               C#m                  F#m\nPra te ver sorrindo, pra te ver cantando\n               Bm                    E4\nQuando a gente ama, não pensa em dinheiro\n             A                           A7(4)\nSó se quer amar, se quer amar, se quer amar\n A7         D                   E/D\nDe jeito maneira, não quero dinheiro\n               C#m                  F#m\nQuero amor sincero, isto é o que espero\n                  Bm\nGrito ao mundo inteiro\n              E4                 A   E4\nNão quero dinheiro eu só quero amar",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":118,
@@ -1412,9 +1530,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Tim Maia",
-      "conteudo":"",
+      "conteudo":"E7\nHá muito tempo eu vivi calado\n      A7             E7\nMas agora resolvi falar\nChegou a hora, tem que ser agora\n     A7                    E7\nCom você não posso mais ficar\nNão vou ficar, não\n A7                E7\nEu não vou mais ficar, yea yea\n    A7                   E7\nPor isso não vou mais ficar\n E7\nToda verdade deve ser falada\n       A7                  E7\nE não vale a gente se enganar\nNão tem mais jeito, tudo está desfeito\n       A7                    E7\nE com você não posso mais ficar\nNão vou ficar, não\n    A7                   E7\nPor isso não vou mais ficar, yea yea\n    A7                   E7\nPor isso não vou mais ficar\nF#m7      G#m7     F#m7           G#m7\nPensando bem,         não vale a pena\nF#m7         G#m7\nFicar tentando em vão\n   C#m7           F#7           B7\nO nosso amor não tem mais condição, não\n    E7\nPor isso resolvi agora\n                      A7                   E7\nAcabar com toda a história não vou mais ficar\n                                              A7\nO nosso amor não tem mais jeito tudo está desfeito\n                E7\nNão vou mais ficar\nJuro que não vou\n    A7                   E7\nPor isso não vou mais ficar\n    A7                   E7\nPor isso não vou mais ficar\nF#m7      G#m7     F#m7           G#m7\nPensando bem,         não vale a pena\nF#m7         G#m7\nFicar tentando em vão\n   C#m7           F#7           B7\nO nosso amor não tem mais condição\n    E7\nPor isso resolvi agora\n                      A7                   E7\nAcabar com toda a história não vou mais ficar\n                                              A7\nO nosso amor não tem mais jeito tudo está desfeito\n                E7\nNão vou mais ficar\nJuro que não vou\n    A7                   E7\nPor isso não vou mais ficar\nNão vou ficar não\n    A7                   E7\nPor isso não vou mais ficar\nJuro que não vou\n    A7                   E7\nPor isso não vou mais ficar",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":119,
@@ -1424,9 +1543,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Tim Maia",
-      "conteudo":"",
+      "conteudo":"[Intro] E4(7/9)  A7M  E4(7/9)  A7M\n\n[Primeira Parte]\n\n  A                  C#m7\nQuando o inverno chegar\nBm7                     E4(7/9)\nEu quero estar junto a ti\n A                C#m7\nPode o outono voltar\n    Bm7                     E4(7/9)  A7(13)\nQue eu quero estar junto a ti\n\n[Pré-Refrão]\n\n A7(13-)  D6         D#°\nPor_____que (é primavera)\n   A/E          D#°\nTe amo (é primavera)\n   E4(7/9)\nTe amo meu amor\n\n[Refrão]\n\n            C#m7  Bm7\nTrago esta rosa  para te dar\n  E4(7/9)   C#m7  Bm7\nTrago esta rosa  para te dar\n  E4(7/9)   C#m7  Bm7\nTrago esta rosa  para te dar\n E4(7/9)  A7M\nMeu     amor\n\n[Final]\n\n                     E4(7/9)     A7M\nHoje o céu está tão lindo (vai chuva)\n                     E4(7/9)     A7M\nHoje o céu está tão lindo (vai chuva)\n                     E4(7/9)     A7M\nHoje o céu está tão lindo (vai chuva)\n                     E4(7/9)     A7M\nHoje o céu está tão lindo (vai chuva)\n                     E4(7/9)     A7M\nHoje o céu está tão lindo (vai chuva)\n                     E4(7/9)     A7M\nHoje o céu está tão lindo (vai chuva)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":120,
@@ -1436,9 +1556,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Tim Maia",
-      "conteudo":"",
+      "conteudo":"[Primeira Parte]\n\n      Em\nDe repente a dor\n        Em/D\nDe esperar terminou\n  Am      Am7\nE o amor veio enfim\n        Am\nEu que sempre sonhei\n        B7\nMas não acreditei\n      Em     F#m7(5-)  B7\nMuito em mim\n\n      Em\nVi o tempo passar\n     Em/D\nO inverno chegar\n    Am            Am7\nOutra vez mas desta vez\n       Am         Am/G\nTodo pranto sumiu\n      F7\nUm encanto surgiu\n      B7  Riff 1\nMeu amor\n\n                                       ↓  ↑\n\n[Refrão]\n   E\nVocê\n               F#m7\nÉ mais do que sei\n               G#m7\nÉ mais que pensei\n                F#m7  B7\nÉ mais que esperava, baby\n   E\nVocê\n          F#m7\nÉ algo assim\n            G#m7\nÉ tudo pra mim\n              F#m7  B7\nÉ como eu sonhava, baby\n\nE           A\n  Sou feliz   agora\nE             A         G#m7\n  Não, não vá   embora não\nF#m7                      G#m7  F#m7  B7\n     Não, não, não, não, não\n\n[Refrão]\n\n   E\nVocê\n               F#m7\nÉ mais do que sei\n               G#m7\nÉ mais que pensei\n                F#m7  B7\nÉ mais que esperava, baby\n   E\nVocê\n          F#m7\nÉ algo assim\n            G#m7\nÉ tudo pra mim\n              F#m7  B7\nÉ como eu sonhava, baby\n\nE           A\n  Sou feliz   agora\nE             A         G#m7\n  Não, não vá   embora não\nF#m7                      G#m7  F#m7  B7\n     Não, não, não, não, não\n\n( Riff 2 )\n( E7  A7 )\n\n[Segunda Parte]\n\n               E7   A7\nNão, não vá embora\n               E7   A7\nNão, não vá embora\n               E7   A7\nNão, não vá embora\n               E7\nNão, não vá embora\n\n                  A7\nVou morrer de saudade\n                  E7\nVou morrer de saudade\n                  A7\nVou morrer de saudade\n\n           E7\nNão, vá embora\n           A7\nNão, vá embora\n             E7\nNão vá, não vá\n                  A7\nVou morrer de saudade\n                  E7\nVou morrer de saudade\n          A7\nNão vá embora\n             E7\nNão vá, não vá\n                  A7\nVou morrer de saudade\n                  E7\nVou morrer de saudade",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":121,
@@ -1448,9 +1569,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Titãs",
-      "conteudo":"",
+      "conteudo":"[Intro]  Bb  Eb7M  Bb  Bb/F  F7\n\n        Bb                             Eb\nEu não caibo mais nas roupas que eu cabia\n       F                      Bb    Eb\nEu não encho mais a casa de alegria\n   Bb                            Eb\nOs anos se passaram enquanto eu dormia\n    F                       Bb   Bb7\nE quem eu queria bem me esquecia\n\n Eb                      Dm\nSerá que eu falei o que ninguém ouvia?\n Bb                        F\nSerá que eu escutei o que ninguém dizia?\n\n   Eb          Dm     Bb   Eb     Bb   Eb\nEu    não vou me adaptar  me adaptar\n\n    Bb                           Eb\nEu não tenho mais a cara que eu tinha\n      F                     Bb     Eb\nNo espelho essa cara não é minha\n            Bb                               Eb\nMas é que quando eu me toquei, achei tão estranho\n   F                          Bb     Bb7\nA minha barba estava desse tamanho\n\n Eb                      Dm\nSerá que eu falei o que ninguém ouvia?\n Bb                        F\nSerá que eu escutei o que ninguém dizia?\n\n   Eb          Dm      Bb    Eb     Bb   Eb             Bb    \nEu    não vou me  adaptar   me adaptar  não vou me adaptar   \nEb        Gm\nme adaptar a\n\n        Bb                             Eb\nEu não caibo mais nas roupas que eu cabia\n       F                      Bb    Eb\nEu não encho mais a casa de alegria\n   Bb                            Eb\nOs anos se passaram enquanto eu dormia\n    F                         Bb   Bb7\nE quem eu queria bem me esquecia\n\n Eb                      Dm\nSerá que eu falei o que ninguém ouvia?\n Bb                        F\nSerá que eu escutei o que ninguém dizia?\n\n   Eb          Dm      Bb    Eb     Bb   Eb             Bb    \nEu    não vou me  adaptar   me adaptar  não vou me adaptar   \nEb         Gm\nme adaptar\n     Eb\nNão vou\n\n        Bb                       Eb\nEu não tenho mais a cara que eu tinha\n   F                        Bb    Eb\nNo espelho essa cara já não é minha\n            Bb                        Eb\nMas é que quando eu me toquei, achei tão... estranho\n   F                          Bb     Bb7\nA minha barba estava desse tamanho\n\n Eb                      Dm\nSerá que eu falei o que ninguém ouvia?\n Bb                        F\nSerá que eu escutei o que ninguém dizia?\n\n   Eb          Dm      Bb             Eb     Bb           Eb     \nEu    não vou me  adaptar (não vou)  me adaptar(não vou) não vou \n        Bb\nme adaptar",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":122,
@@ -1460,9 +1582,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Titãs",
-      "conteudo":"",
+      "conteudo":"[Intro] C  Fm6/C  C  Fm6/C\n        C  Fm6/C  C  Fm6/C\n\n[Primeira Parte]\n\nC     Fm6/C             C  Fm6/C\n  Eu não quero mais mentir\nC      Fm6/C                   C  Fm6/C\n  Usar espinhos que só causam dor\nC                       Fm6/C\n  Eu não enxergo mais o inferno\n           C  Fm6/C\nQue me atraiu\nC               Fm6/C\n  Dos cegos do castelo\n              Am7  Am6\nMe despeço e vou\n       F\nA pé até encontrar\n      Fm/Ab\nUm caminho, o lugar\n            C  Fm6/C\nPro que eu sou\n\n( C  Fm6/C  C  Fm6/C )\n( C  Fm6/C )\n\nC     Fm6/C             C  Fm6/C\n  Eu não quero mais dormir\nC          Fm6/C\n  De olhos abertos\n               C  Fm6/C\nMe esquenta o sol\nC                       Fm6/C\n  Eu não espero que um revólver\n            C  Fm6/C\nVenha explodir\nC        Fm6/C\n  Na minha testa\n         Am7  Am6\nSe anunciou\n        F\nA pé a fé devagar\n        Fm/Ab\nFoge o destino do azar\n        C  Fm6/C\nQue restou\n\n[Pré-Refrão]\n\n   C       Fm6/C      C  Fm6/C\nE se você puder me olhar\n   C       Fm6/C       C  Fm6/C\nE se você quiser me achar\n   C           Bb6       G\nE se você trouxer o seu lar\n\n[Refrão]\n\nC\n  Eu vou cuidar\n             F\nEu cuidarei dele\n           Bb\nEu vou cuidar\n    C\nDo seu jardim\n\nEu vou cuidar\n                   F\nEu cuidarei muito bem dele\n    Bb\nEu vou cuidar\n                Dm7\nEu cuidarei do seu jantar\n             F\nDo céu e do mar\n                C  (interlúdio)\nE de você e de mim\n\n[Primeira Parte]\n\nC     Fm6/C             C  Fm6/C\n  Eu não quero mais mentir\nC      Fm6/C                   C  Fm6/C\n  Usar espinhos que só causam dor\nC                       Fm6/C\n  Eu não enxergo mais o inferno\n           C  Fm6/C\nQue me atraiu\nC               Fm6/C\n  Dos cegos do castelo\n              Am7  Am6\nMe despeço e vou\n       F\nA pé até encontrar\n      Fm/Ab\nUm caminho, o lugar\n            C  Fm6/C  C  Fm6/C\nPro que eu sou\n\nC     Fm6/C             C  Fm6/C\n  Eu não quero mais dormir\nC          Fm6/C\n  De olhos abertos\n               C  Fm6/C\nMe esquenta o sol\nC                       Fm6/C\n  Eu não espero que um revólver\n            C  Fm6/C\nVenha explodir\nC        Fm6/C\n  Na minha testa\n         Am7  Am6\nSe anunciou\n        F\nA pé a fé devagar\n        Fm/Ab\nFoge o destino do azar\n        C  Fm6/C\nQue restou\n\n[Pré-Refrão]\n\n   C       Fm6/C      C  Fm6/C\nE se você puder me olhar\n   C       Fm6/C       C  Fm6/C\nE se você quiser me achar\n   C           Bb6       G\nE se você trouxer o seu lar\n[Refrão]\n\nC\n  Eu vou cuidar\n             F\nEu cuidarei dele\n           Bb\nEu vou cuidar\n    C\nDo seu jardim\n\nEu vou cuidar\n                   F\nEu cuidarei muito bem dele\n    Bb\nEu vou cuidar\n                Dm7\nEu cuidarei do seu jantar\n             F\nDo céu e do mar\n                C  (interlúdio)\nE de você e de mim\n\n[Final]\n\nC  C/Bb  Am7  Fm9/Ab\n\nC  C/Bb  Am7  Fm9/Ab  C",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":123,
@@ -1472,9 +1595,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Titãs",
-      "conteudo":"",
+      "conteudo":"[Intro] Bm  E9  Bm  E9\n        F#  E  F#  E\n\n[Primeira Parte]\nF#\n   Meu pai não tinha educação\nE\n  Ainda me lembro, era um grande coração\nF#\n   Ganhava a vida com muito suor\nE\n  E mesmo assim não podia ser pior\nF#\n   Pouco dinheiro pra poder pagar\nE\n  Todas as contas e despesas do lar\n\n[Pré-Refrão 1]\n\n     Bm\nMas Deus quis vê-lo no chão\n                  E\nCom as mãos levantadas pro céu\n\nImplorando perdão\n    Bm\nChorei, meu pai disse: \"Boa sorte\"\n       E\nCom a mão no meu ombro\n\nEm seu leito de morte\n\nE disse:\n\n[Refrão]\n\n  B                    B7M/A#\n\"Marvin, agora é só você\n                B7/A\nE não vai adiantar\n                 E/G#   G#/B#  C#m\nChorar vai me fazer sofrer\"\n\n( F#  E  F#  E )\n\n[Segunda Parte]\n\nF#\n   Três dias depois de morrer\nE\n  Meu pai, eu queria saber\nF#\n   Mas não botava nem um pé na escola\nE\n  Mamãe lembrava disso a toda hora\nF#\n   Todo dia antes do sol sair\nE\n  Eu trabalhava sem me distrair\n\n[Pré-Refrão 2]\n\n    Bm\nAs vezes acho que não vai dar pé\n     E\nEu queria fugir, mas onde eu estiver\n    Bm\nEu sei muito bem o que ele quis dizer\n     E\nMeu pai, eu me lembro, não me deixa esquecer\n\nEle disse:\n\n[Refrão 2]\n\n  B                      B7M/A#\n\"Marvin, a vida é pra valer\n                 B7/A\nEu fiz o meu melhor\n                    E/G#   G#/B#  C#m\nE o seu destino eu sei de cor\"\n\nB\n  E então um dia uma forte chuva veio\nB7M/A#\n       E acabou com o trabalho de um ano inteiro\nB7/A\n      E aos treze anos de idade eu sentia\n        E/G#\ntodo o peso do mundo em  minhas costas\n       G#/B#            C#m\nEu queria jogar mas perdi a aposta\n\n[Terceira Parte]\n\nF#\n   Trabalhava feito um burro nos campos\nE\n  Só via carne se roubasse um frango\nF#\n   Meu pai cuidava de toda a família\nE\n  Sem perceber segui a mesma trilha\nF#\n   Toda noite minha mãe orava\n  E\n\"Deus, era em nome da fome que eu roubava\"\n\n[Pré-Refrão 3]\n\n    Bm\nDez anos passaram, cresceram meus irmãos\n     E\nE os anjos levaram minha mãe pelas mãos\n    Bm\nChorei, meu pai disse: \"Boa sorte\"\n       E\nCom a mão no meu ombro\n\nEm seu leito de morte\n\n[Refrão]\n\n  B                      B7M/A#\n\"Marvin, a vida é pra valer\n                 B7/A\nEu fiz o meu melhor\n                    E/G#   G#/C  C#m\nE o seu destino eu sei de cor\"",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":124,
@@ -1484,9 +1608,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Vanessa da Mata",
-      "conteudo":"",
+      "conteudo":"[Intro] C#m7  E  B  F#\n        C#m7  E  B  F#\n\n[Primeira Parte]\n\n        C#m7\nÉ só isso\n                 E\nNão tem mais jeito\n        B         F#\nAcabou,   boa sorte\n                   C#m7\nNão tenho o que dizer\n             E\nSão só palavras\n               B\nE o que eu sinto\n         F#\nNão mudará\n\n[Refrão]\n\n                    C#m7\nTudo o que quer me dar\n     E\nÉ demais\n     B\nÉ pesado\n        F#\nNão há paz\n                    C#m7\nTudo o que quer de mim\n    E\nIrreais\n        B\nExpectativas\n     F#\nDesleais\n\n[Segunda Parte]\n       C#m7\nThat's it\n            B\nThere's no way\n       F#\nIt's over, good luck\n              C#m7\nI've nothing left to say\n           B\nIt's only words\n            F#\nAnd what l feel\n\nWon't change\n\n[Refrão]\n\n                    C#m7\nTudo o que quer me dar\n     E\nÉ demais\n     B\nÉ pesado\n        F#\nNão há paz\n                    C#m7\nTudo o que quer de mim\n    E\nIrreais\n        B\nExpectativas\n     F#\nDesleais\n\n[Ponte]\n\n            C#m7\nMesmo se segure\n              A\nQuero que se cure\n          F#\nDessa pessoa\nQue o aconselha\n            C#m7\nHá um desencontro\n               A\nVeja por esse ponto\n              F#\nHá tantas pessoas especiais\n\n[Ponte]\n\n    C#m7                      A\nNow even if you hold yourself\n        F#\nI want you, to get cured\n\nFrom this person\n\n       C#m7     A\nWho advises you\n                  F#\nThere is a disconnection\n                           C#m7\nSee through this point of view\n           A\nThere are so many special\n F#\nPeople in the world\n          C#m7\nSo many special\n               A\nPeople in the world\n        F#\nIn the world\n\nAll you want\n\nAll you want\n\n[Refrão]\n\n                    C#m7\nTudo o que quer me dar\n     E\nÉ demais\n     B\nÉ pesado\n        F#\nNão há paz\n                    C#m7\nTudo o que quer de mim\n    E\nIrreais\n        B\nExpectativas\n     F#\nDesleais\n\n[Final]\n\n           C#m7\nNow we're falling, falling\n B\nFalling, falling\n          F#\nInto the night, into the night\n           C#m7\nNow we're falling, falling\n B\nFalling, falling\n          F#\nInto the night\n\nBom encontro é de dois\n           C#m7\nNow we're falling, falling\n B\nFalling, falling\n          F#\nInto the night, into the night\n           C#m7\nNow we're falling, falling\n B\nFalling, falling\n          F#\nInto the night",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":125,
@@ -1496,9 +1621,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Victor e Leo",
-      "conteudo":"",
+      "conteudo":"Am9             D4               C\n\n          G5                      D/F#\nPensando bem eu gosto mesmo de você\n                      Em\nPensando bem quero dizer\n    Am/C               D5\nQue amo ter te conhecido\n         G5                       D/F#\nNada melhor que eu deixar você saber\n                        Em\nPois é tão triste esconder\n    Am/C               D5\nUm sentimento tão bonito\n      C\nHoje mesmo vou te procurar\n G\nFalar de mim\n         C\nSei que nem chegou a imaginar\n        G                       D\nQue eu pudesse te amar tanto assim\n\n(refrão)\nG                 D/F#        Em\n  Sempre fui um grande amigo seu\n                C                 G\nSó que não sei mais se assim vai ser\n              D            C\nSempre te contei segredos meus\n              D         G\nEstou apaixonado por você\n              D/F#       Em\nEsse amor entrou no coração\n                C              G\nAgora diz o que é que a gente faz\n            D            C\nPode dizer sim ou dizer não\n             D           G\nSer só seu amigo não dá mais\n\n(solo)\n\n         G                        D/F#\nNada melhor que eu deixar você saber\n                        Em\nPois é tão triste esconder\n    Am               D\nUm sentimento tão bonito\n      C\nHoje mesmo vou te procurar\n G\nFalar de mim\n         C\nSei que nem chegou a imaginar\n        G                        D\nQue eu pudesse te amar tanto assim\n\n(dedilhado + batida)\n\nG               D/F#       Em\nSempre fui um grande amigo seu\n                C                 G\nSó que não sei mais se assim vai ser\n            D             C\nSempre te contei segredos meus\n              D         G\nEstou apaixonado por você\n\n(dedilhado)\n             D/F#       Em\nEsse amor entrou no coração\n                C              G\nAgora diz o que é que a gente faz\n           D            C\nPode dizer sim ou dizer não\n              D           G\nSer só seu amigo não dá mais\n\n(repetição)\nG               D/F#       Em\nSempre fui um grande amigo seu\n               C                 G\nSó que não sei mais se assim vai ser\n             D             C\nSempre te contei segredos meus\n              D         G\nEstou apaixonado por você\n             D/F#       Em\nEsse amor entrou no coração\n                 C              G\nAgora diz o que é que a gente faz\n            D            C\nPode dizer sim ou dizer não\n              D           G\nSer só seu amigo não dá mais\n\n(solo do violão na repetição do refrão)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":126,
@@ -1508,9 +1634,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Victor e Leo",
-      "conteudo":"",
+      "conteudo":"[(intro ]2x) A F#m\n( usa-se bastante dedilhados na música, tenha como base o solo )\n\n A             F#m   A             F#m\nFada, fada querida, dona da minha vida\n   E                      F#m    E\nVocê se foi, levou meu calor, você se foi, mas não me\n   F#m      E\nlevooooou\n\n(riff)\n\n A             F#m   A                 F#m\nLua, lua de encanto, ouça pra quem eu canto\n E                F#m      E                F#m      (riff)\nEla levou minha magia, mas ela é minha alegria\n D                    E             A\nVejo uma luz, uma estrela brilhar, sinto um cheiro de\n    F#m\nperfume no ar\n D                     E                 D\nVejo minha fada e sua vara de condão, tocando meu\nE    A\ncoração\n\n(solo 1)\n\n A                     F#m\nMadrugada de amor que não vai acabar\n A                         F#m\nSe estou sonhando, não quero mais acordar\n D                         E          A\nMinha história linda, meu conto de amor\n( E )\nA                             F#m\nAlgo aqui me diz que essa paixão não é em vão\nA                       F#m\nO meu sentimento é bem mais que uma emoção\nD                       E         D    E   A\nEu espero o tempo que for, minha fada do amor\n\n(solo 2) A F#m A F#m D E D E A E\n\n(volta)\n  D\n\"Vejo uma luz...\"\n\n(refrão 2x)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":127,
@@ -1520,9 +1647,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Victor e Leo",
-      "conteudo":"",
+      "conteudo":"[Intro: ]C G Am F\n\n    INTRODUÇÃO :2x\n\nDedilhado durante a musica :\n\nC\t\t\t G\nJoguei fora fotos de nós dois\n\t\t\tAm\nReviver você não me faz bem\n\t\t\t   F\nNem vai me trazer o que já foi\n\t\t\t C\nVocê mudou muito e eu também\n\t\t\t G\nFinjo que o tempo não passou\n\t\t\t    Am\nBusco em outros olhos ver você\n\t\t\t  F\nFotos do que foi o nosso amor\n\t\t\t   C\nNão revelam outra pessoa pra ser\n\n(Refrão)\nC\t\tG\nUma vida pra tirar você da minha\nAm\t\t   F\t\t    C\nSó seus flashes disparam o meu coração\n\t\t     G\nJá rasguei as fotos mas em pensamento\nDm\t   \t F            C\nGuardo cópias do seu beijo e solidão\n\n(Solo)base: C G Am F\n\n        7x                          3x       3x       4x  4x  5x\n\n(Repete refrão)\n(Repete tudo)",
       "link":"",
-      "linkKaraoke":"https://www.youtube.com/watch?v=XchLir22YrQ"
+      "linkKaraoke":"https://www.youtube.com/watch?v=XchLir22YrQ",
+      "linkCifra2":""
    },
    {
       "id":128,
@@ -1532,9 +1660,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Victor Kley",
-      "conteudo":"",
+      "conteudo":"Intro:  Em7  D9  Am  Em7  D9  Am  D4\n\n\nVerso:\n\n    Em7\nÔ, Sol\n              D9  Am\nVê se não esquece    e me ilumina\nEm7               D9   Am\n    Preciso de você aqui\n    Em7\nÔ, Sol\n            D9  Am\nVê se enriquece    a minha melanina\nEm7             D9  Am\n    Só você me faz sorrir\n\nPré-refrão\n\n    C7M\nE quando você vem\n      Am7               Em\nTudo fica bem mais tranquilo\n         D4(9)\nÔ, tranquilo\n           C7M\nQue assim seja, amém\n        Am7            Em\nO seu brilho é o meu abrigo\n       D4\nMeu abrigo\n\n[Refrão]\nG/B  C7M\nE   toda vez que você sai\nAm7\n    O mundo se distrai\nEm7\n    Quem fica, ficou\nD4\n    Quem foi, vai, vai\n C7M             Am7\nToda vez que você sai\n\nO mundo se distrai\nEm7\n    Quem fica, ficou\nD4                      C7M\n     Quem foi, vai, vai, vai\nAm7                      Em7\n    Quem foi, vai, vai, vai\nD4\n    Quem foi\n\nPrimeira parte\n\n    Em7\nÔ, Sol\n              D9  Am\nVê se não esquece    e me ilumina\nEm7               D9   Am\n    Preciso de você aqui\n    Em7\nÔ, Sol\n            D9  Am\nVê se enriquece    a minha melanina\nEm7             D9  Am\n    Só você me faz sorrir\n\nPré-refrão\n\n    C7M\nE quando você vem\n      Am7(9)             Em\nTudo fica bem mais tranquilo\n         D4(9)\nÔ, tranquilo\n           C7M\nQue assim seja, amém\n        Am7(9)          Em\nO seu brilho é o meu abrigo\n       D4(9)\nMeu abrigo\n\n[Refrão]\nG/B  C7M\nE   toda vez que você sai\nAm7\n    O mundo se distrai\nEm7\n    Quem fica, ficou\nD4\n        Quem foi, vai, vai\n C7M             Am7\nToda vez que você sai\n\nO mundo se distrai\nEm7\n    Quem fica, ficou\nD4                      C7M\n        Quem foi, vai, vai, vai\nAm7                      Em7\n    Quem foi, vai, vai, vai\nD4\n        Quem foi, vai, vai\n\nSegunda parte\n\n    C7M\nÔ, Sol\n\nVem, aquece a minha alma\nAm7\n    E mantém a minha calma\nEm7\n    Não esquece que eu existo\nD4\n        E me faz ficar tranquilo\n  C7M\n(Sol) Vem, aquece a minha alma\nAm7\n    E mantém a minha calma\nEm7\n    Não esquece que eu existo\nD4                        C7M\n        E me faz ficar tranquilo\nD4\n\n[Refrão]\n   C7M             Am7\nE toda vez que você sai\n\nO mundo se distrai\nEm7\n    Quem fica, ficou\nD4\n        Quem foi, vai, vai\n C7M             Am7\nToda vez que você sai\n\nO mundo se distrai\nEm7\n    Quem fica, ficou\nD4                      C7M\n    Quem foi, vai, vai, vai\nAm7                      Em7\n    Quem foi, vai, vai, vai\nD4                C7M\nQuem foi, vai, vai, vai",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":129,
@@ -1544,9 +1673,10 @@ const MUSICA =
       "tipo":"Irreverente",
       "conhecimento":null,
       "interprete":"Wando",
-      "conteudo":"",
+      "conteudo":"Intro: C G Am C G Am\n\n  C                        E7\nVocê é luz, é raio estrela e luar\n  Am                          Gm C7\nManhã de sol, meu iaiá meu ioiô\n  F        G             C   (C G Am)\nVocê é sim   e nunca meu não\n           Dm                 G\nQuando tão louca, me beija na boca\n          C    G7\nMe ama no chão\n  C                        E7\nVocê é luz, é raio estrela e luar\n  Am                          Gm C7\nManhã de sol, meu iaiá meu ioiô\n  F        G             C   (C G Am)\nVocê é sim   e nunca meu não\n           Dm                 G\nQuando tão louca, me beija na boca\n          C\nMe ama no chão\nF#m     B7         Em                   D\nMe suja de carmim, me põe na boca o mel\n                           G\nLouca de amor, me chama de céu oh! oh! oh!\nF#m      B7          Em               D\nE quando sai de mim, leva meu coração\n                       G\nVocê é fogo, eu sou paixão\n  C                        E7\nVocê é luz, é raio estrela e luar\n  Am                          Gm C7\nManhã de sol, meu iaiá meu ioiô\n  F        G             C   (C G Am)\nVocê é sim   e nunca meu não\n           Dm                 G\nQuando tão louca, me beija na boca\n          C    G7\nMe ama no chão\n\nInstrumental\n\nC E7 Am Gm C7 F G C (C G Am) Dm G C\n\nF#m     B7         Em                   D\nMe suja de carmim, me põe na boca o mel\n                           G\nLouca de amor, me chama de céu oh! oh! oh!\nF#m      B7          Em               D\nE quando sai de mim, leva meu coração\n                       G\nVocê é fogo, eu sou paixão\n  C                        E7\nVocê é luz, é raio estrela e luar\n  Am                          Gm C7\nManhã de sol, meu iaiá meu ioiô\n  F        G             C   (C G Am)\nVocê é sim   e nunca meu não\n           Dm                 G\nQuando tão louca, me beija na boca\n          C    (C G Am)\nMe ama no chão\n           Dm                 G\nQuando tão louca, me beija na boca\n          C    (C G Am)\nMe ama no chão\n           Dm                 G\nQuando tão louca, me beija na boca\n          G#   Fm C\nMe ama no chão...",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":130,
@@ -1556,9 +1686,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Zé Neto e Cristiano",
-      "conteudo":"",
+      "conteudo":"Intro: F    Dm C Bb9\n\n  F\nSeu polícia\n                                    C\nÉ que eu separei recentemente\n          Dm\nDe paixão eu tô doente\n         Bb9\nSerá que o senhor me entende\nF\nOs vizinhos estão reclamando\n                         C\nDo volume do meu som\n            Dm\nMas enquanto ela não voltar\n      Bb9\nEu vou continuar\n[Refrão]\n                         F\nMe afogando no álcool\n                            C\nO som do carro no talo\n              Dm\nManda a multa que eu vou pagar\n           Bb9\nMas enquanto ela não voltar\n                    F\nSofrimento é mato\n                      C\nCoração em pedaço\n          Dm\nCompreenda por favor\n            Bb9\nO meu amor me deixou\n\nF  C  Dm  Bb9\n\n  F\nSeu polícia\n                                    C\nÉ que eu separei recentemente\n          Dm\nDe paixão eu tô doente\n         Bb\nSerá que o senhor me entende\nF\nOs vizinhos estão reclamando\n                         C\nDo volume do meu som\n            Dm\nMas enquanto ela não voltar\n      Bb\nEu vou continuar\n[Refrão]\n                         F\nMe afogando no álcool\n                            C\nO som do carro no talo\n              Dm\nManda a multa que eu vou pagar\n           Bb\nMas enquanto ela não voltar\n                    F\nSofrimento é mato\n                      C\nCoração em pedaço\n          Dm\nCompreenda por favor\n            Bb\nO meu amor me deixou\n\nB9                     F#\nMe afogando no álcool\n                            C#\nO som do carro no talo\n              D#m\nManda a multa que eu vou pagar\n           B9\nMas enquanto ela não voltar\n                    F#\nSofrimento é mato\n                      C#\nCoração em pedaço\n          D#m\nCompreenda por favor\n            B9              F#\nO meu amor me deixou",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":131,
@@ -1570,7 +1701,8 @@ const MUSICA =
       "interprete":"Zé Ramalho",
       "conteudo":"Afinação: E A D G B E\n[Intro] G  D/F#  Em  C\n        D4  D  D4  D\n        G  D/F#  Em  C\n        D4  D  D4  D\n\n[Primeira Parte]\n\n    G\nEu desço dessa solidão\n   D/F#                          Em\nEspalho coisas sobre um chão de giz\nC                    \n  Há meros devaneios \n D               G  Em\nTolos a me torturar\nC                   D    \n  Fotografias recortadas \n               G        Em\nEm jornais de folhas amiúde\n\n[Segunda Parte]\n\nAm                 \n   Eu vou te jogar    \nBm                         Am   D\n   Num pano de guardar confetes\nAm\n   Eu vou te jogar\nBm                         Am  \n   Num pano de guardar confetes\n\n( D4  D  D5(9)  D )\n\n[Primeira Parte]\n\n    G\nDisparo balas de canhão\n    D/F#                        Em\nÉ inútil pois existe um grão-vizir\nC                     D     \n  Há tantas violetas velhas \n             G  Em\nSem um colibri\nC             D\n  Queria usar   quem sabe\n               G           Em\nUma camisa de força ou de vênus\n\n[Segunda Parte]\n\nAm                       Bm \n   Mas não vão gozar de nós \n             Am   D\nApenas um cigarro\nAm\n   Nem vou lhe beijar\nBm                         Am \n   Gastando assim o meu batom\n\n( D4  D  D5(9)  D )\n( G  D/F#  Em  C )\n( D4  D  D4  D )\n\n[Primeira Parte]\n\n  G                    \nAgora pego um caminhão\n    D/F#                     Em\nNa lona vou a nocaute outra vez\nC                        D   \n  Pra sempre fui acorrentado \n              G  Em\nNo seu calcanhar\nC                      D\n  Meus vinte anos de \"boy\"\n               G               Em\n\"That's over, baby\", Freud explica\n\n[Segunda Parte]\n\nAm                  \n   Não vou me sujar    \nBm                      Am   D\n  Fumando apenas um cigarro\nAm                    \n   Nem vou lhe beijar    \nBm                         Am  D\n   Gastando assim o meu batom\nAm                        Bm   \n   Quanto ao pano dos confetes \n                    Am  D\nJá passou meu carnaval\nAm                          Bm  \n   E isso explica porque o sexo \n               Am  D\nÉ assunto popular\n\nAm                       Bm\n   No mais estou indo embora\nAm                       Bm\n   No mais estou indo embora\nAm                       Bm\n   No mais estou indo embora\nAm         D4  D  D5(9)  D\n   No mais\n\n[Final] G  D/F#  Em  C\n        D4  D  D4  D\n",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":132,
@@ -1580,9 +1712,10 @@ const MUSICA =
       "tipo":"Calma",
       "conhecimento":"Memória",
       "interprete":"Zé Ramalho",
-      "conteudo":"",
+      "conteudo":"Intro: D A Em G A7 (4x) D\n\n                    A         Em        G A7 D\nQuanto tempo um coração, leva pra saber\n                   A        Em   G A7 D\nQue o sinônimo de amar, é sofrer\n              A                    Em     G A7 D\nNum aroma de amores, pode haver, espinhos\n                         A             Em    G A\nÉ como ter mulheres e milhões, e ser sozinho\n              G           A   G A\nNa solidão de casa, descansar\n             Em         D\nO sentido da vida, encontrar\n  A                            Em        G A7 D\nE quem pode dizer onde a felicidade está\n                     A                       Em\nO amor é feito de paixões e quando perde a razão\n    G         A7        D\nNão sabe quem vai machucar\n                     A                      Em\nQuem ama nunca sente medo de contar o seu segredo\n  G          A7     D   A Em G A7 D\nSinônimo de amor é amar\n                   A          Em       G A7 D\nQuem revelará o mistério, que tem a fé\n                   A                        Em   G A7 D\nE quantos segredos traz, o coração de uma mulher\n                    A                     Em    G A7 D\nComo é triste a tristeza, mendigando um sorriso\n                     A                        Em  G A\nUm cego procurando a luz, na imensidão do paraíso\n                 G         A     G A\nQuem tem amor na vida, tem sorte\n                 Em                 D\nQuem na fraqueza sabe, ser bem mais forte\n   A                            Em        G A7 D\nNinguém sabe dizer onde a felicidade está\n                     A                       Em\nO amor é feito de paixões e quando perde a razão\n    G         A7       D\nNão sabe quem vai machucar\n                     A                      Em\nQuem ama nunca sente medo de contar o seu segredo\n  G          A7     D\nSinônimo de amor é amar\n                     A                       Em\nO amor é feito de paixões e quando perde a razão\n    G         A7       D\nNão sabe quem vai machucar\n                     A                      Em\nQuem ama nunca sente medo de contar o seu segredo\n  G          A7     D   A Em G A7 D A Em G A7 D\nSinônimo de amor é amar\n                   A          Em       G A7 D\nQuem revelará o mistério, que tem a fé\n                   A                        Em   G A7 D\nE quantos segredos traz, o coração de uma mulher\n                    A                     Em    G A7 D\nComo é triste a tristeza, mendigando um sorriso\n                     A                        Em  G A7 D\nUm cego procurando a luz, na imensidão do paraíso\n                     A                       Em\nO amor é feito de paixões e quando perde a razão\n    G         A7       D\nNão sabe quem vai machucar\n                     A                      Em\nQuem ama nunca sente medo de contar o seu segredo\n  G          A7     D\nSinônimo de amor é amar\n                     A                       Em\nO amor é feito de paixões e quando perde a razão\n    G         A7       D\nNão sabe quem vai machucar\n                     A                      Em\nQuem ama nunca sente medo de contar o seu segredo\n  G          A7     D   A Em\nSinônimo de amor é amar\n  G          A7     D   A Em\nSinônimo de amor é amar\n  G          A7     D   G D\nSinônimo de amor é amar...",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":133,
@@ -1592,9 +1725,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Zeca Baleiro",
-      "conteudo":"",
+      "conteudo":"[Primeira Parte – Estrofe 1]\n\n          Bm\nEu tava triste, tristinho\n\nMais sem graça\n                 A\nQue a top-model magrela na passarela\n         Bm\nEu tava só, sozinho\n                             A\nMais solitário que um paulistano\n\nQue um canastrão na hora que cai o pano\n\n[Estrofe 2]\n\nRitmo 1\n\n          ↓ ↑ ↓ ↑ ↓ ↓  ↓ ↑                    \n          ↓ ↑ ↓ ↑ ↓ ↓  ↓ ↑                    \n\nBm\n   Tava mais bobo que banda de rock\n                            A\nQue um palhaço do circo Vostok\n    Bm\nMas ontem eu recebi um telegrama\n       A\nEra você de Aracaju ou do Alabama\n          Bm\nDizendo: Nêgo, sinta-se feliz\n           E                    G\nPorque no mundo tem alguém que diz\n        F#11\nQue muito te ama\n G      F#11\nQue tanto te ama\n G      F#11\nQue muito, muito te ama\n G      F#11\nQue tanto te ama\n\n[Segunda Parte]\n\n          Bm11\nPor isso hoje eu acordei\n\nCom uma vontade danada\n\nDe mandar flores ao delegado\n                        A9\nDe bater na porta do vizinho\n\nE desejar bom dia\n\nDe beijar o português da padaria\n\n Bm11\nHoje eu acordei\nCom uma vontade danada\n\nDe mandar flores ao delegado\n                        A9\nDe bater na porta do vizinho\n\nE desejar bom dia\n\nDe beijar o português da padaria\n\n[Refrão]\n\n Bm11\nMama, oh mama, oh mama\nA9\n   Quero ser seu\n\nQuero ser seu\n\nQuero ser seu\n\nQuero ser seu papa\n\n Bm11\nMama, oh mama, oh mama\nA9\n   Quero ser seu\n\nQuero ser seu\n\nQuero ser seu\n\nQuero ser seu papa\n\n[Primeira Parte – Estrofe 1]\n\n          Bm11\nEu tava triste, tristinho\nMais sem graça\n                 A9\nQue a top-model magrela na passarela\n         Bm11\nEu tava só, sozinho\n                             A9\nMais solitário que um paulistano\n\nQue um vilão de filme mexicano\n\n[Estrofe 2]\n\nBm11\n     Tava mais bobo que banda de rock\n                            A9\nQue um palhaço do circo Vostok\n    Bm11\nMas ontem eu recebi um telegrama\n       A9\nEra você de Aracaju ou do Alabama\n          Bm11\nDizendo: Nêgo, sinta-se feliz\n           E                    G\nPorque no mundo tem alguém que diz\n        F#11\nQue muito te ama\n G      F#11\nQue tanto te ama\n G      F#11\nQue muito te ama\n        G      F#11\nQue tanto, tanto te ama\n\n[Segunda Parte]\n\n          Bm11\nPor isso hoje eu acordei\n\nCom uma vontade danada\n\nDe mandar flores ao delegado\n                        A9\nDe bater na porta do vizinho\n\nE desejar bom dia\n\nDe beijar o português da padaria\n Bm11\nHoje eu acordei\n\nCom uma vontade danada\n\nDe mandar flores ao delegado\n                        A9\nDe bater na porta do vizinho\n\nE desejar bom dia\n\nDe beijar o português da padaria\n\n[Interlúdio]\n\nB5                    A9\n   Me dê a mão vamos sair\n\nPra ver o sol\n\n[Refrão]\n\n Bm11\nMama, oh mama, oh mama\nA9\n   Quero ser seu\n\nQuero ser seu\nQuero ser seu\n\nQuero ser seu papa\n\n Bm11\nMama, oh mama, oh mama\nA9\n   Quero ser seu\n\nQuero ser seu\n\nQuero ser seu\n\nQuero ser seu papa\n\n[Segunda Parte]\n\n          Bm11\nPor isso hoje eu acordei\n\nCom uma vontade danada\n\nDe mandar flores ao delegado\n                        A9\nDe bater na porta do vizinho\n\nE desejar bom dia\n\nDe beijar o português da padaria\n\n Bm11\nHoje eu acordei\n\nCom uma vontade danada\n\nDe mandar flores ao delegado\n                        A9\nDe bater na porta do vizinho\n\nE desejar bom dia\n\nDe beijar o português da padaria\n\n[Refrão]\n\n Bm11\nMama, oh mama, oh mama\nA9\n   Quero ser seu\n\nQuero ser seu\n\nQuero ser seu\n\nQuero ser seu papa\n\n Bm11\nMama, oh mama, oh mama\nA9\n   Quero ser seu\n\nQuero ser seu\n\nQuero ser seu\n\nQuero ser seu papa\n\n Bm11\nMama, oh mama, oh mama\nA9\n   Quero ser seu\n\nQuero ser seu\n\nQuero ser seu\n\nQuero ser seu papa\n\n Bm11\nMama, oh mama, oh mama\nA9\n   Quero ser seu\n\nQuero ser seu\n\nQuero ser seu\n\nQuero ser seu papa\n\n(fade out pra terminar)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":134,
@@ -1603,10 +1737,11 @@ const MUSICA =
       "genero2":null,
       "tipo":null,
       "conhecimento":null,
-      "interprete":"Zeze de Camargo e Luciano",
-      "conteudo":"",
+      "interprete":"zeze-di-camargo-e-luciano",
+      "conteudo":"[Verso 1]\n   C\nEu não vou negar que sou louco por você,\n                                   G\nTô maluco pra te ver, eu não vou negar\n    Dm                  Dm/C        G/B\nEu não vou negar, sem você tudo é saudade,\n         G        G7            C   Dm7  G\nVocê traz felicidade, eu não vou negar\n\n[Verso 2]\n   C\nEu não vou negar, você é meu doce mel,\n                     C7               F\nMeu pedacinho de céu,   eu não vou negar\n\n[Pré-Refrão]\nF                                     C\nVocê é a minha doce amada, minha alegria,\n                               Dm\nMeu conto de fadas, minha fantasia\n                  G/B                C    C7\nE a paz que eu preciso pra poder viver\n    F                                   C\nEu sou o seu apaixonado de alma transparente,\n                              Dm\nLouco alucinado, meio inconseqüente,\n               G/B               C   C7\nUm caso complicado de se entender\n\n[Refrão]\n      F                                           C\nÉ o amor que mexe com a minha cabeça e me deixa assim\n                                        G\nQue faz eu pensar em você e esquecer de mim\nDm                     G/B                  C   C7\nFaz eu esquecer que a vida é feita pra viver,\n      F                                         C\nÉ o amor que veio como um tiro certo no meu coração,\n                                      G\nQue derrubou a base forte da minha paixão\nDm                    G                  C F C F\nFez eu entender que a vida é nada sem você\n\nC F G\n\n[Verso 2]\n   C\nEu não vou negar, você é meu doce mel,\n                     C7               F\nMeu pedacinho de céu,   eu não vou negar\n\n[Pré-Refrão]\nF                                     C\nVocê é a minha doce amada, minha alegria,\n                               Dm\nMeu conto de fadas, minha fantasia\n                  G/B                C    C7\nE a paz que eu preciso pra poder viver\n    F                                   C\nEu sou o seu apaixonado de alma transparente,\n                              Dm\nLouco alucinado, meio inconseqüente,\n               G/B               C   C7\nUm caso complicado de se entender\n\n[Refrão]\n      F                                           C\nÉ o amor que mexe com a minha cabeça e me deixa assim\n                                        G\nQue faz eu pensar em você e esquecer de mim\nDm                     G/B                  C   C7\nFaz eu esquecer que a vida é feita pra viver,\n      F                                         C\nÉ o amor que veio como um tiro certo no meu coração,\n                                      G\nQue derrubou a base forte da minha paixão\nDm                    G                  C F C F C\nFez eu entender que a vida é nada sem você",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":135,
@@ -1616,9 +1751,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"SteppenWolf",
-      "conteudo":"",
+      "conteudo":"[Intro] E5  (Riff 1)\n\n   ↓  ↓ ↑ ↓  ↓ ↑ ↓ ↑ ↓ ↑ ↓    ↓               \n\n[Primeira Estrofe]\n\n E5                    (Riff 2)\nGet your motor running\n E5                     (Riff 2)\nHead out on the highway\n E5                   (Riff 2)\nLooking for adventure\n       E5                (Riff 2)\nIn whatever comes my way\n\n   P.M . . . . .\n   ↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓  ↑ ↓  ↑ ↓    ↓             \n\n[Segunda Estrofe]\n\nG5        A              E5  (Riff 3)\n   Yeah, darling, gonna make  it happen\nG5           A          E5  (Riff 4)\n   Take the world in a love  embrace\nG5      A            E5  (Riff 5)\n   Fire all of your guns  at once and\nG5     A          E5\n   Explode into space\n\n   ↓  ↓ ↑ ↓  ↓ ↑ ↓                            \n\n   ↓  ↓ ↑ ↓  ↓ ↑ ↓                            \n\n   ↓  ↓ ↑ ↓  ↓ ↑ ↓                            \n\n   ↓  ↓ ↑ ↓  ↓ ↑ ↓                            \n\n[Terceira Estrofe]\n\nE5                         (Riff 2)\nI like smoke and lightning\n E5                 (Riff 2)\nHeavy metal thunder\n E5                  (Riff 2)\nRacing with the wind\n         E5                    (Riff 2)\nAnd the feeling that I'm under\n\n[Quarta Estrofe]\n\nG5        A              E5  (Riff 6)\n   Yeah, darling, gonna make  it happen\nG5           A          E5  (Riff 7)\n   Take the world in a love  embrace\nG5      A            E5  (Riff 8)\n   Fire all of your guns  at once and\nG5     A          E5\n   Explode into space\n\n   ↓  ↓ ↑ ↓  ↓ ↑ ↓                            \n\n   ↓  ↓ ↑ ↓  ↓ ↑ ↓                            \n\n   ↓  ↓ ↑ ↓  ↓ ↑ ↓                            \n   ↓  ↓ ↑ ↓  ↓  ↓ ↑ ↓ ↑ ↓ ↑ ↓ ↑               \n\n[Quinta Estrofe]\n\n         E5\nLike a true nature's child\n         G\nWe were born, born to be wild\n         A           G\nWe can climb so high\n                  E5\nWe never want to die\n\n[Primeiro Refrão]\n\n                E5  D5\nBorn to be wild\n                E5  D5\nBorn to be wild\n\n[Sexta Estrofe]\n\n E5                    (Riff 2)\nGet your motor running\n E5                     (Riff 2)\nHead out on the highway\n E5                   (Riff 2)\nLookin' for adventure\n       E5                 (Riff 2)\nIn whatever comes our way\n[Sétima Estrofe]\n\nG5        A              E5  (Riff 9)\n   Yeah, darling, gonna make  it happen\nG5           A          E5  (Riff 10)\n   Take the world in a love  embrace\nG5      A            E5  (Riff 11)\n   Fire all of your guns  at once and\nG5     A          E5\n   Explode into space\n\n   ↓  ↓ ↑ ↓  ↓ ↑ ↓                            \n\n   ↓  ↓ ↑ ↓  ↓ ↑ ↓                            \n\n   ↓  ↓ ↑ ↓  ↓ ↑ ↓                            \n\n   ↓  ↓ ↑ ↓  ↓  ↓ ↑ ↓ ↑ ↓ ↑ ↓ ↑               \n[Oitava Estrofe]\n\n         E5\nLike a true nature's child\n         G\nWe were born, born to be wild\n         A           G\nWe can climb so high\n                  E5\nWe never want to die\n\n[Segundo Refrão]\n\n                E5  D5\nBorn to be wild\n                E5  D5\nBorn to be wild",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":136,
@@ -1628,9 +1764,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Echos & the bunnyMan",
-      "conteudo":"",
+      "conteudo":"[intro: ]\n\n     Bm   Bm A          G (2x)\n\nEm\nUnder blue moon I saw you\n   C\nSo soon you'll take me\nEm\nUp in your arms to late to beg you\n   C\nOr cancel it though I know it must be\n    Em\nThe killing time\n  C\nUnwillingly mine\nCHORUS:\nG     Cm              G\nFate, up against your will\nCm                    G\nThrough the thick and thin\nCm             G\nHe will wait until\nCm                   G  Cm\nYou give yourself to him\nEm    Em    C    C\n   Em\nIn starlit nights I saw you\n   C\nSo cruelly you kissed me\n     Em\nYour lips a magic world\n    C\nThe sky all hung with jewels\n    Em\nThe killing moon\n     C\nWill come too soon\nREPEAT CHORUS & SOLO:",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":137,
@@ -1640,9 +1777,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"the beatles",
-      "conteudo":"",
+      "conteudo":"[Riff 2 - Tab]\n\n[Intro] (Riff 1 - 2x)  A\n\n[Primeira Parte]\n\n    A\nI think I'm gonna be sad\n\nI think it's today, yeah\n     A7\nThe girl that's driving me mad\n          Bm  E\nIs going away\n\n[Refrão]\n\nF#m                    D\nShe's got a ticket to ride\nF#m                   G7M\nShe's got a ticket to ri-i-de\nF#m                    E\nShe's got a ticket to ride\n               A\nBut she don't care\n\n[Segunda Parte]\n\n     A\nShe said that living with me\n\nIs bringing her down, yeah\n A7\nShe would never be free\n             Bm   E\nWhen I was around\n\n[Refrão]\n\nF#m                    D\nShe's got a ticket to ride\nF#m                   G7M\nShe's got a ticket to ri-i-de\nF#m                    E\nShe's got a ticket to ride\n               A\nBut she don't care\n\n[Ponte]\n\n   D\nI don't know why she's riding so high\n                                                       E  E7\nShe ought to think twice, she ought to do it right by me\n  D7\nBefore she gets to saying goodbye\n                                                       E\nShe ought to think twice, she ought to do it right by me\n\n[Primeira Parte]\n\n    A\nI think I'm gonna be sad\n\nI think it's today, yeah\n     A7\nThe girl that's driving me mad\n          Bm     E\nIs going away, yeah\n\n[Refrão]\n\n    F#m                    D\nOh, she's got a ticket to ride\nF#m                   G7M\nShe's got a ticket to ri-i-de\nF#m                    E\nShe's got a ticket to ride\n               A\nBut she don't care\n\n[Ponte]\n\n   D\nI don't know why she's riding so high\n                                                       E  E7\nShe ought to think twice, she ought to do it right by me\n  D7\nBefore she gets to saying goodbye\n                                                       E\nShe ought to think twice, she ought to do it right by me\n\n[Segunda Parte]\n\n     A\nShe said that living with me\nIs bringing her down, yeah\n A7\nShe would never be free\n             Bm   E\nWhen I was around\n\n[Refrão]\n\n    F#m                    D\nOh, she's got a ticket to ride\nF#m                   G7M\nShe's got a ticket to ri-i-de\nF#m                    E\nShe's got a ticket to ride\n               A\nBut she don't care\n\n[Final]\n\n               A\nMy baby don't care\n\nMy baby don't care\n\nMy baby don't care\n               A7\nMy baby don't care\n               A\nMy baby don't care\n\nMy baby don't care\n\nMy baby don't care",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":138,
@@ -1652,9 +1790,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Pink Floyd",
-      "conteudo":"",
+      "conteudo":"Intro:  Em  G  Em  G  Em  A9  Em  A9   G   C9  G\n\nC                      D D4 D\nSo, so you think you can tell\n             Am                   G                       D9/F#\nHeaven from hell, Blue skies from pain. Can you tell a green field\n                  C                    Am                         G\nFrom a cold steel rail, A smile from a veil? Do you think you can tell?\n                    C                 D D4 D              Am\nDid they get you to trade, Your heroes for ghosts, Hot ashes for trees,\n                G                           D9/F#              C\nHot air for a cool breeze, Cold comfort for change? Did you exchange\n                      Am                          G\nA walk on part in the war, For a lead role in a cage?\n\nIntro (Solo): Em  G  Em  G  Em  A9  Em  A9   G\n\nC                              D D4 D\nHow I wish, how I wish you were here,\n           Am                                  G                  D9/F#\nWe're just two lost souls swimming in a fish bowl, Year after year,\n                                C                                Am\nRunning over the same old ground,  What have we found?  The same old fears,\n               G   C9  G\nWish you were here.\n\nIntro\n\nIntro Solo",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":139,
@@ -1664,9 +1803,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Geraldo Azevedo",
-      "conteudo":"",
+      "conteudo":"[Intro] A  A  D  Dm\n        A  A  D  Dm\n        A  F#m  B7  E\n\nA                    D\nNão se admire se um dia\n           Dm\nUm beija-flor invadir\n  A            D\nA porta da tua casa\n           Dm\nTe der um beijo e partir\nA                     F#m\nFui eu que mandei um beijo\n                      B7\nQue é pra matar meu desejo\n                       E\nFaz tempo que não te vejo\n\nAi que saudade d'ocê\n\n( A  A  D  Dm )\n( A  A  D  Dm )\n( A  F#m  B7  E ) 2X cada\n\nA                      D\nSe um dia ocê se lembrar\n             Dm\nEscreva uma carta pra mim\n  A            D\nBote logo no correio\n            Dm\nCom a frase dizendo assim\n A                   F#m\nFaz tempo que não te vejo\n                       B7\nQue é pra  matar meu desejo\n                       E\nTe mando um monte de beijo\n\nAi que saudade sem fim\n( A  A  D  Dm )\n( A  A  D  Dm )\n( A  F#m  B7  E ) 2X cada\n\nA                 D\nE se quiser recordar\n       Dm\nAquele nosso namoro\n  A            D\nQuando eu ia viajar\n     Dm\nVocê caía no choro\n        A\nE eu chorando pela estrada\n                     F#m\nMas o que é que eu posso fazer?\n                   B7\nTrabalhar é minha sina\n                   E\nEu gosto mesmo é d'ocê\n A",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":140,
@@ -1676,9 +1816,10 @@ const MUSICA =
       "tipo":"Classico",
       "conhecimento":"Cifra",
       "interprete":"Luiz Gonzaga",
-      "conteudo":"",
+      "conteudo":"[Primeira Parte]\nG                        C\n  Quando oiei a terra ardendo\n         G     D7/F#   G\nQual fogueira de São João\n          G7            C\nEu perguntei a Deus do céu, ai\n           D7         G\nPor quê tamanha judiação\n          G7            C\nEu perguntei a Deus do céu, ai\n           D7         G  (Passagem)\nPor quê tamanha judiação\n\n( G )\n\n[Segunda Parte]\n\n        G             C\nQue braseiro, que fornaia\n        G      D7/F#  G\nNem um pé de prant___ção\n            G7              C\nPor farta d'água perdi meu gado\n           D7           G\nMorreu de sede, meu alazão\n            G7              C\nPor farta d'água perdi meu gado\n           D7           G  (Passagem)\nMorreu de sede, meu alazão\n\n[Terceira Parte]\n\nG                    C\n  Inté mesmo a asa branca\n        G      D7/F#  G\nBateu asas do sert____ão\n          G7             C\nEntão eu disse, adeus Rosinha\n           D7           G\nGuarda contigo meu coração\n          G7             C\nEntão eu disse, adeus Rosinha\n           D7           G  (Passagem)\nGuarda contigo meu coração\n\n[Quarta Parte]\n\nG                     C\n  Hoje longe, muitas légua\n       G     D7/F#  G\nNuma triste soli___dão\n           G7           C\nEspero a chuva cair de novo\n            D7             G\nPra mim voltar pro meu sertão\n           G7           C\nEspero a chuva cair de novo\n            D7             G  (Passagem)\nPra mim voltar pro meu sertão\n\n[Quinta Parte]\n\n                        C\nQuando o verde dos teus óio\n       G        D7/F#  G\nSe espaiar na pranta__ção\n           G7             C\nEu te asseguro não chore não, viu?\n           D7                  G\nQue eu voltarei, viu, meu coração\n           G7             C\nEu te asseguro não chore não, viu?\n           D7                  G\nQue eu voltarei, viu, meu coração\n\n[Final]\n\n( F/A  G )",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":141,
@@ -1688,9 +1829,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Alceu Valenca",
-      "conteudo":"",
+      "conteudo":"[Intro] E  Bm  E  D\n        E  Bm  E  D\n        E  Bm  E  D\n\n[Primeira Parte]\n\n     Bm     E         D      E\nUma moça bonita de olhar agateado\n    Bm       E     D       E  Bm7  E  D  E\nDeixou em pedaços meu coração\n    Bm7       E          D       E\nUma onça pintada e seu tiro certeiro\n    Bm7          E        D        E\nDeixou os meus nervos de aço no chão\n\n     Bm     E         D      E\nUma moça bonita de olhar agateado\n    Bm       E     D       E  Bm7  E  D  E\nDeixou em pedaços meu coração\n    Bm7       E          D       E\nUma onça pintada e seu tiro certeiro\n    Bm7          E        D        E  Bm7  E D E\nDeixou os meus nervos de aço no chão\n\n[Segunda Parte]\n\n     C#m   G#m  C#m    G#m   C#m G#m\nFoi mistério e segredo e muito mais\n       C#m   G#m C#m    G#m   C#m  G#m\nFoi divino brinquedo e muito mais\n     E         D  A   E  Bm7 E D E\nSe amar como dois animais\n     C#m   G#m  C#m    G#m   C#m G#m\nFoi mistério e segredo e muito mais\n       C#m   G#m C#m    G#m   C#m  G#m\nFoi divino brinquedo e muito mais\n     E         D  A   E  Bm7 E D E\nSe amar como dois animais\n\n       Bm7     E           D        E\nMeu olhar vagabundo de cachorro vadio\n   Bm        E         D           E  Bm7 E D\nOlhava a pintada e ela estava no cio\nE       Bm7     E          D        E\nEra um cão vagabundo e uma onça pintada\n     Bm7       E        D      E   Bm7 E D E\nSe amando na praça como os animais\n\n[Primeira Parte]\n\n     Bm     E         D      E\nUma moça bonita de olhar agateado\n    Bm       E     D       E  Bm7  E  D  E\nDeixou em pedaços meu coração\n    Bm7       E          D       E\nUma onça pintada e seu tiro certeiro\n    Bm7          E        D        E\nDeixou os meus nervos de aço no chão\n\n     Bm     E         D      E\nUma moça bonita de olhar agateado\n    Bm       E     D       E  Bm7  E  D  E\nDeixou em pedaços meu coração\n    Bm7       E          D       E\nUma onça pintada e seu tiro certeiro\n    Bm7          E        D        E  Bm7  E D E\nDeixou os meus nervos de aço no chão\n\n[Segunda Parte]\n\n     C#m   G#m  C#m    G#m   C#m G#m\nFoi mistério e segredo e muito mais\n       C#m   G#m C#m    G#m   C#m  G#m\nFoi divino brinquedo e muito mais\n     E         D  A   E  Bm7 E D E\nSe amar como dois animais\n     C#m   G#m  C#m    G#m   C#m G#m\nFoi mistério e segredo e muito mais\n       C#m   G#m C#m    G#m   C#m  G#m\nFoi divino brinquedo e muito mais\n     E         D  A   E  Bm7 E D E\nSe amar como dois animais\n\n       Bm7     E           D        E\nMeu olhar vagabundo de cachorro vadio\n   Bm        E         D           E  Bm7 E D\nOlhava a pintada e ela estava no cio\nE       Bm7     E          D        E\nEra um cão vagabundo e uma onça pintada\n     Bm7       E        D      E   Bm7 E D E\nSe amando na praça como os animais",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":142,
@@ -1700,9 +1842,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Falamansa",
-      "conteudo":"",
+      "conteudo":"[Intro].: Db  Db  Bbm  B\n\nDb\nMagamalabares\nGb\nAcqua Marã\n      B         Db\nO barquinho oxaiê\nQuem esteve aqui\n        Gb\nViu barquinho de gazeta\n     B         Db\nAncorar no mistério\nNotas musicais\n        Gb\nDentre bolas de sabão\n        B                Db\nQue de nossas serenatas vieram\nFlores que ofertamos\n       Gb\nE que nunca morrerão\n   B                     Db\nEm vasos e jarras se bronzeiam\n    Gb      Gbm  Db      B         Db         Db\nOs anjos de onde vem sua vida bem-vinda, na trilha\n    Gb               Db\nOs livros não são sinceros\n     Gb              Db\nQuem tem Deus como império\n    B7         Bb7  Ebm7\nNo mundo não está sozinho\n  Ab7     Db\nOuvindo sininhos",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":143,
@@ -1712,9 +1855,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Marina Lima",
-      "conteudo":"",
+      "conteudo":"Am           Am7M           Am7\nMeu amor se você for embora\n                 Am6\nSabe lá o que será de mim\n Dm7            F/G\nPasseando pelo mundo a fora\nAm                 Am7M        Am7\nNa cidade que não tem mais fim\n                  Am6\nHora dando fora hora bola\nDm7                F/G\nUma irresponsável pobre de mim\n\nF\nSe eu te peço para ficar ou não\nC                   C7\nMeu amor eu lhe juro\nF\nQue não quero deixá-lo na mão\n   C\nE nem sozinho no escuro\n         D7\nMas os momentos felizes\n         D7\nNão estão escondidos\n  G               G7\nNem no passado e nem no futuro\n\n Am                 Am7M        Am7\nMeu amor não vai haver tristeza\n                      Am6\nNada além de fim de tarde a mais\nDm7                  F/G\nMas depois as luzes todas acesas\n Am            Am7M  Am7\nParaísos artificiais\n                 Am6\nE se você saísse à francesa\nDm7                  F/G     G7\nEu viajaria muito mais muito mais\nF\nSe eu te peço para ficar ou não\nC                   C7\nMeu amor eu lhe juro\nF\nQue não quero deixá-lo na mão\n   C                    C7\nE nem sozinho no escuro\n         D7\nMas os momentos felizes\n         D7\nNão estão escondidos\n\n G               G7\nNem no passado e nem no futuro",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":144,
@@ -1724,9 +1868,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Chico Cesar",
-      "conteudo":"",
+      "conteudo":"[Intro] B  G°  G#m7(11)  F°\n        E9  F°  F#11\n        B  G°  G#m7(11)  F°\n        E9  F°  F#7(4/9)  F#11\n\n[Primeira Parte]\n\nB                   G°\n  Quando não tinha nada\n        G#m7(11)\nEu quis\n                   F°             E9\nQuando tudo era ausência, esperei\n                        F°\nQuando tive frio, tremi\n                         F#11\nQuando tive coragem, liguei\n\nB                G°         G#m7(11)\n  Quando chegou carta, abri\n              F°           E9\nQuando ouvi Prince, dancei\n                               F°\nQuando o olho brilhou, entendi\n                     F#11\nQuando criei asas, voei\n\nB             G°           G#m7(11)\n  Quando me chamou, eu vim\n                F°            E9\nQuando dei por mim, tava aqui\n                           F°\nQuando lhe achei, me perdi\n             G°      F#11  B\nQuando vi você, me apai_xonei\n\n[Refrão]\n\nG°            G#m7(11)  F°\n   Amarrara dzaia    soiê\n  E9\nDzaia, dzaia\n F°                F#11\nAí, iii, iinga dunrã\n\nB  G°            G#m7(11)  F°\nÔ,    amarrara dzaia    soiê\n  E9\nDzaia, dzaia\n F°                F#11\nAí, iii, iinga dunrã\n\n[Segunda Parte]\n\nB                   G°\n  Quando não tinha nada\n        G#m7(11)\nEu quis\n                   F°             E9\nQuando tudo era ausência, esperei\n                        F°\nQuando tive frio, tremi\n                         F#11\nQuando tive coragem, liguei\n\nB                G°         G#m7(11)\n  Quando chegou carta, abri\n                   F°        E9\nQuando ouvi Salif Keita, dancei\n                               F°\nQuando o olho brilhou, entendi\n                     F#11\nQuando criei asas, voei\n\nB             G°           G#m7(11)\n  Quando me chamou, eu vim\n                F°            E9\nQuando dei por mim, tava aqui\n                           F°\nQuando lhe achei, me perdi\n             G°      F#11  B\nQuando vi você, me apai_xonei\n\n[Refrão]\n\nG°            G#m7(11)  F°\n   Amarrara dzaia    soiê\n  E9\nDzaia, dzaia\n F°                F#11\nAí, iii, iinga dunrã\n\nB  G°            G#m7(11)  F°\nÔ,    amarrara dzaia    soiê\n  E9\nDzaia, dzaia\n F°                F#11\nAí, iii, iinga dunrã\n\n[Terceira Parte]\n\nB             G°           G#m7(11)\n  Quando me chamou, eu vim\n                F°            E9\nQuando dei por mim, tava aqui\n                           F°\nQuando lhe achei, me perdi\n             G°      F#11  B\nQuando vi você, me apai_xonei\n\n[Refrão Final]\n\nG°            G#m7(11)  F°\n   Amarrara dzaia    soiê\n  E9\nDzaia, dzaia\n F°                F#11\nAí, iii, iinga dunrã\n\nB  G°            G#m7(11)  F°\nÔ,    amarrara dzaia    soiê\n  E9\nDzaia, dzaia\n F°                F#11\nAí, iii, iinga dunrã\n\nB  G°            G#m7(11)  F°\nÔ,    amarrara dzaia    soiê\n  E9\nDzaia, dzaia\n F°                F#11\nAí, iii, iinga dunrã\nB  G°            G#m7(11)  F°\nÔ,    amarrara dzaia    soiê\n  E9\nDzaia, dzaia",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":145,
@@ -1736,9 +1881,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Zé Ramalho",
-      "conteudo":"",
+      "conteudo":"[Intro] D  D6  D7M\n        Em7(9)  G  D\n        Em7(9)  G  D\n        Em7(9)  G  D\n        Em7(9)  G  D\n\n[Primeira Parte]\n\n    D\nUm velho cruza a soleira, de botas longas\n\nDe barbas longas de ouro\n\nO brilho do seu colar\n\nG/B           A7/C#         D4(6)\n    Na laje fria onde coarava\n       A7/C#        D\nSua camisa e seu alforje de caçador\n\n[Refrão 1]\n\nEm                      G         D\n   Oh, meu velho e invisível, Avôhai\nEm                        G         D\n   Oh, meu velho e indivisível, Avôhai\n\n[Segunda Parte]\n\n                     Am           G\nNeblina turva e brilhante em meu cérebro\n  Am         D\nCoágulos de sol\n             Am              G\nAmanita matutina que transparente\n    Am            D\nCortina ao meu redor\nEm                            G\n   Se eu disser que é meio sabido\n                     D\nVocê diz que é bem pior\nEm                        G\n   Mas, e pior do que planeta\n                     D\nQuando perde o girassol\n\n[Pré-Refrão]\n\nA                   G\n  É o terço de brilhante\n       Bm            A\nNos dedos de minha avó\n                                 G\nE nunca mais eu tive medo da porteira\n                     Bm\nNem também da companheira\n                  A\nQue nunca dormia só\n\n[Refrão 2]\n\nEm  G     D\n      Avôhai\nEm  G     D\n      Avôhai\nEm  G     D\n      Avôhai\n\n[Terceira Parte]\n\n    D\nO brejo cruza a poeira, de fato existe\n\nUm tom mais leve na palidez desse pessoal\n\nG/B          A7/C#\n    Pares de olhos\n           D4(6)    A7/C#\nTão profundos que amargam\n        D\nAs pessoas que fitar\n\n[Refrão 3]\n\nEm                    G\n   Mas que bebem sua vida\n                     D\nsua alma na altura que mandar\nEm                     G\n   São os olhos são as asas\n               D\nCabelos de avôhai\n\n[Quarta Parte]\n\n                  Am           G\nNa pedra de turmalina e no terreiro\n     Am           D\nDa usina eu me criei\n               Am           G\nVoava de madrugada e na cratera\n      Am           D\nCondenada eu me calei\n\nEm                           G\n   E se eu calei foi de tristeza\n                  D\nVocê cala por calar\nEm                 G\n   E calado vai ficando\n                      D\nSó fala quando eu mandar\n\n[Pré-Refrão]\n\nA                    G\n  Rebuscando a consciência\n       Bm       A\nCom medo de viajar\n                           G\nAté o meio da cabeça do cometa\n                 Bm\nGirando na carrapeta\n                   A\nNo jogo de improvisar\n\nEntrecortando eu sigo\n                G\nDentro a linha reta\n                    Bm\nEu tenho a palavra certa\n                       A\nPra \"dotor\" num \"reclamá\"\n\n[Refrão Final]\nEm  G     D\n      Avôhai\nEm  G     D\n      Avôhai\nEm  G     D\n      Avôhai\nEm  G     D\n      Avôhai",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":146,
@@ -1748,9 +1894,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Cifra",
       "interprete":"Djavan",
-      "conteudo":"",
+      "conteudo":"[Intro] Dm7  Bb7M  Dm7  Bb7M  Dm7\n\n[Primeira Parte]\n\n           Bb7M\nMeu ar de dominador\n         G7               Dm7\nDizia  que eu ia ser seu dono\n\nE nessa eu dancei!\n        Bb7M\nHoje no universo\n           G7                      Dm7\nNada que brilha cega mais que seu nome\n\n[Segunda Parte]\n\n                 Dm7\nFiquei mudo ao lhe conhecer\n\nO que vi foi demais, vazou\n                  Bb7M\nPor toda a selva do meu ser\n           G7\nNada ficou intacto\n                Dm7\nNa fronteira de um oásis\n\nMeu coração em paz, se abalou\n              Bb7M\nÉ surpresa demais  que trazes\n                  G7\nAinda bem que eu sou Flamengo\n                  Dm7\nMesmo quando ele não vai bem\n\nAlgo me diz em rubro-negro\n                  Bb7M\nQue o sofrimento leva além\n             G7\nNão existe amor sem medo\n     Dm7\nBoa noite!\n\n[Pré-Refrão]\n\n               Bb7M\nQuem não tem pra quem se dar\n      G7            Dm7\nO dia é igual a noite\n         Bb7M\nTempo parado no ar, há dias\nG7                    Dm7\n   Calor, insônia, oh!    noite\n          Bb7M\nQuem ama vive a sonhar de dia\nG7            Dm7\n   Voar é do homem\n          Bb7M\nVida foi feita pra estar em dia\nG7                                Dm7\n   Com a fome, com a fome, com a fome\n\n[Refrão]\n\n Gm7(9)                       A7(5+)\nSe vens lá das alturas com agruras ou paz\nBb7M             A7(5+)\nOh!  Meu bem, serei seu guia na terra\n     Gm7(9)                  A7(5+)\nNa guerra ou no sossego sua beleza é o cais\n            Bb7M\nE eu sou o homem\n              C7\nQue pode lhe dar além do calor, fidelidade\n\nDm7\n    Minha vida por inteiro eu lhe dou\n\nMinha vida por inteiro eu lhe dou\nBb7M                                   G7\n     Minha vida por inteiro eu lhe dou\nDm7\n    Minha vida por inteiro eu lhe dou\n\nMinha vida por inteiro eu lhe dou\nBb7M                                   G7\n     Minha vida por inteiro eu lhe dou\n[Segunda Parte]\n\n                 Dm7\nFiquei mudo ao lhe conhecer\n\nO que vi foi demais, vazou\n                  Bb7M\nPor toda a selva do meu ser\n           G7\nNada ficou intacto\n                Dm7\nNa fronteira de um oásis\n\nMeu coração em paz, se abalou\n              Bb7M\nÉ surpresa demais  que trazes\n                  G7\nAinda bem que eu sou Flamengo\n                  Dm7\nMesmo quando ele não vai bem\n\nAlgo me diz em rubro-negro\n                  Bb7M\nQue o sofrimento leva além\n             G7\nNão existe amor sem medo\n     Dm7\nBoa noite!\n\n[Pré-Refrão]\n\n               Bb7M\nQuem não tem pra quem se dar\n      G7            Dm7\nO dia é igual a noite\n         Bb7M\nTempo parado no ar, há dias\nG7                    Dm7\n   Calor, insônia, oh!    noite\n          Bb7M\nQuem ama vive a sonhar de dia\nG7            Dm7\n   Voar é do homem\n          Bb7M\nVida foi feita pra estar em dia\nG7                                Dm7\n   Com a fome, com a fome, com a fome\n[Refrão]\n\n Gm7(9)                       A7(5+)\nSe vens lá das alturas com agruras ou paz\nBb7M             A7(5+)\nOh!  Meu bem, serei seu guia na terra\n     Gm7(9)                  A7(5+)\nNa guerra ou no sossego sua beleza é o cais\n            Bb7M\nE eu sou o homem\n              C7\nQue pode lhe dar além do calor, fidelidade\n\nDm7\n    Minha vida por inteiro eu lhe dou\n\nMinha vida por inteiro eu lhe dou\nBb7M                                   G7\n     Minha vida por inteiro eu lhe dou\nDm7\n    Minha vida por inteiro eu lhe dou\n\nMinha vida por inteiro eu lhe dou\nBb7M                                   G7\n     Minha vida por inteiro eu lhe dou\n\nDm7\n    Minha vida por inteiro eu lhe dou\n\nMinha vida por inteiro eu lhe dou\nBb7M                                   G7\n     Minha vida por inteiro eu lhe dou\nDm7\n    Minha vida por inteiro eu lhe dou\n\nMinha vida por inteiro eu lhe dou\nBb7M                                   G7  Dm7\n     Minha vida por inteiro eu lhe dou",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":147,
@@ -1760,9 +1907,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Milton Nascimento",
-      "conteudo":"",
+      "conteudo":"Intro: C7+/D\n\nC7+      Bm7           Am7           C/D\nNoite chegou outra vez, de novo na esquina\n             C7+         Bm7\nOs homens estão todos se acham mortais\nAm7        C/D          Dm7/5-\nDividem a noite, a lua e até solidão\n               C7+                    C7+/9\nNeste clube, a gente sozinha se vê pela última vez\n             C/D\nÀ espera do dia, naquela calçada\n                      C7+          Bm7\nFugindo pra outro lugar   perto da noite estou\nAm7       C/D\nO rumo encontro nas pedras\n   C7+        Bm7          Am7\nEncontro de vez um grande país\n             C/D                      Dm7/5-\nEu espero, espero do fundo da noite chegar\n              C7+\nMas agora eu quero tomar suas mãos\n      C7+/9\nVou buscá-la aonde for\n               C/D\nVenha até a esquina\n\nVocê não conhece o futuro\n                      C7+\nQue  tenho nas mãos\n         F/G             C7+/9      F/G\nAgora as portas vão todas se fechar\nC7+          F/G          C7+/9  Bm7/F#\nNo claro do dia, o novo encontrarei\nC7+     Bm7\nE no curral D'El Rey\nAm7        C/D               C7+\nJanelas se abram ao negro do mundo lunar\n Bm7          Am7\nMas eu não me acho perdido\n   C/D               Dm7/5-\nDo fundo da noite partiu minha voz\n             C7+\nJá é hora do corpo vencer a manhã\n     C7+/9                    C/D\nOutro dia já vem e a vida se cansa na esquina\n                                 C7+/D\nFugindo, fugindo pra outro lugar",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":148,
@@ -1772,9 +1920,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Elis Regina",
-      "conteudo":"",
+      "conteudo":"[Primeira Parte]\n\n   D7M\n\n   D7M\n\n                                 Bm\nNão quero lhe falar meu grande amor\nEm\n   Das coisas que aprendi nos discos\nA               A/B           A/C#\n  Quero lhe contar como eu vivi\n           D7M\nE tudo que aconteceu comigo\n   Bm\nViver é melhor que sonhar\n      Em\nE eu sei que o amor é uma coisa boa\nA             A/B              A/C#\n  Mas também sei que qualquer canto\n\nÉ menor do que a vida\n         D7M\nDe qualquer pessoa\n\n[Segunda Parte]\n   D   D7M    D7       G7M\n\n   D7M           A7(4)     A7\n\n   G7M\n\n    D        D7M      D7\nPor isso cuidado meu bem\n                 G7M\nHá perigo na esquina\nA          A/B         A/C#\n  Eles venceram e o sinal\n                     D7M\nEstá fechado pra nós\n                 A7(4)  A7\nQue somos jovens\n D        D/F#      D7/A\nPara abraçar seu irmão\n      D7   G7M\nE beijar sua menina na rua\nA           A/B        A/C#\n  É que se fez o seu braço\n              D\nO seu lábio e a sua voz\n\n[Terceira Parte]\n\n            G7         C7       D7\nVocê me pergunta pela minha paixão\n       B7            E7\nDigo que estou encantada\n         A7        D7\nCom uma nova invenção\n          D/F#        G7\nEu vou ficar nesta cidade\n\n            C7            D7\nNão vou voltar pro sertão\n           B7           E7\nPois vejo vir vindo no vento\n             A7          D7\nO cheiro de nova estação\n          D/F#      G        E/G#\nEu sinto tudo na ferida viva\n        A7(4)  A7\nDo meu coração\n\n[Quarta parte]\n\n        D        D/F#       G7M  G6\nJá faz tempo eu vi você na rua\n           D      D/F#        G7M    G6\nCabelo ao vento, gente jovem reunida\n      D              D/F#\nNa parede da memória\n      G   E/G#       A7(4)         A7\nEssa lembrança é o quadro que dói mais\n\n       D5\nMinha dor é perceber que\n    G5\nApesar de termos feito\n D5         G5\nTudo que fizemos\n       D5             F#5\nAinda somos os mesmos\n     G5   G#5  A5\nE vivemos\n       D5             D/F#\nAinda somos os mesmos\n     G     E/G#        A7(4)  A7\nE vivemos como nossos pais\n\n[Quinta Parte]\n\n       D       D/F#         G7M   G6\nNossos ídolos ainda são os mesmos\n         D       D/F#        G7M  G6\nE as aparências não enganam não\n      D              D/F#\nVocê diz que depois deles\n G    E/G#    A7(4)       A7\nNão apareceu mais ninguém\n\n      D5\nVocê pode até dizer\n               G5\nQue eu tô por fora\n                      D5      G5\nOu então que eu tô inventando\n         D5              F#5\nMas é você que ama o passado\n           G5  G#5  A5\nE que não vê\n     D5              D/F#\nÉ você que ama o passado\n           G        E/G#        A7(4)  A7\nE que não vê que o novo sempre vem\n\n[Sexta parte]\n\n         D        D/F#          G7M\nHoje eu sei que quem me deu a ideia\n        G6        D        D/F#  G7M  G6\nDe uma nova consciência e ju_ventude\n       D\nTá em casa\n     D/F#     G\nGuardado por Deus\n E/G#     A7(4)    A7\nContando vil metal\n\n       D5\nMinha dor é perceber\n        G5\nQue apesar de termos feito\n D5                     G5\nTudo, tudo, tudo que fizemos\n           D5             F#5\nNós ainda somos os mesmos\n     G5   G#5\nE vivemos\n    A5     D5             F#5\nNós ainda somos os mesmos\n     G5   G#5\nE vivemos\nA5     D        D/F#\nAinda somos os mesmos\n     G          A7     G  D/F#  Em  D\nE vivemos como nossos pa____________is",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":149,
@@ -1784,9 +1933,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Cazuza",
-      "conteudo":"",
+      "conteudo":"[(intro ]2x) A5(9) F#m7 D5(9) A5(9)\n\n(primeira parte)\nA5(9)\nPra que mentir\n                A\nFingir que perdoou\n    D5(9)                   F#m7\nTentar ficar amigos sem rancor\n  D5(9)      E\nA emoção acabou\nD5(9)            E\nQue coincidência é o amor\nD5(9)                        F7M\nA nossa música nunca mais tocou\nA5(9)                       A\nPra que usar de tanta educação\n     D5(9)                   F#m7\nPra destilar terceiras intenções\n    D5(9)          E\nDesperdiçando meu mel\nD5(9)          E\nDevagarzinho flor em flor\nD5(9)\nEntre os meus inimigos,\n        F7M\nBeija-flor\n\n(segunda parte)\nC                           E\n  Eu protegi teu nome por amor\nF7M                      A\n  Em um codinome beija-flor\nC                          E\nNão responda nunca   meu amor, nunca!\n      F7M                      A\nPra qualquer um na rua beija-flor\n\n(terceira parte)\nF7M              Em/F\nQue só eu que podia\nF7M                    Em/F\nDentro da tua orelha fria\n   F7M                Em/F    A\nDizer segredos de liquidificador\n   F7M            Em/F\nVocê sonhava acordada\nF7M                  Em/F\n Um jeito de não sentir dor\nF7M\n  Prendia o choro\n     Em/F           A\nE aguava o bom do amor.\n     F7M\nPrendia o choro\n                    A5(9) F#m7 D5(9) A5(9)\nE aguava o bom do amor.",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":150,
@@ -1796,9 +1946,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Tim Maia",
-      "conteudo":"",
+      "conteudo":"Intro: (Abm7 Db7)\n\n Abm7                Db7\n     Uma luz azul me guia\n          Abm7                     Db7\n  Com a firmeza e os lampejos do farol\n Abm7                   Db7\n     E os recifes lá de cima\n     Abm7                     Db7\n  Me avisam dos perigos de chegar\n Abm7                    Db7\n     Angra dos Reis e Ipanema\n    Abm7          Db7\n  Iracema, Itamaracá\n Abm7                    Db7\n     Porto Seguro, São Vicente\n          Abm7                Db7\n  Braços abertos sempre a esperar\n\n[Refrão]               Ebm7   Ab7\n  Pois bem cheguei\n                       Dbm\n  Quero ficar bem à vontade\n        Gb            Ebm7  Ab7\n  Na verdade eu sou assim\n                       Dbm\n  Descobridor dos sete mares\n      Gb           (Abm7 Db7)\n  Navegar eu quero\n\n Abm7              Db7\n     Uma lua me ilumina\n          Abm7                    Db7\n  Com a clareza e o brilho do cristal\n Abm7                         Db7\n     Transando as cores desta vida\n          Abm7                  Db7\n  Vou colorindo a alegria de chegar\n Abm7               Db7\n     Boa viagem, Ibatuba\n         Abm7                Db7\n  Duas Maria, Leme e Guarujá\n Abm7                      Db7\n     Praia Vermelha, Ilhabela\n          Abm7                Db7\n  Braços abertos sempre a esperar  ...refrão",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":151,
@@ -1810,7 +1961,8 @@ const MUSICA =
       "interprete":"Catedral",
       "conteudo":"",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":152,
@@ -1820,9 +1972,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Vander Lee",
-      "conteudo":"",
+      "conteudo":"[Intro] Gm7(11)  Eb/G  F/A\n\n     Gm7(11)                 Eb/G\nMeus olhos te viram triste olhando pro infinito\n   Bb9            D7           Gm7(11)\nTentando ouvir o som do próprio grito\n                                 Eb/G\nE o louco que ainda me resta só quis te levar pra festa\n  Bb9              D7           Gm7(11)  Eb/G  F/A\nVocê me amou de um jeito tão aflito\nBb9                                F9\nQue queria poder te dizer sem palavras\n                                     Eb9\nEu queria poder te cantar sem canções\n                                    Bb9\nEu queria viver morrendo em sua teia\n              Bb7                Eb7\nSeu sangue correndo em minha veia\n              E°               D7  D7(4)  D7\nSeu cheiro morando em meus pulmões\n\nBb9                             F9\nCada dia que passo sem sua presença\n                                    Eb9\nSou um presidiário cumprindo sentença\n\n                                 Bb9\nSou um velho diário perdido na areia\n          Bb7          Eb7\nEsperando que você me leia\n             E°               D7\nSou pista vazia esperando aviões\n\nBb9                Bb7        Eb7\nSou o lamento no canto da sereia\n                  E°              D7\n Esperando o naufrágio das embarcações",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":153,
@@ -1832,9 +1985,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Dominguinhos",
-      "conteudo":"",
+      "conteudo":"[Intro] A  E  B7(9)  E\n        A  E  B7(9)  E\n        A  E  B7(9)  E\n        A  E  B7(9)  E  B7\n\n[Primeira Parte]\n\n     E              C#m7  G#m7\nQue falta eu sinto de um bem\n     F#m7        B7(9)  E  B7(9)\nQue falta me faz um  xodó\n     E           C#m7      G#m7\nMas como eu não tenho ninguém\n    F#m7          B7(9)   E\nEu levo a vida assim tão só\n\n[Pré-Refrão]\n\n        Bm       E7\nEu só quero um amor\n      Bm            F#7\nQue acabe o meu sofrer\n\n[Refrão]\n\n      C#m7   F#7\nUm xodó pra mim\n        C#m7    F#7\nDo meu jeito assim\n      A  E/G#  F#m7  B7(9)  E\nQue alegre o  meu   vi_____ver\n\n( A  E  B7(9)  E )\n( A  E  B7(9)  E  B7 )\n\n[Primeira Parte]\n\n     E              C#m7  G#m7\nQue falta eu sinto de um bem\n     F#m7        B7(9)  E  B7(9)\nQue falta me faz um  xodó\n     E           C#m7      G#m7\nMas como eu não tenho ninguém\n    F#m7          B7(9)   E\nEu levo a vida assim tão só\n\n[Pré-Refrão]\n\n        Bm       E7\nEu só quero um amor\n      Bm            F#7\nQue acabe o meu sofrer\n\n[Refrão]\n\n      C#m7   F#7\nUm xodó pra mim\n        C#m7    F#7\nDo meu jeito assim\n      A  E/G#  F#m7  B7(9)  E\nQue alegre o  meu   vi_____ver\n\n( A  E  B7(9)  E )\n( A  E  B7(9)  E  B7 )\n\n[Pré-Refrão]\n\n        Bm       E7\nEu só quero um amor\n      Bm            F#7\nQue acabe o meu sofrer\n\n[Refrão]\n\n      C#m7   F#7\nUm xodó pra mim\n        C#m7    F#7\nDo meu jeito assim\n      A  E/G#  F#m7  B7(9)  E\nQue alegre o  meu   vi_____ver\n\n[Final] A  E  B7(9)  E\n        A  E  B7(9)  E\n        A  E  B7(9)  E\n        A  E  B7(9)  E",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":154,
@@ -1844,9 +1998,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Djavan",
-      "conteudo":"",
+      "conteudo":"[Intro] G7M  E7(9+)  A7(9)  D7(9)\n        G7M  E7(9+)  A7(9)  D7(9)\n\n[Primeira Parte]\n\nG7M                 E7(9+)\n    Eu quero ver você\n               A7(9)\nMandar  na razão\n                          D7(9)\nPra mim não é qualquer notícia\n                  G7M\nQue abala um coração\n                   E7(9+)\n    Eu quero ver você\n               A7(9)\nMandar  na razão\n                          D7(9)\nPra mim não é qualquer notícia\n                  G7M\nQue abala um coração\n                   E7(9+)\n    Eu quero ver você\n               A7(9)\nMandar  na razão\n                          D7(9)\nPra mim não é qualquer notícia\n                  G7M\nQue abala um coração\n\n[Segunda Parte]\n\nG7M               E7(9+)\n  Se toda hora é hora\n        A7(9)\nDe dar decisão\n            D7(9)\nEu falo ago_______ra\nG7M\n    No fundo eu julgo o\n E7(9+)              A7(9)\nMundo um fato consumado\n         D7(9)\nE vou embo____ra\nG7M                   E7(9+)\n    Não quero mais de mais a mais\n          A7(9)\nMe aprofundar nessa\n      D7(9)\nHistó_______ria\nG7M                   E7(9+)\n    Arreio os meus anseios\n              Am7(9)  Am7/G\nPerco o veio e  vi-vo  de\n  F#m7(5-)   B7(9-)\nMemó__________ria\n\n[Terceira Parte]\n\n     E7M       F#m7      G#m7\nEu   quero é viver   em paz\n      C#m7            F#7\nPor favor  me beije a bo_____ca\n     B7(9)\nQue lou______ca\n     G#m7   C#m7   F#7  B7(9)\nQue lou_____ca____a_____a\n\n   E7M       F#m7      G#m7\nEu   quero é viver   em paz\n      C#m7            F#7\nPor favor  me beije a bo_____ca\n     B7(9)\nQue lou______ca\n     G#m7   C#m7  Am7  D7(9)\nQue lou_____ca____a_____a\n\n G7M  E7(9+)  A7(9)  D7(9)\n G7M  E7(9+)  A7(9)  D7(9)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":155,
@@ -1856,9 +2011,10 @@ const MUSICA =
       "tipo":"Calma",
       "conhecimento":"Cifra",
       "interprete":"Cazuza",
-      "conteudo":"",
+      "conteudo":"[Intro] B7M  A7M\n\n   B7M\n\n   A7M\n\n[Primeira Parte]\n\n    B7M\nTe pego na escola e encho tua bola\n     A7M\nCom todo meu amor\n    B7M\nTe levo pra festa e testo teu sexo\n    A7M\nCom ar de professor\n\n         G7M\nFaço promessas malucas tão curtas\n                 C7M\nQuanto um sonho bom\n            G7M\nSe eu te escondo a verdade, baby\n               C7M\nÉ pra te proteger da solidão\n\n[Refrão]\n\n     B7M\nFaz parte do meu show\n     G7M                     B7M  E7M\nFaz parte do meu show, meu amor\n\n[Segunda Parte]\n\n    B7M\nConfundo as tuas coxas com as de outras moças\n    A7M\nTe mostro toda a dor\n    B7M\nTe faço um filho\n                       A7M\nTe dou outra vida pra te mostrar quem sou\n\n         G7M                            C7M\nVago na lua deserta das pedras do Arpoador\n       G7M\nDigo alô ao inimigo\n                       C7M\nEncontro um abrigo no peito do meu traidor\n\n[Refrão]\n\n     B7M\nFaz parte do meu show\n     G7M                     B7M  E7M\nFaz parte do meu show, meu amor\n\n      B7M          D7M     C#7(4)    G7M  A7M\n[Terceira Parte]\n\n    G7M\nInvento desculpas, provoco uma briga\n C7M\nDigo que não estou\n           G7M\nVivo num clip sem nexo, um pierrot-retrocesso\n      C7M\nMeio bossa nova e rock'n roll\n\n[Refrão Final]\n\n     B7M                    G7M\nFaz parte do meu show, faz parte do meu show\n      B7M       G7M       B7M       G7M\nMeu amor, meu amor, meu amor, meu amor\n      B7M ( G7M  B7M )\nMeu amor\n G7M     A7M       B7M\nMeu amor     meu amor",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":156,
@@ -1868,9 +2024,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Seu Jorge",
-      "conteudo":"",
+      "conteudo":"[Intro] A7M  D7M(9)  A7M  D7M(9)\n        A7M  D7M(9)  A7M  D7M(9)\n\n[Primeira Parte]\n\n       A7M\nFelicidade\n   D7M(9)      A7M    D7M(9)\nÉ viver na sua companhia\n       A7M\nFelicidade\n  D7M(9)        A7M   D7M(9)\nÉ estar contigo todo dia\n       A7M\nFelicidade\n   D7M(9)         A7M     D7M(9)\nÉ sentir o cheiro dessa flor\n       A7M\nFelicidade\n   D7M(9)            A7M   D7M(9)\nÉ saber que eu tenho seu amor\n\n       A7M\nFelicidade\n   D7M(9)      A7M     D7M(9)\nÉ viver na sua companhia\n       A7M\nFelicidade\n  D7M(9)        A7M    D7M(9)\nÉ estar contigo todo dia\n       A7M\nFelicidade\n   D7M(9)         A7M     D7M(9)\nÉ sentir o cheiro dessa flor\n       A7M\nFelicidade\n   D7M(9)            A7M   D7M(9)\nÉ saber que eu tenho seu amor\n\n[Segunda Parte]\n       F#m7(11)\nFelicidade\n               C#m7\nÉ saber de verdade\n                      Bm7\nQue a gente sente saudade\n                        G#m7(5-)  C#7(#9)\nQuando não consegue se ver\n\n       F#m7(11)\nFelicidade\n                  C#m7\nÉ acordar do seu lado\n                    Bm7\nTomar um café reforçado\n                    G#m7(5-)  C#7(#9)\nDepois sair pra correr com você\n\n       F#m7(11)\nFelicidade\n                  C#m7\nÉ poder jogar um pano\n                     Bm7\nColar no show do Caetano\n                      G#m7(5-)  C#7(#9)\nCantar 'Odara' até o dia raiar\n\n       F#m7(11)\nFelicidade\n                C#m7\nÉ num fim de semana\n                    D7M\nCurtir uma praia bacana\n                      E7(4/9)\nUm pôr do sol de arrasar\n\n[Primeira Parte]\n\n       A7M\nFelicidade\n   D7M(9)      A7M    D7M(9)\nÉ viver na sua companhia\n       A7M\nFelicidade\n  D7M(9)        A7M   D7M(9)\nÉ estar contigo todo dia\n       A7M\nFelicidade\n   D7M(9)         A7M     D7M(9)\nÉ sentir o cheiro dessa flor\n       A7M\nFelicidade\n   D7M(9)            A7M  D7M(9)\nÉ saber que eu tenho seu amor\n\n       A7M\nFelicidade\n   D7M(9)      A7M    D7M(9)\nÉ viver na sua companhia\n       A7M\nFelicidade\n  D7M(9)        A7M   D7M(9)\nÉ estar contigo todo dia\n       A7M\nFelicidade\n   D7M(9)         A7M     D7M\nÉ sentir o cheiro dessa flor\n       A7M\nFelicidade\n   D7M(9)            A7M   D7M(9)\nÉ saber que eu tenho seu amor\n\n[Segunda Parte]\n\n       F#m7(11)\nFelicidade\n               C#m7\nÉ saber de verdade\n                      Bm7\nQue a gente sente saudade\n                        G#m7(5-)  C#7(#9)\nQuando não consegue se ver\n\n       F#m7(11)\nFelicidade\n                  C#m7\nÉ acordar do seu lado\n                    Bm7\nTomar um café reforçado\n                    G#m7(5-)  C#7(#9)\nDepois sair pra correr com você\n       F#m7(11)\nFelicidade\n                  C#m7\nÉ poder jogar um pano\n                     Bm7\nColar no show do Caetano\n                      G#m7(5-)  C#7(#9)\nCantar 'Odara' até o dia raiar\n\n       F#m7(11)\nFelicidade\n                C#m7\nÉ num fim de semana\n                    D7M\nCurtir uma praia bacana\n                      E7(4/9)\nUm pôr do sol de arrasar\n\n[Primeira Parte]\n\n       A7M\nFelicidade\n   D7M(9)      A7M    D7M(9)\nÉ viver na sua companhia\n       A7M\nFelicidade\n  D7M(9)        A7M   D7M(9)\nÉ estar contigo todo dia\n       A7M\nFelicidade\n   D7M(9)         A7M     D7M(9)\nÉ sentir o cheiro dessa flor\n       A7M\nFelicidade\n   D7M(9)            A7M  D7M(9)\nÉ saber que eu tenho seu amor\n\n          A7M\nFelicidade\n   D7M(9)      A7M    D7M(9)\nÉ viver na sua companhia\n       A7M\nFelicidade\n  D7M(9)        A7M    D7M(9)\nÉ estar contigo todo dia\n       A7M\nFelicidade\n   D7M(9)         A7M     D7M(9)\nÉ sentir o cheiro dessa flor\n       A7M\nFelicidade\n   D7M(9)            A7M   D7M(9)\nÉ saber que eu tenho seu amor\n\n[Final] A7M  D7M(9)  A7M  D7M(9)\n        A7M  D7M(9)  A7M  D7M(9)  A7M",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":157,
@@ -1880,9 +2037,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Claudinho & Buchecha",
-      "conteudo":"",
+      "conteudo":"Intro: (Vocalização) E\n\n E              G#m\nAvião sem asa, fogueira sem brasa\n    A             B7\nSou eu assim sem você\n  E              G#m\nFutebol sem bola. Piu-Piu sem Frajola\n     A            B7\nSou eu assim sem você\n\n     A                       B7\nPor que é que tem que ser assim?\n      G#               C#m\nSe o meu desejo não tem fim\n        F#m\nEu te quero a todo instante\n    A\nNem mil alto-falantes\nB                   B7\nVão poder falar por mim\n  E\nAmor sem beijinho,\n  G#m\nBuchecha sem Claudinho\n     A           B7\nSou eu assim sem você\nE                   G#m\nCirco sem palhaço, namoro sem abraço\n    A             B7\nSou eu assim sem você\n   A                    B7\nTo louco pra te ver chegar\n   G#                 C#m\nTo louco pra te ter nas mãos\n   F#m                 A\nDeitar no teu abraço, retomar o pedaço\n    B                 B7\nQue falta no meu coração\n       C#m             G#m\nEu não existo longe de você\n        A                  E     G#m\nE a solidão é o meu pior castigo\n            C#m                G#m\nEu conto as horas pra poder te ver\n         A               B7\nMas o relógio tá de mal comigo\n       C#m             G#m\nEu não existo longe de você\n        A                  E     G#m\nE a solidão é o meu pior castigo\n            C#m                G#m\nEu conto as horas pra poder te ver\n         A               B7         E   G#m   B    E  A B7\nMas o relógio tá de mal comigo, por que?...poooor que...\n   E                G#m\nNeném sem chupeta, Romeu sem Julieta\n    A              B7\nSou eu assim sem você\nE                  G#m\nCarro sem estrada, queijo sem goiabada\n   A               B7\nSou eu assim sem você\n\n     A                       B7\nPor que é que tem que ser assim?\n      G#               C#m\nSe o meu desejo não tem fim\n        F#m\nEu te quero a todo instante\n    A\nNem mil alto-falantes\nB                   B7\nVão poder falar por mim\n       C#m             G#m\nEu não existo longe de você\n        A                  E     G#m\nE a solidão é o meu pior castigo\n            C#m                G#m\nEu conto as horas pra poder te ver\n         A               B7\nMas o relógio tá de mal comigo\n       C#m             G#m\nEu não existo longe de você\n        A                  E     G#m\nE a solidão é o meu pior castigo\n            C#m                G#m\nEu conto as horas pra poder te ver\n         A               B7         E   G#m   B    E  A B7\nMas o relógio tá de mal comigo, por que?...poooor que...",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":158,
@@ -1892,9 +2050,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Tom Jobim e Vinicius de Moraes",
-      "conteudo":"",
+      "conteudo":"F7M                                     G7/6\nOlha que coisa mais linda, mais cheia de graça\n          G7/5+              Gm7\nÉ ela a menina que vem e que passa\n            C7/9-               F7M   Dm7/9+   Gm7   C7/9+\nNum doce balanço, caminho do mar\nF7M                                 G7/6\nMoça do corpo dourado, do sol de Ipanema\n           G7/5+                 Gm7\nO seu balançado é mais que um poema\n               C7/9-                F7M\nÉ a coisa mais linda que eu já vi passar\nF#7M                    B7/9\nAh, por que estou tão sozinho?\nA7M                    D7/9\nAh, por que tudo é tão triste?\nBb7M            Eb7/9\nAh, a beleza que existe\n    Am7               D7/9-\nA beleza que não é só minha\nGm7                  C7/9-\nQue também passa sozinha\nF7M                                G7/6\nAh, se ela soubesse que quando ela passa\n           G7/5+               Gm7\nO mundo sorrindo se enche de graça\n           C7/9-                 F7M    F#7+\nE fica mais lindo por causa do amor\n               F7M\nPor causa do amor",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":159,
@@ -1904,9 +2063,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Zé Ramalho",
-      "conteudo":"",
+      "conteudo":"[Intro] F#m7(9)  C#m7  Bm7  C#7\n\n(Violão 1)\n\n(Violão 2)\n\n[Primeira Parte]\n\n F#m7(9)\nBaby\n                                   C#m7\nDê-me seu dinheiro que eu quero viver\n                                  Bm7\nDê-me seu relógio que eu quero saber\n                                  C#7\nQuanto tempo falta para lhe esquecer\n                                  F#m7(9)\nQuanto vale um homem para amar você\n\n                             C#m7\nMinha profissão é suja e vulgar\n                               Bm7\nQuero um pagamento para me deitar\n                                  C#7\nE junto com você estrangular meu riso\n                                F#m7(9)\nDê-me seu amor que dele não preciso\n\nC#m7\nOh, oh\nBm7      C#7\nOh, oh\n\n[Segunda Parte]\n\n F#m7(9)\nBaby\n                          C#m7\nNossa relação acaba-se assim\n                                  Bm7\nComo um caramelo que chega-se ao fim\n                              C#7\nNa boca vermelha de uma dama louca\n                                F#m7(9)\nPague meu dinheiro e vista sua roupa\n\n                                  C#m7\nDeixe a porta aberta quando for saindo\n                                Bm7\nVocê vai chorando e eu fico sorrindo\n                                C#7\nConte pras amigas que tudo foi mal\n                             F#m7(9)\nNada me preocupa de um marginal\n\nC#m7\nOh, oh\nBm7    C#7\nOh, oh\n\n(Violão 1)\n\n(Violão 2)\n\n[Segunda Parte]\n\n F#m7(9)\nBaby\n                          C#m7\nNossa relação acaba-se assim\n                                  Bm7\nComo um caramelo que chega-se ao fim\n                              C#7\nNa boca vermelha de uma dama louca\n                                F#m7(9)\nPague meu dinheiro e vista sua roupa\n\n                                  C#m7\nDeixe a porta aberta quando for saindo\n                                Bm7\nVocê vai chorando e eu fico sorrindo\n                                C#7\nConte pras amigas que tudo foi mal\n                             F#m7(9)\nNada me preocupa de um marginal\n\nC#m7\nOh, oh\nBm7     C#7\nOh, oh\n\n[Final]\n\n F#m7(9)\nBaby, baby, baby\n C#m7\nBaby, baby, baby\nBm7                        C#7\nOh, oh, oh, oh, oh, oh, oh\n\n F#m7(9)\nBaby, baby, baby\n C#m7\nBaby, baby, baby\nBm7                        C#7\nOh, oh, oh, oh, oh, oh, oh",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":160,
@@ -1916,9 +2076,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Leoni",
-      "conteudo":"",
+      "conteudo":"Seus olhos e seus olhares\nMilhares de tentações\nMeninas são tão mulheres\nSeus truques e confusões\n\nSe espalham pelos pelos, boca e cabelo\nPeitos e poses e apelos\nMe agarram pelas pernas, certas mulheres\nComo você, me levam sempre onde querem\n\nGarotos não resistem aos seus mistérios\nGarotos nunca dizem não\nGarotos, como eu, sempre tão espertos\nPerto de uma mulher, são só garotos\nPerto de uma mulher, são só garotos\n\nSeus dentes e seus sorrisos\nMastigam meu corpo e juízo\nDevoram os meus sentidos\nE eu já não me importo comigo\n\nEntão são mãos e braços, beijos e abraços\nPele, barriga e seus laços\nSão armadilhas e eu não sei o que faço\nAqui de palhaço, seguindo seus passos\n\nGarotos não resistem aos seus mistérios\nGarotos nunca dizem não\nGarotos, como eu, sempre tão espertos\nPerto de uma mulher, são só garotos\nPerto de uma mulher, são só garotos\n\nSe espalham pelos pelos, boca e cabelo\nPeitos e poses e apelos\nMe agarram pelas pernas, certas mulheres\nComo você, me levam sempre onde querem\nGarotos não resistem aos seus mistérios\nGarotos nunca dizem não\nGarotos, como eu, sempre tão espertos\nPerto de uma mulher, são só\n\nGarotos não resistem aos seus mistérios\nGarotos nunca dizem não\nGarotos, como eu, sempre tão espertos\nPerto de uma mulher, são só garotos\n\nPerto de uma mulher, são só garotos\nPerto de uma mulher, são só garotos",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":161,
@@ -1928,9 +2089,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Tribalistas",
-      "conteudo":"",
+      "conteudo":"[Intro]\n\nAm  C   F  G\nUuuuuuh uuuuuuh\nAm  C   F  G\nUuuuuuh uuuuuuh\nAm  C   F  G\nUuuuuuh uuuuuuh\nAm  C   F  G\nUuuuuuh uuuuuuh\n\n[Primeira Parte]\n\nAm             C\n   Já sei namorar\n                  F\nJá sei beijar de língua\n        G              Am\nAgora, só me resta sonhar\n            C\nJá sei onde ir\n               F\nJá sei onde ficar\n        G\nAgora, só me falta sair\n\n[Pré-Refrão]\n\nF               G\n  Não tenho paciência\n           C\nPra televisão\n               G\nEu não sou audiência\n\nPara a solidão\n\n[Refrão]\n\nAm                C\n   Eu sou de ninguém\n                F\nEu sou de todo mundo\n        G             Am\nE todo mundo me quer bem\n               C\nEu sou de ninguém\n                F\nEu sou de todo mundo\n        G              Am\nE todo mundo é meu também\n\nAm  C   F  G\nUuuuuuh uuuuuuh\nAm  C   F  G\nUuuuuuh uuuuuuh\n\n[Segunda Parte]\n\nAm             C\n   Já sei namorar\n                 F\nJá sei chutar a bola\n        G              Am\nAgora, só me falta ganhar\n            C\nNão tenho juiz\n                F\nSe você quer a vida em jogo\n     G            F\nEu quero é ser feliz\n\n[Pré-Refrão]\n\nF               G\n  Não tenho paciência\n           C\nPra televisão\n               G\nEu não sou audiência\n\nPara a solidão\n\n[Refrão]\n\nAm                C\n   Eu sou de ninguém\n                F\nEu sou de todo mundo\n        G             Am\nE todo mundo me quer bem\n               C\nEu sou de ninguém\n                F\nEu sou de todo mundo\n        G\nE todo mundo é meu também\n\n[Terceira Parte]\n\nAm                 C\n   Tô te querendo como ninguém\nF                 G\n  Tô te querendo como Deus quiser\nAm                 C\n   Tô te querendo como eu te quero\n\nF                 G\n  Tô te querendo como se quer\nAm                 C\n   Tô te querendo como ninguém\nF                 G\n  Tô te querendo como Deus quiser\n\nAm                 C\n   Tô te querendo como eu te quero\nF                 G\n  Tô te querendo como se quer\n\n[Final]\n\nAm  C   F  G\nUuuuuuh uuuuuuh\nAm  C   F  G\nUuuuuuh uuuuuuh\nAm  C   F  G\nUuuuuuh uuuuuuh\nAm  C   F  G\nUuuuuuh uuuuuuh\n\n( Am  C  F  G )\n( Am  C  F  G )\nAm  C   F  G\nUuuuuuh uuuuuuh\nAm  C   F  G    Am\nUuuuuuh uuuuuuh",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":162,
@@ -1940,9 +2102,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Zé Ramalho",
-      "conteudo":"",
+      "conteudo":"[Intro] C  D  Em\n\n      C       D       Em\nNada vejo por esta cidade\n         C             D       Em\nQue não passe de um lugar comum\n       C      D         Em\nMas o solo é de fertilidade\n       C          D         Em\nNo jardim dos animais em jejum\n     C           D      Em\nEsperando alvorecer de novo\n\n     G           D       Am\nEsperando anoitecer pra ver\n      G         D       Am\nA clareza da oitava estrela\n     G            D    Am\nEsperando a madrugada vir\n          C           D      Em\nE eu não posso com a mão retê-la\n         G             D     Am\nE eu na passo de um rapaz comum\n        G        D       Am\nComo e corro trafego na rua\n        G       D        Am\nFui graveto no bico do anum\n         C            D      Em\nVez em quando sou dragão da lua\n      C       D               Em\nMomentânea aliení..........gena\n      C       D           Em\nA formiga em viva carne crua\n     C             D       Em\nPerecendo e naufragando o mar\n                            C        D        Em\nUê  oh.......oh.......oh..... naufragando no mar\n\n       C        D          Em\nE a papoula na terra do fogo\n        C      D          Em\nSanguessuga sedenta de calor\n      C            D     Em\nDesemboco o canto nesse jogo\n        C           D        Em\nComo a cobra se contorce de dor\n     C             D    Em\nRenegando a honra da família\n     G          D       Am\nVenerando todo ser criador\n     G             D      Am\nNo avesso de um espelho claro\n       G          D       Am\nNo chicote da barriga do boi\n      C           D    Em\nNo mugido de uma vaca mansa\n     C         D        Em\nForagido como Judas em paz\n      C         D      Em\nA pessoa que você mais ama\n       C            D       Em\nNo planeta vendo o mundo girar\n                             C         D       Em\nUê  oh.......oh.......oh..... vendo o mundo girar\n\n       C  D  Em\n\n[Final] C  D  Em\n        C  D  Em",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":163,
@@ -1952,9 +2115,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Caetano Veloso",
-      "conteudo":"",
+      "conteudo":"Intro: C  G/B  Am  G\n\nC                        G                 C  C7\nI'm wandering round and round, nowhere to go\nF                      G               C   C7\nI'm lonely in London, London is lovely so\nF                      G/F\nI cross the streets without fear\n      Em            A7\nEverybody keeps the way clear\nDm7               G                  C   C7\nI know I know no one here to say hello\nF                     G\nI know they keep the way clear\n      C                  Am\nI am lonely in London without fear\nF                        G                C\nI'm wandering round and round, nowhere to go\n          F       G                  F      G       C\nWhile my eyes go looking for flying saucers in the sky (2x)\n\nC                  G              C   C7\nOh Sunday, Monday, Autumn pass by me\nF                 G             C   C7\nAnd people hurry on so peacefully\nF                       G\nA group approaches a policeman\nC                       Am\nHe seems so pleased to please them\nF                      G              C\nIt's good at least, to live, and I agree\nF                        G\nHe seems so pleased, at least\n             C               Am\nAnd it's so good to live in peace\n     F               G              C\nAnd Sunday, Monday, years, and I agree\n\n          F       G                  F      G       C\nWhile my eyes go looking for flying saucers in the sky (2x)\n C                    G                 C   C7\nI choose no face to look at, choose no way\nF                    G             C  C7\nI just happen to be here, and it's ok\n\n   : F                              G\n   : Green grass, blue eyes, grey sky\n2x :           C                Am\n   : God bless silent pain and happiness\n   :     F              G              C\n   : I came around to say yes, and I say\n\n          F       G                  F      G       C\nBut my eyes go looking for flying saucers in the sky\n          F       G                  F      G       C\nYes my eyes go looking for flying saucers in the sky\n          F       G                  F      G       C\nWhile my eyes go looking for flying saucers in the sky\n          F       G                  F      G       C\nOh my eyes go looking for flying saucers in the sky\n          F       G                  F      G       C\nYes my eyes go looking for flying saucers in the sky",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":164,
@@ -1964,9 +2128,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Nando Reis",
-      "conteudo":"",
+      "conteudo":"[Intro] Am  C  D9\n        Am  C  D9\n\n[Primeira Parte]\n\n Am                       C  D9\nPonho os meus olhos em você\n      Am     C  D9\nSe você está\n Am                      C  D9\nDona dos meus olhos é você\n   Am       C  D9\nAvião no ar\n Am                      C  D9\nDia pra esses olhos sem te ver\n           Am     C  D9\nÉ como o chão do mar\n Am                     C  D9\nLiga o rádio a pilha à TV\n          F7M/C  G\nSó pra você escutar\nF7M/C                       G\n      A nova música que eu fiz agora\nF7M/C                  G\n      Lá fora a rua vazia chora\n\n( Am  C  D9 )\n( Am  C  D9 )\n\n[Segunda Parte]\n\nAm                       C     D9\nOs meus olhos vidram ao te ver\n          Am         C  D9\nSão dois fãs, um par\n Am                         C  D9\nPus nos olhos vidros pra poder\n          Am       C  D9\nMelhor te enxergar\n Am                       C  D9\nLuz nos olhos para anoitecer\n        Am        C  D9\nÉ só você se afastar\n Am                        C  D9\nPinta os lábios para escrever\n       F7M/C   G\nA tua boca em minha\nF7M/C                        G\n      Que a nossa música eu fiz agora\nF7M/C                    G\n      Lá fora a lua irradia a glória\n\n[Refrão]\n\n     Am          C   D9\nE eu    te chamo\n       Am      C  D9\nEu te peço vem\n Am                C  D9\nDiga que você me quer\n               Am         C  D9\nPorque eu te quero também\n\n( G  Am )\n\n[Terceira Parte]\n\nG\n  Passo as tardes pensando\n\nFaço as pazes tentando\n          Am\nTe telefonar\nG\n  Cartazes te procurando\n\nAeronaves seguem pousando\n                  Am\nSem você desembarcar\nF7M/C                  G\n      Pra eu te dar a mão nessa hora\nF7M/C                     G\n      Levar as malas pro Fusca lá fora\n\n[Refrão]\n\n         Am         C   D9\nE eu vou    guiando\n         Am      C  D9\nEu te espero vem\n Am                C   D9\nDiga que você me quer\n               Am         C  D9\nPorque eu te quero também\n\n        Am  C  D9\nE eu te amo\n      Am     C   D9\nE eu berro: vem!\n  Am                C  D9\nGrita que você me quer\n               Am        C  D9\nQue eu vou gritar também\n\n( Am  C  D9 )\n( Am  C  D9 )\n\n            Am   C  D9\nE eu gosto dela\n                Am  C  D9\nE ela gosta de mim\n            Am  C  D9\nE eu penso nela\n                   Am          C  D9\nSerá que isso não vai ter fim?\n\n            Am   C  D9\nE eu gosto dela\n                Am  C  D9\nE ela gosta de mim\n            Am  C  D9\nE eu penso nela\n                       Am      C  D9\nSerá que isso não vai ter fim?\n\n[Final] Am",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":165,
@@ -1976,9 +2141,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Djavan",
-      "conteudo":"",
+      "conteudo":"[Intro] Dm  C7(11)  Bb9  A4(9-)\n        Dm  C7(11)  Bb9  A4(9-)\n\n[Primeira Parte]\n\n         Dm\nUm dia frio\n                  C7(11)\nUm bom lugar prá ler um livro\n                      Bb9\nE o pensamento lá em você\n                 A4(9-)\nEu sem você não vivo\n\n         Dm\nUm dia triste\n             C7(11)\nToda fragilidade incide\n                      Bb9\nE o pensamento lá em você\n             A4(9-)\nE tudo me divide\n\n         Dm\nUm dia frio\n                  C7(11)\nUm bom lugar prá ler um livro\n                      Bb9\nE o pensamento lá em você\n                 A4(9-)\nEu sem você não vivo\n\n         Dm\nUm dia triste\n             C7(11)\nToda fragilidade incide\n                      Bb9\nE o pensamento lá em você\n             A4(9-)\nE tudo me divide\n[Segunda Parte]\n\n Bb9                     Dm7\nLonge da felicidade e todas as suas luzes\n           Bb7(9/13)\nTe desejo como ao ar\n\nMais que tudo\nEm7(5-)                           A7(13-)\n        És manhã na natureza das flores\n\n Bb9                         Dm7\nMesmo por toda riqueza dos sheiks árabes\n               Bb7(9/13)\nNão te esquecerei um dia\n\nNem um dia\nEm7(5-)                             A7(13-)\n        Espero com a força do pensamento\nEm7(5-)                          A7(13-)  A7(9+/13-)\n        Recriar a luz que me trará você\n\n[Terceira Parte]\n\n   Dm\nE tudo nascerá mais belo\n      C7(11)\nO verde faz do azul com o amarelo\n  Bb9\nO elo com todas as cores\n          A4(9-)\nPra enfeitar amores grises\n\n   Dm\nE tudo nascerá mais belo\n      C7(11)\nO verde faz do azul com o amarelo\n  Bb9\nO elo com todas as cores\n          A4(9-)\nPra enfeitar amores grises\n\n( Dm  C7(11)  Bb9  A4(9-) )\n( Dm  C7(11)  Bb9  A4(9-) )\n\n[Primeira Parte]\n         Dm\nUm dia frio\n                  C7(11)\nUm bom lugar prá ler um livro\n                      Bb9\nE o pensamento lá em você\n                 A4(9-)\nEu sem você não vivo\n\n         Dm\nUm dia triste\n             C7(11)\nToda fragilidade incide\n                      Bb9\nE o pensamento lá em você\n             A4(9-)\nE tudo me divide\n\n[Segunda Parte]\n\n Bb9                     Dm7\nLonge da felicidade e todas as suas luzes\n           Bb7(9/13)\nTe desejo como ao ar\n\nMais que tudo\nEm7(5-)                           A7(13-)\n        És manhã na natureza das flores\n\n Bb9                         Dm7\nMesmo por toda riqueza dos sheiks árabes\n               Bb7(9/13)\nNão te esquecerei um dia\n\nNem um dia\nEm7(5-)                             A7(13-)\n        Espero com a força do pensamento\nEm7(5-)                          A7(13-)  A7(9+/13-)\n        Recriar a luz que me trará você\n\n[Terceira Parte]\n\n   Dm\nE tudo nascerá mais belo\n      C7(11)\nO verde faz do azul com o amarelo\n  Bb9\nO elo com todas as cores\n          A4(9-)\nPra enfeitar amores grises\n\n   Dm\nE tudo nascerá mais belo\n      C7(11)\nO verde faz do azul com o amarelo\n  Bb9\nO elo com todas as cores\n          A4(9-)\nPra enfeitar amores grises\n\n( Dm  C7(11)  Bb9  A4(9-) )\n( Dm  C7(11)  Bb9 )",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":166,
@@ -1988,9 +2154,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Elis Regina",
-      "conteudo":"",
+      "conteudo":"[Intro: ](E B/Eb C#m C#m/B A E/G# F#m B7)\n\n\nE6/9    A7/13  E6/9 A7/13  E6/9\nCaía               a tarde feito um viaduto\nA7/13 E6/9    A/B     E6/9     G#m5-/7 C#7  F#m7\nE um bêbado trajando luto me lembrou Carlitos\nA7+    G#m7        F#m7            A7+  G#m7\nA lua, tal qual a dona de um bordel\n  F#m   C7/11+         B7/13\nPedia a cada estrela fria\n        F#m7    B7/9  D7/13 C#7/13 C7/13 B7/13\nUm brilho de aluguel\n   E6/9        A/B                           E6/9\nE nuvens, lá no mata-borrão do céu\n  A/B                          G#m5-/7 C#7  D7  Db7  F#m7\nChupavam manchas torturadas,        que sufoco\nAm7               F#m7   D#7/9    E6/9 A7/13\nLouco, o bêbado com chapéu-coco\n G#m7      C#m7/9     F#7/13   F#7/b13  D6/9  B7   E6/9\nFazia irreverências mil pra noite           do        Brasil\n             A/B\nMeu Brasil\n         E     E5+      E6     E5+                  E     E5+\nQue sonha com a volta do irmão do Henfil\n   E6               E5+        E              G#m5-/7    C#7    F#m7\nCom tanta gente que partiu num rabo de foguete\nChora a nossa pátria, mãe gentil\n                   B7/13                           F#m7/9     D#7/9   E6/9  A/B\nChoram Marias e Clarices no solo do Brasil\n    E  E5+  E6       E5+                  E     E5+\nMas sei que uma dor assim pungente\n   E6           E5+       G#m5-/7  C#7 D7   Db7  F#m7\nNão há de ser inutilmente, a esperança\n Am7                  F#m7  D#7/9   E6/9     A7/13\nDança na corda bamba de sombrinha\nG#m7    C#m7/9     F#7/13  F#7/b13        F#m7/9  D7  Db7\nE em cada passo dessa linha    pode    se   ma___chu__car\nAm7             F#m7  D#7/9   E6/9  A7/13\nAzar, a esperança equilibrista\nG#m7         C#m7/9             F#7/13   F#7/b13\nSabe que o show de todo artista\nF#7/9         A/B     (E B/Eb C#m C#m/B A E/G# F#m B7)\nTem que continuar",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":167,
@@ -2000,9 +2167,10 @@ const MUSICA =
       "tipo":"Classico",
       "conhecimento":"Cifra",
       "interprete":"Cartola",
-      "conteudo":"",
+      "conteudo":"Afinação: Eb Ab Db Gb Bb eb\n\n                Bm7\n  Ainda é cedo amor\n        E7/4 E7      C#m7/11   C#m7\nMal começastes a conhecer a vida\n     G7(5b)        F#7/b13   Bm7\nJá anuncias a hora da partida\n    E7/4  E7                          Bm7 A#º\nSem saber mesmo o rumo que irás tomar\n\n            Bm7        E7/4\n Preste atenção querida\n    E7                  C#m7\n Embora eu saiba que estás  resolvida\n G7(5b)         F#7/b13              Bm7\nem cada esquina cai um pouco a sua vida\n       E7/4      E7            Em    G/A G9/A\nEm pouco tempo não serás mais o que és\n\nG9(5+)/A  D#º\nOuça-me bem amor\n         E7                       C#m7\nPreste atenção que o mundo é um moinho\n       G7(5b)        F#7/b13        Bm7\nVai triturar teus sonhos tão mesquinhos\nE7/4                E7    Em  G/A G9/A G9(5+)/A\nVai reduzir as ilusões à pó\n\n            D#º\nPreste atenção querida\n         E7                     C#m7  C#m7/11 C#m7\nDe cada amor tu herdarás só o cinismo\n     G7(5b)  F#7/b13                    Bm7\nQuando notares que estás à beira do abismo\n      E7/4            E7\n Abismo que cavastes a teus  pés\n\nG9(5+)/A  D#º\nOuça-me bem amor\n           E7                     C#m7\nPreste atenção que o mundo é um moinho\n       G7(5b)        F#7/b13        E4/7/13\nVai triturar teus sonhos tão mesquinhos\nE7/4                E7    Em  A7 C#º\nVai reduzir as ilusões à pó\n\n            D#º\nPreste atenção querida\n           E7                   C#m7  C#m7/11 C#m7\nDe cada amor tu herdarás só o cinismo\n     G7(5b)  F#7/b13                    Bm7\nQuando notares que estás à beira do abismo\n      E7/4     E7/4/6    E7/4/9  F7+(11+) C#7(9)/A\n Abismo que cavastes a teus  pés",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":168,
@@ -2012,9 +2180,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Vanessa Rangel",
-      "conteudo":"",
+      "conteudo":"[Intro] E  F#/E  A2\n        E  F#/E  A2  E\n\n[Primeira Parte]\n\nE\n  Tô com saudade de você\n                F#/E\nDebaixo do meu cobertor\nA2                Am6\n   E te arrancar suspiros\n      E   (Frase 1)\nFazer amor\n\nTô com saudade de você\n      F#/E\nNa varanda em noite quente\nA2          Am6                C#m7\n   E o arrepio frio que dá na gente\n\n[Pré-Refrão]\n\n             A2\nTruque do desejo\n           C#m7            A2\nGuardo na boca o gosto do beijo\nC7M          D2            C7M\n    Eu sinto a falta de você\n       D2\nMe sinto só\n\n[Refrão]\n   E                 F#/E\nE aí, será que você volta?\n              A2   Am6\nTudo à minha volta\n    E    (Frase 1)\nÉ triste\n                    F#/E\nE aí, o amor pode acontecer\n          A2          E   (Frase 1)\nDe novo pra você, palpite\n\n[Segunda Parte]\n\nE\n  Tô com saudade de você\n          F#/E\nDo nosso banho de chuva\n A2                Am6\nDo calor na minha pele\n           E  (Frase 1)\nDa língua tua\n\nTô com saudade de você\n      F#/E\nCensurando o meu vestido\nA2               Am6\n   As juras de amor\n            C#m7\nAo pé do ouvido\n\n[Pré-Refrão]\n\n             A2\nTruque do desejo\n           C#m7            A2\nGuardo na boca o gosto do beijo\nC7M          D2            C7M\n    Eu sinto a falta de você\n       D2\nMe sinto só\n\n[Refrão]\n\n   E                 F#/E\nE aí, será que você volta?\n              A2   Am6\nTudo à minha volta\n    E    (Frase 1)\nÉ triste\n                    F#/E\nE aí, o amor pode acontecer\n          A2          E   (Frase 1)\nDe novo pra você, palpite\n\n[Pré-Refrão]\n\nC7M          D2            C7M\n    Eu sinto a falta de você\n       D2\nMe sinto só\n[Refrão Final]\n\n   E                 F#/E\nE aí, será que você volta?\n              A2   Am6\nTudo à minha volta\n    E    (Frase 1)\nÉ triste\n                    F#/E\nE aí, o amor pode acontecer\n          A2          E   (Frase 1)\nDe novo pra você, palpite\n\n   E                 F#/E\nE aí, será que você volta?\n              A2   Am6     E\nTudo à minha volta     é triste\n                    F#/E\nE aí, o amor pode acontecer\n          A2          E   (Frase 1)\nDe novo pra você, palpite\n\n[Final] E (Frase 1) E6",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":169,
@@ -2024,9 +2193,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Azymuth",
-      "conteudo":"",
+      "conteudo":"[Intro: ]( ( Am  Am9 )  D4  D  C  G  D )  G  B  C  B  D\n    Am7          D7          Am7       D7\nFlutuava nas estrelas numa noite de luar\n  Am7              D7    F         C\nEscorregava o um brilho do seu olhar, oh baby\nG             D   D4   D9   D\nNa beira do mar\n\nNavegava nos seus olhos quando a lua me excitou\nPeguei um vôo, fui pro planeta Vênus em seu momento pleno\n\nINTRODUÇÃO\n\nE te amei assim num sonho como na realidade\nE vibrei meu pensamento, estou com saudade, oh baby\nEstou com saudade",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":170,
@@ -2036,9 +2206,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Ney Matogrosso",
-      "conteudo":"",
+      "conteudo":"[Intro] C  G  Dm7  F  F2\n        C  G  Dm7  F  F2\n\n[Primeira Parte]\n\nC                      G\n  Eu hoje tive um pesadelo\n             Dm7      F\nE levantei atento, a tempo\nC\n  Eu acordei com medo\n    G\nE procurei no escuro\n                  Dm7\nAlguém com seu carinho\n                 F\nE lembrei de um tempo\n\n[Refrão]\n\nAm\n   Porque o passado\n     Am7/G\nMe traz uma lembrança\n    F                  F2\nDo tempo que eu era criança\nAm                 Am7/G\n   E o medo era motivo de choro\n    F                         G\nDesculpa pra um abraço ou consolo\n\n( C  G  Dm7  F  F2 )\n( C  G  Dm7  F  F2 )\n\n[Segunda Parte]\n\nC                      G\n  Hoje eu acordei com medo\n            Dm7\nMas não chorei\n                F\nNem reclamei abrigo\nC                     G\n  Do escuro eu via um infinito\n             Dm7\nSem presente\n              F\nPassado ou futuro\n\nC                  G\n  Senti um abraço forte\n\nJá não era medo\nDm7\n    Era uma coisa sua\n       F\nQue ficou em mim\n\n[Refrão]\n\nF                     G\n  De repente a gente vê que perdeu\n      Am                 D7\nOu está perdendo alguma coisa\nF                 G\n  Morna e ingênua\n                      Am   Am7\nQue vai ficando no caminho\nF                  G\n  Que é escuro e frio\n\nMas também bonito\nAm                D7\n   Porque é iluminado\n F                   G\nPela beleza do que aconteceu\n      C\nHá minutos atrás\n\n( C  G  Dm7  F  F2 )\n( C  G  Dm7  F  F2 )\n\n[Primeira Parte]\n\nC                      G\n  Eu hoje tive um pesadelo\n             Dm7      F\nE levantei atento, a tempo\nC\n  Eu acordei com medo\n    G\nE procurei no escuro\n                  Dm7\nAlguém com seu carinho\n                 F\nE lembrei de um tempo\n\n[Refrão]\n\nAm\n   Porque o passado\n     Am7/G\nMe traz uma lembrança\n    F                  F2\nDo tempo que eu era criança\nAm                 Am7/G\n   E o medo era motivo de choro\n    F                         G\nDesculpa pra um abraço ou consolo\n\n[Segunda Parte]\n\n C                   G\nHoje eu acordei com medo\n            Dm7\nMas não chorei\n                F\nNem reclamei abrigo\nC                     G\n  Do escuro eu via um infinito\n        Dm7\nSem presente\n              F\nPassado ou futuro\n\nC                  G\n  Senti um abraço forte\n\nJá não era medo\nDm7\n    Era uma coisa sua\n       F\nQue ficou em mim\n\nQue não tem fim\n\n[Refrão]\n\nF                     G\n  De repente a gente vê que perdeu\n      Am                 D7\nOu está perdendo alguma coisa\nF                 G\n  Morna e ingênua\n                      Am   Am7\nQue vai ficando no caminho\nF                  G\n  Que é escuro e frio\n\nMas também bonito\nAm                D7\n   Porque é iluminado\n F                   G\nPela beleza do que aconteceu\n      C\nHá minutos atrás\n\n[Final] C  G  Dm7  F  F2\n        C  G  Dm7  F  F2\n        C  G  Dm7  F  F2\n        C  G  Dm7  F  F2  C",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":171,
@@ -2048,9 +2219,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Cazuza",
-      "conteudo":"",
+      "conteudo":"[Intro]\n\n    Am7             G#4+(7M)\n\n    Am7             G#4+(7M)\n\nAm7         G#4+(7M) Am7 G#4+(7M) E/G#\n  Quando a gente conversa            contando casos, besteiras\n Am7      G#4+(7M)   Am7  G#4+(7M) E/G#\n  Quanta coisa em comum,             deixando escapar segredos\nFm6                Bb7(9)               C7M       C9\n E eu não sei que hora dizer, me dá um medo, que medo\nFm6                  Bb7(9)             C7M                     C9\n É que eu preciso dizer que eu te amo,     te ganhar ou perder sem \nengano\nFm6              Bb7(9)               Am7     G#4+(7M)  Am7  G#4+(7M)\n É eu preciso dizer que eu te amo,     tanto\n\nAm7       G#4+(7M) Am7     G#4+(7M) E/G#\n E até o tempo passa arrastado          só para eu ficar do teu lado\nAm7        G#4+(7M)   Am7         G#4+(7M)  E/G#\n Você me chora  dores  de outro amor          se abre e acaba comigo\n\nFm6         Bb7(9)             C7M            C9\n E nessa novela eu não quero    ser teu amigo\n   Fm6                 Bb7(9)               C7M                    \nÉ    que eu preciso dizer que eu te amo,      te ganhar ou perder sem \nC9\nengano\nFm6              Bb7(9)                 G#6    A#6\n É eu preciso dizer que eu te amo, tanto\n\nC7M                F7M           C7M          Dm7  G7\n Eu já não sei se eu to misturando, ah, eu perco o sono\nC7M                   F7M                 C7M  F7M\n Lembrando em cada riso teu qualquer bandeira\nC7M                     F7M                C7M  F7M\n Fechando e abrindo a geladeira a noite inteira\nFm6                 Bb7(9)                      C7M              C9\n É que eu preciso dizer que eu te amo, te ganhar ou perder sem engano\nFm6              Bb7(9)                 G#6    A#6\n É eu preciso dizer que eu te amo, tanto\n\nC7M                F7M           C7M          Dm7  G7\n Eu já não sei se eu to misturando, ah, eu perco o sono\nC7M                   F7M                 C7M  F7M\n Lembrando em cada riso teu qualquer bandeira\nC7M                     F7M                C7M  F7M\n Fechando e abrindo a geladeira a noite inteira\nFm6                 Bb7(9)                      C7M              C9\n É que eu preciso dizer que eu te amo, te ganhar ou perder sem engano\nFm6             Bb7(9)            C9  C\n É eu preciso dizer que eu te amo, tanto",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":172,
@@ -2060,9 +2232,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Vitor Kley e ANAVITÓRIA",
-      "conteudo":"",
+      "conteudo":"[Refrão]\n                   Eb7M\nComo que eu vou dizer pra ela\n                      Dm7\nQue eu gosto do seu cheiro\n                 Cm7\nDa cor do seu cabelo\n                     Bb7M(9)\nQue ela faz minha pupila dilatar\n\n            Eb7M\nEu quero dizer pra ele\n                 Dm7\nQue a rima fez efeito\n                        Cm7\nAgora eu penso o dia inteiro\n                    Bb7M(9)  Eb7M\nSó ele faz minha pupila dilatar ah ah\n\n               Dm7\nTa tará tará, ta ta ta\n               Cm7\nTa tará tará, ta ta ta\n               Bb7M(9)\nTa tará tará, ta\n\nPrimeira Parte\n\n Eb7M                        Dm7\nSabe, depois que eu te conheci\n                    Cm7\nFicou difícil de viver\n\nEu fico aqui imaginando\n Bb7M(9)\nCoisas com você\n\n Eb7M                   Dm7\nViu, o nosso som é parecido\n                            Cm7\nSerá que isso é obra do destino\n                  Bb7M(9)\nPensando bem, contigo até combino\n\n[Refrão]\n                   Eb7M\nComo que eu vou dizer pra ela\n                      Dm7\nQue eu gosto do seu cheiro\n                 Cm7\nDa cor do seu cabelo\n                     Bb7M(9)\nQue ela faz minha pupila dilatar\n\n            Eb7M\nEu quero dizer pra ele\n                 Dm7\nQue a rima fez efeito\n                        Cm7\nAgora eu penso o dia inteiro\n                    Bb7M(9)  Eb7M\nSó ele faz minha pupila dilatar ah ah\n\n               Dm7\nTa tará tará, ta ta ta\n               Cm7\nTa tará tará, ta ta ta\n               Bb7M(9)\nTa tará tará, ta\n\nSegunda Parte\n\n Eb7M\nFaz de conta que eu te conheço bem\n Dm7\nQuero algum atalho pra te convencer\n       Cm7\nQue a gente se combina, só você não vê\n        Bb7M(9)\nMas eu vejo, eu vejo, ah\n\n   Eb7M\nEnsaio no espelho pra tentar ligar\n   Dm7\nInvento mil acasos pra te esbarrar\n    Cm7\nPor aí, não sei o que eu faço\n\nEu quero mais\n    Bb7M(9)\nEu quero mais de ti\n\n[Refrão]\n                   Eb7M\nComo que eu vou dizer pra ela\n                      Dm7\nQue eu gosto do seu cheiro\n                 Cm7\nDa cor do seu cabelo\n                     Bb7M(9)\nQue ela faz minha pupila dilatar\n\n            Eb7M\nEu quero dizer pra ele\n                 Dm7\nQue a rima fez efeito\n                        Cm7\nAgora eu penso o dia inteiro\n                    Bb7M(9)  Eb7M\nSó ele faz minha pupila dilatar\n\nTerceira Parte\n\n         Dm7\nÉ bom demais querer alguém\n      Cm7\nE eu quero você\n    Bb7M(9)                Eb7M\nEu quero você, ah ah ah ah ah\n\n         Dm7\nÉ bom demais querer alguém\n       Cm7\nE é você que eu quero\n       Bb7M(9)\nE é você, oh\n\n[Refrão]\n                   Eb7M\nComo que eu vou dizer pra ele\n                     Dm7\nQue eu quero aquele beijo\n                       Cm7\nQue eu sei guardar segredo\n                        Bb7M(9)\nNinguém precisa nem desconfiar\n\n            Eb7M\nEu quero dizer pra ela\n                  Dm7\nQue eu amo o seu jeito\n                      Cm7\nQue o seu óculos é maneiro\n                     Bb7M(9)  Eb7M\nQue ela faz minha pupila dilatar ah ah\n\n               Dm7\nTa tará tará, ta ta ta\n               Cm7\nTa tará tará, ta ta ta\n                     Bb7M(9)  Eb7M\nQue ela faz minha pupila dilatar ah ah\n               Dm7\nTa tará tará, ta ta ta\n               Cm7\nTa tará tará, ta ta ta\n               Bb7M\nTa tará tará, ta",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":173,
@@ -2072,9 +2245,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Ana Carolina",
-      "conteudo":"",
+      "conteudo":"[Intro]dução: B / B5+ / E / Em / B / B5+ / E / Em /\n\nB         B6       B7+        B6   D#7\n.....Tantas vezes eu te perguntei\nOnde foi que contigo falhei\nG#m7                        F#m7\nE não tendo o que me responder\n           B7/9\nNão se dá conta\nFm5-/7        Em7            D#m\nQue você não consegue mentir\n                   G#7        C#m\nDessa vez não vai dar pra fugir\n                 F#7         B        F#7\nPõe as cartas na mesa e vamos decidir\n   B         B6  B7+  B6           D#7\nQuem de nós............não foi sincero\n     G#m7  F#m7               B7\nQuem de nós....fez do amor mistério\nE         Em    D#m               G#7\nSó pra machucar......quem não merecia\nC#7/9             C#m             F#7\nAcabou com sonhos, rico em fantasias\nBm                   Em                Em/D\nSem pensar no instante foi além dos limites\n      C#m5-/7      F#7   Bm          F#7\nPor quem te amou te adorou que te desejou\nBm                 Em\nDesse ressentimento me deixou trite assim\nB    G#7      C#m       F#7    B         G#7    C#m  F#7\nSinto que esse nosso amor chegou ao fim..",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":174,
@@ -2084,9 +2258,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Nando Reis",
-      "conteudo":"",
+      "conteudo":"[Intro]\n\n      ↓ ↓   ↓ ↑ ↑ ↓   ↓ ↑ ↑ ↓                 \n\n     ↓ ↓   ↓ ↑ ↑ ↓   ↓ ↑ ↑ ↓                  \n\n     ↓ ↓   ↓ ↑ ↑ ↓   ↓ ↑ ↑ ↓                  \n\n     D5+\n     ↓ ↓   ↓ ↑ ↑ ↓   ↓ ↑ ↑ ↓                  \n\n[Primeira Parte]\n      D\nÉ uma índia com colar\nA tarde linda que\nNão quer se por\nDançam as ilhas\nSobre o mar\nSua cartilha tem o\n\"A\" de que cor?\n\nEm                     Em/F# G\n  O que esta acontecendo?\n                     D\nO mundo esta ao contrário\n\nE ninguém reparou\nEm                     Em/F# G\n  O que esta acontecendo?\n                        D\nEu estava em paz quando\n\nVocê chegou\n\n            D\nE são dois cílios\n\nEm pleno ar\nAtrás do filho vem\nO pai e o avô\nComo um gatilho\nSem disparar\nVocê invade\nMais um lugar\n             Em\nOnde eu não vou\n                   Em/F#    G\nO que você esta fazendo?\n                  D\nMilhões de vasos sem\n\nNenhuma flor\nEm                      Em/F#  G\n  O que você está fazendo?\n                    D\nUm relicário imenso\n\nDesse amor\n[Interlúdio]\n\n   ↓ ↓  ↑ ↓ ↑ ↑ ↓ ↑ ↓  ↑ ↓ ↑                  \n\n                  ↓ ↑ ↓                       \n\n   ↓ ↓ ↑  ↓ ↑ ↑ ↓ ↑ ↓ ↑ ↓ ↑                   \n[Primeira Parte]\n\n         D\nCorre a lua porque\nLonge vai?\nSobe o dia tão vertical\nO horizonte anuncia\nCom o seu vitral\nQue trocaria\nA eternidade\n           Em\nPor esta noite\n                   Em/F#  G\nPorque esta amanhecendo?\n                  D\nPeço o contrário ver\n\nO sol se por\nEm                      Em/F# G\n  Porque esta amanhecendo?\n\nSe não vou beijar\n      D\nSeus lábios\nQuando você\nSe for\n\n            D\nQuem nesse mundo\nFaz o que há durar\nPura semente dura\nO futuro amor\nEu sou a chuva\nPra você secar\n\nPelo zunido da suas\n                Em\nAsas você me falou\n                    Em/F#  G\nO que  você esta dizendo?\n                          D\nMilhões de frases sem nenhuma cor\nEm                      Em/F#  G\n  O que você está dizendo?\n                    D\nUm relicário imenso\nDesse amor\n\n[Final]\n\n     ↓ ↓   ↓ ↑ ↑ ↓   ↓ ↑ ↑ ↓                  \n\n     ↓ ↓   ↓ ↑ ↑ ↓   ↓ ↑ ↑ ↓                  \n\n     ↓ ↓   ↓ ↑ ↑ ↓   ↓ ↑ ↑ ↓                  \n\n     ↓ ↓   ↓ ↑ ↑ ↓   ↓ ↑ ↑ ↓                  \n\nA7                      C\n  O que você está dizendo?\nA7                      C\n  O que você esta fazendo?\n                         D\nPor que que está fazendo assim\n( D/C  G/B  Gm/Bb )\n             D\nEstá fazendo assim\n\n( D/C  G/B  Gm/Bb  D )",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":175,
@@ -2096,9 +2271,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Secos & Molhados",
-      "conteudo":"",
+      "conteudo":"[Intro] D  G/D\n\n[Primeira Parte]\n\nD           G/D            D    G/D\n  Jurei mentiras e sigo sozinho\nD              G/D  D  G/D\n  Assumo os peca___dos\nA               G\n  Os ventos do norte\n            D     G/D\nNão movem moinhos\nD             G/D             D   G/D\n  E o que me resta é só um gemido\n\n[Refrão]\n\nD                   G/D\n  Minha vida, meus mortos\n               D     G/D\nMeus caminhos tortos\nD               G/D  D  G/D\n  Meu sangue lati___no\nD               G/D  D  G/D\n  Minha alma cati___va\n\n[Segunda Parte]\n\nA           G            D    G/D\n  Rompi tratados, traí os ritos\nD            G/D\n  Quebrei a lança\n             D   G/D\nLancei no espaço\nD               G/D  D   G/D\n  Um grito, um de_sabafo\nA               G\n  E o que me importa\n                D   G/D\nÉ não estar vencido\n[Refrão]\n\nD                   G/D\n  Minha vida, meus mortos\n               D     G/D\nMeus caminhos tortos\nD               G/D  D  G/D\n  Meu sangue lati___no\nD               G/D  D\n  Minha alma cati___va\n\n[Final] G  F#m  Em  D",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":176,
@@ -2108,9 +2284,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Chrystian & Ralf",
-      "conteudo":"",
+      "conteudo":"A7+\nHoje eu tive medo\n     F#m7/4\nDe acordar de um sonho lindo\nBm7\nGarantir, reter,\n            E/D\nGuardar essa esperança.\nA7+\nAndei paraísos,\n     F#m7/4\nDescaminhos, precipícios\nBm7\nAo seu lado eu vejo\n              E/D\nQue ainda sou uma criança\nA7+\nSensível demais,\n    C#m7      F#m7/4         Bm7\nEu sou um alguém que chora,\n            E/D\nPor qualquer lembrança de nós dois.\nA7+\nSensível demais,\n  C#m7      F#m7/4         Bm7\nVocê me deixou, e agora\n       E/D\nComo controlar as emoções.\nA7+\nQuando vem a tona,\n        F#m7/4\nTodo amor que está por dentro\nBm7\nChamo por teu nome\n       E/D\nTransmissão de pensamento\nA7+\nLonge a tua casa,\n        F#m7/4\nVejo a luz do quarto acesa\nBm7\nNão tem nada que não vaze,\n  E/D\nQue segure essa represa.\n\nRefrão\n\nRefrão duas vezes. (meio tom acima)\n\nCifrada por:  Dassayev Barbosa (jd_dassa@hotmail.com)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":177,
@@ -2120,9 +2297,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Leoni",
-      "conteudo":"",
+      "conteudo":"Intro 4x: C9 F5(7M/9)\n\nPrimeira Parte:\nC9                      F5(7M/9)\n  Não fala nada, deixa tudo assim por mim\nC9                              F5(7M/9)\n  Eu não me importo se nós não somos bem assim\nC9                           F5(7M/9)\n  É tudo real nas minhas mentiras,\nC9                         F5(7M/9)\n  E assim não faz mal e assim não me faz mal não\n\nRefrão:\nAm\n  Noite e dia se completam,\n        G\nNosso amor e ódio eterno\nAm\n  Eu te imagino, eu te conserto,\n           G\nEu faço a cena que eu quiser\nDm7                                   C7M\n   Eu tiro a roupa pra você, minha maior ficção de amor\nDm7                Eb7M   Dm7    F5(7M/9)\n   Eu te recriei, só pro meu prazer\n               C9  F5(7M/9)\nSó pro meu prazer\n\n( C9 F5(7M/9) )\n\nSegunda Parte:\nC9                        F5(7M/9)\n  Não vem agora com essas insinuações\nC9                            F5(7M/9)\n  Dos seus defeitos ou de algum medo normal\nC9                                 F5(7M/9)\n  Será que você não é nada que eu penso\nC9                        F5(7M/9)\n  Também se não for, não me faz mal\nA              D9/A\nNão me faz mal não\nRefrão:\nAm\n  Noite e dia se completam,\n        G\nNosso amor e ódio eterno\nAm\n  Eu te imagino, eu te conserto,\n           G\nEu faço a cena que eu quiser\nDm7                                   C7M\n   Eu tiro a roupa pra você, minha maior ficção de amor\nDm7                Eb7M   Dm7    F5(7M/9)\n   Eu te recriei, só pro meu prazer\n               C9  F5(7M/9)\nSó pro meu prazer\n\n( C9 F5(7M/9) ) (3x)\n\nRefrão:\nAm\n  Noite e dia se completam,\n        G\nNosso amor e ódio eterno\nAm\n  Eu te imagino, eu te conserto,\n           G\nEu faço a cena que eu quiser\nDm7                                   C7M\n   Eu tiro a roupa pra você, minha maior ficção de amor\nDm7                Eb7M   Dm7    F5(7M/9)\n   Eu te recriei, só pro meu prazer\n               C9  F5(7M/9)\nSó pro meu prazer\n\n( C9 F5(7M/9) ) (3x)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":178,
@@ -2132,9 +2310,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Vinny",
-      "conteudo":"",
+      "conteudo":"Intro: E   F#m  A9   B (B4)     E   A  B\n\nE   F#m\t     A9           B (B4)\nVocê me faz tão bem\nE   F#m\t     A9           B (B4)\nNem sei dizer por que\nE   F#m\t     A9           B (B4)\nTalvez por ser assim\nE   F#m\t     D           B (B4)\nO meu melhor em mim\n\n[Refrão]E\t\t          A         B\nMe deixe ser a canção  iehee iehee\nE\t\t        A         B\nMe deixe ser a razão  iehee  iehee\nE\t\t                     A         B\nMe entenda eu quero te ver  iehee  iehee\nF#m                A\t             B (B4)\nE tudo o que eu preciso ter\n\n\nE   F#m\t     A9           B (B4)\nVocê e só você\nE   F#m\t     A9           B (B4)\nÉ meu maior prazer\nE   F#m\t     A9           B (B4)\nÉ luz no meu olhar\nE   F#m\t     D           B (B4)\nÉ meu planeta\n\n\n[Refrão]E\t\t          A         B\nMe deixe ser a canção  iehee iehee\nE\t\t        A         B\nMe deixe ser a razão  iehee  iehee\nE\t\t                     A         B\nMe entenda eu quero te ver  iehee  iehee\nF#m                A\t             B (B4)\nE tudo o que eu preciso ter  ... você\n\n  E     F#m  A9   B (B4)     E   A  B\n\n[Refrão]E\t\t          A         B\nMe deixe ser a canção  iehee iehee\nE\t\t        A         B\nMe deixe ser a razão  iehee  iehee\nE\t\t                     A         B\nMe entenda eu quero te ver  iehee  iehee\nF#m                A\t             B (B4)\t   E\nE tudo o que eu preciso ter          ... você\n\nE   F#m  A9   B (B4)     E   A  B  (2x)  E",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":179,
@@ -2144,9 +2323,10 @@ const MUSICA =
       "tipo":"Calma",
       "conhecimento":"Memória",
       "interprete":"Arnaldo Antunes",
-      "conteudo":"",
+      "conteudo":"[Intro] C  Dm  Em\n\nC                          G       Am  G\nSocorro, não estou sentindo nada\n     C\nNem medo, nem calor, nem fogo\nAm                      Dm\nNão vai dar mais pra chorar\n        G\nNem pra rir\nC\nSocorro, alguma alma, mesmo\nG\nQue penada\n     Am                G\nMe empreste suas penas\nC                 Am\nJá não sinto amor    nem dor\nDm            G\nJá não sinto nada\n  Am\nSocorro, alguém me de um\n    G\nCoração\n    Am                    G\nQue esse já não bate nem apanha\nAm                 G\nPor favor, uma emoção pequena\nQualquer coisa\nDm       G            C     Am\nQualquer coisa que se sinta\n    Dm                       G\nTem tantos sentimentos, deve ter\n          C      Am\nAlgum que sirva\nDm       G            C     Am\nQualquer coisa que se sinta\n    Dm                       G\nTem tantos sentimentos, deve ter\n          C            Am  G\nAlgum que sirva\nC\nSocorro, alguma rua que me\nG          Am G\nDe sentido\nC                Am\nEm qualquer cruzamento\n      Dm\nAcostamento\n     Am        G\nEncruzilhada\nC                       G   Am G\nSocorro, eu já não sinto nada\n\nC\nSocorro, não estou sentindo\nG    Am G\nNada\n    C\nNem medo, nem calor, nem fogo\nAm                      Dm\nNem vontade de chorar\n         G\nNem de rir\n  C\nSocorro, alguma alma, mesmo\nG\nQue penada\n     Am                G\nMe empreste suas penas\nC             Am\nJá não sinto amor   nem dor\nDm             G\nJá não sinto nada\n Am\nSocorro, alguém me de um\n     G\nCoração\n     Am                  G\nQue esse já não bate nem apanha\nAm                G\nPor favor, uma emoção pequena\n\nQualquer coisa\nDm       G            C      Am\nQualquer coisa que se sinta\n     Dm                       G\nTem tantos sentimentos , deve ter\n          C     Am G\nAlgum que sirva",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":180,
@@ -2156,9 +2336,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"O Teatro Magico",
-      "conteudo":"",
+      "conteudo":"[Intro]dução: F#m\n\n                 E/G#\nNem toda palavra é\n    G                   D\nAquilo que o dicionário diz\nA                   E\nNem todo pedaço de pedra\n                Bm                      E7\nSe parece com tijolo ou com pedra de giz\n\n   A              E/G#\nAvião parece passarinho\n        C#7        D\nQue não sabe bater asa\n      D    A/C#   Bm\nPassarinho voando longe\n  Bm/A      E\nParece borboleta que fugiu de casa\n\n     F#m          C#7\nBorboleta parece flor\n       D                  A\nQue o vento tirou pra dançar\nBm               G\nFlor parece a gente\n             E/G#\nPois somos semente do que ainda virá\n\n   A             E/G#\nA gente parece formiga\n      C#7        D\nLá de cima do avião\n    D           A/C#       Bm\nO céu parece um chão de areia\n  Bm/A     E\nParece descanso pra minha oração\n\n   Bm             E\nA nuvem parece fumaça\n              A                  C#7\nTem gente que acha que ela é algodão\n     D              A\nAlgodão as vezes é doce\n        E            A   Bm E\nMas as vezes é doce não\n\n A              E   Bm7\nSonho parece verdade\n          A               E    Bm7\nQuando a gente esquece de acordar\n     A           E   Bm7\nE o dia parece metade\n          A                E            Bm7\nQuando a gente acorda e esquece de levantar\nD E                   F#m\n    Ah e o mundo é perfeito\nD E                F#m\n    E o mundo é perfeito\nD E                F#m    D E\n    E o mundo é perfeito\n\n                     E/G#\nEu não pareço meu pai\n      G               D\nNem pareço com meu irmão\n A                  E/G#\nSei que toda mãe é santa\n             Bm                  E7\nSei que incerteza traz inspiração\n\n     A                  E/G#\nTem beijo que parece mordida\n       C#7                D\nTem mordida que parece carinho\n      D           A/C#  Bm7\nTem carinho que parece briga\n    Bm/A          E\nTem briga que aparece pra trazer sorriso\n\n    F#m             C#7\nTem riso que parece choro\n     D                    A\nTem choro que é pura alegria\n     Bm             G\nTem dia que parece noite\nE a tristeza parece poesia\n\n       A                E/G#\nTem motivo pra viver de novo\n      C#7                 D\nTem o novo que quer ter motivo\n       D         A/C#     Bm\nTem a sede que morre no seio\nBm/A        E\nNota que fermata quando desafina\n\n Bm          E             A             C#7\nDescobrir o verdadeiro sentido das coisas\n      D           A\nÉ querer saber demais\n    E           A   Bm E\nQuerer saber demais\n\n A              E   Bm7\nSonho parece verdade\n          A               E    Bm7\nQuando a gente esquece de acordar\n     A           E   Bm7\nE o dia parece metade\n          A                E            Bm7\nQuando a gente acorda e esquece de levantar, mas\n A              E   Bm7\nSonho parece verdade\n          A               E    Bm7\nQuando a gente esquece de acordar\n     A           E   Bm7\nE o dia parece metade\n          A                E            Bm7\nQuando a gente acorda e esquece de levantar\nD E                   F#m\n    Ah e o mundo é perfeito\nD E                F#m\n    E o mundo é perfeito\nD E                F#m    D E\n    E o mundo é perfeito",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":181,
@@ -2168,9 +2349,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Tim Maia",
-      "conteudo":"",
+      "conteudo":"[Intro] C7\n\n     C7\nOra bolas, não me amole\n\nCom esse papo, de emprego\n          C7\nNão está vendo, não estou nessa\n\nO que eu quero?\n\nSossego, eu quero sossego\n\n           C7\nO que eu quero? Sossego\n           C7\nO que eu quero? Sossego\n           C7\nO que eu quero? Sossego\n           C7\nO que eu quero? Sossego\n\n(C7)\n\n     C7\nOra bolas, não me amole\n\nCom esse papo, de emprego\n          C7\nNão está vendo, não estou nessa\n\nO que eu quero?\n\nSossego\n\n           C7\nO que eu quero? Sossego\n           C7\nO que eu quero? Sossego\n           C7\nO que eu quero? Sossego\n           C7\nO que eu quero? Sossego",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":182,
@@ -2180,9 +2362,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Toquinho & Vinicius de Moraes",
-      "conteudo":"",
+      "conteudo":"Gm7                      C7/9\nUm velho calção de banho\nGm7  Gm7/F  Em7(b5)  A7(b13)\no dia prá vadiar\n   Dm7                          G7(13)\num mar que não tem tamanho\nCm7      Cm/Bb    Am7(b5) D7(b9)\num arco-íris no ar.\nGm7                     C7/9\nDepois da praça Caymmi\nGm7       Gm7/F  Em7(b5)  A7(b13)\nsentir preguiça no corpo\nDm7                       G7(13)\ne numa esteira de vime\nCm7      Cm/Bb     Am7(b5)    D7(b9)\nbeber uma água  de coco.\n\n\n   G6                    Am7              Bm7             Am7            Bb7M\nÉ bom... passar a tarde em Itapuã ao sol que arde em Itapuã\n                 Eb7/9         Am7        D7/9                G6\nOuvindo o mar de Itapuã falar de amor em Itapuã\n             Am7              Bm7             Am7            Bb7M\npassar a tarde em Itapuã ao sol que arde em Itapuã\n                 Eb7/9         Am7        D7/9            Gm7  C7/9 Gm7 C7/9 Gm7\nOuvindo o mar de Itapuã falar de amor em Itapuã\n\n\n\nGm7                        C7/9\nEnquanto o mar inaugura\nGm7          Gm7/F    Em7(b5) A7(b13)\num verde novinho em folha\nDm7                        G7(13)\nargumentar com doçura\nCm7           Cm/Bb       Am7(5b) D7(b9)\ncom uma cachaça de rolha.\nGm7                       C7/9\nE com o olhar esquecido\nGm7          Gm/F          Em7(b5)\nno encontro de céu e mar\nA7(b13)   Dm     G7(13) Cm7   Cm/Bb   Am7(5b)   D7(b9)\nbem devagar e sentindo a terra toda rodar.\n\n    G6                    Am7              Bm7             Am7            Bb7M\nÉ bom... passar a tarde em Itapuã ao sol que arde em Itapuã\n                 Eb7/9        Am7         D7/9             G6\nOuvindo o mar de Itapuã falar de amor em Itapuã\n             Am7              Bm7             Am7            Bb7M\npassar a tarde em Itapuã ao sol que arde em Itapuã\n                 Eb7/9        Am7         D7/9            Gm7  C7/9 Gm7 C7/9\nOuvindo o mar de Itapuã falar de amor em Itapuã\n\n\n\n\nGm7                      C7/9\nDepois sentir o arrepio\nGm7     Gm7/F       Em7(b5) A7(b13)\ndo vento que a noite traz\nDm7                       G7(13)\ne o diz-que-diz macio\n\nCm7         Cm/Bb        Am7(b5) D7(b9)\nque brota dos coqueirais.\n\nGm7                    C7/9\nE nos espaços serenos\nGm7         Gm7/F       Em7(b5) A7(b13)\nsem ontem nem amanhã\nDm7                       G7(13)  Cm7 Cm/Bb   Am7(5b)   D7(b9)\ndormir nos braços morenos da lua de Itapoã.\n\n\n   G6                    Am7              Bm7             Am7            Bb7M\nÉ bom... passar a tarde em Itapuã ao sol que arde em Itapuã\n                 Eb7/9         Am7       D7/9                G6\nOuvindo o mar de Itapuã falar de amor em Itapuã\n             Am7              Bm7             Am7            Bb7M\npassar a tarde em Itapuã ao sol que arde em Itapuã\n                 Eb7/9         Am7        D7/9            Gm7  C7/9\nOuvindo o mar de Itapuã falar de amor em Itapuã",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":183,
@@ -2192,9 +2375,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Marina Lima",
-      "conteudo":"",
+      "conteudo":"[Intro: ]Bm A G F#\n\nBm                   A\nVem chegando o verão, um calor no coração\nG                  F#7\nEssa magia colorida, coisas da vida\nBm                     A\nNão demora muito agora, todas de bundinha de fora\n\nG                F#4          F#\nTop less na areia, virando sereia\nG              A       Bm  G           A           Bm\nEssa noite eu quero te ter, toda se ardendo só pra mim\n G              A       Bm  G                  F#4      F#\nEssa noite eu quero te ter,  te envolver te seduzir\n\nBm                      A                          G\nO dia inteiro de prazer, tudo que quiser eu vou te dar\n\nO mundo inteiro aos seus pés\n F#4             F#    Bm\nSó pra poder te amar, roubo as estrelas lá do céu\nA                         G\nNuma noite e meia desse sabor\n                      F#4             F#\nPego a lua, aposto no mar como eu vou te ganhar\n\n\nG              A       Bm  G           A           Bm\nEssa noite eu quero te ter, toda se ardendo só pra mim\n G              A       Bm  G                  F#4    F#\nEssa noite eu quero te ter,  te envolver te seduzir",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":184,
@@ -2204,9 +2388,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Dudu Nobre",
-      "conteudo":"",
+      "conteudo":"[Intro] Bb  Cm  Bb/D  Eb7M\n        Ebm6  Bb7M  A7  Ab7  G7\n        C7(9)  F7  Bb7M\n\n   Bb  Cm  Bb/D  Eb7M      Ebm6\n\n       Bb7M  A7  Ab7  G7        C7(9)\n\n   F7          Bb7M  Bb7\nParte 3 de 3 (variação)\n   F7          Bb7M\n\n[Primeira Parte]\n\n   Eb7M              Ebm6\n\n   Bb7M              A7  Ab7\n\n   F7                      Bb7M\n\n        Bb7            Eb7M  Ebm6\nEsta família é muito unida\n                    Bb7M  A7  Ab7\nE também muito ouriçada\nG7                  C7(9)\n   Brigam por qualquer razão\nF7                        Bb7M\n   Mas acabam pedindo perdão\n\n[Pré-Refrão]\n\n   F7           Bb7M\n   Em7(5-)  A7(13-)  Dm7(9)\n\n         F7\nPirraça pai, pirraça mãe\n         Bb7M\nPirraça filha\n                    F7\nEu também sou da família\n                   Bb7M\nTambém quero pirraçar\n        F7\nCatuca pai, catuca mãe\n        Bb7M\nCatuca filha\n                    Em7(5-)\nEu também sou da família\n         A7(13-)  Dm7(9)\nTambém quero catucar\n\n[Refrão]\n\n   Eb7M     Em7(5-)  Bb/F     G7/D\n   C7(9)    F7       Bb7M  Eb7(9)  Db7M  Bb7M\n\nParte 2 de 2 (variação)\n   C7(9)    F7       Bb7M\n\n        Eb7M  Em7(5-)  Bb/F\nCatuca pai,  mãe,     filha\n       G7/D         C7(9)\nEu também sou da família\n         F7       Bb7M\nTambém quero catucar\n\n       Bb  Cm  Bb/D  Eb7M\n       Ebm6  Bb7M  A7  Ab7  G7\n       C7(9)  F7  Bb7M\n\nQue família, hein!\n\n[Introdução]\n\nBb  Cm  Bb/D   Eb7M          Ebm6\n             Quais, quais, quais\n                Bb7M\nQuais, quais, quais\n  A7     Ab7    G7\nQuais, quais, quais, quais\n  C7(9)  F7     Bb7M\nQuais, quais, quais\n\n[Primeira Parte]\n\n        Bb7            Eb7M  Ebm6\nEsta família é muito unida\n                    Bb7M  A7  Ab7\nE também muito ouriçada\nG7                  C7(9)\n   Brigam por qualquer razão\nF7                        Bb7M\n   Mas acabam pedindo perdão\n\n[Pré-Refrão]\n\n         F7\nPirraça pai, pirraça mãe\n         Bb7M\nPirraça filha\n                    F7\nEu também sou da família\n                   Bb7M\nTambém quero pirraçar\n        F7\nCatuca pai, catuca mãe\n        Bb7M\nCatuca filha\n                    Em7(5-)\nEu também sou da família\n         A7(13-)  Dm7(9)\nTambém quero catucar\n\n[Refrão]\n\n        Eb7M  Em7(5-)  Bb/F\nCatuca pai,  mãe,     filha\n       G7/D         C7(9)\nEu também sou da família\n         F7       Bb7M\nTambém quero catucar\n\n[Passagem] F7  Bb7M  F7  Bb7M\n           F7  Bb7M  F7  Bb7M\n\n   F7           Bb7M\n\nParte 2 de 2 (variação)\n   F7           Bb7M        Bb7\n\n[Primeira Parte]\n\n        Bb7              Eb7M  Ebm6\nEsta família é muito unida\n                    Bb7M  A7  Ab7\nE também muito ouriçada\nG7                  C7(9)\n   Brigam por qualquer razão\nF7                        Bb7M\n   Mas acabam pedindo perdão\n\n[Pré-Refrão]\n\n         F7\nPirraça pai, pirraça mãe\n         Bb7M\nPirraça filha\n                    F7\nEu também sou da família\n                   Bb7M\nTambém quero pirraçar\n        F7\nCatuca pai, catuca mãe\n        Bb7M\nCatuca filha\n                    Em7(5-)\nEu também sou da família\n         A7(13-)  Dm7(9)\nTambém quero catucar\n\n[Refrão]\n\n        Eb7M  Em7(5-)      Bb/F\nCatuca pai,          mãe, filha\nG7/D       C7(9)\n     Da família\n         F7       Bb7M\nTambém quero catucar\n\n Bb  Cm  Bb/D  Eb7M          Ebm6\nCa__tu__cas, quais, quais, quais\n                Bb7M\nQuais, quais, quais\n  A7     Ab7    G7\nQuais, quais, quais, quais\n  C7(9)  F7     Bb7M\nQuais, quais, quais\n\n Bb  Cm  Bb/D  Eb7M          Ebm6\nCa__tu__cas, quais, quais, quais\n                Bb7M\nQuais, quais, quais\n  A7     Ab7    G7\nQuais, quais, quais, quais\n  C7(9)  F7     Bb7M\nQuais, quais, quais\n\n[Segunda Parte]\n\n   F7           Bb7M\n   Bb7M(11+)\n\nF7                    Bb7M\n   Uma tem medo de barata\nF7                      Bb7M\nO outro tem medo de ladrão\nF7                       Bb7M\nA filha só pensa no namorado\n           F7\nEi, ei cumpade\n     Bb7M\nNum fala de boca cheia na mesa\n     Bb7M(11+)\nHein",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":185,
@@ -2216,9 +2401,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Só Pra Contrariar",
-      "conteudo":"",
+      "conteudo":"F                         Gm\n Toda vez que eu chego em casa\n           C7                      F\nA barata da vizinha ta na minha cama\nF                         Gm\n Toda vez que eu chego em casa\n            C7                      F\nA barata  da vizinha ta na minha cama\nF                                 Gm\nDiz aí \"joãozinho\" o que ce vai faze\n            C7                  F\nVo \"pega o veneno\" pra me defender\nF                                 Gm\nDiz ai \"joãozinho\" o que ce vai faze\n             C7                 F\nVo \"pega o veneno\" pra me defender\nF                                       Gm\nEle vai da uma \"envenenada\" na barata dela\n                      C7                 F\nEle vai da \"uma envenenada\" na barata dela\nF                                       Gm\nEle vai da \"uma envenenada\" na barata dela\n                      C7                 F\nEle vai da \"uma envenenada\" na barata dela",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":186,
@@ -2230,7 +2416,8 @@ const MUSICA =
       "interprete":"Raça Negra",
       "conteudo":"C                  E7         Am      Gm  C7\n Não deixe o tempo acabar com nosso amor\nF                 G7                 C           C7\n Eu faço tudo e o impossível e você não dá valor\nF               G7\n Te amo como um louco\nEm              Am\n Estou morrendo aos poucos\nDm             G7\n Você parece estar feliz\nGm            C7\n Pisando sobre mim\nPágina 1 / 2\nF          G7\n Desesperadamente\nEm            Am\n  Eu choro por você\nDm              G7          C             G7\n  Meu coração carece... do seu amor  (do seu amor)\n\n       C\nEntão vem  (então vem)\n             E7\nMaltrata de vez  (maltrata de vez)\n              F              G7              C\nEstou com saudade e a sua maldade me faz delirar\n       G7\nTe perder!\n       C\nTe perder\n                 E7\nEu não vou resistir  (eu não vou resistir)\n            F                G7                  C\nEu vivo sofrendo estou te querendo, nasci pra você\n  G7\nCigana\n\n",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":187,
@@ -2240,9 +2427,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Almir Guineto",
-      "conteudo":"",
+      "conteudo":"          G\nDeixe de lado esse baixo astral\n         Bm\nErga a cabeça enfrente o mal\n             Dm        G7              C\nQue agindo assim será vital para o seu coração\n\n          Cm                    Bm     F7   E7\nÉ que em cada experiência se aprende uma lição\n         A7\nEu já sofri por amar assim\n        Am                  D7\nMe dediquei mas foi tudo em vão\n\n     G       Bm\nPra que se lamentar\n           Dm   G7         C\nSe em sua vida pode encontrar\n        Cm            Bm7  F7     E7\nQuem te ame com toda força e ardor\nA7         Cm6   D7     G      D7\nAssim sucumbirá a dor  (tem que lutar)\n\n           G\nTem que lutar\n          Bm\nNão se abater\n  Dm      G7\nSó se entregar\n           C\nA quem te merecer\n\n      Cm\nNão estou dando nem vendendo\n  Bm    F7     E7\nÉ como o ditado diz\n         Am              D7     G   E7\nO meu conselho é pra te ver feliz\n         Am              D7     Dm  E7\nO meu conselho é pra te ver feliz\n         Am              D7     G\nO meu conselho é pra te ver feliz ( parte final )",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":188,
@@ -2252,9 +2440,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Raça Negra",
-      "conteudo":"",
+      "conteudo":"[Intro] E  F#m  E  F#m\n\n[Primeira Parte]\n\n   E7M              F#m\n   E7M             B/D#\n\nE            F#m\n  Olha só você\n                 E\nDepois de me perder\n           F#m\nVeja só você, que pena\nE                     F#m\n  Você não quis me ouvir\n                 E\nVocê não quis saber\n                F#m\nDesfez do meu amor\n         E         B/D#\nQue pena, que pena\n\n[Pré-Refrão]\n\nC#m                           G#m\n    Hoje é você quem está sofrendo amor\n A                        G#m\nHoje sou eu quem não te quer\nC#m                              G#m\n    O meu coração já tem um novo amor\nA                           B7  B7(13)  B7\n  Você pode fazer o que quiser\n\n[Refrão]\n\n            E                     G#m\nVocê jogou fora o amor que eu te dei\n                A\nO sonho que sonhei\n             B7\nIsso não se faz\n            E                G#m\nVocê jogou fora, a minha ilusão\n            A              B7\nA louca paixão, é tarde demais\n     E         F#m\nQue pena, que pena amor\n     E         F#m\nQue pena, que pena amor\n\n[Pré-Refrão]\n\nC#m                         G#m\n  Hoje é você quem está sofrendo amor\n A                        G#m\nHoje sou eu quem não te quer\nC#m                        G#m\n  O meu coração já tem um novo amor\nA                           B7\n  Você pode fazer o que quiser\n\n[Refrão]\n\n            E                     G#m\nVocê jogou fora o amor que eu te dei\n                A\nO sonho que sonhei\n             B7\nIsso não se faz\n            E                G#m\nVocê jogou fora, a minha ilusão\n            A              B7\nA louca paixão, é tarde demais\n     E         F#m\nQue pena, que pena amor\n     E         F#m\nQue pena, que pena amor\n     E         F#m\nQue pena, que pena amor\n     E\nQue pena",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":189,
@@ -2264,9 +2453,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Só pra Contrariar",
-      "conteudo":"",
+      "conteudo":"[Intro] E  G#m7  A  A/B\n        E  G#m7  A  A/B\n\n[Primeira Parte]\n\nE                     G#m7\nO que é que eu vou fazer\n                   A\nCom essa tal liberdade\n                 B7\nSe estou na solidão\n               E\nPensando em você\n               G#m7\nEu nunca imaginei\n                 A\nSentir tanta saudade\n\nMeu coração não\n B7\nSabe como te esquecer\n\n[Pré-Refrão]\nE             G#m7\n  Eu andei errado\n             A\nEu pisei na bola\n\nTroquei quem mais\n  B7                 E\nAmava por uma ilusão\n               G#m7\nMas a gente aprende\n                A\nA vida é uma escola\n                  B7\nNão é assim que acaba\n               E\nUma grande paixão\n\n[Refrão]\n\n              G#m7            A\nQuero te abraçar quero te beijar\n A/B               E\nTe desejo noite e dia\n              G#m7          A\nQuero me prender todo em você\n   A/B                   E\nVocê é tudo o que eu queria\n\n              G#m7            A\nQuero te abraçar quero te beijar\n A/B               E\nTe desejo noite e dia\n              G#m7          A\nQuero me prender todo em você\n   A/B                   E\nVocê é tudo o que eu queria\n\n[Segunda Parte]\n\n                      G#m7\nO que é que eu vou fazer\n                 A\nCom esse fim de tarde\n\nPra onde quer que eu\nB7                   E\nOlhe lembro de você\n                  G#m7\nNão sei se fico aqui\n              A\nOu mudo de cidade\n                B7\nSinceramente, amor\n\nNão sei o que fazer\n\n[Pré-Refrão]\n\nE             G#m7\n  Eu andei errado, eu\n          A\nPisei na bola\n                  B7\nAchei que era melhor\n                 E\nCantar outra canção\n               G#m7\nMas a gente aprende\n                A\nA vida é uma escola\n                 B7\nEu troco a liberdade\n              E\nPelo teu perdão\n\n[Refrão]\n\n              G#m7            A\nQuero te abraçar quero te beijar\n A/B               E\nTe desejo noite e dia\n              G#m7          A\nQuero me prender todo em você\n   A/B                   E\nVocê é tudo o que eu queria\n\n              G#m7            A\nQuero te abraçar quero te beijar\n A/B               E\nTe desejo noite e dia\n              G#m7          A\nQuero me prender todo em você\n   A/B                   E\nVocê é tudo o que eu queria\n[Primeira Parte]\n\nE                     G#m7\nO que é que eu vou fazer com\n               A\nEssa tal liberdade\n                 B7\nSe estou na solidão\n               E\nPensando em você\n               G#m7\nEu nunca imaginei\n                 A\nSentir tanta saudade\n\nMeu coração não\n B7\nSabe como te esquecer\n\n[Pré-Refrão]\n\nE             G#m7\n  Eu andei errado, eu\n          A\nPisei na bola\n\nTroquei quem mais\n  B7                 E\nAmava por uma ilusão\n               G#m7\nMas a gente aprende\n                A\nA vida é uma escola\n                  B7\nNão é assim que acaba\n               E\nUma grande paixão\n\n[Refrão]\n\n              G#m7            A\nQuero te abraçar quero te beijar\n A/B               E\nTe desejo noite e dia\n              G#m7          A\nQuero me prender todo em você\n   A/B                   E\nVocê é tudo o que eu queria\n\n              G#m7            A\nQuero te abraçar quero te beijar\n A/B               E\nTe desejo noite e dia\n              G#m7          A\nQuero me prender todo em você\n   A/B                   E\nVocê é tudo o que eu queria\n\n              G#m7            A\nQuero te abraçar quero te beijar\n A/B               E\nTe desejo noite e dia\n              G#m7          A\nQuero me prender todo em você\n   A/B                   E\nVocê é tudo o que eu queria\n\n              G#m7            A\nQuero te abraçar quero te beijar\n A/B               E\nTe desejo noite e dia\n              G#m7          A\nQuero me prender todo em você\n   A/B                   E\nVocê é tudo o que eu queria",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":190,
@@ -2276,9 +2466,10 @@ const MUSICA =
       "tipo":"Classico",
       "conhecimento":"Cifra",
       "interprete":"Arlindo Cruz",
-      "conteudo":"",
+      "conteudo":"[Intro] C7M  C7\n\n            F#m7(5-)\nLalaia lalaia laia\nFm6             Em7\n    Lalaia lalaia laia\nEb°             Dm7(9)\n    Lalaia Lalaia\n G7(13)   Gm7   C7(9)\nLa_______ia\n\n            F#m7(5-)\nLalaia lalaia laia\nFm6             Em7\n    Lalaia lalaia laia\nEb°             Dm7(9)\n    Lalaia Lalaia\n G7(13)\nLaia\n\n[Primeira Parte]\n\nC6(9)         Eb°         Dm7(9)\n      O teu choro já não toca\nG7(13)      C6(9)\n       Meu bandolim\n Ebº                 Dm7(9)\nDiz que minha voz sufoca\nG7(13)         Gm7\n       Seu violão\nC7(9)             F#m7(5-)\nAfrouxaram-se as cordas\n     Fm6     Em7  Eb°\nE assim desafina\n             Dm7(9)\nE pobre das rimas\n G7(13)      Gm7\nDa nossa canção\n C7(9)            F#m7(5-)\nHoje somos folha morta\n Fm6          Em7  Ebº\nMetais em surdina\n               Dm7(9)\nFechando a cortina\nG7(13)            C6(9)\n       Vazio o salão\n\n[Segunda Parte]\n\n        Eb°\nSe os duetos\n          Dm7(9)      G7(13)\nNão se encontram mais\n      Em7               Eb°\nE os solos perderam emoção\n       Dm7(9)   G7(13)\nSe acabou o gás\n        C6(9)\nPra cantar o mais simples refrão\n\n            Bm7(5-)\nSe a gente nota\nE7             Am7  Am/G\n   Que uma só nota\n          Dm7(9)\nJá nos esgota\n      G7(13)        Gm7  C7(9)\nE o show perde a razão\n\n[Refrão]\n\n              F#m7(5-)  Fm6\nNós iremos achar o tom\n                  Em7      Eb°\nUm acorde com um lindo som\n                 Dm7(9)\nE fazer com que fique bom\nG7(13)     Gm7             C7(9)\nOutra vez,     o nosso cantar\n\n               F#m7(5-)  Fm6\nE a gente vai ser feliz\n                Em7      Eb°\nOlha nós outra vez no ar\n                   Dm7(9)  G7(13)\nO show tem que conti______nuar\n( C6(9) )\n\n[Segunda Parte]\n\n        Eb°\nSe os duetos\n          Dm7(9)      G7(13)\nNão se encontram mais\n      Em7               Eb°\nE os solos perderam emoção\n       Dm7(9)   G7(13)\nSe acabou o gás\n        C6(9)\nPra cantar o mais simples refrão\n\n            Bm7(5-)\nSe a gente nota\nE7             Am7  Am/G\n   Que uma só nota\n          Dm7(9)\nJá nos esgota\n      G7(13)        Gm7  C7(9)\nE o show perde a razão\n\n[Refrão]\n\n              F#m7(5-)  Fm6\nNós iremos achar o tom\n                  Em7      Eb°\nUm acorde com um lindo som\n                 Dm7(9)\nE fazer com que fique bom\nG7(13)     Gm7             C7(9)\nOutra vez,     o nosso cantar\n\n               F#m7(5-)  Fm6\nE a gente vai ser feliz\n                Em7      Eb°\nOlha nós outra vez no ar\n                   Dm7(9)  G7(13)\nO show tem que conti______nuar\n\n( C7M  C7 )\n\n             F#m7(5-)  Fm6\nNós iremos até Paris\n             Em7   Eb°\nArrasar no Olimpia\n                   Dm7(9)  G7(13)\nO show tem que conti______nuar\n\n( Gm7  C7(9) )\n\n               F#m7(5-)\nOlha o povo pedindo bis\nFm6                  Em7        Eb°\n    Os ingressos vão se esgotar\n                   Dm7(9)  G7(13)\nO show tem que conti______nuar\n\n( C7M  C7 )\n\n                F#m7(5-)\nTodo mundo que hoje diz\nFm6                  Em7  Eb°\n    Acabou vai se admirar\n                   Dm7(9)  G7(13)\nNosso amor vai conti______nuar\n\n( Gm7  C7(9) )\n\n            F#m7(5-)\nLalaia lalaia laia\nFm6             Em7\n    Lalaia lalaia laia\nEb°            Dm7(9)\n   Lalaia Lalaia\n G7(13)   Gm7   C7(9)\nLa_______ia\n\n            F#m7(5-)\nLalaia lalaia laia\nFm6             Em7    Eb°\n    Lalaia lalaia laia\n                   Dm7(9) G7(13) C6(9)\nNosso amor vai conti_____nuar",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":191,
@@ -2288,9 +2479,10 @@ const MUSICA =
       "tipo":"Classico",
       "conhecimento":"Cifra",
       "interprete":"Raça Negra",
-      "conteudo":"",
+      "conteudo":"  A9             Bm\nQuando te encontrei\n                C#m\nTe juro não pensei\n                   Bm\nQue iria me apaixonar\n A9                 Bm\nMas todo amor é assim\n                   C#m\nComo uma História sem fim\n                    Bm\nQue tomou conta de mim\nA9                    C#m\nO que é que eu faço agora\n                D9\nJá tentei ir embora\n             C#m              D9   E7\nMas meu coração está preso à você\n     A\nNão sei dizer\n       Bm\nO que vou fazer\n           C#m        Bm\nPra me livrar desse amor\n     A\nEu quero é mais\n   Bm\nViver em paz\n   C#m            Bm\nE ser feliz seja como for\n     A\nNão sei dizer\n       Bm\nO que vou fazer\n           C#m        Bm\nPra me livrar desse amor (Esse amor)\n     A\nEu quero é mais\n   Bm\nViver em paz\n   C#m            Bm\nE ser feliz seja como for",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":192,
@@ -2300,9 +2492,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Grover Washington Jr. / Bill Withers",
-      "conteudo":"",
+      "conteudo":"Intro: C#7M C7 Fm7 D#m7 G#7 C#7M C7 Fm7\n\nC#7M        C7               Fm7\nI see the crystal raindrops fall\n             D#m7   G#7  C#7M\nAnd see the beauty of it all\n             C7         C7/E     Fm7\nIs when the sun comes shining through\nC#7M           C7             Fm7\nTo make those rainbows in my mind\n         D#m7   G#7      C#7M\nWhen I think of you some time\n               C7         C7/E     Fm7\nAnd I want to spend some time with you\n\n           C#7M    C7\nJust the two of us\n          Fm7  Em7   D#m7\nWe can make it if we try\nG#7       C#7M     C7\nJust the two of us\n           Fm7\nJust the two of us\n           C#7M    C7\nJust the two of us\n          Fm7    Em7    D#m7\nBuilding castles in the sky\nG#7       C#7M     C7\nJust the two of us\n        Fm7\nYou and I\n\nC#7M         C7               Fm7\nWe look for love, no time for tears\n        D#m7    G#7      C#7M\nWasted waters's all that is\n              C7       C7/E    Fm7\nAnd it don't make no flowers grow\nC#7M               C7                Fm7\nGood things might come to those who wait\n         D#m7   G#7      C#7M\nNot to those who wait to late\n          C7     C7/E     Fm7\nWe got to go for all we know\n\n           C#7M    C7\nJust the two of us\n          Fm7  Em7   D#m7\nWe can make it if we try\nG#7       C#7M     C7\nJust the two of us\n           Fm7\nJust the two of us\n           C#7M    C7\nJust the two of us\n          Fm7    Em7    D#m7\nBuilding castles in the sky\nG#7       C#7M     C7\nJust the two of us\n        Fm7\nYou and I\n\n( C#7M C7/4 C7 B7M Bb7/4 Bb7 )\n( A7M Ab7/4 Ab7 C#7M F#7M )\n\nC#7M        C7               Fm7\nI hear the crystal raindrops fall\n        D#m7   G#7      C#7M\nOn the window down the hall\n          C7       C7/E     Fm7\nAnd it becomes the morning dew\nC#7M           C7          Fm7\nDarling, when the morning comes\n      D#m7   G#7      C#7M\nAnd I see the morning sun\n      C7         C7/E     Fm7\nI want to be the one with you\n\n           C#7M    C7\nJust the two of us\n          Fm7  Em7   D#m7\nWe can make it if we try\nG#7       C#7M     C7\nJust the two of us\n           Fm7\nJust the two of us\n           C#7M    C7\nJust the two of us\n          Fm7    Em7    D#m7\nBuilding castles in the sky\nG#7       C#7M     C7\nJust the two of us\n        Fm7\nYou and I",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":193,
@@ -2312,9 +2505,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Maroon 5",
-      "conteudo":"",
+      "conteudo":"[Intro] Bº  (Riff 1)  Cm7  (Riff 2)\n       Fm7(9)  (Riff 3)  Dº  (Riff 4)\n\n   ↓ ↓  ↑ ↓ ↑                                          \n\n   ↓  ↓ ↑ ↓ ↑                                          \n\n   ↓ ↓ ↑ ↓ ↑                                           \n   ↓ ↓ ↑ ↓ ↑                                           \n\n[Primeira Parte]\n\nBº              (Riff 1)    Cm7\n   I was so high I did not recognize\n      (Riff 2)   Fm7(9)\nThe fire burning in her eyes\n           (Riff 3)   Dº            (Riff 4)\nThe chaos that   controlled my mind\nBº                       (Riff 1)  Cm7\n   Whispered goodbye as she got    on a plane\n      (Riff 2)  Fm7(9)\nNever to     return again\n      (Riff 3)    Bº   B6\nBut always in my heart\n\n[Refrão]\n\nCm7       Fm7      Bb7           (Riff 5)\n    This love has taken its toll on me\n  Cm7         Fm7     Bb7          (Riff 6)\nShe said goodbye too many times before\nCm7      Fm7       Bb7             (Riff 5)\n    Her heart is breaking in front of me\nCm7             F7\n    I have no choice\n       Ab                 (Riff 7)\n'Cause I won't say goodbye anymore\n\n( Bº  (Riff 1)  Cm7  (Riff 2) )\n( Fm7(9)  (Riff 3)    Dº  (Riff 8) )\n\n[Segunda Parte]\n\n                            Cm7\nI tried my best to feed her appetite\n         (Riff 2)  Fm7(9)\nKeep her coming    every night\n           (Riff 3)  Dº       (Riff 4)\nSo hard to keep her satisfied\nBº                   (Riff 1)     Cm7\n   Kept playing love like it was just a game\n   (Riff 2)    Fm7(9)\nPretending to feel the same\n         (Riff 3)      Bº     B6\nThen turn around and leave again forever\n\n[Refrão]\n\nCm7       Fm7      Bb7           (Riff 5)\n    This love has taken its toll on me\n  Cm7         Fm7     Bb7          (Riff 6)\nShe said goodbye too many times before\nCm7      Fm7       Bb7             (Riff 5)\n    Her heart is breaking in front of me\nCm7             F7\n    I have no choice\n       Ab                 (Riff 7)\n'Cause I won't say goodbye anymore\n\n( Bº  (Riff 1)  Cm7  (Riff 2) )\n( Fm7(9)  (Riff 3)  B° )\n\n   ↓ ↓ ↑ ↓ ↑                                           \n\n   ↓ ↑ ↓ ↑  ↑                                          \n   ↓ ↓ ↑ ↓ ↑                                           \n\n[Terceira Parte]\n\nFm7\n    I'll fix these broken things\nEb7M\n     Repair your broken wings\nBº                            Cm7     (Riff 9)\n   And make sure everything's alright\nFm7\n    My pressure on your hips\nEb7M\n     Sinking my fingertips\nBº\nEvery inch of you\n\nCause I know that's what you want me to do\n\n[Refrão]\n\nCm7       Fm7      Bb7          (Riff 5)\n    This love has taken its toll on me\n  Cm7         Fm7     Bb7          (Riff 6)\nShe said goodbye too many times before\nCm7      Fm7       Bb7            (Riff 5)\n    Her heart is breaking in front of me\nCm7             F7\n    I have no choice\n       Ab                 (Riff 2)  Cm7\n'Cause I won't say goodbye any_____more\n\nCm7       Fm7      Bb7           (Riff 5)\n    This love has taken its toll on me\n  Cm7         Fm7     Bb7          (Riff 6)\nShe said goodbye too many times before\nCm7      Fm7       Bb7             (Riff 5)\n    Her heart is breaking in front of me\n      Cm7         F7      Ab          (Riff 7)\nAnd she said goodbye too many times before\n\n   ↓ ↓ ↑ ↓ ↑ ↓                                         \n\n   ↓ ↓  ↑ ↓ ↑                                          \n\n[Final] Cm7  Fm7  Bb7  (Riff 5)\n        Cm7  Fm7  Bb7  (Riff 6)\n        Cm7  Fm7  Bb7  (Riff 5)\n        Cm7  F7  Ab  (Riff 7)  Cm7(9)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":194,
@@ -2324,9 +2518,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Frejat",
-      "conteudo":"",
+      "conteudo":"[Intro] G  D9(11)  C\n        G  D9(11)  C\n\n[Primeira parte]\n\n   C9(11+)\n\n   C9(11+)            F7M(9)\n\nG                             A4(7)\n  Eu te desejo não parar tão cedo\n            C9(11+)\nPois toda idade tem prazer e medo\nG                               A4(7)\n  E com os que erram feio e bastante\n       C9(11+)            F7M(9)\nQue você consiga ser tolerante\n\n[Segunda parte]\n\nEm7(9)\n       Quando você ficar triste\n     Dm7             Em7(9)                Am7\nQue seja por um dia,        e não o ano inteiro\nEm7(9)                          Dm7\n       E que você descubra que rir é bom\n         Em7(9)             Am7\nMas que rir de tudo é desespero\n\n[Refrão]\n\n   C9(11+)             Em7(9)\n\n   G   Am7                    D11\nDesejo     que você tenha a quem amar\n              C9(11+)        Em7(9)\nE quando estiver bem cansado\n G     Am7                    D11\nAinda,     exista amor pra recomeçar\nC/D        G      D9(11)  C\n    Pra recomeçar\n[Primeira parte]\n\nG                        A4(7)\n  Eu te desejo, muitos amigos\n           C9(11+)\nMas que em um você possa confiar\nG                     A4(7)\n  E que tenha até inimigos\n       C9(11+)              F7M(9)\nPra você não deixar de duvidar\n\n[Segunda parte]\n\nParte 1 de 2 - Variação\n\nEm7(9)\n       Quando você ficar triste\n     Dm7             Em7(9)                Am7\nQue seja por um dia,        e não o ano inteiro\nEm7(9)                          Dm7(9)\n       E que você descubra que rir é bom\n         Em7(9)             Am7\nMas que rir de tudo é desespero\n\n[Refrão]\n\nParte 4 de 5 - Variação\n\n   G   Am7                    D11\nDesejo     que você tenha a quem amar\n              C9(11+)        Em7(9)\nE quando estiver bem cansado\n G     Am7                    D11\nAinda,     exista amor pra recomeçar\n       G      Am7\nPra recomeçar\n\n( D9(11)  C9(11+) )\n( D9(11)  C9(11+) )\n\n[Terceira parte]\n\n   C9(11+)\n\n   C9(11+)\n\n   Em7(9)            C9(11+)\n\n      D9/F#\nEu desejo que você ganhe dinheiro\n           C9(11+)\nPois é preciso viver também\n         D9/F#\nE que você diga a ele, pelo menos uma vez\n        Em7(9)         C9(11+)  D9\nQuem é mesmo dono de quem\n\n[Refrão]\n\n   G   Am7                    D11\nDesejo     que você tenha a quem amar\n              C9(11+)        Em7(9)\nE quando estiver bem cansado\n G    Am7                    D11\nAinda,    exista amor pra recomeçar\n\n   G   Am7                    D11\nDesejo     que você tenha a quem amar\n              C9(11+)        Em7(9)\nE quando estiver bem cansado\n G    Am7                    D11\nAinda,    exista amor pra recomeçar\nC/D        G      D9(11)  C\n    Pra recomeçar\nG  D9(11)    C\n          Recomeçar\nG  D9(11)    C\n          Recomeçar\n\n[Final] G  D9(11)  F7M  Em7(9)\n\n       G                 D9(11)        F7M",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":195,
@@ -2336,9 +2531,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Paralamas do Sucesso",
-      "conteudo":"",
+      "conteudo":"Am7=X,0,2,0,1,3\nC=X,3,2,0,1,3\nF9=X,X,3,2,1,3\n\nAm7             C\n    Olhos fechados            D|--0h2-----\nAm7               C\n    Pra te encontrar\nAm7                     C\n    Não estou ao seu lado     D|--0h2----\nAm7               C\n    Mas posso sonhar          D|--0-2-3--\n\n  F9                      Dm        C  G/B  Am7\n    E aonde quer que eu vá levo você no olhar     D|--0-2-3--\n\n  F9                    Dm                 C   G/B  Am\n    Aonde quer que eu vá, aonde quer que vá\nAm7                C\n    Não sei bem certo         D|--0h2-----\n\nAm7             C\n    Se é só ilusão\nAm7                  C\n    Se é você já perto\nAm7            C\n    Se é intuição\n\n  F9                      Dm        C  G/B   Am7\n    E aonde quer que eu vá levo você no olhar    D|--0-2-3--\n\n  F9                    Dm                 C   G/B  Am\n    Aonde quer que eu vá, aonde quer que vá      A|-0-2---\n  D          Bm            F#m\n    Longe daqui, longe de tudo\n          G                D\n    Meus sonhos vão te buscar\n               Bm               F#m\n    Volta pra mim, vem pro meu mundo\n        G                 D\n    Eu sempre vou te esperar\n\n         Bm      F#m   G  F  E\n    Larara, lararara\nAm7                 C\n    Não sei bem certo\nAm7             C\n    Se é só ilusão\nAm7                  C\n    Se é você já perto\nAm7           C\n    Se é intuição\n\n  F9                      Dm        C  G/B   Am7\n    E aonde quer que eu vá levo você no olhar\n  F9                    Dm                 C   G/B  Am\n    Aonde quer que eu vá, aonde quer que vá\n\n    F9        Dm      C   G/B  Am7\n    La, larara, larara\n    F9        Dm      C    G/B                Am7\n    La, larara, larara, aonde quer que eu vá\n    F9        Dm      C   G/B  Am7\n    La, larara, larara\n    F9        Dm      C   G/B   Am7\n    La, larara, larara,   lara\n    F9        Dm      C    G/B                Am7\n    La, larara, larara, aonde quer que eu vá",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":196,
@@ -2348,9 +2544,10 @@ const MUSICA =
       "tipo":"Classico",
       "conhecimento":null,
       "interprete":"Raul Seixas",
-      "conteudo":"",
+      "conteudo":"[Intro] C  D  Bm  Em\n        Am  D7  G  D7\n\n[Primeira Parte]\n\n            G\nPlantei um sítio\n       G7         C\nNo sertão de Piritiba\n                 D\nDois pés de guataíba\n   D7            G  D7\nCajú, manga e cajá\n             G\nPeguei na enxada\n      G7            C\nComo pega um catingueiro\n                  D\nFiz aceiro botei fogo\n    D7             G  D7\nVá ver como é que tá\n\n        G         G7        C\nTem abacate, jenipapo, bananeira\n                  D\nMilho verde, macaxeira\n      D7        G  D7\nComo diz no Ceará\n          G         G7            C\nCebola, coentro, andu, feijão de corda\n                  D\nVinte porco na engorda\n     D7         G\nAté gado no currá!\n\n[Pré-Refrão 1]\n\n           G7                    C\nCom muita raça fiz tudo aqui sozinho\n                   D7\nNem um pé de passarinho\n                 G\nVeio a terra semeá\n       G7                   C\nAgora veja, cumpadre a safadeza\n                D7\nComeçou a marvadeza\n                    G\nTodo bicho vem prá cá!\n\n[Refrão]\n\n                     F\nNum planto capim-guiné\n                C\nPra boi abanar rabo\n                  D7\nEu tô virado do Diabo\n                   G\nTô arretado com você\n          F                C\nTá vendo tudo e fica aí parado\n              D7                   G\nCom cara de veado que viu caxinguelê!\n\n( C  D  Bm  Em )\n( Am  D7  G  D7 )\n\n[Terceira Parte]\n\n       G       G7          C\nSussuarana só fez perversidade\n                  D\nPardal foi pra cidade\n    D7          G  D7\nPiruá minha saqué\n        G       G7         C\nDona raposa só vive na mardade\n               D\nMe faça a caridade\n      D7       G\nSe vire dê no pé!\n\n[Pré-Refrão 2]\n\n          G7                C\nSagui trepado no pé da goiabeira\n                D\nSariguê na macaxeira\n       D7       G\nTem inté tamanduá\n          G7\nMinhas galinhas\n                     C\nJá não ficam mais paradas\n                  D\nE o galo de madrugada\n     D7         G\nTem medo de cantar\n\n[Refrão]\n\n                     F\nNum planto capim-guiné\n                C\nPra boi abanar rabo\n                  D7\nEu tô virado do Diabo\n                   G\nTô arretado com você\n          F                C\nTá vendo tudo e fica aí parado\n              D7                   G\nCom cara de veado que viu caxinguelê!\n\n                     F\nNum planto capim-guiné\n                C\nPra boi abanar rabo\n                  D7\nEu tô virado do Diabo\n                   G\nTô arretado com você\n          F                C\nTá vendo tudo e fica aí parado\n              D7                   G\nCom cara de veado que viu caxinguelê!\n\n                     F\nNum planto capim-guiné\n                C\nPra boi abanar rabo\n                  D7\nEu tô virado do Diabo\n                   G\nTô arretado com você\n          F                C\nTá vendo tudo e fica aí parado\n              D7                   G\nCom cara de veado que viu caxinguelê!\n\n[Final] F  C  D7  G  F  C  D7  G\n        F  C  D7  G  F  C  D7  G",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":197,
@@ -2360,9 +2557,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Jota Quest",
-      "conteudo":"",
+      "conteudo":"[Intro] G  Em7  G  Em7  D4/F#\n        G  Em7  G  D4/F#\n\n[Primeira Parte]\n\nG                            Em7\n  Vivemos esperando dias melhores\nG                      Em7\n  Dias de paz, dias a mais\n D4/F#                   G\nDias que não deixaremos para trás\n        Em7  D4/F#\nOh, oh, oh\n\nG\n  Vivemos esperando\n                Em7\nO dia em que seremos melhores\nG                                Em7\n  Melhores no amor, melhores na dor\nD4/F#              G\n      Melhores em tudo\n        Em7\nOh, oh, oh\n\n[Pré-Refrão]\n\nC9              G/B\n   Vivemos esperando\nC9                 G/B\n   O dia em que seremos para sempre\nC9              G/B\n   Vivemos esperando\n        Am7\nOh, oh, oh\n\n[Refrão]\n\n G       C9        G     C9\nDias melhores pra sempre\n G       C9\nDias melhores\n     G\nPra sempre\n\n( Em7  G  Em7  D4/F# )\n\n[Primeira Parte]\n\nG                            Em7\n  Vivemos esperando dias melhores\nG                      Em7\n  Dias de paz, dias a mais\n D4/F#                   G\nDias que não deixaremos para trás\n        Em7\nOh, oh, oh\n\n[Pré-Refrão]\n\nC9              G/B\n   Vivemos esperando\nC9                 G/B\n   O dia em que seremos para sempre\nC9              G/B\n   Vivemos esperando\n        Am7\nOh, oh, oh\n\n[Refrão Final]\n\n G       C9        G     C9\nDias melhores pra sempre\n G       C9        G     C9\nDias melhores pra sempre\n G       C9        G     C9\nDias melhores pra sempre\n G       C9        G\nDias melhores pra sempre\n\n( Em7  G  Em7 )\n\n     G\nPra sempre",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":198,
@@ -2372,9 +2570,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Skank",
-      "conteudo":"",
+      "conteudo":"[Primeira Parte]\n\n   Bm           Bm7M\nO céu está no chão\n   Bm7           Bm6\nO céu não cai do alto\n                  G\nÉ o claro, é a escuridão\n\n   Bm              Bm7M\nO céu que toca o chão\n   Bm7           Bm6\nO céu que vai no alto\n            G\nDois lados deram as mãos\n         Bm\nComo eu fiz também\n\n[Pré-Refrão]\n\nE\n  Só pra poder conhecer\n      D           F\nO que   a voz da vida vem dizer\n\n[Refrão]\n\nA                C#m\n  Que os braços sentem\n            F#m\nE os olhos veem\n               C#m\nQue os lábios sejam\n             Bm7   E\nDois rios inteiros\n         A  A5+\nSem direção\n\n[Segunda Parte]\n   Bm           Bm7M\nO Sol é o pé a mão\n   Bm7             Bm6\nO Sol é a mãe e o pai\n              G\nDissolve a escuridão\n\n   Bm             Bm7M\nO Sol se põe, se vai\n    Bm7           Bm6\nE após se pôr, o Sol\n         G\nRenasce no Japão\n    Bm\nEu vi também\n\n[Pré-Refrão]\n\nE\n  Só pra poder entender\nD           F\n  Na voz a vida ouvi dizer\n\n[Refrão]\n\nA                C#m\n  Que os braços sentem\n            F#m\nE os olhos veem\n               C#m\nQue os lábios sejam\n             Bm7   E\nDois rios inteiros\n         A  A7\nSem direção\n\n[Pós-Refrão]\n\n     D/F#       Dm/F\nE o meu lugar é esse ao lado\n A              A/G\nSeu no corpo inteiro\n\n     D/F#             Dm/F\nDou meu lugar pois o seu lugar\n     A           A/G\nÉ o meu amor primeiro\n   B7                F6\nO dia e a noite as quatro estações\n\n( A  A5+  A  A5+ )\n\n[Primeira Parte]\n\n   Bm           Bm7M\nO céu está no chão\n   Bm7           Bm6\nO céu não cai do alto\n                  G\nÉ o claro, é a escuridão\n   Bm              Bm7M\nO céu que toca o chão\n   Bm7           Bm6\nO céu que vai no alto\n            G\nDois lados deram as mãos\n         Bm\nComo eu fiz também\n\n[Pré-Refrão]\n\nE\n  Só pra poder conhecer\n    D           F\nO que a voz da vida vem dizer\n\n[Refrão]\n\nA                C#m\n  Que os braços sentem\n            F#m\nE os olhos veem\n               C#m\nQue os lábios sejam\n             Bm7   E\nDois rios inteiros\n         A  A7\nSem direção\n\n[Pós-Refrão]\n\n     D/F#       Dm/F\nE o meu lugar é esse ao lado\n A              A/G\nSeu no corpo inteiro\n     D/F#             Dm/F\nDou meu lugar pois o seu lugar\n     A           A/G\nÉ o meu amor primeiro\n   B7               F6\nO dia e a noite as quatro estações\n\n[Refrão]\n\nA                C#m\n  Que os braços sentem\n            F#m\nE os olhos veem\n               C#m\nQue os lábios sejam\n             Bm7   E\nDois rios inteiros\n         D  Dm  A\nSem direção",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":199,
@@ -2384,9 +2583,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Tiago Iorc",
-      "conteudo":"",
+      "conteudo":"Intro: Am C Dm F G\n\n Am\n  Ah\n               C\nQuase ninguém vê\n Dm\nQuanto mais o tempo passa\n                            F  G\nMais aumenta a graça em te viver\n\n Am\n  Ah\n                C\nE sai sem eu dizer\n Dm\nTem mais no que te mostro\n                              F  G\nNão escondo o quanto gosto de você.\n\nF\nO coração dispara\n                G\nTropeça, quase para\n Am\nMe encaixo no teu cheiro\n G\nE ali me deixo inteiro\n\n[Refrão]  C\nEu amei te ver\n Am\nEu amei te ver\n F           C\nEu amei te ver\n\n Am\nAh, ah\n              C\nQuase ninguém vê\n Dm\nQuanto mais aumenta a graça\n                        F  G\nMais o tempo passa por você.\n\n Am\nAh\n               C\nE sai sem eu dizer\n Dm\nO tanto que eu gosto\n                                F  G\nMe desmancho quando encosto em você.\n\n F\nO coração dispara\n            G\nTropeça, quase para\n Am\nMe encaixo no teu cheiro\n   G\nE ali me deixo inteiro.\n\n[Refrão] C\nEu amei te ver\nAm\nEu amei te ver\n F           C\nEu amei te ver.\n\n     F\nO coração dispara\nF\nTropeça, quase para\nAm\nMe enlaço no teu beijo\nG\nAbraço teu desejo\n\n   F\nA mão ampara a calma\nF\nEncosta lá na alma\nAm\nE o corpo vai sem medo\nG\nDescasca teu segredo\n\n    F\nDa boca sai: não para\nF\nÉ o coração que fala\nAm\nO laço é certeiro\nG\nMetades por inteiro\n\nF\nNão vou voltar tão cedo\nF\nMas vou voltar\n\n                   C (break)\nPorque eu amei te ver.\nAm       Am/G\nEu amei te ver\n F           C\nEu amei te ver\n\n[Refrão] C\nEu amei te ver\nAm\nEu amei te ver\nF            C\nEu amei te ver",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":200,
@@ -2396,9 +2596,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Legião Urbana",
-      "conteudo":"",
+      "conteudo":"[Intro] D  Am7  D  G4  G\n        D  Am7  D  G4  G\n\n[Primeira Parte]\nD                 Am7\n  Parece cocaína,     mas é só tristeza\nD               Am7\n  Talvez tua cidade\n           D\n Muitos temores nascem do cansaço\nAm7\n    E da solidão\nD              Am7\n  Descompasso,     desperdício\n\n    G                      Em\nHerdeiros são agora da virtude que perdemos\nD                    Am7\n  Há tempos tive um sonho\n        D              Am7\nNão me lembro, não me lembro\n\n[Ponte]\n\nF                      C\n  Tua tristeza é tão exata\nF                       C\n  E hoje o dia é tão bonito\nD                   Am7\n  Já estamos acostumados\nD                       G4   G\n  A não termos mais nem isso\n\n[Segunda Parte]\n\n    D              Am7\nOs sonhos vêm, os sonhos vão\n   D            Am7\nO resto é imperfeito\n    D                   Am7\nDisseste que se tua voz\n                 D\nTivesse força igual\n                  Am7\nÀ imensa dor que sentes\n\n[Pré-Refrão]\n\n      G                  Em\nTeu grito acordaria não só a tua casa\n       D               Am7\nMas a vizinhança inteira\nD              Am7\n  E há tempos nem os santos\nF                   C\n  Têm ao certo a medida da maldade\n      F                          C\nE há tempos são os jovens que adoecem\n      F                       C\nE há tempos o encanto está ausente\n                      F\nE há ferrugem nos sorrisos\n                          C\nE só o acaso estende os braços\n                          A\nA quem procura abrigo e proteção\n\n[Final]\n\n      D                 G\nMeu amor, disciplina é liberdade\nD              G\n  Compaixão é fortaleza\nD                G\n  Ter bondade é ter coragem\n       D\nLá em casa tem um poço\n      G             D\nMas a água é muito limpa",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":201,
@@ -2408,9 +2609,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Frejat",
-      "conteudo":"",
+      "conteudo":"(intro) Dm  C   Bb\n\nF                       C            Dm7\nHomem não chora nem por dor nem por amor\n                    Bb\ne antes que eu me esqueça\nF                     C                 Bb\nNunca me passou pela cabeça lhe pedir perdão\nF                     C                Dm7\nE só porque eu estou aqui ajoelhado no chão\n                 Bb\ncom o coração na mão, não quer dizer\n    F                 C                  Bb\nque tudo mudou, que o tempo parou, que você ganhou\n\n    Am\nMeu rosto vermelho, molhado,\n                   Dm7\né só dos olhos pra fora\n      Am                        Dm7\nTodo mundo sabe que homem não chora\n          Am\nEsse meu rosto vermelho, molhado,\n                   Dm7\né só dos olhos pra fora\n     Am                       Bb         Bb     C\nTodo mundo sabe que homem não chora. Não chora, não.\n\nF                       C              Dm7\nHomem não chora nem por ter nem por perder\n             Bb\nLágrimas são água\nF                    C                 Bb\nCaem do meu queixo e secam sem tocar o chão\nF                   C                   Dm7\nE só porque você me viu cair em contradição\n                Bb\ndormindo em sua mão, não vai fazer\nF                 C              Bb\na chuva passar, o mundo ficar no mesmo lugar\n    Am\nMeu rosto vermelho, molhado,\n                   Dm7\né só dos olhos pra fora\n      Am                        Dm7\nTodo mundo sabe que homem não chora\n          Am\nEsse meu rosto vermelho, molhado,\n                   Dm7\né só dos olhos pra fora\n     Am                       Bb         Bb     C\nTodo mundo sabe que homem não chora. Não chora, não.\n\n(base antes do solo - 4x) ( F  C  Bb )\n\n(base solo) ( Dm  C   Bb )",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":202,
@@ -2420,9 +2622,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Cazuza",
-      "conteudo":"",
+      "conteudo":"Intro 4x: Am7\nAm7  Am7(13) (2x)\n\nPrimeira Parte:\n Am7\nMeu partido\n                     Am7(13)\nÉ um coração partido\n         G/A\nE as ilusões\n                Am7  Am7(13)\nEstão todas perdidas\n         Dm7\nOs meus sonhos\nForam todos vendidos\nTão barato\n        Am7\nQue eu nem acredito\n                    Am7(13)\nAh! eu nem acredito\n\nSegunda Parte:\n       Em7\nQue aquele garoto\n    G5          C7M\nQue ia mudar o mundo\nMudar o mundo\nEm7                     G5\n    Frequenta agora as festas\n              D5(9)\nDo \"Grand Monde\"\n\nTerceira Parte:\nAm7\n    Meus heróis\n    G6           D9(11)\nMorreram de overdose\n Am7          G6\nMeus inimigos\n            D9(11)\nEstão no poder\nRefrão:\n       F5(7M/9)/C\nIdeologia!\n     Dm7            Am7\nEu quero uma pra viver\n\n       F5(7M/9)/C\nIdeologia!\n     Dm7            Am7\nEu quero uma pra viver\n\nIntro: Am7  Am7(13)\n\nPrimeira Parte com variação na letra:\n   Am7\nO meu prazer\n                      Am7(13)\nAgora é risco de vida\n     G/A\nMeu sex and drugs\n                         Am7 Am7(13)\nNão tem nenhum rock 'n' roll\n          Dm7\nEu vou pagar\nA conta do analista\nPra nunca mais\n           Am7\nTer que saber quem eu sou\n                      Am7(13)\nAh! saber quem eu sou\n\nSegunda parte com variação na letra:\n        Em7\nPois aquele garoto\n    G5          C7M\nQue ia mudar o mundo\nMudar o mundo\nEm7                  G5\n    Agora assiste a tudo\n            D5(9)\nEm cima do muro\nEm cima do muro\n\nTerceira Parte:\nAm7\n    Meus heróis\n    G6           D9(11)\nMorreram de overdose\n Am7          G6\nMeus inimigos\n            D9(11)\nEstão no poder\n\nRefrão:\n       F5(7M/9)/C\nIdeologia!\n     Dm7            Am7\nEu quero uma pra viver\n       F5(7M/9)/C\nIdeologia!\n     E7\nEu quero uma pra viver\n\nBase Solo: D9(11)\n\nSegunda parte com variação na letra:\n        Em7\nPois aquele garoto\n    G5          C7M\nQue ia mudar o mundo\nMudar o mundo\nEm7                  G5\n    Agora assiste a tudo\n            D5(9)\nEm cima do muro\nEm cima do muro\n\nTerceira Parte:\nAm7\n    Meus heróis\n    G6           D9(11)\nMorreram de overdose\n Am7          G6\nMeus inimigos\n            D9(11)\nEstão no poder\n\nRefrão:\n       F5(7M/9)/C\nIdeologia!\n     Dm7            Am7\nEu quero uma pra viver\n       F5(7M/9)/C\nIdeologia!\n     Dm7            Am7\nEu quero uma pra viver\n       F5(7M/9)/C\nIdeologia!\nDm7           Am7\n    Pra viver\n       F5(7M/9)/C\nIdeologia!\n     Dm7            Am7\nEu quero uma pra viver",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":203,
@@ -2432,9 +2635,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Capital Inicial",
-      "conteudo":"",
+      "conteudo":"[Intro]\n\n(Violão 1 - Riff e Dedilhado)\n\n(Riff)\n\n(Dedilhado)\n\n(Violão 2 - Riff e Solo)\n(Riff)\n\n(Solo)\n\n[Primeira Parte]\n\nC   C4    C5\n Toda essa curiosidade\nC          C4    C5          C4\n Que você tem pelo que eu faço\nAm7                 C4\n   Eu não gosto de me explicar\nAm7                 C4\n   Eu não gosto de me explicar\n\nC     C4   C5     C4\n Toda essa intensidade\nC    C4   C5         C4\n Buscamos identidade\nBb5(9)               F7M      Bb5(9)\n     Mas não sabemos explicar\n                  F7M\nNão sabemos explicar\nC      C4  C5            C4\n   Se paro e me pergunto\nC           C4      C5        C4\n Será que existe alguma razão ?\nAm7             C4\n   Pra viver assim\n    Am7               C4      C5\nSe não estamos de verdade juntos\n\n(Violão 2)\n\nBb5(7M/9)             B7M F5      Bb5(7M/9)\n      ...Mas não sabemos   explicar\n     B7M      F5\nNão sabemos   explicar\n\n[Refrão]\n\nAm7              Am7/G\n   Procuramos independência\nF7M                             Am7\nAcreditamos na distância entre nós\n              Am7/G\nProcuramos independência\nF7M\nAcreditamos na distância entre nós\n(Violão 2)\n\n  Am7       Am7/G         F7M\n\n[Segunda Parte]\n\nC             C4         C                   C4\n   Toda essa meia-verdade, a qual temos nos conformado\nAm                    F7M     Am                  F7M\n   Só conseguimos nos afastar,   nós aprendemos a aceitar\nC                C4       C             C4\n   Tantas coisas pela metade,  como essa imensa vontade\nBb5(9)             F7M      Bb5(9)                 F7M\n   Que não sabemos explicar,      que não sabemos saciar\nC\n   Se paro e me pergunto: será que existe alguma razão\nAm              F7M     Am                F7M       C\n   Prá viver assim, se não estamos de verdade juntos\n\n[Refrão]\n\nAm7              Am7/G\n   Procuramos independência\nF7M                             Am7\nAcreditamos na distância entre nós\n              Am7/G\nProcuramos independência\nF7M\nAcreditamos na distância entre nós\n\n(Violão 1 - Base do Solo)\n\n( C5 )\n\n(Violão 2)\n\n[Refrão]\n\nAm7              Am7/G\n   Procuramos independência\nF7M                             Am7\nAcreditamos na distância entre nós\n              Am7/G\nProcuramos independência\nF7M\nAcreditamos na distância entre nós\n F7M               Am7  Am7/G  F7M\nNananara nananara  ahh yehh   nananara nananara\n\nToda essa intensidade\n\n[Final]\n\nC            C4\n  Toda essa curiosidade\nC              C4\n  Toda essa intensidade\nC            C4\n  Toda essa meia-verdade\nC                  C4\n  Tantas coisas pela metade\nC            C4\n  Toda essa curiosidade\nC              C4       ( C C4 )\n  Toda essa intensidade\n\n[Final]\n\nC              C4       ( C )\n  Toda essa intensidade",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":204,
@@ -2444,9 +2648,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Sá & Guarabyra",
-      "conteudo":"",
+      "conteudo":"Em\nPreso nessa cela\nG\nDe ossos, carne e sangue\nC                       G\nDando ordens a quem não sabe\n                  B7\nObedecendo a quem tem\nEm\nSó espero a hora\nG\nEm que o mundo estanque\nC                     G\nPra me aproveitar do conforto de não ser mais\n    B7\nNinguém\n                       C\nEu vou virar a própria mesa\n                           G\nQuero uivar numa nova alcatéia\n      C                         Am7\nVou meter um marlon brando nas idéias\n           B7\nE sair por aí\n                   C\nPra ser Jesus numa moto\n                          G\nChe Guevara dos acostamentos\n                      A\nBob Dylan numa antiga foto\n                                B7\nCassius Clay antes dos tratamentos\n                           C\nJohn Lennon de outras estradas\n                         G\nEasy rider, dúvida e eclipse\n                         A\nSão Thomé das letras apagadas\n                        B7\nE Arcanjo Gabriel sem apocalipse\n\n[Intro] Em\n\nEm\nNada no passado\nG\nTudo no futuro\nC                         G\nEspalhando o que já está morto\n                    B7\nPro que é vivo crescer\nEm\nSob a luz da Lua\nG\nMesmo com o sol claro\nC                              G\nNão me importa o preço que eu pague\n                 B7\nO meu negócio é viver\n\n                       C\nEu vou virar a própria mesa\n                           G\nQuero uivar numa nova alcatéia\n      C                         Am7\nVou meter um marlon brando nas idéias\n           B7\nE sair por aí\n                   C\nPra ser Jesus numa moto\n                          G\nChe Guevara dos acostamentos\n                      A\nBob Dylan numa antiga foto\n                                B7\nCassius Clay antes dos tratamentos\n                           C\nJohn Lennon de outras estradas\n                         G\nEasy rider, dúvida e eclipse\n                         A\nSão Thomé das letras apagadas\n                        B7\nE arcanjo Gabriel sem apocalipse\n\n                C\nEu vou virar a própria mesa\n                           G\nQuero uivar numa nova alcatéia\n      C                         Am7\nVou meter um marlon brando nas idéias\n           B7\nE sair por aí\n                   C\nPra ser Jesus numa moto\n                          G\nChe Guevara dos acostamentos\n                      A\nBob Dylan numa antiga foto\n                                B7\nCassius Clay antes dos tratamentos\n                           C\nJohn Lennon de outras estradas\n                         G\nEasy rider, dúvida e eclipse\n                         A\nSão Thomé das letras apagadas\n                        B7\nE arcanjo Gabriel sem apocalipse\n\n[Intro] Em\n\nEm\nSob a luz da Lua\nEm\nMesmo com Sol claro\nEm          G\nPreso nesta celaaaaaa",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":205,
@@ -2456,9 +2661,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Os Paralamas do Sucesso",
-      "conteudo":"",
+      "conteudo":"[Intro] B9  B9(11+)  A#m  D#m7\n        B9  B9(11+)  A#m  D#m7\n        B9  B9(11+)  A#m  D#m7\n        E9\n\n   B9       B9(11+)  A#m      D#m7\n\n   ↓    ↑                                     \n\n[Primeira Parte]\n\n             B9\nQuando tá escuro\n             B9(11+)\nE ninguém te ouve\n                A#m\nQuando chega a noite\n        D#m7\nE você pode chorar\n               B9\nHá uma luz no túnel\n            B9(11+)\nDos desesperados\n               A#m\nHá um cais de porto\n             D#m7\nPra quem precisa chegar\n             B9\nEu tô na lanterna\n        B9(11+)\nDos afogados\n              A#m\nEu tô te esperando\n           D#m7       E9\nVê se não vai demorar\n\n[Segunda Parte]\n\n           B9\nUma noite longa\n              B9(11+)\nPra uma vida curta\n                 A#m\nMas já não me importa\n         D#m7\nBasta poder te ajudar\n              B9\nE são tantas marcas\n              B9(11+)\nQue já fazem parte\n                A#m\nDo que eu sou agora\n           D#m7\nMas ainda sei me virar\n             B9\nEu tô na lanterna\n        B9(11+)\nDos afogados\n              A#m\nEu tô te esperando\n           D#m7       E9\nVê se não vai demorar\n\n[Terceira Parte]\n\n           B9\nUma noite longa\n              B9(11+)\nPra uma vida curta\n                 A#m\nMas já não me importa\n         D#m7\nBasta poder te ajudar\n             B9\nEu tô na lanterna\n        B9(11+)\nDos afogados\n              A#m  D#m7\nEu tô te esperando\n\n       B9  B9(11+)  A#m  D#m7\n       B9  B9(11+)  A#m  D#m7\n       B9  B9(11+)  A#m  D#m7\n       B9  B9(11+)  A#m  D#m7\n       B9  B9(11+)  A#m  D#m7",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":206,
@@ -2468,9 +2674,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Cássia Eller",
-      "conteudo":"",
+      "conteudo":"[Intro] Dm  Bb  C\n\n[Primeira Parte]\n\nDm\n   Quem sabe eu ainda\n                C\nSou uma garotinha\nGm\n   Esperando o ônibus\n      Dm\nDa escola sozinha\n\nCansada com minhas\n             C\nMeias três quartos\nGm                      Dm\n   Rezando baixo pelos cantos\n     C              Bb\nPor ser uma menina má\n\nDm\n   Quem sabe o príncipe\n             C\nVirou um chato\nGm                        Dm\n   Que vive dando no meu saco\n      C                    Bb\nQuem sabe a vida é não sonhar\n\n[Refrão]\n\nDm               C\n   Eu só peço a Deus\n          F        G\nUm pouco de malandragem\nDm             C\n   Pois sou criança\n          F         G\nE não conheço a verdade\nBb          C\n   Eu sou poeta e não\n            Dm\nAprendi a amar\nBb          C\n   Eu sou poeta e não\n            Dm\nAprendi a amar\n\n[Segunda Parte]\n\n                              C\nBobeira é não viver a realidade\nGm\n   E eu ainda tenho\n             Dm\nUma tarde inteira\n\nG              F\n  Eu ando nas ruas\nC              Dm\n  Eu troco o cheque\nBb                       Dm\n   Mudo uma planta de lugar\nG               F\n  Dirijo o meu carro\nC               Dm\n  Tomo o meu pileque\nBb                             Dm\n   E ainda tenho tempo pra cantar\n\n[Refrão]\n\nDm               C\n   Eu só peço a Deus\n          F        G\nUm pouco de malandragem\nDm             C\n   Pois sou criança\n           F         G\n E não conheço a verdade\nBb          C\n   Eu sou poeta e não\n            Dm\nAprendi a amar\nBb          C\n   Eu sou poeta e não\n            Dm\nAprendi a amar\n\n[Segunda Parte]\n\nG              F\n  Eu ando nas ruas\nC              Dm\n  Eu troco o cheque\nBb                       Dm\n   Mudo uma planta de lugar\nG               F\n  Dirijo o meu carro\nC               Dm\n  Tomo o meu pileque\nBb                             Dm\n   E ainda tenho tempo pra cantar\n\n[Refrão]\n\nDm               C\n   Eu só peço a Deus\n          F        G\nUm pouco de malandragem\nDm             C\n   Pois sou criança\n           F         G\n E não conheço a verdade\nBb          C\n   Eu sou poeta e não\n            Dm\nAprendi a amar\nBb          C\n   Eu sou poeta e não\n            Dm\nAprendi a amar\n\nQuem sabe ainda sou\n            Dm\nUma garotinha",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":207,
@@ -2480,9 +2687,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Os Paralamas do Sucesso",
-      "conteudo":"",
+      "conteudo":"Em                 Bm7           C7M\nOs Livros na estante já não tem mais tanta importância\n Em                  Bm7             C7M\nDo muito que eu li, do pouco que eu sei, nada me resta\nEm         Bm7             C#m7(5-)\nÀ não ser, a vontade de te encontrar\nC7M                 G            Eb9       G\nO motivo eu já nem sei, nem que seja só para estar\n        Eb9\nAo teu lado\n\n        G          Eb9\nSó pra ler no teu rosto\n\nEm                Bm7  C7M\nUma mensagem de Amor\nEm                Bm7  C7M\nUma Mensagem de Amor\n\nEm                   Bm7             C7M\nA noite eu me deito, então escuto a mensagem no ar\n Em               Bm7              C7M\nTambores rufando, eu já não tenho nada pra te dar\nEm         Bm7             C#m7(5-)\nÁ não ser, a vontade de te encontrar\n\nC7M               G             Eb9        G\nE o motivo eu já nem sei, nem que seja só para estar\n        Eb9\nAo teu lado\n\n        G          Eb9\nSó pra ler no teu rosto\nEm                Bm7  C7M\nUma mensagem de amor\nEm                Bm7  C7M\nUma Mensagem de amor\n\n Em               Bm7           C7M\nNo céu estrelado, eu me perco, com os pés na terra\n Em                       Bm7\nVagando entre os astros, nada me move nem me faz\n C7M\nParar\nEm         Bm7             C#m7(5-)\nÁ não ser, a vontade de te encontrar\nC7M                   G            Eb9       G\nE o motivo eu já nem sei, nem que seja só para estar\n        Eb9\nAo seu lado\n        G          Eb9\nSó pra ler no teu rosto\nEm                Bm7  C7M\nUma mensagem de amor\nEm                Bm7  C7M\nUma Mensagem de amor",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":208,
@@ -2492,9 +2700,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Barão Vermelho",
-      "conteudo":"",
+      "conteudo":"[Intro] Dm7\n\n[Riff Intro]\n\n   ↓   ↓   ↓ ↑ ↑ ↓  ↓  ↑   ↑  ↓               \n\n[Primeira Parte]\n\n Dm7\nBaby, compra o jornal\n   C/E       F9\nE vem ver o sol\nGm7(9)              Bb6(11+)\nEle continua a brilhar\n    D9(11)\nApesar de tanta barbaridade\n Dm7                      C/E\nBaby escuta o galo cantar\nF9\n   A aurora dos nossos tempos\n Gm7(9)           Bb6(11+)\nNão é hora de chorar\n       D9(11)\nAmanheceu o pensamento\n\n[Segunda Parte]\n\nBb6(11+)               C\n         O poeta está vivo\n           D9(11)\nCom seus moinhos de vento\nBb6(11+)            C\n         A impulsionar\n                      D9(11)\nA grande roda da história\n\n[Refrão]\n\n      Eb7M                 Dm7\nMas quem tem coragem de ouvir\n       Eb7M       D7\nAmanheceu o pensamento\n     Bb6(11+)         C\nQue vai mudar o mundo\n                     Dm7\nCom seus moinhos de vento\n\n[Primeira Parte - Variação]\n\n Dm7                       C/E\nSe você não pode ser forte\nF9\n   Seja pelo menos humana\n          Gm7(9)                Bb6(11+)\nQuando o papa e seu rebanho chegar\n             D9(11)\nNão tenha pena\n Dm7                  C/E\nTodo mundo é parecido\n        F9\nQuando sente dor\n     Gm7(9)          Bb6(11+)\nMas nú e só ao meio dia\n               D9(11)\nSó quem está pronto pro amor\n\n[Segunda Parte - Variação]\n\nBb6(11+)                 C\n         O poeta não morreu\n          D9(11)\nFoi ao inferno e voltou\nBb6(11+)                 C\n         Conheceu os jardins do Éden\n   D9(11)\nE nos contou\n\n[Refrão]\n      Eb7M                 Dm7\nMas quem tem coragem de ouvir\n       Eb7M       D7\nAmanheceu o pensamento\n     Bb6(11+)         C\nQue vai mudar o mundo\n                     Dm7\nCom seus moinhos de vento\n\n      Eb7M                 Dm7\nMas quem tem coragem de ouvir\n       Eb7M       D7\nAmanheceu o pensamento\n     Bb6(11+)         C\nQue vai mudar o mundo\n                     Dm7\nCom seus moinhos de vento\n\n[Riff Intro]\n\n   ↓   ↓   ↓ ↑ ↑ ↓  ↓  ↑   ↑  ↓               \n\n[Segunda Parte]\n\nBb9                 C\n    O poeta não morreu\n          D9(11)\nFoi ao inferno e voltou\nBb6(11+)                 C\n         Conheceu os jardins do Éden\n   D9(11)\nE nos contou\n\n[Refrão]\n\n      Eb7M                 Dm7\nMas quem tem coragem de ouvir\n       Eb7M       D7\nAmanheceu o pensamento\n     Bb6(11+)         C\nQue vai mudar o mundo\n                     Dm7\nCom seus moinhos de vento\n\n      Eb7M                 Dm7\nMas quem tem coragem de ouvir\n       Eb7M       D7\nAmanheceu o pensamento\n     Bb6(11+)         C\nQue vai mudar o mundo\n                     Dm7\nCom seus moinhos de vento\n\n     Bb6(11+)         C\nQue vai mudar o mundo\n                     Dm7  D9(11)\nCom seus moinhos de vento\n     Bb6(11+)         C\nQue vai mudar o mundo\n                     Dm7\nCom seus moinhos de vento\n\n[Final] Dm7\n\n[Riff Intro]\n   ↓   ↓   ↓ ↑ ↑ ↓  ↓  ↑   ↑  ↓               ",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":209,
@@ -2504,9 +2713,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Cazuza",
-      "conteudo":"",
+      "conteudo":"[Intro] E5\n\n[Primeira Parte]\n\n    Em\nDisparo contra o sol\n                     Am\nSou forte, sou por acaso\n                             D\nMinha metralhadora cheia de mágoas\n           Em\nEu sou um cara\n\nCansado de correr na direção contrária\nAm\n   Sem pódio de chegada\n                 D\nOu beijo de namorada\n                Em\nEu sou mais um cara\n\nMas se você achar que eu tô derrotado\nAm                                   D\n   Saiba que ainda estão rolando os dados\n                             Em\nPorque o tempo, o tempo não para\n\nEm\n   Dias sim, dias não\n    Am\nEu vou sobrevivendo sem um arranhão\nD                           Em\n  Da caridade de quem me detesta\n\n[Refrão]\n\nG                                Am7\n  A tua piscina está cheia de ratos\n                                  D7(9)\nSuas idéias não correspondem aos fatos\nD#º              C\n    O tempo não para\n\nG                                 Am7\n  Eu vejo um futuro repetir o passado\n                                 D7(9)\nEu vejo um museu de grandes novidades\nD#º              C              D\n    O tempo não para, não para não, não pára\n\n( E5  D5  E5  D5 )\n( E5  D5  E5  D5 )\n\n[Segunda Parte]\n\nEm\n   Eu não tenho data pra comemorar\n    Am\nAs vezes os meus dias são de par em par\nD                                 Em\n  Procurando uma agulha no palheiro\n\nNas noites de frio é melhor nem nascer\nAm\n   Nas de calor, se escolhe\n               D\nÉ matar ou morrer\n                           Em    ( D5  B5 )\nE assim nos tornamos brasileiros\n       Em\nTe chamam de ladrão, de bicha, maconheiro\nAm                                    D\n   Transformam um país inteiro num puteiro\n                             Em\nPois assim se ganha mais dinheiro\n\n[Refrão]\n\nG                                Am7\n  A tua piscina está cheia de ratos\n                                  D7(9)\nSuas idéias não correspondem aos fatos\nD#º              C\n    O tempo não para\n\nG                                 Am7\n  Eu vejo um futuro repetir o passado\n                                 D7(9)\nEu vejo um museu de grandes novidades\nD#º              C              D        Em\n    O tempo não para, não para não, não pára",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":210,
@@ -2516,9 +2726,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Barão Vermelho",
-      "conteudo":"",
+      "conteudo":"[Intro] E  A9  E  A9\n\n[Primeira Parte]\n\n       E          A9           E\nPor você eu dançaria tango no teto\n         E/D                  D9\nEu limparia os trilhos do metrô\n     C           D9         E  A9\nEu iria a pé do Rio a Salvador\n          E     A9           E\nEu aceitaria a vida como ela é\n      E/D               D9\nViajaria à prazo pro inferno\n        C           D9           E\nEu tomaria banho gelado no inverno\n\n[Segunda Parte]\n\n       C#m        A9       C#m  B9\nPor você eu deixaria de beber\n       C#m       A9           C#m\nPor você eu ficaria rico num mês\n         B9           A9           E\nEu dormiria de meia pra virar burguês\n\n[Pré-Refrão]\n\nA9         B9         E\n   Eu mudaria até o meu nome\n        B9              A9\nEu viveria em greve de fome\n       B4         A9/C#  B9       E  A9\nDesejaria todo o dia a  mesma mulher\n\n[Refrão]\n\n       E  A9        E  A9\nPor você,    por você\n       E  A9        E  A9\nPor você,    por você\n[Terceira Parte]\n\n       E          A9                  E\nPor você conseguiria até ficar alegre\n      E/D                  D9\nPintaria todo o céu de vermelho\n      C           D9             E    A9\nEu teria mais herdeiros que um coelho\n          E     A9           E\nEu aceitaria a vida como ela é\n      E/D               D9\nViajaria à prazo pro inferno\n        C           D9           E\nEu tomaria banho gelado no inverno\n\n[Pré-Refrão]\n\nA9         B9         E\n   Eu mudaria até o meu nome\n        B9              A9\nEu viveria em greve de fome\n       B4         A9/C#  B9       E  A9\nDesejaria todo o dia a  mesma mulher\n\n[Refrão]\n       E  A9        E  A9\nPor você,    por você\n       E  A9        E  A9\nPor você,    por você",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":211,
@@ -2528,9 +2739,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Frejat",
-      "conteudo":"",
+      "conteudo":"[Primeira Parte]\n\nG                    G/D\n  Eu procuro um amor\n     C9\nQue ainda não encontrei\nG               D9/F#      C9\n  Diferente de todos que amei\n\nG                                G/D\n  Nos seus olhos quero descobrir\n       C9\nUma razão para viver\n        G                    D9/F#     C9\nE as feridas dessa vida eu quero esquecer\n\n[Pré-Refrão 1]\n\n      Em7\nPode ser que eu a encontre\n      D\nNuma fila de cinema\n         Em7     D            C9\nNuma esquina ou numa mesa de bar\n\n[Refrão]\n\n    G                D9/F#        C9\nProcuro um amor que seja bom pra mim\n      G          D9/F#     C9\nVou procurar eu vou até o fim\n      Em7\nE eu vou tratá-la bem\n        D\nPra que ela não tenha medo\n        C9             G/B            Am7\nQuando começar a conhecer os meus segredos\n\n[Segunda Parte]\n\nG                    G/D\n  Eu procuro um amor\n       C9\nUma razão para viver\n        G                    D9/F#     C9\nE as feridas dessa vida eu quero esquecer\n\n[Pré-Refrão 2]\n\n      Em7\nPode ser que eu gagueje\n       D\nSem saber o que falar\n           Em7         D               C9\nMas eu disfarço e não saio sem ela de lá\n\n[Refrão]\n\n    G                D9/F#        C9\nProcuro um amor que seja bom pra mim\n      G          D9/F#     C9\nVou procurar eu vou até o fim\n      Em7\nE eu vou tratá-la bem\n        D\nPra que ela não tenha medo\n        C9             G/B            Am7\nQuando começar a conhecer os meus segredos\n\n[Refrão Final]\n\n     G                D9/F#        C9\nProcuro um amor que seja bom pra mim\n      G          D9/F#     C9\nVou procurar eu vou até o fim\n       G                D9/F#        C9\nEu Procuro um amor que seja bom pra mim\n      G          D9/F#     C9  G\nVou procurar eu vou até o fim",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":212,
@@ -2540,9 +2752,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Cássia Eller",
-      "conteudo":"",
+      "conteudo":"G                        Dm  Dm7\n Quando o segundo sol  chegar\n      F/A         F7+/A\nPara realinhar as órbitas dos\nC9\nplanetas\nG\n Derrubando com assombro\n      Dm Dm7\nexemplar\n             F9     F7+9\nO que os astrônomos diriam se\n\ntratar\n         C9\nDe um outro cometa\n\nG\n Nao digo que não me\n         G7\nsurpreendi\nG\n Antes que eu visse, voce disse e eu nao pude\n    G7\nacreditar\n\nF         C/E           Dm7  C9\n Mas voce pode ter certeza     de que\n                      Gm7\n O seu telefone ira tocar\n    F                 C/E\nEm sua nova casa que abriga\n        Dm7\nagora a trilha\n     C8                        Bb9\nIncluida nessa minha conversão\nC9                    Gm7\n Eu so queria te contar\n\n               F\n Que eu fui la fora e vi dois sois num dia\nC/E       Dm7      C9\nE a vida que ardia sem explicação\n<-\n\nRepete: 1a. parte 1x\nRepete: 2a. parte\nRepete: Estribilho\n\n   F\nExplicacao\n    C\nNao tem explicacao\n   F\nExplicacao, nao\n    C\nNao tem explicacao\n   F\nExplicacao\n\n              C\nNao tem, nao tem explicacao\n   F\nExplicacao\n           F7+ C/E   C/D\nNao tem explica....cao\nC    C/A        C\nNao tem, nao tem",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":213,
@@ -2552,9 +2765,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Frejat",
-      "conteudo":"",
+      "conteudo":"Obs.: O A e o A7+ se dividem na mesma batida.(um só tempo)\n\nIntro A A7+ D\n\nA   A7+      A       A7+    D\nTeu olhar me acompanha do outro lado da rua\nA   A7+      A    A7+\nUm sorriso discreto\nD\nE hoje a noite é minha\nD\nSeu andar folgado me chama\n                      B\nDa morte ela morre de medo\nE          F#m\nE já disse que me ama\nE       F#m        A\nMas tem que ser em segredo\n\nD         A\nSobre nós dois\nB\nNinguém vai saber de tudo\nD         A\nParece uma partida\nB\nContra o resto do mundo\nA A7+  D\nO resto do mundo...\n\nA   A7+   A   A7+\nEla vibra como criança\nD\nVestida pra mim está nua\nA   A7+   A   A7+\nDormindo é quase uma santa\nD\nNasceu sorrindo pra lua\nD\nTeu andar folgado me chama\n                      B\nDa morte ela morre de medo\nE          F#m\nE já disse que me ama\nE       F#m        A\nMas tem que ser em segredo\n\nG                     A\nEu até sonhei com isso\nG                        A\nAs coisas mais loucas com ela eu arrisco\nE\nCom ela eu arrisco...\n\nFinal: A A7+ D",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":214,
@@ -2564,9 +2778,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Toquinho & Vinicius de Moraes",
-      "conteudo":"",
+      "conteudo":"           Am         G/B              C          D\nThere's a lady who's sure all that glitters is gold\n           Fmaj7              G    Am\nand she's buying a stairway to heaven\n            Am           G/B              C              D\nWhen she gets there she knows if the stores are all closed\n        Fmaj7                       G     Am\nwith a word she can get what she came for\nC   D Fmaj7      Am      C            G            D\nOh       oh   and she's buying a stairway to heaven\n            C           D         Fmaj7        Am\nThere's a sign on the wall but she wants to be sure\n              C            D             Fmaj7\ncause you know sometimes words have two meanings\n       Am         G#               C             D\nIn a tree by the brook there's a songbird who sings\n          Fmaj7                   G     Am\nSometimes all of her thoughts are misgiven\n\nAm     G/B      C     D     Fmaj7     G   Am\nG/B    Am7     Dsus4\n  D                 Am7     A7sus  Dsus  D  C  D\nOh     it makes me wonder\nAm7 Dsus4          D            Am7    A7sus  Dsus  D  C  D\nOh          it  makes me wonder\n\n             C        G          Am\nThere's a feeling I get when I look to the west\n         C          G        F   Am\nand my spirit is crying for leaving\n         C              G              Am\nIn my thoughts I have seen rings of smoke through the trees\n         C           G             F   Am   C  G    Am7  A7sus   Dsus4\nand the voices of those who stand looking\n D               Am7    A7sus   Dsus  D  C  D\nOh   it makes me wonder\nAm7  Dsus4    D                    Am7 A7sus    Dsus    D    C    D\nOh         it really makes me wonder\n\n            C               G           Am\nAnd it's whispered that soon if we all call the tune\n          C           G         F  Am\nthen the piper will lead us to reason\n          C             G                 Am\nAnd the new day will dawn for those who stand long\n         C             G      F      Am\nand the forest will echo with laughter\n   C             G                     Am\nIf theres a brustle in your hedgerow dont be alarmed now\n C               G                  F    Am\nit's just a spring clean for the May queen\n  C                G                     Am\nYes there are two paths you can go by but in the long run\n   C                  G                 F    Am\nthere's still time to change the road you're on\nC   G\n\nAm7    A7sus  Dsus    D                Am7\n Ohh                 And it makes me wonder\nA7sus  Dsus  D  C  D Am7 A7sus  Dsus  D Am7 A7sus  Dsus  D  C  D\n\n         C                  G                 Am\nYour head is humming and it wont go in case you dont know\n  C          G             F   Am\nthe pipers calling you to join him\n    C                 G                  Am\nDear lady can you hear the wind blow and did you know\n   C           G               F       Am\nyour stairway lies on the whispering wind\n\nC   G   D D  D  D  Dsus    D  D  D  Dsus    D  D  D  Dsus  Dsus  D  C      G\n\nAm          G              F   G\nAnd as we wind on down the road\nAm             G              F  G\nOur shadows taller than our soul\nAm               G           F   G\nThere walks the lady we all know\nAm              G                    F   G\nWho shines white light and wants to know\nAm            G               F    G\nhow everything still turns to gold\nAm            G          F  G\nAnd if you listen very hard\nAm           G              F  G\nthe time will come to you at last\nAm             G            F  G\nWhen all are one and one is all\nAm        G              F   G\nTo be a rock and not to roll\nAm    G    F    G\nAm    G    F    G\nAm    G    F    G    Am\n\nAsus4  Am  Asus2  Asus  Am\n            Fmaj7     G        Am\nAnd she's buying a stairway to heaven",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":215,
@@ -2576,9 +2791,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Fernando & Sorocaba",
-      "conteudo":"",
+      "conteudo":"(intro)  A Bm7  A  Bm7 A  Bm7  D\n\n     A9\nCriminosa\n             E                      F#m\nNão posso olhar dentro do seu olhar\n          D                    A9\nBala de Prata acerta pra matar\n             E                   D\nVirei seu refém e não quero escapar\n    A9\nBandida\n         E                   F#m\nVocê atirou em minha direção\n       D                  A9\nE acertou bem no meu coração\n              E                    D\nMinha vida ficou na palma de suas mãos\n\n(solo base) A9 E F#m7 D9\n\n(solo)\n\n(segunda versão do solo)\n\nA9               E              F#m7\n  Hoje cedo acordei, mas sei lá\n           D9           A9\numa coisa diferente em mim\n                  E          F#m7\nO meu corpo arranhado, suado\n              D9           A9\numa história sem começo e fim\n               E            F#m7\nEla entrou no meio da noite\n             D9         A9\ntem a chave do meu coração\n               E               F#m7\nde repente soltou seus cabelos\n              D9\nme entreguei sem ter reação\n\nA9               E                      F#m7\n   Não posso olhar dentro do seu olhar\n          D                    A9\nBala de Prata acerta pra matar\n             E                   D\nVirei seu refém e não quero escapar\n    A9\nBandida\n         E                   F#m\nVocê atirou em minha direção\n       D                  A9\nE acertou bem no meu coração\n              E                    D\nMinha vida ficou na palma de suas mãos\n\nA9                   E             F#m7\n   Estou vivendo na cela da paixão\n             D9            A9\neu fui condenado pelo amor\n         E            F#m7\nEla é perigo é abrigo\n             D9          A9\numa mistura de querer e dor\n                   E             F#m7\nEla é um pouco do fogo e do gelo\n              D9        A9\nela é sol é chuva de verão\n                 E              F#m7\nO seu charme me fez prisioneiro\n            D9\ninvadiu de vez meu coração\nA9               E                      F#m\n   Não posso olhar dentro do seu olhar\n          D                    A9\nBala de Prata acerta pra matar\n             E                   D\nVirei seu refém e não quero escapar\n    A9\nBandida\n         E                   F#m\nVocê atirou em minha direção\n       D                  A9\nE acertou bem no meu coração\n              E                    D\nMinha vida ficou na palma de suas mãos\n\n(solo)\n\nA9               E                      F#m\n   Não posso olhar dentro do seu olhar\n          D                    A9\nBala de Prata acerta pra matar\n             E                   D\nVirei seu refém e não quero escapar\n    A9\nBandida\n         E                   F#m\nVocê atirou em minha direção\n       D                  A9\nE acertou bem no meu coração\n              E                    D\nMinha vida ficou na palma de suas mãos\n\n(solo 2)\n\n      A9\nCriminosa",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":216,
@@ -2588,9 +2804,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"João Bosco & Vinícius",
-      "conteudo":"",
+      "conteudo":"[Intro]dução: C   G    Am   F\n    C\nNão era pra você se apaixonar\n    G\nEra só pra gente ficar,\n          Am\nEu te avisei\n                  F\nMeu bem eu te avisei.\n     C\nVocê sabia que eu era assim\n                 G\nPaixão de uma noite\n\nQue logo tem fim\n        Am\nEu te falei\n                 F\nMeu bem eu te falei\n                       Dm\nNão vai ser tão fácil assim\n                F\nvocê me ter nas mãos\n    C                                     G         Am\nLogo você que era acostumada a brincar com outro coração\n                   Dm\nNão venha me perguntar\n                 F\nQual a melhor saída\n                    Dm\nEu sofri muito por amor\n                       G\nAgora eu vou curtir a vida\nC\nChora, me liga\n                       G\nImplora o meu beijo de novo\n           Am\nMe pede socorro\n                      F\nQuem sabe eu vou te salvar\nC\nChora, me liga\n                  G\nImplora pelo meu amor\n           Am\nPede por favor\n      F                 G           C\nQuem sabe um dia eu volto a te procurar\n\nIntrodução",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":217,
@@ -2600,9 +2817,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Fernando & Sorocaba",
-      "conteudo":"",
+      "conteudo":"(monte o C# na primeira casa, toque e arraste até o D na segunda casa)\n\n(refrão)\n   C# D                   A\n      Você diz que não me ama,\n                     Bm\nVocê diz que não me quer\n                   G\nMas ficar pagando pau... hammm\n           C#  D\nQual é que é?\n\n                A\nTodo dia seu teatro é\n             Bm\nExatamente igual,\n                    G\nVocê finge que me odeia\n                    D\nMas no fundo Paga pau!\n\n(solo 2x) D   A   Bm   G   D   A   Bm   G\n\nD                     A\nEla é atriz, ela faz cena,\n                  Bm\nEla mete uma pressão\n                   G\nSe joga na minha frente... hammm\n            D\nNão engana não!\n\nD                  A\nFeito cobra mal matada,\n                      Bm\nEla rebola, eu passo mal,\n                 G\nCom o nariz empinado...\n         D\nEla é a tal!\n\nD                 A\nSe eu mando um xaveco,\n                 Bm\nEla finge não ouvir,\n                           G\nMas se eu grito: \"Olha a bruxa!”\n            D\nVem discutir\n\nD           A\nSua psicologia\n                      Bm\nTá um tanto quando errada,\n                     G\nOu me aceita de uma vez...\n         D\nOu tá danada!\n\n(refrão)\n\n(solo)\n\n\"Ela é atriz, ela faz cena (...)\"\n\n(refrão) (2x)\n\n(solo) C  G  A  D  C  G  A",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":218,
@@ -2612,9 +2830,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Avassaladores",
-      "conteudo":"",
+      "conteudo":"G                                       D\nSou foda na cama eu te esculacho\n                       Em\nNa sala ou no quarto no beco\n          C\nOu no carro...eu.\n            G                                    D\nEu sou sinistro melhor que seu marido\n                          Em\nEsculhacho seu amigo no escuro eu\n             C\nSou um perigo.....\n G                                   D\nA avassalador um cara interessante\n                          Em\nEsculhacho seu amante até o seu\nC\nFicante.....mais.\n                       G\nMais naum se esqueça que eu sou\nD                                       Em\nVagabundo depois que a putaria\n                             C\nComeçou rolar no mundo\nG      D\nPra ti enlouquecer\n          Em\nPra ti enlouquecer\n                            C\nTodas todas que provaram não\nG                  D\nConseguem esquecer.",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":219,
@@ -2624,9 +2843,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Falamansa",
-      "conteudo":"",
+      "conteudo":"[Intro] F#  C#  D#m  C#\n        F#  C#  D#m  C#\n\n[Primeira Parte]\n\nF#        C#            D#m\n   Se um dia alguém mandou\n           A#m            B\nSer o que sou e o que gostar\n              F#          C#\nNão sei quem sou e vou mudar\n                               F#\nPra ser aquilo que eu sempre quis\n\n       C#        D#m\nE se acaso você diz\n              A#m          B\nQue sonha um dia em ser feliz\n            F#   C#  C\nVê se fala sério\n\n[Pré-Refrão]\n\nB             F#      C#    C\n  Pra que chorar sua mágoa?\nB        F#          C#  C\n  Se afogando em agonia\nB                 F#\n  Contra a tempestade\n          C#   C\nEm copo d'água\nB          F#          G#m\n  Dance o xote da alegria\nA#m   B   C#\nAaah haa hei hei\n\n[Refrão]\n\nF#                     C#\n   Se cum dêrum dêrum dêio\n            D#m\nDêrum derundê um dêrum dêrum\n A#m         B\nDê iô iô iê iê um dêrum dêrum\n F#        C#\nDêrum derôdô\n\nF#                     C#\n   Se cum dêrum dêrum dêio\n            D#m\nDêrum derundê um dêrum dêrum\n A#m         B\nDê iô iô iê iê um dêrum dêrum\n F#        C#\nDêrum derôdô\n\n( F#  C#  D#m  C# )\n( F#  C#  D#m  C# )\n\n[Primeira Parte]\n\nF#        C#            D#m\n   Se um dia alguém mandou\n           A#m            B\nSer o que sou e o que gostar\n              F#          C#\nNão sei quem sou e vou mudar\n                               F#\nPra ser aquilo que eu sempre quis\n\n       C#        D#m\nE se acaso você diz\n              A#m          B\nQue sonha um dia em ser feliz\n            F#   C#  C\nVê se fala sério\n\n[Pré-Refrão]\n\nB             F#      C#    C\n  Pra que chorar sua mágoa?\nB        F#          C#  C\n  Se afogando em agonia\nB                 F#\n  Contra a tempestade\n          C#   C\nEm copo d'água\nB          F#          G#m\n  Dance o xote da alegria\nA#m   B   C#\nAaah haa hei hei\n\n[Refrão]\n\nF#                     C#\n   Se cum dêrum dêrum dêio\n            D#m\nDêrum derundê um dêrum dêrum\n A#m         B\nDê iô iô iê iê um dêrum dêrum\n F#        C#\nDêrum derôdô\n\nF#                     C#\n   Se cum dêrum dêrum dêio\n            D#m\nDêrum derundê um dêrum dêrum\n A#m         B\nDê iô iô iê iê um dêrum dêrum\n F#        C#\nDêrum derôdô\n\n( F#  C#  D#m  C# )\n( F#  C#  D#m  C# )\n\n[Pré-Refrão]\n\nB             F#      C#    C\n  Pra que chorar sua mágoa?\nB        F#          C#  C\n  Se afogando em agonia\nB                 F#\n  Contra a tempestade\n          C#   C\nEm copo d'água\nB          F#          G#m\n  Dance o xote da alegria\nA#m   B   C#\nAaah haa hei hei\n\n[Refrão]\n\nF#                     C#\n   Se cum dêrum dêrum dêio\n            D#m\nDêrum derundê um dêrum dêrum\n A#m         B\nDê iô iô iê iê um dêrum dêrum\n F#        C#\nDêrum derôdô\n\nF#                     C#\n   Se cum dêrum dêrum dêio\n            D#m\nDêrum derundê um dêrum dêrum\n A#m         B\nDê iô iô iê iê um dêrum dêrum\n F#        C#\nDêrum derôdô\n\nF#                     C#\n   Se cum dêrum dêrum dêio\n            D#m\nDêrum derundê um dêrum dêrum\n A#m         B\nDê iô iô iê iê um dêrum dêrum\n F#        C#  F#\nDêrum derôdô",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":220,
@@ -2636,9 +2856,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Zé Neto e Cristiano",
-      "conteudo":"",
+      "conteudo":"Intro: (4x)\n\nA\nSobraram as marcas das brigas da separação\nE\nFicaram os cacos de vidro e as flores no chão\nBm\nSe tivesse abaixado a voz\n                 D\nTalvez hoje seriam nós\nA\nUm mês e quatro dias tentando\nE ela nada de me atender\nE\nOutras bocas fui desencanando\n                                Bm\nCoração quase parou de tanto sofrer\n\nMeu refúgio foi mesa de bar\n           D\nPra tentar te esquecer iee\n\n[Refrão]A\nSentado numa cadeira de aço\nEnferrujado e bebendo\nE\nCada copo americano enganava o meu sofrimento\nBm\nAchei que eu tivesse esquecido\nA danada naquela hora\nD\nAté ver o seu nome escrito\nNa lata de coca cola         (2x)\n\nA       E\nAi ai ai\n     Bm\nAi ai ai\n           D\nDeu uma saudade dela agora\nA       E\nAi ai ai\n     Bm\nAi ai ai\n           D\nGarçon joga essa lata fora",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":221,
@@ -2648,9 +2869,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Zé Neto & Cristiano",
-      "conteudo":"",
+      "conteudo":"[Intro] Bm7  D2  Em7  G2\n\n   ↓                                          \n\n[Primeira Parte]\n\n Bm7\nSabe quando a gente termina\n             D2\nUm relacionamento\n             Em7\nE sente um alívio\n              G2\nJá passei por isso\n Bm7\nSabe quando a gente mete o louco\n                  D2\nNa cidade e sai moendo\n              Em7\nTambém já fiz isso\n              G2\nE ainda tô fazendo\n\n   ↓                                          \n\n   ↓                                          \n\n                 ↓  ↓  ↓  ↓                   \n\n[Pré-Refrão]\n    Bm7         D2          Em7\nEu já borrei batons pela cidade\n                         G2\nMas nada apaga minha saudade\n    Bm7          D2                Em7\nEu tento mas não acho alguém do nível\n                     Gm6\nSó acho amor incompatível\n\n[Refrão]\n\n    D2\nOi balde, desculpa a cara de pau\n            A2\nMas deu saudade\n\nEu te chutei quando a raiva\n\nTava no auge\nEm7                             D/F#\n    Eu fui um trouxa a gente sabe\n     G2\nQue nunca foi falta de amor\n                 Gm6\nFoi só falta de maturidade\n\n    D2\nOi balde, desculpa a cara de pau\n            A2\nMas deu saudade\n\nEu te chutei quando a raiva\n\nTava no auge\nEm7                             D/F#\n    Eu fui um trouxa a gente sabe\n     G2\nQue nunca foi falta de amor\n                 Gm6\nFoi só falta de maturidade\n\n Bm2                A2\nFala que pra te buscar\n          G2\nAinda não é tarde\n\n[Pré-Refrão]\n\n    Bm7         D2          Em7\nEu já borrei batons pela cidade\n                         G2\nMas nada apaga minha saudade\n    Bm7          D2                Em7\nEu tento mas não acho alguém do nível\n                     Gm6\nSó acho amor incompatível\n\n[Refrão]\n\n    D2\nOi balde, desculpa a cara de pau\n            A2\nMas deu saudade\n\nEu te chutei quando a raiva\n\nTava no auge\nEm7                             D/F#\n    Eu fui um trouxa a gente sabe\n     G2\nQue nunca foi falta de amor\n                 Gm6\nFoi só falta de maturidade\n    D2\nOi balde, desculpa a cara de pau\n            A2\nMas deu saudade\n\nEu te chutei quando a raiva\n\nTava no auge\nEm7                             D/F#\n    Eu fui um trouxa a gente sabe\n     G2\nQue nunca foi falta de amor\n                 Gm6\nFoi só falta de maturidade\n\n Bm7                A2\nFala que pra te buscar\n             G2\nAinda não é tarde",
       "link":"",
-      "linkKaraoke":"https://www.youtube.com/watch?v=RbL23vLQoxY"
+      "linkKaraoke":"https://www.youtube.com/watch?v=RbL23vLQoxY",
+      "linkCifra2":""
    },
    {
       "id":222,
@@ -2660,9 +2882,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Rio negro e Solimões",
-      "conteudo":"",
+      "conteudo":"[Intro] A  E7  A\n\n[Refrão]\n\nA               E7\n  É na sola da bota\n               A\nÉ na palma da mão\n              E7\nÉ na sola da bota\n               A\nÉ na palma da mão\n                    E7\nBote um sorriso na cara\n                      A\nE mande embora a solidão\n\n              E7\nÉ na sola da bota\n               A\nÉ na palma da mão\n              E7\nÉ na sola da bota\n               A\nÉ na palma da mão\n                    E7\nBote um sorriso na cara\n                      A\nE mande embora a solidão\n\n( E7  A )\n\n[Primeira Parte]\n\n                     E7      A\nSolte o grito da garganta, ihuu\n               E7  A\nÉ na palma da mão\n                     E7\nE no compasso dessa dança\n                    A\nBatendo a bota no chão\n\n                     E7      A\nSolte o grito da garganta, ihuu\n               E7  A\nÉ na palma da mão\n                     E7\nE no compasso dessa dança\n                    A\nBatendo a bota no chão\n\n[Refrão]\n\n              E7\nÉ na sola da bota\n               A\nÉ na palma da mão\n              E7\nÉ na sola da bota\n               A\nÉ na palma da mão\n                    E7\nBote um sorriso na cara\n                      A  E7  A\nE mande embora a solidão\n\n[Interlúdio] E7  A  E7  A\n             E7  A  E7  A\n\n[Refrão]\n\n              E7\nÉ na sola da bota\n               A\nÉ na palma da mão\n              E7\nÉ na sola da bota\n               A\nÉ na palma da mão\n                    E7\nBote um sorriso na cara\n                      A\nE mande embora a solidão\n\n              E7\nÉ na sola da bota\n               A\nÉ na palma da mão\n              E7\nÉ na sola da bota\n               A\nÉ na palma da mão\n                    E7\nBote um sorriso na cara\n                      A\nE mande embora a solidão\n\n( E7  A )\n\n[Primeira Parte]\n\n                     E7      A\nSolte o grito da garganta, ihuu\n               E7  A\nÉ na palma da mão\n                     E7\nE no compasso dessa dança\n                    A\nBatendo a bota no chão\n\n                     E7      A\nSolte o grito da garganta, ihuu\n               E7  A\nÉ na palma da mão\n                     E7\nE no compasso dessa dança\n                    A\nBatendo a bota no chão\n\n[Refrão Final]\n\n              E7\nÉ na sola da bota\n               A\nÉ na palma da mão\n              E7\nÉ na sola da bota\n               A\nÉ na palma da mão\n                    E7\nBote um sorriso na cara\n                      A\nE mande embora a solidão\n              E7\nÉ na sola da bota\n               A\nÉ na palma da mão\n              E7\nÉ na sola da bota\n               A\nÉ na palma da mão\n                    E7\nBote um sorriso na cara\n                      A  E7  A\nE mande embora a solidão",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":223,
@@ -2672,9 +2895,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Rio negro e Solimões",
-      "conteudo":"",
+      "conteudo":"G                D             C        G\nDeu um arroxo no peito, eu fiquei apavorado\n                   D        C             G\nSão Paulo ficou pequena, o lugarzinho abafado\n                   C                     G\nPeguei a Via Anhanguera e a coisa ficou pior\n                   D            C          G\nQuando passei em Campinas dava pena, dava dó\n                  D          C              G\nNo trevo de Americana, pensei não vou aguentar\n                 D            C           G\nDe Limeira até Araras fui chorando sem parar\n                 C                   G\nUma parada em Leme, dei um alô à platéia\n                 D             C             G\nFoi lá em Pirassununga que eu tive uma boa idéia\n                A                      D\nE parar em Ribeirão, tomar um chopp gelado\n                     C               D          G\nDe lá eu passei em Franca, comprei uma bota invocada\n                  D             C           G\nE na festa de Barretos cheguei muito apaixonado\n                 D         C           G\nA saudade é um prego, coração é um martelo\n                      D            C            G\nFere o peito e doí na alma e vai virando um flagelo (2x)\nG                 D             C             G\nDe Uberaba à Uberlândia fui contemplando a beleza\n                     D            C         G\nDando um tapa na saudade ouvindo moda sertaneja\n                 C                       G\nCidade de Araguari, do meu pranto era a prova\n                   D          C              G\nFui curar minha ressaca nas águas de Caldas Novas\n                        D          C         G\nTem coisas que a gente pensa, coração fica doente\n                  D         C            G\nPensei na lua-de-mel na pousada do Rio Quente\n                  C                       G\nE no trevo de Morrinhos chorando igual criança\n                        D         C          G\nTe encontrar lá em Goiânia, eu cheio de esperança\n                   A                        D\nE se na linda Goiânia eu não encontrar ninguém\n                    C          D         G\nAmanhã bem cedo eu sigo com destino à Belém\n                  D          C                 G\nVou até o fim do mundo mas quero encontrar meu bem\nA saudade é um prego...",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":224,
@@ -2684,9 +2908,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Memória",
       "interprete":"Rio negro e Solimões",
-      "conteudo":"",
+      "conteudo":"G\nUma dose de saudade misturada com paixão\nMe deixa de cabeça tonta e embriaga o coração\n             C                    D\nA gente se entrega, a gente se entrega\n             G\nChora sem querer\n              C                   D\nA gente se entrega, a gente se entrega\n      C            G     G7\nPisa na bola e não vê\nC\nEstou ficando louco, apaixonado, coração tá machucado\n                           G\nDe tanto levar pancadas de amor\n    D                                           C\nSaudade parece cerveja quente com veneno de serpente\n                  D                        G    G7\nDoida pra matar a gente, a saudade é um terror\n   C\nSaudade é tempestade no deserto se não tem amor por perto\n                                  G\nMata igual a um tiro certo no coração\n      D                                         C\nSaudade é uma doença matadeira, castigo de feiticeira\n                       D                            G\nSegue a gente a vida inteira e anda junto com a paixão\n      D                                           C\nSaudade é uma doença matadeira, castigo de feiticeira\n                       D                            G\nSegue a gente a vida inteira e anda junto com a paixão\nA gente se entrega...",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":225,
@@ -2696,21 +2921,23 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Leandro e Leonardo",
-      "conteudo":"",
+      "conteudo":"[Intro: ]D A7 D A7 D A7\n\n           D                 A7\nFesta na roça é pra lá de bom.\n                               D\no sanfoneiro é quem comanda o som\n                        A7\na gente dança moda sertaneja\n                              D\ntomando cerveja e comendo batom.\n                         A7\nA meia noite nada é proibido\n                          D\nmulher casada troca de marido\n                            A7\num engraçadinho apaga o lampião\n                                  D\ne o amassa mamão fica mais divertido.\nÉ um mexe, mexe\n             A7\ntodo mundo apronta\nfaz o que dá conta\n            Bm\né um beija, beija.\nE nessa peleja\n            A7\ntodo mundo tonto\neu que não sou santo\n                D\ntambém tô no meio.",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":226,
-      "musica":"Coracao em pedaços",
+      "musica":"Coracao esta em pedaços",
       "genero":"Sertanejo",
       "genero2":null,
       "tipo":null,
       "conhecimento":null,
-      "interprete":"Zezé Di Camargo & Luciano",
-      "conteudo":"",
+      "interprete":"zeze-di-camargo-e-luciano",
+      "conteudo":"[Intro] B  A  E\n        B  A  E\n\n         E\nHoje eu vim te procurar\n   B\nA saudade era demais\n           F#m        B7\nVim falar do meu amor\n   E\nTimidez deixei pra trás\n\nQuero te dizer que eu\n       F#m\nSofro muito sem você\n     B\nCoração tá em pedaços\n        E\nCom vontade de te ver\n\n      F#9                    B\nPor que saiu assim da minha vida?\n   F#9                    B\nSozinho sem você não tem saída\n      A        E\nPor que, por quê?\n      B7                 A          B7        E\nPor que você não quer saber do meu amor, por quê?\n\n[Refrão]\n\n B                         A\nDiga se te deixei faltar amor\n                        E\nSe o meu beijo é sem sabor\n                           B7\nSe não fui homem pra você\n                                E\nDiga que tudo não passou de um sonho\n                  B7\nE o amor que te proponho\n                   E\nÉ pouco pra te convencer\n\n( B7  A  E )\n( B7  A  E )\n\n       E\nHoje eu vim te procurar\n   B\nA saudade era demais\n           F#m        B\nVim falar do meu amor\n   E\nTimidez deixei pra trás\n\nQuero te dizer que eu\n       F#m\nSofro muito sem você\n     B7\nCoração tá em pedaços\n        E\nCom vontade de te ver\n\n      F#9                    B\nPor que saiu assim da minha vida?\n   F#9                    B\nSozinho sem você não tem saída\n      A        E\nPor que, por quê?\n      B7                 A          B7        E\nPor que você não quer saber do meu amor, por quê?\n\n[Refrão]\n\n B                         A\nDiga se te deixei faltar amor\n                        E\nSe o meu beijo é sem sabor\n                            B7\nSe eu não fui homem pra você\n                                E\nDiga que tudo não passou de um sonho\n                  B7\nE o amor que te proponho\n                   E\nÉ pouco pra te convencer\n\n  B                        A\nDiga se te deixei faltar amor\n                        E\nSe o meu beijo é sem sabor\n                           B7\nSe não fui homem pra você\n                                E\nDiga que tudo não passou de um sonho\n                  B7\nE o amor que te proponho\n                   E\nÉ pouco pra te convencer",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":227,
@@ -2720,9 +2947,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Leandro e Leonardo",
-      "conteudo":"",
+      "conteudo":"[Intro: ]C G Am Em F C D7\n\nG                    Bm    C                   D\nTire seus olhos dos meus, eu não quero me apaixonar\n  G              Bm    C                       D\nFicou em mim o adeus, que deixou esse medo de amar\n\n Em            Bm             C               G      B7\nEu já amei uma vez e senti a força de uma paixão\n   Em                  Bm           C                  D7\nA gente as vezes se entrega demais esquece de ouvir a razão\n\n         G         Em      Bm           C\nNão olhe assim não, você é linda demais\n            G                  D7            G      D7\nTem tudo aquilo que um homem procura em uma mulher\n             G       Em        Bm             C\nNão olhe assim, não      porque até sou capaz\n       G               D7                      G     D7\nDe atender esse meu coração que só diz que te quer\n\n\n(Solo) Repetir 2 e 3",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":228,
@@ -2732,9 +2960,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Leandro e Leonardo",
-      "conteudo":"",
+      "conteudo":"[Intro] C  G  D7  G (Pausa)\n\n[Primeira Parte]\n\n                    G\nNão aprendi dizer adeus\n(Passagem)          C\nNão sei se vou me acostumar\n                         D7\nOlhando assim nos olhos teus\n\nSei que vai ficar nos meus\n                 G  (Pausa)\nA marca desse olhar\n\n[Segunda Parte]\n\n                      G\nNão tenho nada pra dizer\n(Passagem)                   C\nSó o silêncio vai falar por mim\n                        G\nEu sei guardar a minha dor\n                  D7\nApesar de tanto amor vai ser\n          G\nMelhor assim\n\n[Refrão]\n\n(Passagem)          C\nNão aprendi dizer adeus\n                   D\nMas tenho que aceitar\n                  Bm\nQue amores vêm e vão\n               Em\nSão aves de verão\n             D7\nSe tens que me deixar\n                  G\nQue seja, então, feliz\n\n(Passagem)          C\nNão aprendi dizer adeus\n               D\nMas deixo você ir\n                   Bm\nSem lágrimas no olhar\n                  Em\nSe o adeus me machucar\n                  D7\nO inverno vai passar\n           G\nE apaga a cicatriz\n\n( C  G  D7  G  (Pausa))\n\n[Segunda Parte]\n\n                      G\nNão tenho nada pra dizer\n(Passagem)                   C\nSó o silêncio vai falar por mim\n                        G\nEu sei guardar a minha dor\n                  D7\nApesar de tanto amor vai ser\n          G\nMelhor assim\n\n[Refrão]\n\n(Passagem)          C\nNão aprendi dizer adeus\n                   D\nMas tenho que aceitar\n                  Bm\nQue amores vêm e vão\n             Em\nSão aves de verão\n                   D7\nSe tens que me deixar\n                  G\nQue seja, então, feliz\n\n(Passagem)          C\nNão aprendi dizer adeus\n               D\nMas deixo você ir\n                   Bm\nSem lágrimas no olhar\n                Em\nSe adeus me machucar\n                  D7\nO inverno vai passar\n           G\nE apaga a cicatriz\n\n(Passagem)          C\nNão aprendi dizer adeus\n                   D\nMas tenho que aceitar\n                  Bm\nQue amores vêm e vão\n             Em\nSão aves de verão\n                   D7\nSe tens que me deixar\n                  G\nQue seja, então, feliz\n\n(Passagem)          C\nNão aprendi dizer adeus\n               D\nMas deixo você ir\n                   Bm\nSem lágrimas no olhar\n                Em\nSe adeus me machucar\n                  D7\nO inverno vai passar\n           G\nE apaga a cicatriz",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":229,
@@ -2744,9 +2973,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Leandro & Leonardo",
-      "conteudo":"",
+      "conteudo":"[Intro: ]A  F#m  C#m  D/E  E7\n\n A         D/F#  E/G#   A\nEu vejo a luz do teu olhar\n\t   D    E    F#m\nComo uma noite de luar\n\t    D            D/E  E7\nLuz que me guia onde eu for\n   A         D/F#  E/G#  A\nVocê, meu motivo pra sorrir\n\t   D/F# E/G#  F#m\nCaminho certo pra seguir\n          A/E\nSaiba que é só teu\nB/D#             D/E   E7\nMeu verdadeiro amor\n    A             F#m\nEu juro, por mim mesmo,\n                    C#m\nPor Deus, por meus pais\n\t D/E   E7\nVou te amar\n    A\t\t   F#m  \t     C#m\nEu juro, que esse amor não acaba jamais\n         D   E\nVou te amar\n   Bm\t\t   D/E\t    E7\nÉ tanto querer, é tanta paixão\n   Bm\t\t   D/E\t    E7\nTe amo do fundo do meu coração\n    A     F#m  C#m  D/E  E7\nEu juro\n A       D/F# E/G# A\nUm homem e uma mulher\n\t    D     E    F#m\nJuntos pro que der e vier\n\tD\t       D/E  E7\nA meia luz, a dois, a sós\n   A        D/F# E/G#  A\nEntão, a gente vai sonhar\n        D/F# E/G# F#m\nE conseguir realizar\n\t     A/E\nUm mundo de amor sem fim\n  B/D#\t\t      D/E  E7\nPorque só depende de nós",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":231,
@@ -2756,9 +2986,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Goo Goo Dolls",
-      "conteudo":"",
+      "conteudo":"Intro E Asus2\n\nE               Asus2\nSheets of empty canvas\n          E              Asus2\nuntouched sheets of clay\nE                Asus2\nWere laid spread out before me\n       E\nas her body once did\n\nE           Asus2\nAll five horizons,\n          E             Asus2\nrevolved around her soul as the earth to the sun\nE             A\nNow the air I tasted and breathed,\n    E\nhas taken a turn\n\n     C                                   Em\nOooh and all I taught her was... everything\n     C                                  Em\nOooh all I know she gave me all... that she wore\n       D\nAnd now my bitter hands\n        C\nChafe beneath the clouds\n                 Em\nOf what was everything\n        D                      C\nAll the pictures have all been washed in black\n             Em\nTattooed everything.\n\n  E      Asus2\nI take a walk outside\n       E               Asus2\nI'm surrounded by some kids at play\nE                Asus2\nI can feel their laughter\n   E\nSo why do I swear?\n    C                                          Em\nOoh and twisted thoughts that spin round my head\n                         C                              Em\nOooh I'm spinning,oh I'm spinning how quick the sun can drop away\n       D\nAnd now my bitter hands\n         C\ncradle broken glass\n                 Em\nof what was everything\n        D                      C\nAll the pictures have all been washed in black\nEm\nTattooed everything\n       D\nAll the love gone bad\n          C\nturned my world to black\n            D\ntattooed all I see\n         C\nAll that I am\n              Em          D     C\nAll that I'll beeeeee    yeaahheah\n\nEm    D    C\nHum...uh\n\n  Em\nI know someday you'll have a beautiful life\n  D\nI know you'll be a star,\n   C                   Em             D\nIn somebody elses sky, whyhy, whyhy   whyhy\n           C                 Em D C\ncan't it be, oh can't it be mine.\n\nEm  D  C...\nTchruruu.... Yeah ... uhh...",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":232,
@@ -2768,9 +2999,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":null,
       "interprete":"Gin Blossoms",
-      "conteudo":"",
+      "conteudo":"[Intro] G  Em  C\n        D  Em  C\n        G  Em  C\n        D  Em  C\n\nD               Em\nDid you see the sky\n           C\nI think it means that we've been lost\nD               Em            C\nMaybe one less time is all we need\nD              Em            C\nI can't really help it if my tongue's all tied in knots\nD             Em\nJumping off a bridge\n              C\nIt's just the farthest that I've ever been\n\nG             Em\n Anywhere you go\n      C\n I'll follow you down\nD               Em             C\n Anyplace but those I know by heart\nG             Em\n Anywhere you go\n      C\n I'll follow you down\nD                  Em              C\n I'll follow you down, but not that far\n\n( G  Em  C )\n\nD            Em\nI know we're headed somewhere\n      C\nI can see how far we've come\nD               Em          C\nStill I can't remember anything\nD                Em\nLet's not do the wrong\n               C\nAnd then I'll swear it might be fun\nD              Em\nIt's along way down\n             C\nWhen all the knots we've tied\n\nHave come undone\n\n G             Em\n Anywhere you go\n      C\n I'll follow you down\nD               Em             C\n Anyplace but those I know by heart\nG             Em\n Anywhere you go\n      C\n I'll follow you down\nD                  Em              C\n I'll follow you down, but not that far\n\n( D  Em  C )\n\nHow are you gonna ever find your place\nRunning in an artificial pace\nAre they gonna find us\nLying face down in the sand\nSo what the hell\nWe've already been forever damned\n\nG             Em (2x)\n Anywhere you go\n      C\n I'll follow you down\nD               Em             C\n Anyplace but those I know by heart\nG             Em\n Anywhere you go\n      C\n I'll follow you down\nD                  Em              C\n I'll follow you down, but not that far\n\nD                  Em              C\n I'll follow you down, but not that far (follow you down)\nD                  Em              C\n I'll follow you down, but not that far (follow you down)\nD                  Em              C\n I'll follow you down, but not that far (follow you down)\n.",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":233,
@@ -2780,9 +3012,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Billy Idol",
-      "conteudo":"",
+      "conteudo":"Intro: E C#m G#m B\n\nE               C#m\nI'm all out of hope\n                G#m               B\nOne more bad dream could bring a fall\nE                  C#m\nWhen I'm far from home\n                       G#m\nDon't call me on the phone\n                     B\nTo tell me you're alone\nE                C#m\nIt's easy to deceive\n               G#m\nIt's easy to tease\n                   B\nBut hard to get release\n\n[Refrão]\nA                B\nLes yeux sans visage eyes without a face\nA                B\nLes yeux sans visage eyes without a face\nA                B                    F#m\nLes yeux sans visage eyes without a face\n               G#m7                      E\nGot no human grace your eyes without a face.\n\n( C#m G#m B )\n\nE                 C#m\nI spend so much time\n                    G#m\nBelieving all the lies\n                   B\nTo keep the dream alive\nE               C#m\nNow it makes me sad\n                    G#m\nIt makes me mad at truth\n                     B\nFor loving what was you\n\n[Refrão]\nA                B\nLes yeux sans visage eyes without a face\nA                B\nLes yeux sans visage eyes without a face\nA                B                    F#m\nLes yeux sans visage eyes without a face\n               G#m7                      E\nGot no human grace your eyes without a face.\n\n    (bridge)\n\n(with dist. repeat 8 times)\n\nWhen you hear the music you make a dip\nInto someone else's pocket then make a slip.\nSteal a car and go to Las Vegas oh, the gigolo pool.\n\nHanging out by the state line,\nTurning holy water into wine\nDrinkin' it down, oh\nI'm on a bus on a psychedelic trip\nReading murder books tryin' to stay hip.\nI'm thinkin' of you you're out there so\nSay your prayers.\nSay your prayers.\nSay your prayers.\n\nE                C#m\nNow I close my eyes\n             G#m\nAnd I wonder why\n            B\nI don't despise\nE              C#m\nNow all I can do\n                 G#m\nIs love what was once\n              B\nSo alive and new\n                         G#m\nBut it's gone from your eyes\n                B\nI'd better realise\n\n[Refrão]\nA                B\nLes yeux sans visage eyes without a face\nA                B\nLes yeux sans visage eyes without a face\nA                B                    F#m\nLes yeux sans visage eyes without a face\n               G#m7                      E\nGot no human grace your eyes without a face.\n               G#m7                      E\nSuch a human waste your eyes without a face\n\nAnd now it's getting worse.",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":234,
@@ -2792,9 +3025,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Daniel",
-      "conteudo":"",
+      "conteudo":"[Intro] F#m  G  F#m  G7M  A7\n\n       D\nTá no meu paladar\n A/D                G/D\nTá no meu olhar, olhando\n      G/A\nSeu amor, meu amor\n G                 D\nFica latejando em mim\n\nTá no meu coração\n           A/D    G/D\nNa luz do luar, luando\n\nFui me entregando\n       Em7\nDessa vez me pegou\n G/A                 D\nNunca foi tão bom assim\n\n        G\nQuando não tô legal\n Em7\nSe estou mal, eu te chamo\n  F#m7\nQuando me sinto em paz\n      A/B     B7\nEu te amo, te amo\n Em7                    G  G/A\nTô afim de ficar com você\n     D         C/D  D7\nMais uns 200 anos\n\n       G7M\nVenha cá, menina\n                 A/G\nVem dizer que me ama\n F#m7\nNa vida, na morte\n B7(9+)  B7(9-)\nNa dor e na cama\nEm7                     G/A\nO meu corpo precisa do seu\n                D\nE a minha alma te chama\n\nG/A                D\nAh, eu adoro amar você\n                        Em7\nComo eu te quero, eu jamais quis\n             G                   A7\nVocê me faz sonhar, me faz realizar\n                    D         A/D  D  G/A\nMe faz crescer, me faz feliz\n                         D\nO amor que existe entre nós dois\n                       Em7\nÉ tudo que eu sonhei pra mim\n               G                        A7\nÉ mais do que paixão, é mais do que prazer\n                  D\nAmor que não tem fim\n\n D  F#m  G  G/A  C/D  D7\n\n        G\nQuando não tô legal\n Em7\nSe estou mal eu te chamo\n  F#m7\nQuando me sinto em paz\n      A/B     B7\nEu te amo, te amo\n Em7                    G  G/A\nTô afim de ficar com você\n     D         C/D  D7\nMais uns 200 anos\n\n       G7M\nVenha cá, menina\n                 A/G\nVem dizer que me ama\n F#m7\nNa vida, na morte\n B7(9+)  B7(9-)\nNa dor e na cama\nEm7                     G/A\nO meu corpo precisa do seu\n                D\nE a minha alma te chama\n\nG/A                D\nAh, eu adoro amar você\n                       Em7\nComo eu te quero eu jamais quis\n             G                   A7\nVocê me faz sonhar, me faz realizar\n                    D       A/D  D  G/A\nMe faz crescer, me faz feliz\n                         D\nO amor que existe entre nós dois\n                       Em7\nÉ tudo que eu sonhei pra mim\n               G                        A7\nÉ mais do que paixão, é mais do que prazer\n                  D\nAmor que não tem fim\n\nG/A                D\nAh, eu adoro amar você\n                       Em7\nComo eu te quero eu jamais quis\n             G                   A7\nVocê me faz sonhar, me faz realizar\n                    D        A/D  D  G/A\nMe faz crescer, me faz feliz\n                         D\nO amor que existe entre nós dois\n                       Em7\nÉ tudo que eu sonhei pra mim\n               G                        A7\nÉ mais do que paixão, é mais do que prazer\n                  D\nAmor que não tem fim",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":235,
@@ -2804,9 +3038,10 @@ const MUSICA =
       "tipo":"Calma",
       "conhecimento":"Cifra",
       "interprete":"Sandra de Sa",
-      "conteudo":"",
+      "conteudo":"Intro: A D/E\n\n             C#m7 F#m7          Bm7\nHoje eu me peguei, pensando em você,\n   Dm                    A7+\nte amo e nem sei como eu amo,\n           D/E\ncoisas do amor\n              C#m7 F#m7                   Bm7\nQuero não lembrar,   que ás vezes sem querer,\n     Dm                A7+\nme apanho falando em você\nC#7                  F#m7                C#7\n Lembranças de nós dois, retratos e canções,\n             D7+        D/E\num filme de amor, que nunca\n         A7+\nchega ao fim\n     F#7       Bm7   D/E          A7+\nQuem sabe se você, ainda pensa em mim....\n   D/E\nte amo e nem sei como eu amo\n         C#m7 F#m7                   Bm7\nDói o coração    às vezes que eu lembrar,\n   D/E                A7+  D/E\nte amo e não quero te amar....\n\n         C#m7 F#m7                   Bm7\nDói o coração    às vezes que eu lembrar,\n   D/E                A7+   C#m7 Bm7\nte amo e não quero te amar....\n\n   D/E                A7+   C#m7 Bm7\nte amo e não quero te amar....",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":236,
@@ -2816,9 +3051,10 @@ const MUSICA =
       "tipo":"Calma",
       "conhecimento":"Cifra",
       "interprete":"Chris Isaak",
-      "conteudo":"",
+      "conteudo":"[Intro] Bm11  A2  E\n        Bm11  A2  E\n        Bm11  A2  E\n        Bm11  A2  E\n\n[Primeira Parte]\n   ↓    ↓    ↓         ↓    ↓    ↓                      \n\n   ↓    ↓    ↓                                          \n\n   ↓    ↓    ↓                                          \n\n     Bm11\nThe world was on fire\n     A2                       E\nAnd no one could save me but you\n        Bm11\nIt's strange what desire\n      A2                  E\nWill make foolish people do\nBm11                 A2\nI never dreamed that I'd meet\n               E\nSomebody like you\nBm11                 A2\nI never dreamed that I'd lose\n          E\nSomebody like you\n\n[Refrão]\n\n                                      ↓                 \n\n                                      ↓                 \n\n    Bm11  A2                  E\nNo, I    don't wanna fall in love\n\n(This world is only gonna\nBreak your heart)\n\n    Bm11  A2                  E\nNo, I    don't wanna fall in love\n\n(This world is only gonna\n\nBreak your heart)\n      Bm11  A2  E\nWith you\n      Bm11  A2  E\nWith you\n\n(This world is only gonna\n\nBreak your heart)\n\n[Segunda Parte]\n\nBm11                A2\n     What a wicked game to play\nE\n  To make me feel this way\nBm11                 A2\n     What a wicked thing to do\nE\n  To let me dream of you\nBm11                 A2\n     What a wicked thing to say\nE\n  You never felt this way\nBm11                 A2\n     What a wicked thing to do\nE\n  To make me dream of you and\n\n[Refrão]\n\nBm11  A2                  E\nI    don't wanna fall in love\n\n(This world is only gonna\n\nBreak your heart)\n\n    Bm11  A2                  E\nNo, I    don't wanna fall in love\n(This world is only gonna\n\nBreak your heart)\n      Bm11\nWith you\n\n[Primeira Parte]\n\n     Bm11\nThe world was on fire\n     A2                       E\nAnd no one could save me but you\n        Bm11\nIt's strange what desire\n      A2                  E\nWill make foolish people do\nBm11                 A2\nI never dreamed that I'd meet\n               E\nSomebody like you\nBm11                 A2\nI never dreamed that I'd lose\n          E\nSomebody like you\n\n[Refrão Final]\n\n                                      ↓                 \n                                      ↓                 \n\n    Bm11  A2                  E\nNo, I    don't wanna fall in love\n\n(This world is only gonna\n\nBreak your heart)\n    Bm11  A2                  E\nNo, I    don't wanna fall in love\n\n(This world is only gonna\n\nBreak your heart)\n\n      Bm11  A2  E\nWith you\n\n(This world is only gonna\n\nBreak your heart)\n\n      Bm11  A2  E\nWith you\n\n(This world is only gonna\n\nBreak your heart)\n\n    Bm11  A2  E\nNo, I\n\n(This world is only gonna\n\nBreak your heart)\n\n( Bm11  A2  E )\n\n(This world is only gonna\n\nBreak your heart)\nBm11      A2          E\n     Nobody  loves no one",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":237,
@@ -2828,9 +3064,10 @@ const MUSICA =
       "tipo":"Calma",
       "conhecimento":"Cifra",
       "interprete":"Chris Isaak",
-      "conteudo":"",
+      "conteudo":"[Intro] Bm11  A2  E\n        Bm11  A2  E\n        Bm11  A2  E\n        Bm11  A2  E\n\n[Primeira Parte]\n   ↓    ↓    ↓         ↓    ↓    ↓                      \n\n   ↓    ↓    ↓                                          \n\n   ↓    ↓    ↓                                          \n\n     Bm11\nThe world was on fire\n     A2                       E\nAnd no one could save me but you\n        Bm11\nIt's strange what desire\n      A2                  E\nWill make foolish people do\nBm11                 A2\nI never dreamed that I'd meet\n               E\nSomebody like you\nBm11                 A2\nI never dreamed that I'd lose\n          E\nSomebody like you\n\n[Refrão]\n\n                                      ↓                 \n\n                                      ↓                 \n\n    Bm11  A2                  E\nNo, I    don't wanna fall in love\n\n(This world is only gonna\nBreak your heart)\n\n    Bm11  A2                  E\nNo, I    don't wanna fall in love\n\n(This world is only gonna\n\nBreak your heart)\n      Bm11  A2  E\nWith you\n      Bm11  A2  E\nWith you\n\n(This world is only gonna\n\nBreak your heart)\n\n[Segunda Parte]\n\nBm11                A2\n     What a wicked game to play\nE\n  To make me feel this way\nBm11                 A2\n     What a wicked thing to do\nE\n  To let me dream of you\nBm11                 A2\n     What a wicked thing to say\nE\n  You never felt this way\nBm11                 A2\n     What a wicked thing to do\nE\n  To make me dream of you and\n\n[Refrão]\n\nBm11  A2                  E\nI    don't wanna fall in love\n\n(This world is only gonna\n\nBreak your heart)\n\n    Bm11  A2                  E\nNo, I    don't wanna fall in love\n(This world is only gonna\n\nBreak your heart)\n      Bm11\nWith you\n\n[Primeira Parte]\n\n     Bm11\nThe world was on fire\n     A2                       E\nAnd no one could save me but you\n        Bm11\nIt's strange what desire\n      A2                  E\nWill make foolish people do\nBm11                 A2\nI never dreamed that I'd meet\n               E\nSomebody like you\nBm11                 A2\nI never dreamed that I'd lose\n          E\nSomebody like you\n\n[Refrão Final]\n\n                                      ↓                 \n                                      ↓                 \n\n    Bm11  A2                  E\nNo, I    don't wanna fall in love\n\n(This world is only gonna\n\nBreak your heart)\n    Bm11  A2                  E\nNo, I    don't wanna fall in love\n\n(This world is only gonna\n\nBreak your heart)\n\n      Bm11  A2  E\nWith you\n\n(This world is only gonna\n\nBreak your heart)\n\n      Bm11  A2  E\nWith you\n\n(This world is only gonna\n\nBreak your heart)\n\n    Bm11  A2  E\nNo, I\n\n(This world is only gonna\n\nBreak your heart)\n\n( Bm11  A2  E )\n\n(This world is only gonna\n\nBreak your heart)\nBm11      A2          E\n     Nobody  loves no one",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":238,
@@ -2840,9 +3077,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"Daniel",
-      "conteudo":"",
+      "conteudo":"[Intro] B  F#  E  B\n        F#  E  B  F#\n        E  B  F#  E\n        D#m  C#m  B\n\n            B\nLevantei a tampa, voltei ao passado\n                                   F#\nMeu mundo guardado dentro de um baú\nEncontrei no fundo, todo empoeirado\n                                B\nO meu velho laço bom de couro cru\n\nMe vi no arreio do meu alazão\n             B7               E\nBerrante na mão no meio da boiada\n                            B\nAbracei o laço velho companheiro\n                              C#\nBateu a saudade, veio o desespero\n             E         F#           B\nSentindo o cheiro da poeira da estrada\n\n            F#       E       B\nEstrada que era vermelha de terra\n                  F#                    B\nQue o progresso trouxe o asfalto e cobriu\n             F#       E      B\nEstrada que hoje chama rodovia\n                 F#                B\nEstrada onde um dia meu sonho seguiu\n\n            E              B\nEstrada que antes era boiadeira\n             F#                       B\nEstrada de poeira, de sol, chuva e frio\n               E                  B\nEstrada ainda resta um pequeno pedaço\n             F#                    B\nA poeira do laço que ainda não saiu\n\n( B  F#  E  B )\n( F#  E  B  F# )\n( E  B  F#  E )\n( D#m  C#m  B )\n\n             B\nPoeira da estrada, só resta saudade\n                         F#\nPoeira na cidade é a poluição\n\nNão se vê vaqueiros tocando boiada\n                            B\nTrocaram cavalo pelo caminhão\n             B\nE quando me bate saudades do campo\n                 B7               E\nPego a viola e canto a minha solidão\n                               B\nNão me resta muito aqui na cidade\n                                C#\nE quando a tristeza pena de verdade\n            E            F#        B\nEu mato a saudade nas festas de peão\n\n            F#       E       B\nEstrada que era vermelha de terra\n                  F#                    B\nQue o progresso trouxe o asfalto e cobriu\n             F#       E      B\nEstrada que hoje chama rodovia\n                 F#                B\nEstrada onde um dia meu sonho seguiu\n\n            E              B\nEstrada que antes era boiadeira\n             F#                       B\nEstrada de poeira, de sol, chuva e frio\n               E                  B\nEstrada ainda resta um pequeno pedaço\n             F#                    B\nA poeira do laço que ainda não saiu",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":239,
@@ -2852,9 +3090,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"Daniel",
-      "conteudo":"",
+      "conteudo":"E\nHoje cedo eu chorei\n                      C#m\nAcordei com você na cabeça\n     A                     E\nNão peça pra que eu te esqueça\n               B7                E\nPois, tudo no mundo me lembra você\nE\nHoje cedo tocou\n                          C#m\nA canção que você mais gostava\n   A               E\nParece que você estava comigo\n        B7               E\nE por isso liguei pra você|\n       B7        A              E\n|Eu tentei, eu lutei, fiz o possível\n|      B7         A         E\n|Mas viver sem você é impossível\n|      B7           A          E    C#m\n|Eu tentei, eu busquei outra saída\n|            B7            A   B7         E\n|Mas o que fazer se só dá você na minha vida?\n\nE\nAinda não consegui\n                          C#m\nTe arrancar daqui do meu peito\nA                    E\nVolta e vem dar um jeito\n           B7               E\nNesse desacerto do meu coração\nEu não posso fingir\n                              C#m\nNem tão pouco mentir pra mim mesmo\n     A                  E\nÉ caminhar sem rumo, a esmo\n             B7                E\nPois, você ainda é a minha direção",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":240,
@@ -2864,9 +3103,10 @@ const MUSICA =
       "tipo":"Romantica",
       "conhecimento":"Cifra",
       "interprete":"4 Non Blondes",
-      "conteudo":"",
+      "conteudo":"[Intro] A  Bm  D  A\n        A  Bm  D  A\n\n[Primeira Parte]\n\nA\n  25 years of my life and still\n   Bm\nTryin' to to get up that\n                   D\nGreat big hill of hope\n            A\nFor a destination\n\n   A\nI realized quickly when I knew I should\n          Bm\nThat the world was made up of this\n                D\nBrotherhood of man\n                   A\nFor whatever that means\n\n           A\nAnd so I cry sometimes\n\nWhen I'm lying in bed\n         Bm\nJust to get it all out\n\nWhat's in my head, then I\nD                           A\n  I am feeling, a little peculiar\n\n          A\nAnd so I wake in the morning\n\nAnd I step outside\n       Bm\nAnd I take a deep breath\nAnd I get real high and I\nD\n  Scream from the top of my lungs\n             A\nWhat's going on\n\n[Refrão]\n\n            A\nAnd I say, Hey yeah yeah hey\n Bm\nHey yeah yeah\n         D                A\nI said, Hey, what's going on\n            A\nAnd I say, Hey yeah yeah hey\n Bm\nHey yeah yeah\n         D                A\nI said, Hey, what's going on\n\n( A  Bm  D  A )\n( A  Bm  D  A )\n\n[Segunda Parte]\n\n        A                    Bm\nAnd I try, oh my God, do I try\n               D\nI try all the time\n              A\nIn this institution\n\n        A                     Bm\nAnd I pray, oh my God, do I pray\n                     D             A\nI pray every single day for a revolution\n\nAnd so I cry sometimes\n\nWhen I'm lying in bed\n         Bm\nJust to get it all out\n\nWhat's in my head, then I\nD                           A\n  I am feeling, a little peculiar\n          A\nAnd so I wake in the morning\n\nAnd I step outside\n       Bm\nAnd I take a deep breath and\n\nI get real high, and I\nD\n  Scream from the top of my lungs\n             A\nWhat's going on\n\n[Refrão]\n\n            A\nAnd I say, Hey yeah yeah hey\n Bm\nHey yeah yeah\n         D                A\nI said, Hey, what's going on\n            A\nAnd I say, Hey yeah yeah hey\n Bm\nHey yeah yeah\n\n            A\nAnd I say, Hey yeah yeah hey\n Bm\nHey yeah yeah\n         D                A\nI said, Hey, what's going on\n            A\nAnd I say, Hey yeah yeah hey\n Bm\nHey yeah yeah\n         D                A  Bm  D\nI said, Hey, what's going on\n\n[Final]\n\nA\n  25 years of my life and still\n   Bm\nTryin' to to get up that\n                   D\nGreat big hill of hope\n            A\nFor a destination",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":241,
@@ -2876,9 +3116,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Cifra",
       "interprete":"Adele",
-      "conteudo":"",
+      "conteudo":"[Intro] Cm\n\n[Primeira Parte]\n\n  Cm\nThere's a fire\n         Gm\nStarting in my heart\n     Bb\nReaching a fever pitch\n               Gm             Bb\nIt's bringing me out the dark\n Cm                              Gm\nFinally, i can see you crystal clear\n Bb\nGo ahead and sell me out\n          Gm                Bb\nAnd i'll lay your ship bare\n Cm\nSee how  i'll leave with\n  Gm\nEvery piece of you\n Bb\nDon't underestimate\n             Gm           Bb\nThe things that i will do\n  Cm\nThere's a fire\n         Gm\nStarting in my heart\n     Bb\nReaching a fever pitch\n               Gm             Bb\nIt's bringing me out the dark\n\n[Pré-refrão]\n\nAb               Bb\n   The scars of your\n               Gm\nLove remind me of us\n               Ab\nThey keep me thinking\n\nThat we almost had it all\n              Bb\nThe scars of your love\n                Gm\nThey leave me breathless\n              G7\nI can't help feeling\n\n[Refrão]\n\n                     Cm  Bb\nWe could have had it all\n                Ab\nRolling in the deep\n     Bb             Cm           Bb\nYou had my heart inside of your hand\n          Ab\nAnd you played it\n            Bb\nTo the beat\n\n[Segunda parte]\n\n Cm                 Gm\nBaby, i have no story to be told\n    Bb\nBut i've heard one of you and\n           Gm                 Bb\nI'm gonna make your head burn\n  Cm                      Gm\nThink of me in the depths of your despair\n   Bb\nMaking a home down there\n    Gm                       Bb\nAs mine sure won't be shared\n\n[Pré-refrão]\n\nAb               Bb\n   The scars of your\n               Gm\nLove remind me of us\n               Ab\nThey keep me thinking\nThat we almost had it all\n              Bb\nThe scars of your love\n                Gm\nThey leave me breathless\n              G7\nI can't help feeling\n\n[Refrão]\n\n                     Cm  Bb\nWe could have had it all\n                Ab\nRolling in the deep\n     Bb             Cm           Bb\nYou had my heart inside of your hand\n          Ab\nAnd you played it\n            Bb\nTo the beat\n\n                     Ab  Bb\nWe could have had it all\n                Cm  Bb\nRolling in the deep\n                    Ab\nYou had my heart inside of your hand\n          Bb\nAnd you played it\n\nTo the beat\n\n[Ponte]\n\nThrow your soul through\n\nEvery open door\n\nCount your blessings\n\nTo find what you look for\n Cm\nTurn my sorrow into treasured gold\n\nYou pay me back in kind and\nReap just what you sow\n\nCm  Bb                      Ab\n       We could have had it all\n    Bb               Cm  Bb\nWe could have had it all\n   Ab                 Bb\nIt all, it all it all\n\n[Refrão]\n\n                     Cm  Bb\nWe could have had it all\n                Ab\nRolling in the deep\n     Bb             Cm           Bb\nYou had my heart inside of your hand\n          Ab\nAnd you played it\n            Bb\nTo the beat\n\n                     Cm  Bb\nWe could have had it all\n                Ab\nRolling in the deep\n     Bb             Cm           Bb\nYou had my heart inside of your hand\n          Ab\nAnd you played it\n            Bb  Cm\nTo the beat",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":242,
@@ -2888,9 +3129,10 @@ const MUSICA =
       "tipo":"Classico",
       "conhecimento":"Cifra",
       "interprete":"Arlindo Cruz",
-      "conteudo":"",
+      "conteudo":"[Intro] A7(4)  A7(4)/G  A7(4)/F#  A7(4)/E\n        A7(4)/D  A7(4)/C#  A7(4)/B  A7(4)\n        G6(9)  F#7(13-)\n\n[Primeira Parte]\n\nBm7(9)              Em7\nO bem ilumina o sorriso\nA7(4/9)                       D6(9)  F#7(13-)\n        Também pode dar proteção\nBm7(9)                 Em7(9)\nO bem é o verdadeiro amigo\n               A7(4/9)  A7\nÉ quem dá o abrigo\n                  D6(9)\nÉ quem estende a mão\n\n[Segunda Parte]\n\nB7(4)                   B7(13-)    Em7(9)\n      Num mundo de armadilhas e pecados\nA7(13)                          D6(9)\n       Armado, tão carente de amor\nB7(4)             B7(13-)        Em7(9)\n      As vezes é bem mais valorizado\nF#m7      G7M    A7(13)\nAmado, endeusado\n            D7  D7(4)  D7(4+)  D7\nQuem é traidor\n                  D7(4+)  D7(4)  D7\nE o bem é pra acabar com desamor\n\n[Refrão]\n\n                     G7M\nSe a luz do sol não para de brilhar\n                 A/G\nSe ainda existe noite e luar\n                F#m7\nO mal não pode superar\n             Fº      Abº        Am7\nQuem tem fé     pra rezar diz amém\n   D7           G7M       D9/F#\nE ver que todo mundo é capaz\n                 Em7          A7(4/9)\nDe ter um mundo só de amor e paz\n        D6(9)    A/C#        C6          D7\nQuando faz só o bem, quando faz só o bem\n\n                     G7M\nSe a luz do sol não para de brilhar\n                 A/G\nSe ainda existe noite e luar\n                F#m7\nO mal não pode superar\n              Fº  Abº        Am7\nQuem tem fé pra  rezar diz amém\n   D7           G7M       D9/F#\nE ver que todo mundo é capaz\n                 Em7          A7(4/9)\nDe ter um mundo só de amor e paz\n        D6(9)     ( Em7  D/F#  G  E/G#  A  F#/A# )\nQuando faz  o bem\n\n[Primeira Parte]\n\nBm7(9)              Em7\nO bem ilumina o sorriso\nA7(4/9)                       D6(9)  F#7(13-)\n        Também pode dar proteção\nBm7(9)                 Em7(9)\nO bem é o verdadeiro amigo\n               A7(4/9)  A7\nÉ quem dá o abrigo\n                  D6(9)\nÉ quem estende a mão\n\n[Segunda Parte]\n\nB7(4)                   B7(13-)    Em7(9)\n      Num mundo de armadilhas e pecados\nA7(13)                          D6(9)\n       Armado, tão carente de amor\nB7(4)             B7(13-)        Em7(9)\n      As vezes é bem mais valorizado\nF#m7      G7M    A7(13)\nAmado, endeusado\n            D7  D7(4)  D7(4+)  D7\nQuem é traidor\n                  D7(4+)  D7(4)  D7\nE o bem é pra acabar com desamor\n\n[Refrão Final]\n\n                     G7M\nSe a luz do sol não para de brilhar\n                 A/G\nSe ainda existe noite e luar\n                F#m7\nO mal não pode superar\n              Fº  Abº        Am7\nQuem tem fé pra  rezar diz amém\n   D7           G7M       D9/F#\nE ver que todo mundo é capaz\n                 Em7          A7(4/9)\nDe ter um mundo só de amor e paz\n        D6(9)  A/C#        C6          D7\nQuando faz só bem, quando só faz o bem\n\n                     G7M\nSe a luz do sol não para de brilhar\n                 A/G\nSe ainda existe noite e luar\n                F#m7\nO mal não pode superar\n              Fº  Abº        Am7\nQuem tem fé pra  rezar diz amém\n   D7           G7M       D9/F#\nE ver que todo mundo é capaz\n                 Em7          A7(4/9)\nDe ter um mundo só de amor e paz\n        D6(9)    A/C#        C6          D7\nQuando faz só o bem, quando só faz o bem\n\n             G7M\nLaiá laiá laiá, laiá laiá\n             A/G\nLaiá laiá laiá, laiá laiá\n                F#m7\nO mal não pode superar\n              Fº  Abº        Am7  D7\nQuem tem fé pra  rezar diz amém\n             G7M\nLaiá laiá laiá, laiá laiá\n             A/G\nLaiá laiá laiá, laiá laiá\n        D6(9)    A/C#\nQuando faz o bem\n              G7M  A7(4/9)  D6(9)\nQuando faz o bem",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":243,
@@ -2900,9 +3142,10 @@ const MUSICA =
       "tipo":"Classico",
       "conhecimento":"Cifra",
       "interprete":"Arlindo Cruz",
-      "conteudo":"",
+      "conteudo":"Intro C\n\n[Verso 1]\n\nC7M            F#m7(5-)\n    Lalaia lalaia laia\nFm6            Em7\n    Lalaia lalaia laia\nEbº            Dm7(9)  G7(13)  Gm7  C7(9)\n    Lalaia Lalaia    la_____ia\n              F#m7(5-)\nLalaia lalaia laia\nFm6            Em7\n    Lalaia lalaia laia\nEbº            Dm7  G7  C6(9)  Ebº\n    Lalaia Lalaia   la__ia\n\n                     Dm7(9)  G7(13)\nO teu choro já não toca\n     C6(9)   Ebº\nMeu bandolim\n                     Dm7(9)  G7(13)\nDiz que minha voz sufoca\n        Gm7  C7(9)\nSeu violão\n                   F#m7(5-)\nAfrouxaram-se as cordas\n    Fm6      Em7  Ebº\nE assim desafina\n            Dm7(9)\nE pobre das rimas\nG7(13)          Gm7  C7(9)\nDa nossa canção\n                   F#m7(5-)\nHoje somos folha morta\n Fm6         Em7  Ebº\nMetais em surdina\n              Dm7\nFechando a cortina\nG7(13)               C6(9)  Ebº\n       Vazio o salão\n\n                         Dm7(9)    G7(13)\nSe os duetos não se encontram mais\n             Em7           Ebº\nE os solos perderam emoção\n            Dm7(9)  G7(13)\nSe acabou o gás\n              C6(9)\nPra cantar o mais simples refrão\n\n           Bm7(5-)\nSe a gente nota\nE7             Am  Am7M\n   Que uma só nota\n        Dm7(9)   G7(13)\nJá não se esgota\n                Gm7    C7(9)\nE o show perde a razão\n\n           F#m7(5-)    Fm6\nNós iremos achar o tom\n                  Em7      A7(13-)\nUm acorde com um lindo som\n                 Dm7(9)\nE fazer com que fique bom\nG7(13)    Gm7             C7(9)\nOutra vez,    o nosso cantar\n\n                F#m7(5-)  Fm6\nE a gente vai ser feliz\n                 Em7     A7(13-)\nOlha nós outra vez no ar\n               Dm7(9)    G7(13)  Gm7  C7(9)\nO show tem que continuar\n\n              F#m7(5-)  Fm6\nNós iremos até Paris\n             Em7   A7(13-)\nArrasar no Olimpia\n                  D7(9)  G7  Gm7  C7(9)\nO show tem que conti____nu__ar\n\n              F#m7(5-)\nOlha o povo pedindo bis\nFm6                   Em7       A7(13-)\n    Os ingressos vão se esgotar\n                 Dm7(9)  G7(13)  Gm7  C7(9)\nO show tem que conti___nu__ar\n\n              F#m7(5-)\nTodo mundo que hoje diz\nFm6                 Em7   A7(13-)\n    Acabou vai se admirar\n                  Dm7(9)  G7(13)  C6(9)  C7(9)\nNosso amor vai conti____nu__ar\n\n              F#m7(5-)\nLalaia lalaia laia\nFm6                 Em7  Ebº\n    Lalaia lalaia laia\n                  Dm7(9)  G7(13)  Gm7  C7(9)\nNosso amor vai conti___nu__ar\n              F#m7(5-)\nLalaia lalaia laia\nFm6                 Em7  Ebº\n    Lalaia lalaia laia\n                  Dm7(9)  G7(13)  C6(9)\nNosso amor vai conti____nu__ar",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":244,
@@ -2912,9 +3155,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Billy Idol",
-      "conteudo":"",
+      "conteudo":"Intro: E C#m G#m B\n\nE               C#m\nI'm all out of hope\n                G#m               B\nOne more bad dream could bring a fall\nE                  C#m\nWhen I'm far from home\n                       G#m\nDon't call me on the phone\n                     B\nTo tell me you're alone\nE                C#m\nIt's easy to deceive\n               G#m\nIt's easy to tease\n                   B\nBut hard to get release\n\n[Refrão]\nA                B\nLes yeux sans visage eyes without a face\nA                B\nLes yeux sans visage eyes without a face\nA                B                    F#m\nLes yeux sans visage eyes without a face\n               G#m7                      E\nGot no human grace your eyes without a face.\n\n( C#m G#m B )\n\nE                 C#m\nI spend so much time\n                    G#m\nBelieving all the lies\n                   B\nTo keep the dream alive\nE               C#m\nNow it makes me sad\n                    G#m\nIt makes me mad at truth\n                     B\nFor loving what was you\n\n[Refrão]\nA                B\nLes yeux sans visage eyes without a face\nA                B\nLes yeux sans visage eyes without a face\nA                B                    F#m\nLes yeux sans visage eyes without a face\n               G#m7                      E\nGot no human grace your eyes without a face.\n\n    (bridge)\n\n(with dist. repeat 8 times)\n\nWhen you hear the music you make a dip\nInto someone else's pocket then make a slip.\nSteal a car and go to Las Vegas oh, the gigolo pool.\n\nHanging out by the state line,\nTurning holy water into wine\nDrinkin' it down, oh\nI'm on a bus on a psychedelic trip\nReading murder books tryin' to stay hip.\nI'm thinkin' of you you're out there so\nSay your prayers.\nSay your prayers.\nSay your prayers.\n\nE                C#m\nNow I close my eyes\n             G#m\nAnd I wonder why\n            B\nI don't despise\nE              C#m\nNow all I can do\n                 G#m\nIs love what was once\n              B\nSo alive and new\n                         G#m\nBut it's gone from your eyes\n                B\nI'd better realise\n\n[Refrão]\nA                B\nLes yeux sans visage eyes without a face\nA                B\nLes yeux sans visage eyes without a face\nA                B                    F#m\nLes yeux sans visage eyes without a face\n               G#m7                      E\nGot no human grace your eyes without a face.\n               G#m7                      E\nSuch a human waste your eyes without a face\n\nAnd now it's getting worse.",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":245,
@@ -2924,9 +3168,10 @@ const MUSICA =
       "tipo":"Classico",
       "conhecimento":"Cifra",
       "interprete":"Bruno & Marrone",
-      "conteudo":"",
+      "conteudo":"Intro: Fm  Bb  Eb  Cm  Fm  G  Cm  C7\n       Fm  Bb  Eb  Cm  Fm  G  Cm\n\n[Verso 1]\n            Cm                             Bb\nDoente de amor procurei remédio na vida noturna\n               Ab                               G\nCom a flor da noite em uma boate aqui na zona sul\n\n           Fm                               Cm\nA dor do amor é com outro amor que a gente cura\n             G                               Cm C7\nVim curar a dor desse mal de amor na boate azul\n            Fm                                     Cm\nE quando a noite vai se agonizando no clarão da aurora\n      G                                     Cm C7\nOs integrantes da vida noturna se foram dormir\n             Fm                                   Cm\nE a dama da noite que estava comigo também foi embora\n                Ab                  G             C\nFecharam-se as portas, sozinho de novo tive que sair\n\n[Refrão]\nC              G\n  Sair de que jeito,\n              F              C\nSe nem sei o rumo para onde vou\n                                 G\nMuito vagamente me lembro que estou\n         F                 C\nEm uma boate aqui na zona sul\n           G\nEu bebi demais\n          F                  C\nE não consigo me lembrar sequer\n                            G\nQual era o nome daquela mulher\n           F        G      C   C7\nA flor da noite na boate azul.\n\nFm  Bb  Eb  Cm  Fm  G  Cm  C7\n\n            Fm                                     Cm\nE quando a noite vai se agonizando no clarão da aurora\n      G                                     Cm C7\nOs integrantes da vida noturna se foram dormir\n             Fm                                   Cm\nE a dama da noite que estava comigo também foi embora\n                Ab                  G             C\nFecharam-se as portas, sozinho de novo tive que sair\n\n[Refrão]\nC              G\n  Sair de que jeito,\n              F              C\nSe nem sei o rumo para onde vou\n                                 G\nMuito vagamente me lembro que estou\n         F                 C\nEm uma boate aqui na zona sul\n           G\nEu bebi demais\n          F                  C\nE não consigo me lembrar sequer\n                            G\nQual era o nome daquela mulher\n           F        G      C\nA flor da noite na boate azul.",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":246,
@@ -2936,9 +3181,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Cifra",
       "interprete":"Bruno Mars",
-      "conteudo":"",
+      "conteudo":"[Intro]\n\nC  Dm  C   Bb\n       Oh yeah yeah\nF   Gm\nOh yeah yeah yeah yeah\n      C  Dm\n(Ooh)\nC   Bb\nOh yeah yeah\nF   Gm\nOh yeah yeah yeah yeah\n      C  Dm\n(Ooh)\n\n[Primeira Parte]\n\n           C    Bb           F   Gm\nNever had much faith in love or miracles\nC  Dm           C  Bb          F       Gm\n      Never wanna put my heart on the line\nC  Dm                  C    Bb\n      But swimming in your world\n         F     Gm\nIs something spiritual\nC  Dm                   C  Dm\n      I'm gonna get every time\n            F  Gm\nYou spank the night\n\n    C       Dm           C  Bb\nCause your sex takes me to paradise\n      F    Gm\nYeah your sex takes me to paradise\n         F     A7\nAnd it shows, yeah, yeah, yeah\n\n[Refrão]\n                Bb\nCause you make feel like\n                         Gm\nI've been locked out of heaven\n         F             C\nFor too long, for too long\n               Bb\nYeah you make feel like\n                         Gm\nI've been locked out of heaven\n         F             C   ( C  Dm )\nFor too long, for too long\n\n[Interlúdio]\n\nC  Bb  F   Gm\n       Oh yeah yeah yeah yeah\n      C  Dm\n(Ooh)\nC   Bb\nOh yeah yeah\nF   Gm\nOh yeah yeah yeah yeah\n      C  Dm\n(Ooh)\n\n[Segunda Parte]\n\nYou bring me to my knees\n                    C  Dm\nYou make me testify\n             C  Bb            F   Gm\nYou can make a sinner change his ways\nC    Dm             C\nOpen up your gates cause\nBb            F  Gm           C  Dm\nI can't wait to see the light\n            C        Bb        F   Gm\nAnd right there is where I wanna stay\n\n    C       Dm           C  Bb\nCause your sex takes me to paradise\n      F    Gm\nYeah your sex takes me to paradise\n         F     A7\nAnd it shows, yeah, yeah, yeah\n\n[Refrão]\n\n                Bb\nCause you make feel like\n                         Gm\nI've been locked out of heaven\n         F             C\nFor too long, for too long\n               Bb\nYeah you make feel like\n                         Gm\nI've been locked out of heaven\n         F             C\nFor too long, for too long (Ooh)\n\n[Terceira Parte]\n\nBb            Gm\nOh oh oh oh, yeah, yeah, yeah\n               F\nCan't I just stay here\n                      C\nSpend the rest of my days here\nBb            Gm\nOh oh oh oh, yeah, yeah, yeah\n               F\nCan't I just stay here\n                      C\nSpend the rest of my days here\n\n[Refrão]\n\nCause you make feel like\n\nI've been locked out of heaven\n\nFor too long, for too long\n\nYeah you make feel like\n\nI've been locked out of heaven\n                           C  Dm\nFor too long, for too long\n\n[Final]\n\nC  Bb  F   Gm\n       Oh yeah yeah yeah yeah\n      C  Dm\n(Ooh)\nC   Bb\nOh yeah yeah\nF   Gm\nOh yeah yeah yeah yeah\n      C  Dm\n(Ooh)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":247,
@@ -2948,9 +3194,10 @@ const MUSICA =
       "tipo":"Classico",
       "conhecimento":"Cifra",
       "interprete":"Chitãozinho & Xororó",
-      "conteudo":"",
+      "conteudo":"Intro:  E  E5+  A   F#m   B7\n               E  E5+  A   E/G# F#m   B7   E   Bsus\n\n\n            E                      B/D#\nQuando eu digo que deixei de te    amar\n              C#m  Bm  E7\nÉ porque eu te amo\n           A\nQuando eu digo que não quero\n      C#7\nMais você       F#m\nÉ porque eu te quero\n         B7\neu tenho medo de te dar meu\n     Cº\nCoração\n        C#m\nE confessar   que eu estou\n         C#m7/B\nEm tuas mãos\n          F#7       E/G#\nMas não posso imaginar\n           F#/A#\nO que vai ser de mim\n             B7        A/C# B/D#\nSe eu te perder um dia\n\nE\nEu me afasto e me defendo\n   B/D#\nDe você\n  C#m                 Bm  E7\nMas depois me entrego\n      A\nFaço tipo, falo coisas que\n       C#7\nEu não sou\n              F#m\nMas depois eu nego\n         B7\nMas a verdade é que sou\n    Cº\nLouco por você\n        C#m\nE tenho medo de pensar\n         Am\nEm te perder\n       E                   Bsus\nEu preciso aceitar que não dá mais\n                E4     E     E4 E A B7\nPra separar as nossas vidas\n\n[Refrão]\nE\nE nessa loucura de dizer\nQue não te quero\n       G#7\nVou negando as aparências,\nDisfarçando as evidências\n         A\nMas pra que viver fingindo\n          F#m\nSe eu não posso enganar\n        B7\nMeu coração\n   F#m         B7\nEu sei     que te amo,\n\nE\nChega de mentiras\nDe negar o meu desejo\n       G#7\nEu te quero mais que tudo\neu preciso do seu beijo\n       A\nEu entrego a minha vida\n      F#m\nPra você    fazer o que quiser\n    B7\nDe mim\n    F#m           B7\nSó quero  ouvir você dizer\n     E   E4 E\nQue sim\n             E5+\nDiz que é verdade que tem\n    A    E/G#\nSaudade\n    F#m         B7\nQue ainda você pensa muito\n    E   E4 E\nEm mim\n             E5+\nDiz que é verdade que tem\n    A   E/G#\nSaudade\n    F#m          B7\nQue ainda você quer viver\n        C#m   C5+  E/B  F#/A#  Am  B7\nPra mim   (solo)\n\n\n\nE\nEu me afasto e me defendo\n   B/D#\nDe você\n  C#m                 Bm  E7\nMas depois me entrego\n      A\nFaço tipo, falo coisas que\n       C#7\nEu não sou\n              F#m\nMas depois eu nego\n         B7\nMas a verdade é que sou\n    Cº\nLouco por você\n        C#m\nE tenho medo de pensar\n         Am\nEm te perder\n       E                   Bsus\nEu preciso aceitar que não dá mais\n                E4     E     E4 E A B7\nPra separar as nossas vidas\n\n[Refrão]\nE\nE nessa loucura de dizer\nQue não te quero\n       G#7\nVou negando as aparências,\nDisfarçando as evidências\n         A\nMas pra que viver fingindo\n          F#m\nSe eu não posso enganar\n        B7\nMeu coração\n   F#m         B7\nEu sei     que te amo,\n\nE\nChega de mentiras\nDe negar o meu desejo\n       G#7\nEu te quero mais que tudo\neu preciso do seu beijo\n       A\nEu entrego a minha vida\n      F#m\nPra você    fazer o que quiser\n    B7\nDe mim\n    F#m           B7\nSó quero  ouvir você dizer\n     E   E4 E\nQue sim\n             E5+\nDiz que é verdade que tem\n    A    E/G#\nSaudade\n    F#m         B7\nQue ainda você pensa muito\n    E   E4 E\nEm mim\n             E5+\nDiz que é verdade que tem\n    A   E/G#\nSaudade\n    F#m          B7\nQue ainda você quer viver\n     E   E4 E\nPra mim\n              E5+\nDiz que é verdade que tem\n   A    E/G#\nSaudade\n    F#m         B7\nQue ainda você quer viver\n     E\npra mim",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":248,
@@ -2960,9 +3207,10 @@ const MUSICA =
       "tipo":"Romantica",
       "conhecimento":"Cifra",
       "interprete":"Cleiton e Camargo",
-      "conteudo":"",
+      "conteudo":"      Dm          Bb           C\nSeu olhar sempre está muito longe\n        Dm        Bb      C\nEm um lugar que se chama solidão\n           Dm  Bb           C                G  Gm\nChego a pensar que você se esconde da minha paixão\n\n         Dm       Bb        C\nSempre a voar, pensamento tão distante\n           Dm   Bb              C\nE eu me pergunto: O que foi que fiz?\n         Dm     Bb              C               G   Gm\nMas são palavras que ninguém responde, te vejo infeliz\n\n            C          G\nVocê deve estar com medo de contar\n         Am            F               Dm  F      G\nQue seu amor por mim acabou, sempre fingiu, nada sentiu\n            Am\nNa hora de amar\n\n      Dm        Bb            C\nEu vejo o sol se afastando no horizonte\n       Dm      Bb            C\nIgual você que se escondeu de mim\n           Dm    Bb              C\nNão sei porque um amor que era tão grande\n              G   Gm\nFoi ficando assim\n\n            C            G\nVocê deve estar com medo de contar\n         Am              F             Dm  F      G\nQue seu amor por mim acabou, sempre fingiu, nada sentiu\n            Am               G\nNa hora de amar, tem medo de contar\n         Am            F               Dm  F      G\nQue seu amor por mim acabou, sempre fingiu, nada sentiu\n            Am\nNa hora de amar\nDm       F          C      Bb\n A gente sente quando tudo acabou\nDm       F         C\nQuando o encanto da paixão sumiu, oh, oh\nDm     F            C      G        Bb\nUm sentimento que só meu coração descobriu\n              A              D              A\nUoh, oh oh oh oh, você deve estar, com medo de contar\n         Bm             G             Em  G       A\nQue seu amor por mim acabou, sempre fingiu nada sentiu\n            D\nNa hora de amar",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":249,
@@ -2972,9 +3220,10 @@ const MUSICA =
       "tipo":"Hard Core Nacional",
       "conhecimento":"Cifra",
       "interprete":"CPM 22",
-      "conteudo":"",
+      "conteudo":"Intro: (Bass) Am   C   G   F (tente também A5 C5...)\n\n\nAm             C   G\n   Me sinto só\n                               F                               Am\n Mas quem é que nunca se sentiu assim\n                                C                                G          F                      Am\n Procurando o caminho pra seguir uma direção,        respostas\n              C                            G                           F                                 Am\n Um minuto para o fim do mundo, toda a sua vida em sessenta segundos\n                           C                           G         F\n Uma volta no ponteiro do relógio pra viver\n\nAm  F (F/A)                                   C                          G                           Am\n        O tempo corre contra mim sempre foi assim e sempre vai ser\nF                                            C                G                  Am\n        Vivendo apenas pra vencer a falta que me faz você\nF                           C                               G                 Am\n        De olhos fechados eu tento esconder a dor agora\nF                          C                 G                           C\n        Por favor entenda eu preciso ir embora porque\n\n\n[Refrão]\n C                                     G                          F               C\n Quando estou com você sinto o meu mundo acabar\n                                                 G                                    C\n Perco o chão sob os meus pés, me falta o ar pra respirar\n                        G                                        F\n E só de pensar em te perder por um segundo\n                     G                     C\n Eu sei que isso é o fim do mundo\n\n\nC G Am F  (2X)\n\n\nAm F                                  C                  G          Am\n         Volto o relógio para trás tentando adiar o fim\nF                                             C                   G                                   Am\n         Tentando esconder o medo de te perder quando me sinto assim\nF                            C                             G                    Am\n         De olhos fechados eu tento enganar meu coração\nF                        C                             G                            C\n         Fugir pra outro lugar em uma outra direção, porque\n\n\n[Refrão]\n C                                     G                        F               C\n Quando estou com você sinto o meu mundo acabar\n                                                 G                                      C\n Perco o chão sob os meus pés, me falta o ar pra respirar\n                       G                                        F\n E só de pensar em te perder por um segundo\n                   G                        C\n Eu sei que isso é o fim do mundo\n\n C                                    G                        F               C\n Quando estou com você sinto o meu mundo acabar\n                                                 G                                      C\n Perco o chão sob os meus pés, me falta o ar pra respirar\n                       G                                        F\n E só de pensar em te perder por um segundo\n                   G                        C\n Eu sei que isso é o fim do mundo\n\nC G Am\n\n                    F                           C      G   Am\n Eu sei que isso é o fim  do mundo\n                    F                                                                                                        C\n Eu sei que isso é o fim , eu sei que isso é o fim, eu sei que isso é o fim do mundo...",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":250,
@@ -2984,21 +3233,10 @@ const MUSICA =
       "tipo":"Romantica",
       "conhecimento":"Cifra",
       "interprete":"Daniel",
-      "conteudo":"",
+      "conteudo":"[Intro] F#m  G  F#m  G7M  A7\n\n       D\nTá no meu paladar\n A/D                G/D\nTá no meu olhar, olhando\n      G/A\nSeu amor, meu amor\n G                 D\nFica latejando em mim\n\nTá no meu coração\n           A/D    G/D\nNa luz do luar, luando\n\nFui me entregando\n       Em7\nDessa vez me pegou\n G/A                 D\nNunca foi tão bom assim\n\n        G\nQuando não tô legal\n Em7\nSe estou mal, eu te chamo\n  F#m7\nQuando me sinto em paz\n      A/B     B7\nEu te amo, te amo\n Em7                    G  G/A\nTô afim de ficar com você\n     D         C/D  D7\nMais uns 200 anos\n\n       G7M\nVenha cá, menina\n                 A/G\nVem dizer que me ama\n F#m7\nNa vida, na morte\n B7(9+)  B7(9-)\nNa dor e na cama\nEm7                     G/A\nO meu corpo precisa do seu\n                D\nE a minha alma te chama\n\nG/A                D\nAh, eu adoro amar você\n                        Em7\nComo eu te quero, eu jamais quis\n             G                   A7\nVocê me faz sonhar, me faz realizar\n                    D         A/D  D  G/A\nMe faz crescer, me faz feliz\n                         D\nO amor que existe entre nós dois\n                       Em7\nÉ tudo que eu sonhei pra mim\n               G                        A7\nÉ mais do que paixão, é mais do que prazer\n                  D\nAmor que não tem fim\n\n D  F#m  G  G/A  C/D  D7\n\n        G\nQuando não tô legal\n Em7\nSe estou mal eu te chamo\n  F#m7\nQuando me sinto em paz\n      A/B     B7\nEu te amo, te amo\n Em7                    G  G/A\nTô afim de ficar com você\n     D         C/D  D7\nMais uns 200 anos\n\n       G7M\nVenha cá, menina\n                 A/G\nVem dizer que me ama\n F#m7\nNa vida, na morte\n B7(9+)  B7(9-)\nNa dor e na cama\nEm7                     G/A\nO meu corpo precisa do seu\n                D\nE a minha alma te chama\n\nG/A                D\nAh, eu adoro amar você\n                       Em7\nComo eu te quero eu jamais quis\n             G                   A7\nVocê me faz sonhar, me faz realizar\n                    D       A/D  D  G/A\nMe faz crescer, me faz feliz\n                         D\nO amor que existe entre nós dois\n                       Em7\nÉ tudo que eu sonhei pra mim\n               G                        A7\nÉ mais do que paixão, é mais do que prazer\n                  D\nAmor que não tem fim\n\nG/A                D\nAh, eu adoro amar você\n                       Em7\nComo eu te quero eu jamais quis\n             G                   A7\nVocê me faz sonhar, me faz realizar\n                    D        A/D  D  G/A\nMe faz crescer, me faz feliz\n                         D\nO amor que existe entre nós dois\n                       Em7\nÉ tudo que eu sonhei pra mim\n               G                        A7\nÉ mais do que paixão, é mais do que prazer\n                  D\nAmor que não tem fim",
       "link":"",
-      "linkKaraoke":""
-   },
-   {
-      "id":251,
-      "musica":"Can't Help Falling In Love 2",
-      "genero":"Classic Rock",
-      "genero2":null,
-      "tipo":"Classico",
-      "conhecimento":"Cifra",
-      "interprete":"Elvis Presley",
-      "conteudo":"",
-      "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":252,
@@ -3008,9 +3246,10 @@ const MUSICA =
       "tipo":"Classico",
       "conhecimento":"Cifra",
       "interprete":"Elvis Presley",
-      "conteudo":"",
+      "conteudo":"[Intro] D  A  D  D/A\n\n[Primeira Parte]\n\n D    F#m  Bm  Bm/A\nWise men  say\n      G     D/F#  A/E  A\nOnly fools rush   in\n    G  A     Bm\nBut I can't help\n G          D/A  A7   D  D/A\nFalling in love with you\n\n  D   F#m  Bm  Bm/A\nShall I  stay\n          G  D/F#  A7/E  A\nWould it be  a    sin\n   G  A     Bm\nIf I can't help\n G          D/A  A7   D   D/A\nFalling in love with you?\n\n[Segunda Parte]\n F#m           C#7\nLike a river flows\n F#m           C#7\nSurely to the sea\n F#m            C#7\nDarling, so it goes\n F#m        B7               Em  A7\nSome things    are meant to be\n\n[Terceira Parte]\n\n D    F#m  Bm  Bm/A\nTake my   hand\n          G    D/F#  A7/E  A\nTake my whole life  too\n    G  A     Bm\nFor I can't help\n G          D/A  A7   D  D/A\nFalling in love with you\n\n[Segunda Parte]\n\n F#m           C#7\nLike a river flows\n F#m           C#7\nSurely to the sea\n F#m            C#7\nDarling, so it goes\n F#m        B7               Em  A7\nSome things    are meant to be\n\n[Terceira Parte]\n\n D    F#m  Bm  Bm/A\nTake my   hand\n          G    D/F#  A7/E  A\nTake my whole life  too\n    G  A     Bm\nFor I can't help\n G          D/A  A7   D  D/A\nFalling in love with you\n    G  A     Bm\nFor I can't help\n G          D/A  A7   D  D/A  D\nFalling in love with you",
       "link":"",
-      "linkKaraoke":"https://www.youtube.com/watch?v=gd4mB-zUcO8&list=RDgd4mB-zUcO8&start_radio=1"
+      "linkKaraoke":"https://www.youtube.com/watch?v=gd4mB-zUcO8&list=RDgd4mB-zUcO8&start_radio=1",
+      "linkCifra2":""
    },
    {
       "id":253,
@@ -3020,9 +3259,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Falamansa",
-      "conteudo":"",
+      "conteudo":"Intro G D Em C D G D 2x\n\nG         D               Em\n tô numa boa, tô aqui de novo\n                              C\n daqui não saio, daqui não me movo\n           D                      G\ntenho certeza, este é o meu lugar\n    D\nah ah\n G         D                 Em\n tô numa boa, tô ficando esperto\n                                 C\njá não pergunto se isso tudo é certo\n           D                 G\nuso esse tempo pra recomeçar\n    D\nah ah\n C        G              D                    Db\n doeu, doeu, agora não dói, não dói, não dói\n C            G              D Db\nchorei, chorei agora não choro mais\n       C\ntoda mágoa que passei\n      G                G#°\né motivo pra comemorar\n     A7\npois se não sofresse assim\n              D\nnão tinha razões pra cantar\n\n[Refrão]\nG            D\nhá há há há há\n                   Em\n mas eu tô rindo à toa\n                               D\n não que a vida seja assim tão boa\n            C         D       G D\nmas um sorriso ajuda a melhorar\n      D\nah ah\n\n G                   D                Em\ne cantando assim parece que o tempo voa\n                                 D\nquanto mais triste mais bonito soa\n         C     D             G\neu agradeço por poder cantar\n      D            G\nlalaia laia laia iê!!!\n\nRepete Tudo",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":254,
@@ -3032,9 +3272,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Falamansa",
-      "conteudo":"",
+      "conteudo":"[Intro] F#  C#  D#m  C#\n        F#  C#  D#m  C#\n\n[Primeira Parte]\n\nF#        C#            D#m\n   Se um dia alguém mandou\n           A#m            B\nSer o que sou e o que gostar\n              F#          C#\nNão sei quem sou e vou mudar\n                               F#\nPra ser aquilo que eu sempre quis\n\n       C#        D#m\nE se acaso você diz\n              A#m          B\nQue sonha um dia em ser feliz\n            F#   C#  C\nVê se fala sério\n\n[Pré-Refrão]\n\nB             F#      C#    C\n  Pra que chorar sua mágoa?\nB        F#          C#  C\n  Se afogando em agonia\nB                 F#\n  Contra a tempestade\n          C#   C\nEm copo d'água\nB          F#          G#m\n  Dance o xote da alegria\nA#m   B   C#\nAaah haa hei hei\n\n[Refrão]\n\nF#                     C#\n   Se cum dêrum dêrum dêio\n            D#m\nDêrum derundê um dêrum dêrum\n A#m         B\nDê iô iô iê iê um dêrum dêrum\n F#        C#\nDêrum derôdô\n\nF#                     C#\n   Se cum dêrum dêrum dêio\n            D#m\nDêrum derundê um dêrum dêrum\n A#m         B\nDê iô iô iê iê um dêrum dêrum\n F#        C#\nDêrum derôdô\n\n( F#  C#  D#m  C# )\n( F#  C#  D#m  C# )\n\n[Primeira Parte]\n\nF#        C#            D#m\n   Se um dia alguém mandou\n           A#m            B\nSer o que sou e o que gostar\n              F#          C#\nNão sei quem sou e vou mudar\n                               F#\nPra ser aquilo que eu sempre quis\n\n       C#        D#m\nE se acaso você diz\n              A#m          B\nQue sonha um dia em ser feliz\n            F#   C#  C\nVê se fala sério\n\n[Pré-Refrão]\n\nB             F#      C#    C\n  Pra que chorar sua mágoa?\nB        F#          C#  C\n  Se afogando em agonia\nB                 F#\n  Contra a tempestade\n          C#   C\nEm copo d'água\nB          F#          G#m\n  Dance o xote da alegria\nA#m   B   C#\nAaah haa hei hei\n\n[Refrão]\n\nF#                     C#\n   Se cum dêrum dêrum dêio\n            D#m\nDêrum derundê um dêrum dêrum\n A#m         B\nDê iô iô iê iê um dêrum dêrum\n F#        C#\nDêrum derôdô\n\nF#                     C#\n   Se cum dêrum dêrum dêio\n            D#m\nDêrum derundê um dêrum dêrum\n A#m         B\nDê iô iô iê iê um dêrum dêrum\n F#        C#\nDêrum derôdô\n\n( F#  C#  D#m  C# )\n( F#  C#  D#m  C# )\n\n[Pré-Refrão]\n\nB             F#      C#    C\n  Pra que chorar sua mágoa?\nB        F#          C#  C\n  Se afogando em agonia\nB                 F#\n  Contra a tempestade\n          C#   C\nEm copo d'água\nB          F#          G#m\n  Dance o xote da alegria\nA#m   B   C#\nAaah haa hei hei\n\n[Refrão]\n\nF#                     C#\n   Se cum dêrum dêrum dêio\n            D#m\nDêrum derundê um dêrum dêrum\n A#m         B\nDê iô iô iê iê um dêrum dêrum\n F#        C#\nDêrum derôdô\n\nF#                     C#\n   Se cum dêrum dêrum dêio\n            D#m\nDêrum derundê um dêrum dêrum\n A#m         B\nDê iô iô iê iê um dêrum dêrum\n F#        C#\nDêrum derôdô\n\nF#                     C#\n   Se cum dêrum dêrum dêio\n            D#m\nDêrum derundê um dêrum dêrum\n A#m         B\nDê iô iô iê iê um dêrum dêrum\n F#        C#  F#\nDêrum derôdô",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":255,
@@ -3044,9 +3285,10 @@ const MUSICA =
       "tipo":"Classico",
       "conhecimento":"Cifra",
       "interprete":"Gipsy Kings",
-      "conteudo":"",
+      "conteudo":"Intro Solo 2x:\n \n    F#m5+\n\nF#m5+    G\n        Ay niña\n                         F#m\nYo te encuentro solita por la calle\n            E\nYo me siento enamorado\n           C9        D\nYo me siento triste solo\n\nRefrão 2x:\nF#5+                               F#m\n       Djobi djoba, Cada dia yo te quiero mas\n                                    G\nDjobi djobi, djobi djoba, Cada dia yo te quiero mas\n                                    D               F#m5+\nDjobi djobi, djobi djoba, Cada dia yo te quiero mas\nSolo 2x:\n    F#m5+\n \nF#m5+     G\n      Que no me importa\n                  F#m\nQue la distancia ya nos separe\n                  E\nYo me contento me retir\n              C9           D\nY no me diga ay para guarja ja\n\nRefrão 4x:\nF#m5+                               F#m\n       Djobi djoba, Cada dia yo te quiero mas\n                                    G\nDjobi djobi, djobi djoba, Cada dia yo te quiero mas\n                                    D               F#m5+\nDjobi djobi, djobi djoba, Cada dia yo te quiero mas",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":256,
@@ -3056,9 +3298,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Goo Goo Dolls",
-      "conteudo":"",
+      "conteudo":"(Afinação D A D G A D)\n\nIntrodução:\nBm7(9)\n\nDedilhado Introdução - Parte 1 de 2\n\nDedilhado Introdução - Parte 2 de 2\n\nPrimeira Parte:\nD5  G5(9)  G7M(9)  G4+(9)\n D5                              G5(9)\nBaby's black balloon makes her fly\nG7M(9)  G4+(9)\nD5                          G5(9) G7M(9)   G4+(9)\n   I almost fell into that hole   in your life\nD5                                     G5(9)\n   And you're not thinking about tomorrow\nG7M(9)  G4+(9)\n       Bm7           A9(11)/C#  D5\n'Cause you were the same as    me\n              A4(9) G5(9)\nBut on your knees\nD5   G5(9)  Bm7(9)  G5\n\n    D5                             G5(9)\nA thousand other boys could never reach you\n  G7M(9)  G4+(9)\nD5                               G5(9)\n   How could I have been the one\n  G7M(9)  G4+(9)\nD5                          G5(9)   G7M(9)  G4+(9)\n   I saw the world spin beneath you\n      Bm7        A9(11)/C#      D5\nAnd scatter like ice from the spoon\n               A4(9) G5(9)\nThat was your womb\n\nRefrão:\n Bm7    A4(9)    G5(9)       D5\nComin' down the world turned over\n     Bm7    A11     G9        D5\nAnd angels fall without you there\n    Bm7  A4(9)  G5(9)   D5\nAnd I go on as you get colder\n   G9       A11\nOr are you someone's prayer\n\nRiff Introdução:\nD5   G5(9)  G7M(9)  G4+(9)\n\nBm7(9)  G5  G7M(9)  G4+(9)\n\nPrimeira Parte com variação na letra:\nD5                                G5(9)\n   You know the lies they always told you\nG7M(9)  G4+(9)\nD5                          G5(9)\n   And the love you never knew\nG7M(9)  G4+(9)\nD5                                G5(9)\n   What's the things they never showed you\nG7M(9)  G4+(9)\n       Bm7          A9(11)/C#      D5\nThat swallowed the light from the sun\n             A4(9) G4(9)\nInside your room, yeah\n\nRefrão:\n Bm7    A4(9)    G5(9)       D5\nComin' down the world turned over\n     Bm7    A11     G9        D5\nAnd angels fall without you there\n    Bm7  A4(9)  G5(9)   D5\nAnd I go on as you get colder\n G9    A11\nAways someone's\n\nSegunda Parte:\nF#m7(13)  G9  Bm7  A11\nF#m7(13)  G9  Bm7  A11\nG9  F#m7(13)  Em7(11)  G9\n\nF#m7(13)              G9               A11\n         And there's no time left for losin'\nWhen you stand they fall\n\nRefrão com variação:\n Bm7    A11      G9          D5\nComin' down the world turned over\n    Bm7     A11     G9        D5\nAnd angels fall without you there\n    Bm7  A11    G9       D5\nAnd I go on as you grow colder\nG9     A11\nAll because I'm\n Bm7    A11      G9        D5\nComin' down the years turn over\n    Bm7     A11     G9        D5\nAnd angels fall without you there\n    Bm7     A11     G9       D5\nAnd I'll go on and lead you home and\nG9     A11\nAll because I'm\nF#m7(13)\nAll because I'm\n    Em7(11)\nAnd I'll become\n      G9\nWhat you became to me\nDedilhado Final - Parte 1 de 2\n\nDedilhado Final - Parte 2 de 2",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":257,
@@ -3068,9 +3311,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Goo Goo Dolls",
-      "conteudo":"",
+      "conteudo":"Afinação: B D D D A D\n\n[Intro] Bm7  Bm7(9)  Bm7\n        G9  G7M(9)  G9\n        Bm7  Bm7(9)  Bm7\n        G9  G7M(9)  G9\n\n[Primeira Parte]\n\n         D         Em7(11)  G9\nAnd I'd give up forever to touch you\n           Bm7          A           G9\n'Cause I know that you feel me somehow\n              D\nYou are the closest to\n Em7(11)    G9\nHeaven that I'll ever be\n       Bm7           A             G9\nAnd I don't want to go home right now\n\n    D          Em7(11)       G9\nAnd all I can taste is this moment\n    Bm7         A              G9\nAnd all I can breathe is your life\n     D         Em7(11)   G9\nAnd sooner or later it's over\n        Bm7           A          G9\nI just don't want to miss you tonight\n\n[Refrão]\n\n       Bm7            A        G9\nAnd I don't want the world to see me\n          Bm7\n'Cause I don't think that\n   A          G9\nThey'd understand\n       Bm7         A           G9\nWhen everything's made to be broken\n        Bm7          A        G9\nI just want you to know who I am\n[Segunda Parte]\n\n         D\nAnd you can't fight the\n Em7(11)          G9\nTears that ain't coming\n        Bm7        A            G9\nOr the moment of truth in your lies\n     D           Em7(11)        G9\nWhen everything feels like the movies\n           Bm7           A           G9\nYeah you bleed just to know you're alive\n\n[Refrão]\n\n       Bm7            A        G9\nAnd I don't want the world to see me\n          Bm7\n'Cause I don't think that\n   A          G9\nthey'd understand\n       Bm7         A           G9\nWhen everything's made to be broken\n        Bm7          A        G9\nI just want you to know who I am",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":258,
@@ -3080,9 +3324,10 @@ const MUSICA =
       "tipo":"Classico",
       "conhecimento":"Cifra",
       "interprete":"Grover Washington Jr.",
-      "conteudo":"",
+      "conteudo":"[Intro] Db7M  C7  Fm7  Ebm7  Ab7\n        Db7M  C7  Fm7\n        Db7M  C7  Fm7  Ebm7  Ab7\n        Db7M  C7  Fm7\n\n[Primeira Parte]\n\nDb7M             C7               Fm7\n     I see the crystal raindrops fall\n         Ebm7  Ab7   Db7M\nAnd the beauty of it all\n             C7         C7/E     Fm7\nIs when the sun comes shining through\n\nDb7M                C7             Fm7\n     To make those rainbows in my mind\n         Ebm7    Ab7      Db7M\nWhen I think of you some time\n                C7        C7/E      Fm7\nAnd I want to spend some time with you\n\n[Refrão]\n\n           Db7M    C7\nJust the two of us\n          Fm7  Em7     Ebm7\nWe can make it if we try\n Ab7       Db7M    C7\nJust the two of us\n             Fm7\n( Just the two of us )\n\n           Db7M    C7\nJust the two of us\n          Fm7    Em7      Ebm7\nBuilding castles in the sky\n Ab7       Db7M    C7\nJust the two of us\n        Fm7\nYou and I\n[Segunda Parte]\n\nDb7M              C7                Fm7\n     We look for love, no time for tears\n        Ebm7    Ab7      Db7M\nWasted waters's all that is\n              C7       C7/E    Fm7\nAnd it don't make no flowers grow\n\nDb7M                    C7                Fm7\n     Good things might come to those who wait\n         Ebm7     Ab7     Db7M\nNot to those who wait to late\n           C7    C7/E     Fm7\nWe got to go for all we know\n\n[Refrão]\n\n           Db7M    C7\nJust the two of us\n          Fm7  Em7     Ebm7\nWe can make it if we try\n Ab7       Db7M    C7\nJust the two of us\n             Fm7\n( Just the two of us )\n\n           Db7M    C7\nJust the two of us\n          Fm7    Em7      Ebm7\nBuilding castles in the sky\n Ab7       Db7M    C7\nJust the two of us\n        Fm7\nYou and I\n\n( Db7M  C7  B7M  A#7 )\n( A7M  G#m7  Db7M  Db7M/G#  F#6 )\n( Db7M  C7  B7M  A#7 )\n( A7M  G#m7  Db7M  Db7M/G#  F#6 )\n( Db7M  C7  Fm7  Ebm7  Ab7 )\n( Db7M  C7  Fm7 )\n\n[Terceira Parte]\n\nDb7M              C7               Fm7\n     I hear the crystal raindrops fall\n        Ebm7   Ab7      Db7M\nOn the window down the hall\n          C7        C7/E    Fm7\nAnd it becomes the morning dew\nDb7M            C7      C7/E    Fm7\n     Darling, when the morning comes\n       Ebm7    Ab7     Db7M\nAnd I see the morning sun\n           C7    C7/E      Fm7\nI want to be the one with you\n\n[Refrão Final]\n\n           Db7M    C7\nJust the two of us\n          Fm7  Em7     Ebm7\nWe can make it if we try\n Ab7       Db7M    C7\nJust the two of us\n             Fm7\n( Just the two of us )\n\n           Db7M    C7\nJust the two of us\n              Fm7     Em7    Ebm7\nBuilding big castles way up high\n Ab7       Db7M    C7\nJust the two of us\n        Fm7\nYou and I\n\n           Db7M    C7\nJust the two of us\n           Fm7  Em7  Ebm7\nJust the two of us\n Ab7       Db7M\nJust the two of us\n       C7              Fm7\nLet's get it together baby (yeah)\n\n           Db7M    C7\nJust the two of us\n           Fm7  Em7  Ebm7\nJust the two of us\n Ab7       Db7M    C7  Fm7\nJust the two of us\n           Db7M    C7\nJust the two of us\nFm7  Em7    Ebm7\n    We can make it\n Ab7       Db7M    C7  Fm7\nJust the two of us\n\n           Db7M    C7\nJust the two of us\nFm7  Em7    Ebm7\n    We can make it\n Ab7       Db7M    C7  Fm7\nJust the two of us\n\n           Db7M    C7\nJust the two of us\nFm7  Em7    Ebm7\n    We can make it\n Ab7       Db7M    C7  Fm7\nJust the two of us\n\n           Db7M    C7\nJust the two of us\nFm7  Em7    Ebm7\n    We can make it\n Ab7       Db7M    C7  Fm7\nJust the two of us",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":259,
@@ -3092,9 +3337,10 @@ const MUSICA =
       "tipo":"Classico",
       "conhecimento":"Cifra",
       "interprete":"Grupo Revelação",
-      "conteudo":"",
+      "conteudo":"G\nDeixe de lado esse baixo astral\n         Bm\nErga a cabeça enfrente o mal\n             Dm         G7             C\nQue agindo assim será vital para o seu coração\n\n          Cm                   G      F     E7\nÉ que em cada experiência se aprende uma lição\n        A7\nEu já sofri por amar assim\n       Am7/5-                 D7\nMe dediquei mas foi tudo em vão\n\n     G           Bm\nPra que se lamentar\n          Dm   G7         C\nSe em sua vida pode encontrar\n         Cm           G    F    E7\nQuem te ame com toda força e ardor\n  A7/9     D#7 D7  G             D7\nAssim sucumbirá a dor  (tem que lutar)\n\n           G\nTem que lutar\n            Bm\nNão se abater\n           Dm  G7\nSó se entregar\n          C\nA quem te merecer\n\n          Cm\nNão estou dando nem vendendo\n   G       F      E7\nÉ como o ditado diz\n         Am             D7   G\nO meu conselho é pra te ver feliz",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":260,
@@ -3104,9 +3350,10 @@ const MUSICA =
       "tipo":"Classico",
       "conhecimento":"Cifra",
       "interprete":"João Paulo e Daniel",
-      "conteudo":"",
+      "conteudo":"[Intro] B  F#  E  B\n        F#  E  B  F#\n        E  B  F#  E\n\n            B\nLevantei a tampa voltei ao passado\n                                  F#\nMeu mundo guardado dentro de um baú\n\nEncontrei no fundo, todo empoeirado\n                                B\nO meu velho laço bom de couro cru\n\nMe vi no arreio do meu alazão\n             B7               E\nBerrante na mão no meio da boiada\n                            B\nAbracei meu laço velho companheiro\n                              C#\nBateu a saudade, veio o desespero\n             E         F#           B\nSentindo o cheiro da poeira da estrada\n            F#      E        B\nEstrada que era vermelha de terra\n                  F#         E         B\nQue o progresso trouxe o asfalto e cobriu\n             F#       E      B\nEstrada que hoje chama rodovia\n                 F#       E        B\nEstrada onde um dia meu sonho seguiu\n\n            E              B\nEstrada que antes era boiadeira\n             F#         E            B\nEstrada de poeira, de sol, chuva e frio\n               E                  B\nEstrada ainda resta um pequeno pedaço\n             F#          E        B\nA poeira do laço que ainda não saiu\n\n( B  F#  E  B )\n( F#  E  B  F# )\n( E  B  F#  E )\n( D#m  C#m  B )\n\n              B\nPoeira da estrada, só resta saudade\n                         F#\nPoeira na cidade é a poluição\n\nNão se vê vaqueiros tocando boiada\n                          B\nTrocaram cavalo pelo caminhão\n\nE quando me bate saudade do campo\n                 B7               E\nPego a viola e canto a minha solidão\n                               B\nNão me resta muito aqui na cidade\n                                C#\nE quando a tristeza pega de verdade\n             E         F#         B\nEu mato a saudade nas festas de peão\n\n            F#      E        B\nEstrada que era vermelha de terra\n                  F#        E         B\nQue o progresso trouxe o asfalto e cobriu\n             F#      E      B\nEstrada que hoje chama rodovia\n                 F#      E        B\nEstrada onde um dia meu sonho seguiu\n\n            E              B\nEstrada que antes era boiadeira\n             F#        E            B\nEstrada de poeira, de sol, chuva e frio\n               E                  B\nEstrada ainda resta um pequeno pedaço\n             F#         E        B\nA poeira do laço que ainda não saiu\n\n[Final] B",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":261,
@@ -3116,9 +3363,10 @@ const MUSICA =
       "tipo":"Romantica",
       "conhecimento":"Cifra",
       "interprete":"João Paulo e Daniel",
-      "conteudo":"",
+      "conteudo":"[Intro] F  C/E  Dm  C\n        Bb  Eb  C\n\n[Primeira Parte]\n\n      F\nHoje cedo eu chorei\n                       Am\nAcordei com você na cabeça\n     Bb                    F\nNão peça pra que eu te esqueça\n               Bb       C        F\nPois, tudo no mundo me lembra você\n\nHoje cedo tocou\n                           Am\nA canção que você mais gostava\n   Bb              F\nParece que você estava comigo\n      Bb          C         F\nE por isso eu liguei pra você\n\n[Refrão]\n\n       C         Bb\nEu tentei, eu lutei\n          F    Bb  F\nFiz o possível\n       C         Bb        F    Bb  F\nMas viver sem você é impossível\n\n       C           Bb\nEu tentei, eu busquei\n        F   C/E  Dm\nOutra saída\n             C              Bb\nMas o que fazer se só dá você\n          F\nNa minha vida?\n\n[Interlúdio] C/E  Dm  C\n             Bb  Eb  C\n\n[Segunda Parte]\n\n       F\nAinda não consegui\n                          Am\nTe arrancar daqui do meu peito\n Bb                 F\nVolta e vem dar um jeito\n           Bb       C       F\nNesse desacerto do meu coração\n\nEu não posso fingir\n                              Am\nNem tão pouco mentir pra mim mesmo\n     Bb                F\nÉ caminhar sem rumo, a esmo\n            Bb           C      F\nPois, você ainda é a minha direção\n\n[Refrão]\n       C         Bb\nEu tentei, eu lutei\n          F    Bb  F\nFiz o possível\n       C         Bb        F    Bb  F\nMas viver sem você é impossível\n\n       C           Bb\nEu tentei, eu busquei\n        F   C/E  Dm\nOutra saída\n             C              Bb\nMas o que fazer se só dá você\n          F    C/E  Dm\nNa minha vida?\n\n             C              Bb\nMas o que fazer se só dá você\n          F\nNa minha vida?",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":262,
@@ -3128,9 +3376,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Cifra",
       "interprete":"Lady Gaga",
-      "conteudo":"",
+      "conteudo":"            F\nOh-oh-oh-oh-oooh!\n      G\nOh-oh-oooh-oh-oh!\nAm                  C\nCaught in a bad romance\n\n            F\nOh-oh-oh-oh-oooh!\n      G\nOh-oh-oooh-oh-oh!\n E            Am\nCaught in a bad romance\n\nAm\nRoh-roh-ah-ah-ah!\nAm\n  Romah-mah-mah-ah-ah!\nAm\nGah-gah-ooh-la-la!\nAm\nWant your bad romance\n\nAm\nRoh-roh-ah-ah-ah!\nAm\n  Romah-mah-mah-ah-ah!\nAm\nGah-gah-ooh-la-la!\nAm\nWant your bad romance\n\nAm11\n  I want your ugly\n   C         Dm\nI want your disease\nAm\n  I want your everything\n    C            Dm\nAs long as it’s free\n            Am\nI want your love\nC        Dm\nLove-love-love\n              Am C Dm\nI want your love\n\nAm\n  I want your drama\n    C              Dm\nThe touch of your hand\nAm                            C            Dm\n  I want your leather studded kiss in the sand\n            Am\nI want your love\nC        Dm\nLove-love-love\n            Am   C Dm\nI want your love\n\n(Am   Am          Am      Am\n  You know that I want you\nAm        Am          Am      Am\n  And you know that I need you\nAm   Am      Am  Am   Am  Am   Am  Am)\n  I want it bad , you bad romance\n\nF\n I want your love\n       G\nAnd I want your revenge\n         Am                     C\nYou and me could write a bad romance\n\nF\n I want your love\n         G\nAnd all your lovers' is revenge\n       E                Am\nYou and me could write a bad romance\n\n  F\nOh-oh-oh-oh-oooh!\n      G\nOh-oh-oooh-oh-oh!\nAm                C\nCaught in a bad romance\n\n            F\nOh-oh-oh-oh-oooh!\n      G\nOh-oh-oooh-oh-oh!\nE               Am\nCaught in a bad romance\n\nAm\nRoh-roh-ah-ah-ah!\nAm\n  Romah-mah-mah-ah-ah!\nAm\nGah-gah-ooh-la-la!\nAm\nWant your bad romance\n\nAm\n  I want your horror\n   F           Em\nI want your design\nAm\n'Cause you’re a criminal\n   F             Em\nAs long as your mine\n            Am\nI want your love\nF        Em\nLove-love-love\n            Am   F Em\nI want your love\n\nAm\n  I want your psycho\n      F         Em\nYour vertical stick\nAm\n   Want you in my rear window\n          F        Em\nBaby, you're sick\n            Am\nI want your love\nF        Em\nLove-love-love\n            Am   F Em\nI want your love\n\n(Am   Am          Am      Am\n  You know that I want you\nAm        Am          Am      Am\n  And you know that I need you\nAm   Am      Am  Am   Am  Am   Am  Am)\n  I want it bad , you bad romance\n\nF\n I want your love\n       G\nAnd I want your revenge\n         Em                     Am\nYou and me could write a bad romance\n\nF\n I want your love\n         G\nAnd all your lovers' is revenge\n       E                Am\nYou and me could write a bad romance\n\nF\nOh-oh-oh-oh-oooh!\n      G\nOh-oh-oooh-oh-oh!\nEm                  Am\nCaught in a bad romance\n\n            F\nOh-oh-oh-oh-oooh!\n      G\nOh-oh-oooh-oh-oh!\n E            Am\nCaught in a bad romance\n\nAm\nRoh-roh-ah-ah-ah!\nAm\nRomah-mah-mah-ah-ah!\nAm\nGah-gah-ooh-la-la!\nAm\nWant your bad romance\nAm\nRoh-roh-ah-ah-ah!\nAm\nRomah-mah-mah-ah-ah!\nAm\nGah-gah-ooh-la-la!\nAm\nWant your bad romance\n\n(Am  Am    Am     Am\nWalk walk fashion baby\nAm\nWork it\nAm        Am     Am)...\nMove that bitch crazy\n\nWalk walk fashion baby\nWork it\nMove that bitch crazy\nWalk walk fashion baby\nWork it\nMove that bitch crazy\nWalk walk fashion baby\nWork it\nI'm a Freak bitch baby\n\nF\nI want your love\nG\nAnd I want your revenge\nAm\nI want your love\nC\nI don’t wanna be friends\n\nF\nJ'veux ton amour\nG\nEt je veux ton revenge\nE\nJ'veux ton amour\nAm\nI don't wanna be friends\n\nF\nOh-oh-oh-oh-oooh!\n      G\nOh-oh-oooh-oh-oh!\nEm                  Am\nCaught in a bad romance\n\n            F\nOh-oh-oh-oh-oooh!\n      G\nOh-oh-oooh-oh-oh!\n E            Am\nCaught in a bad romance\n\nF\n I want your love\n       G\nAnd I want your revenge\n         Em                     Am\nYou and me could write a bad romance\n\nF\n I want your love\n         G\nAnd all your lovers' revenge\n       E                Am\nYou and me could write a bad romance\n\n  F\nOh-oh-oh-oh-oooh!\n      G\nOh-oh-oooh-oh-oh!\nEm                Am\nCaught in a bad romance\n\n            F\nOh-oh-oh-oh-oooh!\n      G\nOh-oh-oooh-oh-oh!\nE               Am\nCaught in a bad romance\n\nAm\nRoh-roh-ah-ah-ah!\nAm\n  Romah-mah-mah-ah-ah!\nAm\nGah-gah-ooh-la-la!\nAm\nWant your bad romance",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":263,
@@ -3140,9 +3389,10 @@ const MUSICA =
       "tipo":"Nacional",
       "conhecimento":"Cifra",
       "interprete":"Legião Urbana",
-      "conteudo":"",
+      "conteudo":"[Intro] Em7  A7  C  G  D9/F#\n        Em7  A7  C  G  D9/F#\n        Em7  A7  C  G  D9/F#\n        Em7  A7  C  G  D9/F#\n        Em  D  C  Am  G  D9/F#\n        Em  D  C  Am  G  D9/F#\n        Em  D  C  Am  G  D9/F#\n        Em  D  C  Am  G  D\n\n[Primeira Parte]\n\n                        G  D  G\nNão sou escravo de ninguém\n                          D    A5(9)  D\nNinguém, senhor do meu domínio\n                     C\nSei o que devo defender\n\nE, por valor eu tenho\n   Em                     A7  D\nE temo o que agora se desfaz\n\n               G     D  G\nViajamos sete léguas\n                        D     A5(9)  D\nPor entre abismos e florestas\n                          C\nPor Deus nunca me vi tão só\n                          Em\nÉ a própria fé o que destrói\n                    A7   D\nEstes são dias desleais\n\n[Refrão]\n\n          C/G  D9(11)/A\nEu sou metal\n                      G  G/F#  Em\nRaio, relâmpago e trovão\n          C/G  D9(11)/A\nEu sou metal\n                         G  G/F#  Em\nEu sou o ouro em seu brasão\n          C/G  D9(11)/A\nEu sou metal\n                       F7M(11+)  G\nMe sabe o sopro do dragão\n\n[Primeira Parte]\n\nC                  Am\n  Reconheço meu pesar\n        Am/G       D9/F#\nQuando tudo é traição\n                   F7M(11+)\nO que venho encontrar\n                       G\nÉ a virtude em outras mãos\n\n[Parte 1 de 2]\n\nA7        D\n   Minha terra\nG      E           A7   D\n  É a terra que é minha\n            G  E\nE sempre será\nA7        D\n   Minha terra\nG        E           A7   D\n  Tem a lua, tem estrelas\n            G  E\nE sempre terá\n\n( A5  G5 )\n( A5  G5 )\n( A5  G5 )\n( A5  G5 )\n\n[Terceira Parte]\n\n A5              G5  A5         G5\nQuase acreditei na sua promessa\nA5                  G5     A5    G5\nE o que vejo é fome e destruição\n    A5             G5   A5          G5\nPerdi a minha sela e a minha espada\n    A5              G5    A5         G5\nPerdi o meu castelo e minha princesa\n\n[Violão Base - Riff]\n\n A5      G5  A5  G5\nQuase acreditei\n A5      G5  A5  G5\nQuase acreditei\nA5           G5  A5             G5\nE, por honra,   se existir verdade\n  A5\nExistem os tolos e existe o ladrão\n\nE há quem se alimente do que é roubo\n\nMas vou guardar o meu tesouro\n                        G5  A5  G5\nCaso você esteja mentindo\n\n        A5             G5  A5  G5\nOlha o sopro do dragão\n        A5             G5  A5  G5\nOlha o sopro do dragão\n        A5             G5  A5  G5\nOlha o sopro do dragão\n        A5             G5  A5  G5\nOlha o sopro do dragão\n\n( Em  D  C  Am  G  D9/F# )\n( Em  D  C  Am  G  D9/F# )\n( Em  D  C  Am  G  D9/F# )\n( Em  D  C  Am  G  D )\n\n[Primeira Parte - Variação]\n\n                     G     D  G\nÉ a verdade o que assombra\n                  D   A5(9)  D\nO descaso que condena\n                        C\nA estupidez, o que destrói\n                     Em\nEu vejo tudo que se foi\n                    A7  D\nE o que não existe mais\n\n                         G     D  G\nTenho os sentidos já dormentes\n                        D    A5(9)  D\nO corpo quer, a alma entende\n                       C\nEsta é a terra-de-ninguém\n                   Em\nSei que devo resistir\n                             A7  D\nEu quero a espada em minhas mãos\n\n[Refrão]\n\n          C/G  D9(11)/A\nEu sou metal\n                      G  G/F#  Em\nRaio, relâmpago e trovão\n          C/G  D9(11)/A\nEu sou metal\n                         G  G/F#  Em\nEu sou o ouro em seu brasão\n          C/G  D9(11)/A\nEu sou metal\n                       F7M(11+)  G\nMe sabe o sopro do dragão\nC                       Am\n  Não me entrego sem lutar\n        Am/G       D9/F#\nTenho, ainda, coração\n                     F7M(11+)\nNão aprendi a me render\n                      G\nQue caia o inimigo então\n\n( Em7  A7  C  G  D9/F# )\n( Em7  A7  C  G  D9/F# )\n\n[Refrão]\n\n      Em7  A7            C  G  D9/F#\nTudo passa,   tudo passará\n      Em7  A7            C  G  D9/F#\nTudo passa,   tudo passará\n      Em7  A7            C  G  D9/F#\nTudo passa,   tudo passará\n\n( Em7  A7  C  G  D9/F# )\n( Em7  A7  C  G  D9/F# )\n( Em7  A7  C  G  D9/F# )\n( Em7  A7  C  G  D9/F# )\n( Em  D  C  Am  G  D9/F# )\n( Em  D  C  Am  G  D9/F# )\n( Em  D  C  Am  G  D9/F# )\n( Em  D  C  Am  G  D )\n\n[Final]\n\n            C        Em/B          Am7\nE nossa história não estará pelo avesso assim\n       G\nSem final feliz\nC                   Em           Am7   D\n  Teremos coisas bonitas pra contar\n\n  C  D  G\nE a_té lá\nC    D     G\n  Vamos viver\n C           D     G\nTemos muito ainda por fazer\nC     D          Em\n  Não olhe pra trás\nC         D     G\n  Apenas começamos\n   C       D     G   C  D  Em\nO mundo começa agora\n  C     D     G   C9  G\nApenas começamos",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":264,
@@ -3152,9 +3402,10 @@ const MUSICA =
       "tipo":"Indie",
       "conhecimento":"Cifra",
       "interprete":"Little Joy",
-      "conteudo":"",
+      "conteudo":"[Intro]  Bb   Cm   F   Bb\n\nBb           Cm\nOne too many goals\n                      F\nThat measure out your worth\n            F#°          Bb\nTo seek your weight in gold\n\nBb               Cm\nSat by the ivory sill\n                    F\nThe further out you look\n            F#°          Bb\nThe further out you'll be\n\n                           Cm\nIt's not enough to set the terms\n                             Bb     Gm\nIf nothing ventured, nothing earned\n       Cm             F\nThough odds are set against\n\n   Bb  F        Bb          F\nIn time, I'll belong to you\n              Bb           F\nIt's how it's meant to be\n\nBb              Cm\nSettled on your own\n                   F\nSweepind dust from stones\n      F#°        Bb\nWith a letter home\n\nBb                    Cm\nBack where the hour's long\n                             F\nThe simplest things invite a thrill\n          F#°            Bb\nIf just by noticing at will\n                            Cm\nIt's not enough to set the terms\n                      Bb            Gm\nIf nothing ventured, nothing earned\n      Cm             F\nIt's how it's always   been\n\nEb                   Bb\nE onde a sorte há de te levar\nDm                   Gm\nSaiba, o caminho é o fim, mais que chegar\nEb             Bb     Eb\nE queira o dia ser gentil\n      Bb   Eb             F\nÀ tua mão aberta pra quem é\n\n   Bb  F        Bb           F\nIn time, I'll belong to you\n                Bb           F\nThat's how it's meant to be\n             Bb     F\nAnd how it's always been",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":265,
@@ -3164,9 +3415,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Cifra",
       "interprete":"Los Hermanos",
-      "conteudo":"",
+      "conteudo":"[Intro] E  C#m  E  C#m\n\n[Primeira Parte]\n\n  E             C#m           G#m\nQuem te ver passar assim por mim\n     A         B     E\nNão sabe o que é sofrer\n         C#m        G#m\nTer que ver você assim\n A          B\nSempre tão linda\n E            C#m          G#m\nContemplar o sol do teu olhar\n    A     B    E\nPerder você no ar\n       C#m         G#m\nNa certeza de um amor\n\n[Pré-Refrão]\n\n A    B      C#m\nMe achar um nada\n                    G#m\nPois sem ter teu carinho\n               A\nEu me sinto sozinho\n                B\nEu me afogo em solidão\n\n[Refrão]\n\n        E  A  B\nÔ Anna Julia\n        E  A  B\nÔ Anna Julia\n\n[Segunda Parte]\n\n E           C#m       G#m\nNunca acreditei na ilusão\n    A     B      E\nDe ter você pra mim\n        C#m          G#m    A        B\nMe atormenta a previsão do nosso destino\nE              C#m          G#m\nEu passando o dia a te esperar\n   A      B    E\nVocê sem me notar\n        C#m        G#m\nQuando tudo tiver fim\n\n[Pré-Refrão]\n\n   A        B\nVocê vai estar\n        C#m\nCom um cara\n                 G#m\nUm alguém sem carinho\n                  A\nSerá sempre um espinho\n               B\nDentro do meu coração\n\n[Refrão]\n\n        E  A  B\nÔ Anna Julia\n        E  A  B\nÔ Anna Julia\n\n C#m       G#m        A          E\nSei que você já não quer o meu amor\n C#m       G#m       A        E\nSei que você já não gosta de mim\n    C#m            G#\nEu sei que eu não sou\n        A            E\nQuem você sempre sonhou\n     C#m          G#\nMas vou reconquistar\n        A            B\nO seu amor todo pra mim\n\n[Refrão]\n\n        E  A  B\nÔ Anna Julia\n        E  A  B\nÔ Anna Julia\n        E  A  B\nÔ Anna Julia\n        E      A      B             E\nÔ Anna Julia, Julia, Julia... ou ou ou",
       "link":"",
-      "linkKaraoke":"https://www.youtube.com/watch?v=d_sQIBh01GQ"
+      "linkKaraoke":"https://www.youtube.com/watch?v=d_sQIBh01GQ",
+      "linkCifra2":""
    },
    {
       "id":266,
@@ -3176,9 +3428,10 @@ const MUSICA =
       "tipo":"Indie",
       "conhecimento":"Cifra",
       "interprete":"Los Hermanos",
-      "conteudo":"",
+      "conteudo":"[Intro] Gm  Dm  Cm  D\n        Gm  Dm  Cm  D\n\n[Primeira Parte]\n\n  Gm           Dm\nQuis nunca te perder\n           Cm\nTanto que demais\n           D\nVia em tudo céu\n           Gm\nFiz de tudo   cais\n         Dm\nDei-te pra ancorar\n         Cm      D\nDoces deletérios\n\n    Gm         Dm\nE quis ter os pés no chão\n            Cm\nTanto eu abri mão\n               D\nQue hoje eu entendi\n              Gm\nSonho não se dá\n     Dm\nÉ botão de flor\n     Cm\nO sabor do fel\n      D\nÉ de cortar\n\n[Refrão]\n\nCm  F        Bb    Gm\n    Eu sei é um doce te amar\nCm     F        Bb\n   O amargo é querer-te pra mim\nCm               F          Bb      Gm\n   Do que eu preciso é lembrar, me ver\nCm                    D\nAntes de te ter e de ser teu, muito bem\n\n( Gm  Dm  Cm  D )\n( Gm  Dm  Cm  D )\n\n[Segunda Parte]\n\n  Gm           Dm\nQuis nunca te ganhar\n           Cm\nTanto que forjei\n          D\nAsas nos teus pés\n        Gm\nOndas pra levar\n             Dm\nDeixo desvendar\n      Cm       D\nTodos os mistérios\n\n Gm               Dm\nSei, tanto te soltei\n       Cm\nQue você me quis\n         D\nEm todo lugar\n           Gm\nLi em cada olhar\n             Dm\nQuanta intenção\n       Cm    D\nEu vivia preso\n\n[Refrão]\n\nCm  F        Bb    Gm\n    Eu sei é um doce te amar\nCm     F        Bb\n   O amargo é querer-te pra mim\nCm               F          Bb      Gm\n   Do que eu preciso é lembrar, me ver\nCm                    D\nAntes de te ter e de ser teu\n\n[Ponte]\n             Cm                    D\nO que eu queria o que eu fazia o que mais?\n          Cm                     D\nE alguma coisa a gente tem que amar\n\n                   Gm  Cm  Dm\nMas o que não sei mais\n\n( Gm  Cm  Dm )\n( Gm  Cm  Dm )\n( Gm  Cm  Dm )\n\n    Gm             Dm\nOs dias que eu me vejo só\nCm                 D\n  São dias que eu me encontro mais\n   Gm             Dm\nE mesmo assim eu sei também\nCm              D\n   Existe alguém pra me libertar\n\n( Gm  Dm )\n\n[Final] Gm  Dm  Cm  D\n        Gm  Dm  Cm  D\n        Gm  Dm  Cm  D\n        Gm  Dm  Cm  D  Gm",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":267,
@@ -3188,9 +3441,10 @@ const MUSICA =
       "tipo":"Indie",
       "conhecimento":"Cifra",
       "interprete":"Los Hermanos",
-      "conteudo":"",
+      "conteudo":"[Intro] Ab  Eb  Fm7  Cm7  Fm7  Cm7  Bbm7  Eb7  Ebº\n\n[Primeira Parte]\n\nAb               Eb  Fm7\n Rodei o mundo até\n             Cm7\nVocê se distrair\n Fm7                Cm7\nNão tinha culpa ou direção\n   Bbm7         Eb7\nOu olhos pra guiar\n\nAb7M          Eb\nEu acho graça\n                Fm7\nQue a vida passa\n               Cm7\nE a solidão é mais\nFm7                   Cm7\n Desculpa, se eu não tive fé\n    Bbm7           Eb  Eº\nOu forças pra lutar\n\n[Pré-Refrão]\n\nFm7  Cm7\nAh\n           Bbm7        Eb     Eº  Fm7  Cm7\nFico à vontade, mas você não vem\n        Bbm7         Eb  Eº\nEspero tanto teus sinais\nFm7  Cm7\nAh\n        Bbm7                  Eb  Eº  Fm7  Cm7\nÉ madrugada, mas não vem ninguém\n              Bbm7        Eb  Eº\nDe longe, eu vejo o temporal\n\n[Refrão]\n\n Ab            Eb\nCorre, corre, corre\n Fm7             Cm7\nDoce é o vento que te leva\nFm7           Cm7\nEu não tenho mais a pressa\n    Bbm7         Eb7\nOu horas pra contar\n\nAb    Eb      Fm7\nPela vida solta\n             Cm7\nTodo o meu amor com ela\nFm7                Cm7       Bbm7\n Que esse azul do céu espera\n               Eb7\nCoragem pra mudar\n\n[Pré-Refrão]\n\nFm7  Cm7\nAh\n           Bbm7        Eb     Eº  Fm7  Cm7\nFico à vontade, mas você não vem\n        Bbm7         Eb  Eº\nEspero tanto teus sinais\nFm7  Cm7\nAh\n        Bbm7                  Eb  Eº  Fm7  Cm7\nÉ madrugada, mas não vem ninguém\n              Bbm7        Eb  Eº\nDe longe, eu vejo o temporal\n\n[Refrão]\n\n Ab            Eb\nCorre, corre, corre\n Fm7             Cm7\nDoce é o vento que te leva\nFm7           Cm7\nEu não tenho mais a pressa\n    Bbm7         Eb7\nOu horas pra contar\n\nAb    Eb      Fm7\nPela vida solta\n             Cm7\nTodo o meu amor com ela\nFm7                Cm7       Bbm7\n Que esse azul do céu espera\n               Eb7\nCoragem pra mudar\n\n[Final] Ab  Eb  Fm7  Cm7  Fm7  Cm7  Bbm7  Eb7  Ebº",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":268,
@@ -3200,9 +3454,10 @@ const MUSICA =
       "tipo":"Indie",
       "conhecimento":"Cifra",
       "interprete":"Los Hermanos",
-      "conteudo":"",
+      "conteudo":"[Intro] G#m  C#  G#m  C#\n        G#m  C#  F#  G°\n\n[Primeira Parte]\n\nG#m    C#     G#m     C#\n    Eu encontrei quando não quis\nG#m        C#     F#  G°\n    Mais procurar     o meu amor\nG#m        C#   G#m       C#\n    E quanto levou foi pr'eu merecer\nG#m    C#              F#     G°\n    Antes um mês e eu ja não sei\n    G#m        C#  G#m          C#\nE até quem me vê       lendo o jornal\nG#m       C#        F#      G°           B\n    Na fila do pão sabe que eu te encontrei\n\n[Pré-Refrão]\n\n             G#m               A#m\nE ninguém dirá que é tarde de mais\n       D#m     C#      B             G#m\nQue é tão diferente assim do nosso amor\n               A#m          A#7\nA gente é que sabe pequena,     ah vai\n\n[Refrão]\n\n    D#m      C#9    G#m\nMe diz o que é o sufoco\n    C#9    D#m       C#9\nQue eu te mostro alguém\n   G#m        C#9\nA fim de te acompanhar\nD#m    C#9       G#m          C#9\n    E se o caso for de ir à praia\n    D#m       C#9  G#m    C#9\nEu levo essa casa numa sacola!\n( G#m  C#  G#m  C# )\n( G#m  C#  F#  G° )\n\n[Segunda Parte]\n\nG#m    C#        G#m     C#\n    Eu encontrei e quis duvidar\nG#m     C#       F#       Gº\n    Tanto clichê    deve não ser\nG#m       C#   G#m\n    Você me falou\n       C#                  G#m\nPr'eu não me não me preocupar\n     C#         F#        Gº\nTer fé e ver coragem no amor\n   G#m      C#  G#m                 C#\nE só de te ver      eu penso em trocar\nG#m          C#     F#    Gº      B\n    A minha TV num jeito de te levar\n\n[Pré-Refrão]\n\n              G#m           A#m\nA qualquer lugar que você queira\n  D#m        C#9   B               G#m\nE ir onde o vento for que pra nós dois\n         A#m      A#7           G#m  A#m  A#7\nSair de casa ja é     se aventurar\n\nAh vai\n\n[Refrão]\n\n    D#m      C#9   G#m\nMe diz o que é sossego\n    C#9    D#m       C#9\nQue eu te mostro alguém\n   G#m        C#9\nA fim de te acompanhar\nD#m    C#9        G#m      C#9\n    E se o tempo for te levar\n    D#m       C#9    G#m\nEu sigo essa hora e pego carona\n\n             ( B   A#m  D#m  C#9 )\nPra te acompanhar\n[Final] B  G#m  A#m  D#m  C#9\n        B  G#m  A#m  D#m  C#9\n        B  G#m  A#m  D#m  C#9\n        B  G#m  A#m  D#m  C#9  B",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":269,
@@ -3212,9 +3467,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Cifra",
       "interprete":"Maroon 5",
-      "conteudo":"",
+      "conteudo":"[Intro] Bº  (Riff 1)  Cm7  (Riff 2)\n       Fm7(9)  (Riff 3)  Dº  (Riff 4)\n\n   ↓ ↓  ↑ ↓ ↑                                          \n\n   ↓  ↓ ↑ ↓ ↑                                          \n\n   ↓ ↓ ↑ ↓ ↑                                           \n   ↓ ↓ ↑ ↓ ↑                                           \n\n[Primeira Parte]\n\nBº              (Riff 1)    Cm7\n   I was so high I did not recognize\n      (Riff 2)   Fm7(9)\nThe fire burning in her eyes\n           (Riff 3)   Dº            (Riff 4)\nThe chaos that   controlled my mind\nBº                       (Riff 1)  Cm7\n   Whispered goodbye as she got    on a plane\n      (Riff 2)  Fm7(9)\nNever to     return again\n      (Riff 3)    Bº   B6\nBut always in my heart\n\n[Refrão]\n\nCm7       Fm7      Bb7           (Riff 5)\n    This love has taken its toll on me\n  Cm7         Fm7     Bb7          (Riff 6)\nShe said goodbye too many times before\nCm7      Fm7       Bb7             (Riff 5)\n    Her heart is breaking in front of me\nCm7             F7\n    I have no choice\n       Ab                 (Riff 7)\n'Cause I won't say goodbye anymore\n\n( Bº  (Riff 1)  Cm7  (Riff 2) )\n( Fm7(9)  (Riff 3)    Dº  (Riff 8) )\n\n[Segunda Parte]\n\n                            Cm7\nI tried my best to feed her appetite\n         (Riff 2)  Fm7(9)\nKeep her coming    every night\n           (Riff 3)  Dº       (Riff 4)\nSo hard to keep her satisfied\nBº                   (Riff 1)     Cm7\n   Kept playing love like it was just a game\n   (Riff 2)    Fm7(9)\nPretending to feel the same\n         (Riff 3)      Bº     B6\nThen turn around and leave again forever\n\n[Refrão]\n\nCm7       Fm7      Bb7           (Riff 5)\n    This love has taken its toll on me\n  Cm7         Fm7     Bb7          (Riff 6)\nShe said goodbye too many times before\nCm7      Fm7       Bb7             (Riff 5)\n    Her heart is breaking in front of me\nCm7             F7\n    I have no choice\n       Ab                 (Riff 7)\n'Cause I won't say goodbye anymore\n\n( Bº  (Riff 1)  Cm7  (Riff 2) )\n( Fm7(9)  (Riff 3)  B° )\n\n   ↓ ↓ ↑ ↓ ↑                                           \n\n   ↓ ↑ ↓ ↑  ↑                                          \n   ↓ ↓ ↑ ↓ ↑                                           \n\n[Terceira Parte]\n\nFm7\n    I'll fix these broken things\nEb7M\n     Repair your broken wings\nBº                            Cm7     (Riff 9)\n   And make sure everything's alright\nFm7\n    My pressure on your hips\nEb7M\n     Sinking my fingertips\nBº\nEvery inch of you\n\nCause I know that's what you want me to do\n\n[Refrão]\n\nCm7       Fm7      Bb7          (Riff 5)\n    This love has taken its toll on me\n  Cm7         Fm7     Bb7          (Riff 6)\nShe said goodbye too many times before\nCm7      Fm7       Bb7            (Riff 5)\n    Her heart is breaking in front of me\nCm7             F7\n    I have no choice\n       Ab                 (Riff 2)  Cm7\n'Cause I won't say goodbye any_____more\n\nCm7       Fm7      Bb7           (Riff 5)\n    This love has taken its toll on me\n  Cm7         Fm7     Bb7          (Riff 6)\nShe said goodbye too many times before\nCm7      Fm7       Bb7             (Riff 5)\n    Her heart is breaking in front of me\n      Cm7         F7      Ab          (Riff 7)\nAnd she said goodbye too many times before\n\n   ↓ ↓ ↑ ↓ ↑ ↓                                         \n\n   ↓ ↓  ↑ ↓ ↑                                          \n\n[Final] Cm7  Fm7  Bb7  (Riff 5)\n        Cm7  Fm7  Bb7  (Riff 6)\n        Cm7  Fm7  Bb7  (Riff 5)\n        Cm7  F7  Ab  (Riff 7)  Cm7(9)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":270,
@@ -3224,9 +3480,10 @@ const MUSICA =
       "tipo":"Calma",
       "conhecimento":"Cifra",
       "interprete":"Milton Nascimento",
-      "conteudo":"",
+      "conteudo":"C7+              Bm7\nPor que se chamava moço\n                     Am7\ntambém se chamava estrada\n              Bm7\nviagem de ventania\nC7+                   Bm7\nNem lembra se olhou pra trás\n                               Am7     Bm7\nAo primeiro passo, aço, aço, aço...\n\nC7+              Bm7\nPorque se chamavam homens\n                   Am7\ntambém se chamavam sonhos\n                    Bm7\ne os sonhos não envelhecem\nC7+                    Bm7\nEm meio a tantos gases lacrimogênios\n                Am7         Bm7   C7+    Bm7   Am7   D4 D\nFicam calmos, calmos, calmos...\n\nC7+               Bm7                 Am7                            Bm7\nE lá       se     vai mais um        dia,              ah,           ah\n\nC                  Bm7\nE basta contar compasso\n                 Am7\nE basta contar consigo\n                      Bm7\nQue a chama não tem pavio\nC7+             Bm7\nDe tudo se faz canção\n                            Am7           Bm7\nE o coração à curva de um rio, rio, rio...\nC7+            Bm7\nDe tudo se faz canção\n\n                              Am7     Bm7     C7+    Bm7   Am7   D4 D\nE o coração à curva de um rio, rio, rio...\n\n\nC7+               Bm7                 Am7                            Bm7\nE lá       se     vai mais um        dia,              ah,           ah\n\n\nC                       Bm\nE o rio de asfalto e gente\n                 Am7\nEntorna pelas ladeiras\n               Bm7\nEntope o meio fio\nC7+                  Bm7\nEsquina mais de um milhão\n\n                         Am7            Bm7     C7+    Bm7   Am7   D4 D\nQuero ver então a gente, gente, gente...\n\nC   Bm7 Am7 Bm7 C7+ Bm7   Am7   D4 D\n\nC7+               Bm7                 Am7                            Bm7\nE lá       se     vai mais um        dia,              ah,           ah .......",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":271,
@@ -3236,9 +3493,10 @@ const MUSICA =
       "tipo":"Romantica",
       "conhecimento":"Cifra",
       "interprete":"Milton Nascimento",
-      "conteudo":"",
+      "conteudo":"[Intro] F#m7(5-)  B7(9-/13-)\n\n   F#m7(5-)     B7(9-/13-)\n\n[Primeira Parte]\n\nEm7(9)                        Em9/D#\n       Cheguei a tempo de te ver acordar\nEm9/D                     C#m7(5-)\n      Eu vim correndo à frente do Sol\nC7M                G/B\n    Abri a porta e antes de entrar\nAm7                C/D\n    Revi a vida inteira\n\nEm7(9)                          Em9/D#\n       Pensei em tudo que é possível falar\nEm9/D                   C#m7(5-)\n      Que sirva apenas para nós dois\nC7M                   G/B\n    Sinais de bem, desejos vitais\nAm7               D7(4)\n    Pequenos fragmentos de luz\n\n[Segunda Parte]\n\nG                   D/F#\n  Falar da cor dos temporais\nDm/F                    E7\n     Do céu azul, das flores de abril\nAm                 Am7M\n   Pensar além do bem e do mal\nAm7                     D7(4)\n    Lembrar de coisas que ninguém viu\n\nG                   D/F#\n  O mundo lá sempre a rodar\nDm7                 G    G/B\n    E em cima dele tudo vale\nC                  Cm7        G/B\n  Quem sabe isso quer dizer amor\n    Em7       Am7   D7(4)\nEstrada de fazer o sonho acontecer\n\n( G  C/G  G  C/G )\n\n[Primeira Parte]\n\nEm7(9)            Em9/D#\n       Pensei no tempo e era tempo demais\nEm9/D                C#m7(5-)\n      Você olhou sorrindo pra mim\nC7M               G/B\n    Me acenou um beijo de paz\nAm7                C/D\n    Virou minha cabeça\n\nEm7(9)                         Em9/D#\n       Eu simplesmente não consigo parar\nEm9/D                C#m7(5-)\n      Lá fora o dia já clareou\nC7M                 G/B\n    Mas se você quiser transformar\nAm7                 D7(4)\n    O ribeirão em braço de mar\n\n[Segunda Parte]\n\nG                  D/F#\n  Você vai ter que encontrar\nDm/F                E7\n     Aonde nasce a fonte do ser\nAm                 Am7M\n   E perceber meu coração\nAm7                   D/A\n    Bater mais forte só por você\n\nG                   D/F#\n  O mundo lá sempre a rodar\nDm7                 G    G/B\n    E em cima dele tudo vale\nC                  Cm7        G/B\n  Quem sabe isso quer dizer amor\n    Em7       Am7   D7(4)\nEstrada de fazer o sonho acontecer\n\n( G  C/G  G  C/G  G )\n\n[Interlúdio] Em7(9)  Em9/D#  Em9/D  C#m7(5-)\n             C7M  G/B  Am7  C/D\n\n[Primeira Parte]\n\nEm7(9)                         Em9/D#\n       Eu simplesmente não consigo parar\nEm9/D                C#m7(5-)\n      Lá fora o dia já clareou\nC7M                 G/B\n    Mas se você quiser transformar\nAm7                 D7(4)\n    O ribeirão em braço de mar\n\n[Segunda Parte]\n\nG                  D/F#\n  Você vai ter que encontrar\nDm/F                E7\n     Aonde nasce a fonte do ser\nAm                 Am7M\n   E perceber meu coração\nAm7                   D/A\n    Bater mais forte só por você\n\nG                   D/F#\n  O mundo lá sempre a rodar\nDm7                 G    G/B\n    E em cima dele tudo vale\nC                  Cm7        G/B\n  Quem sabe isso quer dizer amor\n    Em7       Am7   D7(4)\nEstrada de fazer o sonho acontecer\n\n       Am  Am7M  Am7  F#m7(5-)  B7(9-/13-)\n       Em7(9)  Em9/D#  Em9/D  C#m7(5-)\n       Cm7  D#/F\n       G  D/F#  Dm/F  E7\n       Am  Am7M  Am7  F#m7(5-)  B7(9-/13-)\n       Em7(9)  Em9/D#  Em9/D\n\n     G  D/F#  Dm/F     E7     Am     Am7M\n\n            Am7        F#m7(5-)    B7(9-/13-)\n\n         C#m7(5-)  Cm7               D#/F\n\n         Am          Am7M         Am7\n\n                F#m7(5-)  B7(9-/13-)\n\n[Final]\n      C#m7(5-)        Cm7     D#/F        G\n\n    C#m7(5-)  Cm7\nEstrada de fazer\nD#/F\n     O sonho acontecer\n\n( G  C/G  G  C/G  G )",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":272,
@@ -3248,9 +3506,10 @@ const MUSICA =
       "tipo":"Nacional",
       "conhecimento":"Cifra",
       "interprete":"Natiruts",
-      "conteudo":"",
+      "conteudo":"[Intro] Dm7  G  Am7\n        Dm7  G  Am7\n        Dm7  G  Am7\n        Dm7  G  Am7\n\n[Primeira Parte]\n\nDm7\n    Quando a esperança\n              G\nDe uma noite de amor\n         Am7\nLhe trouxer vontade\n\nPara viver mais\n\nDm7\n    E a promessa que\n          G\nA chance terminou\n     Am7\nÉ bobagem\n\nÉ melhor deixar pra trás\n\n[Segunda Parte]\n\n          Dm7\nEu tô cansado de sofrer\n          G\nQuero dançar, sentir calor\n     Am7\nE poder só olhar\n\nO universo em torno de você\n\n              Dm7\nBrilhando em vida\n            G\nSorrindo à toa\n              Am7\nSó vibrando amor e paz\n\n         Dm7               G\nSinto a noite, penso em você\n               Am7\nLembro como é bom amar\n\n[Refrão]\n\nQuando você se foi\n    Dm7     G       Am7\nChorei, chorei, chorei\n\nAgora que voltou\n    Dm7    G       Am7\nSorri, sorri, sou rei\nQuando você se foi\n    Dm7     G       Am7\nChorei, chorei, chorei\n\nAgora que voltou\n    F      G       Am7\nSorri, sorri, sou rei\n\n[Passagem] Am  Am7(11)\n\n[Terceira Parte]\n\n    Bb7M               A7\n\n    Bb7M               A7\n\nBb7M\n     Saiba que o simples\n                 A7\nPerfume de uma flor\n      Dm7(9)\nPode vir a ser\n\nUm grande amor na sua vida\n\nBb7M\n     Não gaste palavras\n  A7\nPra viver\n       Dm7(9)\nDe iludir os seus sonhos\n\nTão raros com mentiras\n\nBb7M                     A7\n     Não maltrate o coração\n             Dm7(9)\nDe quem dedicou\n\nO seu sorriso as suas batidas\n\nBb7M                      A7\n     E será livre pra sentir\n                     Dm7(9)\nOs sonhos de uma paixão\n    A7\nNascer uma história linda\n\n[Quarta Parte]\n\n Dm7\nDiga que me adora\n Bb7                A7\nDeixa o orgulho de lado\n        Dm7\nPorque já está na hora\n    Bb7            A7\nDa gente se encontrar\n            Dm7\nE sermos um\n\nMas não demora\n  Bb7\nQue é pra chama\n    A7          Dm7\nNão    desencantar\n Bb7   A7    Gm\nSe esvair no ar\n   C                F\nE só restar lembranças\n\n[Segunda Parte]\n\n          Dm7\nEu tô cansado de sofrer\n          G\nQuero dançar, sentir calor\n     Am7\nE poder só olhar\n\nO universo em torno de você\n\n              Dm7\nBrilhando em vida\n            G\nSorrindo à toa\n              Am7\nSó vibrando amor e paz\n\n        Dm7\nVejo a lua\n           G\nLembro do sonho\n            Am7\nTorço pra realizar\n\n         Dm7               G\nSinto a noite, penso em você\n               Am7\nLembro como é bom amar\n\n[Refrão]\n\nQuando você se foi\n    Dm7     G       Am7\nChorei, chorei, chorei\n\nAgora que voltou\n    Dm7    G       Am7\nSorri, sorri, sou rei\n\nQuando você se foi\n    Dm7     G       Am7\nChorei, chorei, chorei\n\nAgora que voltou\n    F      G       Am7\nSorri, sorri, sou rei\n\n[Final] Dm7  G  Am7\n        Dm7  G  Am7\n        Dm7  G  Am7\n        Dm7  G  Am7\n        Dm7  G  Am7",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":273,
@@ -3260,9 +3519,10 @@ const MUSICA =
       "tipo":"Calma",
       "conhecimento":"Cifra",
       "interprete":"Nação Zumbi",
-      "conteudo":"",
+      "conteudo":"[Intro] F  A  Bb\n        Dm7  A  Bb7\n\n                F               A     Bb\nEstão comendo o mundo pelas beiradas\n       Dm7                A          Bb\nRoendo tudo, quase não sobra nada\n         F                         A       Bb\nRespirei fundo, achando que ainda começava\n              Dm7                        A     Bb\nUm grito no escuro, um encontro sem hora marcada\n\n         F                A\nOntem eu tive esse sonho\nBb                 Dm7      A  Bb7\n   Nele encontrava com você\n        F                     A\nNão sei se sonhava o meu sonho\n   Bb                   Dm7          A  Bb7\nOu se o sonho que eu sonhava era seu\n   F                        A\nUm sonho dentro de um sonho\nBb                 Dm7       A  Bb7\n Eu ainda nem sei se acordei\n      F                      A\nDesse sonho quero imagem e som\n  Bb                  Dm7         A  Bb7\nPra saber o que foi que aconteceu\n\nF    A  Bb  Dm7  A  Bb7\nLarárá\n\n      F\nHoje de manhã eu acordei\nA             Bb      Dm7  A  Bb7\nSem imagem e sem som",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":274,
@@ -3272,9 +3532,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"NX Zero",
-      "conteudo":"",
+      "conteudo":"[Primeira Parte]\n\n        E\nQuando perco a fé\n      G#m7\nFico sem controle\n      B5\nE me sinto mal\n    F#11\nSem esperança\n      E\nE ao meu redor\n     G#m7\nA inveja vai\n   B5\nFazendo as pessoas\n      F#11\nSe odiarem mais\n    E\nMe sinto só (me sinto só)\n     G#m7\nMas sei que não estou\n\n(Mas sei que não estou)\n      B5           F#11\nPois levo você no pensamento\n     E\nMeu medo se vai (meu medo se vai)\n     G#m7\nRecupero a fé (recupero a fé)\n   B5\nE sinto que algum dia\n       F#11\nAinda vou te ver\n E\nCedo ou tarde (cedo ou tarde)\n\n[Refrão]\n\n G#m7\nCedo ou tarde\n         E\nA gente vai se encontrar\n B5                  F#11\nTenho certeza, numa bem melhor\n G#m7\nSei que quando canto\n      E              B5\nVocê pode me escutar\n\n[Segunda Parte]\n\n   E            G#m7\nVocê me faz querer viver\n  B5\nE o que é nosso\n   F#11\nEstá guardado\n    E          G#m7\nEm mim e em você\n    B5         F#11\nE apenas isso basta\n    E\nMe sinto só (me sinto só)\n     G#m7\nMas sei que não estou\n\n(Mas sei que não estou)\n      B5           F#11\nPois levo você no pensamento\n     E\nMeu medo se vai (meu medo se vai)\n     G#m7\nRecupero a fé (recupero a fé)\n   B5\nE sinto que algum dia\n       F#11\nAinda vou te ver\n E\nCedo ou tarde (cedo ou tarde)\n\n[Refrão]\n\n G#m7\nCedo ou tarde\n         E\nA gente vai se encontrar\n B5                  F#11\nTenho certeza, numa bem melhor\n G#m7\nSei que quando canto\n      E              B5  F#11\nVocê pode me escutar\n\n( G#m7  E  B5  F#11 )\n( G#m7  E  B5  F#11 )\n\n G#m7\nCedo ou tarde\n         E\nA gente vai se encontrar\n B5                  F#11\nTenho certeza, numa bem melhor\n G#m7\nSei que quando canto\n      E              B5  F#11\nVocê pode me escutar\n G#m7\nCedo ou tarde\n         E\nA gente vai se encontrar\n B5                  F#11\nTenho certeza, numa bem melhor\n G#m7\nSei que quando canto\n      E              B5\nVocê pode me escutar\n\n[Final] E9",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":275,
@@ -3284,9 +3545,10 @@ const MUSICA =
       "tipo":"Classico",
       "conhecimento":"Cifra",
       "interprete":"Pink Floyd",
-      "conteudo":"",
+      "conteudo":"[Intro]\n\n                   H.N                                  \n\n                   H.N                                  \n\n[Primeira Parte]\n\n   ↓      ↓     ↓     ↓  ↑  ↓      ↓     ↓  ↑  ↓          \n\n   ↓           ↓  ↑  ↓  ↑  ↓  ↑  ↓  ↑  ↓  ↑             \n\n   ↓           ↓  ↑  ↓     ↓           ↓  ↑  ↓  ↑       \n   ↓  ↑        ↓                                        \n\n   ↓  ↑        ↓     ↓  ↑  ↓  ↑        ↓  ↑  ↓  ↑       \n\n   ↓      ↓   ↑  ↓  ↑   ↓      ↓         ↓   ↑      ↑   \n\n   ↓           ↓  ↑        ↓  ↑     ↑  ↓  ↑  ↓  ↑       \n\n   ↓    ↓  ↑  ↓  ↑  ↓  ↑  ↓  ↑  ↓  ↑  ↓  ↑  ↓  ↑        \n\n F#m\nTicking away\n                            A\nThe moments that make up a dull day\n  E\nFritter and waste the hours\n               F#m\nIn an offhand way\n\nKicking around on a piece of ground\n         A\nIn your hometown\n E\nWaiting for someone or something\n                 F#m\nTo show you the way\n\n[Segunda Parte]\n\n   ↓                                                    \n\n   ↓                                                    \n\n   ↓                                      ↑             \n   ↓                                      ↑             \n\n   ↓                                                    \n\n   ↓                                                    \n\n   ↓                                         ↓   ↓      \n\n   ↓                                                    \n D\nTired of lying in the sunshine\n  A\nStaying home to watch the rain\n     D\nAnd you are young and life is long\n      A                         D\nAnd there is time to kill today\n                          C#m\nAnd then one day you find\n\nTen years have got behind you\n Bm                         E\nNo one told you when to run\n\nYou missed the starting gun\n\n[Terceira Parte]\n\n   ↓      ↓     ↓     ↓  ↑  ↓      ↓     ↓  ↑  ↓          \n\n   ↓            ↓      ↓  ↑     ↑     ↑     ↑     ↑     \n\n   ↓           ↓  ↑  ↓     ↓           ↓  ↑  ↓  ↑       \n\n   ↓  ↑        ↓                                        \n   ↓  ↑        ↓     ↓  ↑  ↓  ↑        ↓  ↑  ↓  ↑       \n\n   ↓           ↓       ↓   ↑         ↓   ↑      ↑       \n\n   ↓     ↓     ↓     ↓     ↓     ↓     ↓     ↓          \n\n   ↓           ↓  ↑        ↓     ↓     ↓  ↑             \n\n         F#m\nAnd you run and you run\n\nTo catch up with the Sun\n          A\nBut it's sinking\n E\nRacing around to come up\n             F#m\nBehind you again\nThe Sun is the same\n\nIn a relative way\n           A\nBut you're older\n  E\nShorter of breath\n                       F#m\nAnd one day closer to death\n\n[Quarta Parte]\n\nD\nEvery year is getting shorter\n A\nNever seem to find the time\n  D\nPlans that either come to naught\n    A\nOr half a page of scribbled lines\n D                        C#m\nHanging on in quiet desperation\n\nIs the English way\n     Bm\nThe time is gone\n\nThe song is over\n  B7(9+)               B7(9-)\nThought I'd something more to say\n\n[Interlúdio] Em9  A  Em9  A\n\n   ↑                                   ↓  ↑             \n   ↓                                                    \n\n   ↓           ↑                 ↓  ↑  ↓  ↑  ↓          \n\n   ↓                                                    \n\n[Quinta Parte]\n\n   ↓                 ↓     ↓                              \n   ↓        ↑                    ↓  ↑     ↑             \n\n   ↓           ↓     ↓                                  \n\n   ↓                                                    \n\n   ↑                                   ↓  ↑             \n\n   ↓                                                    \n   ↑                                   ↓  ↑             \n\n   ↓                       ↓        ↑     ↑             \n\nEm9              A   Em9\n    Home, home again\n                          A  Em9\nI like to be here when I can\n                                A\nAnd when I come home, cold and tired\n      Em9                              A\nIt's good to warm my bones beside the fire\n\n[Final]\n\n   C7M/G\n   ↓                                    ↓  ↑            \n   ↓                                    ↓  ↑            \n\n   F7M/C\n   ↓                                    ↓  ↑            \n\n   G/D                     D7(9+)      D7(9-)\n   ↓                       ↓           ↓                \n\n C7M/G\nFar away, across the field\n     Bm7\nThe tolling of the iron bell\n F7M/C\nCalls the faithful to their knees\n    G/D              D7(9+)  D7(9-)   Bm\nTo hear the softly spoken   magic   spells",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":276,
@@ -3296,9 +3558,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Pitty",
-      "conteudo":"",
+      "conteudo":"[Intro] D\n\n[Primeira Parte]\n\n    D       D/C#       Bm\nÀs vezes se eu me distraio\n                E\nSe eu não me vigio um instante\n         F#m                D\nMe transporto pra perto de você\n               D/C#    Bm\nJá vi que não posso ficar tão solta\n               E\nMe vem logo aquele cheiro\n                F#m\nQue passa de você pra mim\n      G       A\nNum fluxo perfeito\n\nEm\n   Enquanto você conversa\nE me beija\n\nAo mesmo tempo eu vejo\n               D\nAs suas cores no seu olho\n\nTão de perto\nEm\n   Me balanço devagar\n\nComo quando você me embala\n              G\nO ritmo rola fácil\n   A              Bm\nParece que foi ensaiado\n\n[Segunda Parte]\n\nBm\n   E eu acho que eu gosto\n A\nMesmo de você\nG                   G7\n  Bem do jeito que você é\n\n[Refrão]\n\nD     Bm        D     Bm\n  Eu vou equalizar você\nD           Bm         A          G\n  Numa freqüência que só a gente sabe\nD         Bm            D     Bm\n  Eu te transformei nessa canção\nD        Bm        A      G   D\n  Pra poder te gravar em mim\n[Primeira Parte]\n\n  D         D/C#   Bm\nAdoro essa sua    cara de sono\n               E\nE o timbre da sua voz\n          F#m\nQue fica me dizendo\n              D\nCoisas tão malucas\n        D/C#    Bm\nE que quase me mata de rir\n                 E\nQuando tenta me convencer\n              F#m\nQue eu só fiquei aqui\n     G             A\nPorque nós dois somos iguais\n\nEm\n   Até parece que você já tinha\n\nO meu manual de instruções\n               D\nPorque você decifra os meus sonhos\nEm\n   Porque você sabe o que eu gosto\n\nE porque quando você me abraça\n         G        A\nO mundo gira devagar\n\n[Terceira Parte]\n\nEm                 D\n   E o tempo é só meu\n                      Em\nE ninguém registra a cena\n                       D\nDe repente vira um filme\n                     Bm\nTodo em câmera lenta\n\n[Segunda Parte]\n\nBm\n   E eu acho que eu gosto\n A\nMesmo de você\nG                   G7\n  Bem do jeito que você é\n\n[Refrão Final]\n\nD     Bm        D     Bm\n  Eu vou equalizar você\nD           Bm         A          G\n  Numa freqüência que só a gente sabe\nD         Bm            D     Bm\n  Eu te transformei nessa canção\nD        Bm        A      G\n  Pra poder te gravar em mim\n\nD     Bm        D     Bm\n  Eu vou equalizar você\nD           Bm         A          G\n  Numa freqüência que só a gente sabe\nD         Bm            D     Bm\n  Eu te transformei nessa canção\nD        Bm        A      G   D\n  Pra poder te gravar em mim",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":277,
@@ -3308,9 +3571,10 @@ const MUSICA =
       "tipo":"Hard Core Nacional",
       "conhecimento":"Cifra",
       "interprete":"Raimundos",
-      "conteudo":"",
+      "conteudo":"[Intro]\n\n   P.M . . . . . . .                          \n\n   P.M . . . . . . .                          \n\n[Primeira Parte]\n\nG5                 D5\n   Que mulher ruim\n              C5         E5\nJogou minhas coisas fora\n                  A5\nDisse que em sua cama\n           C5         G5\nEu não deito mais não\n\n               D5\nA casa é minha\n          C5       E5\nVocê que vá embora\n                    A5\nJá pra saia da sua mãe\n                    C5\nE deixa meu colchão\n\n                A5\nEla é pró na arte\n                  E5\nDe pentelhar e aziar\n             G5\nÉ campeã do mundo\nC5\nA raiva era tanta\n        G5\nQue eu nem reparei\n       D5\nQue a Lua diminuía\n\nG5         D5           C5            E5\n   A doida    tá me beijando há horas\n                     A5\nDisse que se for sem eu\n            C5          G5\nNão quer viver mais não\n\nMe diz, Deus\nD5                 C5         E5\n   O que é que eu faço agora?\n                     A5\nSe me olhando desse jeito\n                  C5\nEla me tem na mão\n             G5\nMeu filho aguenta\n               D5\nQuem mandou você gostar\n\nDessa mulher de fases\n\n[Refrão]\n\nG5        C5           G5\n   Complicada e perfeitinha\n   D5         E5\nVocê me apareceu\n     A5             C5\nEra tudo que eu queria\n\nEstrela da sorte\n\nG5           C5           G5\n   Quando a noite ela surgia\n     D5           E5\nMeu bem você cresceu\n       A5           C5\nMeu namoro é na folhinha\n\nMulher de fases\n\n[Segunda Parte]\n\n E5\nPõe fermento, põe as bombas\n\nQualquer coisa que aumente\n     G5\nE a deixe bem maior que o Sol\n E5\nPouca gente sabe que na noite\n                            A5\nO frio é quente e arde e eu   acendi\n\nC5              A5\n   Até sem luz dá pra te enxergar\n      E5                 G5\nO lençol fazendo congo-blue\n   C5                 G5\nÉ pena, eu sei, a manhã já vai miar\n      D5\nSe aguente, que lá vem chumbo quente\n\n[Segundo Refrão]\n\nG5        C5           G5\n   Complicada e perfeitinha\n   D5         E5\nVocê me apareceu\n     A5             C5\nEra tudo que eu queria\n\nEstrela da sorte\n\nG5           C5           G5\n   Quando a noite ela surgia\n     D5           E5\nMeu bem você cresceu\n       A5           C5\nMeu namoro é na folhinha\nMulher de fases\n\n[Riff 2]\n\nComplicada e perfeitinha\n\nVocê me apareceu\n\nEra tudo que eu queria\n\nEstrela da sorte\n\nQuando a noite ela surgia\n\nMeu bem você cresceu\n\nMeu namoro é na folhinha",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":278,
@@ -3320,9 +3584,10 @@ const MUSICA =
       "tipo":"Nacional",
       "conhecimento":"Cifra",
       "interprete":"Raul Seixas",
-      "conteudo":"",
+      "conteudo":"[Intro] E  D  A  E\n\n[Primeira Parte]\n\n    E                F#m\nÀs vezes você me pergunta\n        B7                  E\nPor que é que eu sou tão calado\n     G#7                C#m7\nNão falo de amor quase nada\n     F#7                  B7\nNem fico sorrindo ao teu lado\n\n[Segunda Parte]\n\n   C                    B7\nVocê pensa em mim toda hora\n    C                  B7\nMe come, me cospe, me deixa\n    C              B7\nTalvez você não entenda\n     C                   B7\nMas hoje eu vou lhe mostrar\n\n[Refrão 1]\n\n    A                E\nEu sou a luz das estrelas\n    A             E\nEu sou a cor do luar\n    A                E\nEu sou as coisas da vida\n    D              E\nEu sou o medo de amar\n\n    A              E\nEu sou o medo do fraco\n   A               E\nA força da imaginação\n    A           E\nO blefe do jogador\n     D      A       E\nEu sou, eu fui, eu vou\n\nGita gita gita gita gita\n\n    A              E\nEu sou o seu sacrifício\n    A              E\nA placa de contra-mão\n   A                     E\nO sangue no olhar do vampiro\n      D             E\nE as juras de maldição\n\n    A               E\nEu sou a vela que acende\n    A                 E\nEu sou a luz que se apaga\n    A               E\nEu sou a beira do abismo\n    D     A        E\nEu sou o tudo e o nada\n\n[Terceira Parte]\n\n      E             F#m\nPor que você me pergunta\n    B7                     E\nPerguntas não vão lhe mostrar\n    G#7              C#m7\nQue eu sou feito da terra\n    F#7               B7\nDo fogo, da água e do ar\n\n[Quarta Parte]\n\n   C              B7\nVocê me tem todo dia\n         C                 B7\nMas não sabe se é bom ou ruim\n     C                       B7\nMas saiba que eu estou em você\n       C              B7\nMas você não está em mim\n\n[Refrão 2]\n     A                  E\nDas telhas eu sou o telhado\n   A             E\nA pesca do pescador\n   A               E\nA letra A tem meu nome\n     D                E\nDos sonhos eu sou o amor\n\n    A             E\nEu sou a dona de casa\n     A               E\nNos pegue-pagues do mundo\n    A               E\nEu sou a mão do carrasco\n     D     A         E\nSou raso, largo, profundo\n\nGita gita gita gita gita\n\n    A              E\nEu sou a mosca da sopa\n     A            E\nE o dente do tubarão\n    A               E\nEu sou os olhos do cego\n        D          E\nE a cegueira da visão\n\n[Final]\n\n        A               E\nMas eu sou o amargo da língua\n   A               E\nA mãe, o pai e o avô\n   A                   E\nO filho que ainda não veio\n    D        A       E\nO início, o fim e o meio\n    D        A       E\nO início, o fim e o meio\n           D        A       E\nEu sou o início, o fim e o meio\n           D        A       E\nEu sou o início, o fim e o meio",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":279,
@@ -3332,9 +3597,10 @@ const MUSICA =
       "tipo":"Romantica",
       "conhecimento":"Cifra",
       "interprete":"Sandra de Sá",
-      "conteudo":"",
+      "conteudo":"Intro: A D/E\n\n             C#m7 F#m7          Bm7\nHoje eu me peguei, pensando em você,\n   Dm                    A7+\nte amo e nem sei como eu amo,\n           D/E\ncoisas do amor\n              C#m7 F#m7                   Bm7\nQuero não lembrar,   que ás vezes sem querer,\n     Dm                A7+\nme apanho falando em você\nC#7                  F#m7                C#7\n Lembranças de nós dois, retratos e canções,\n             D7+        D/E\num filme de amor, que nunca\n         A7+\nchega ao fim\n     F#7       Bm7   D/E          A7+\nQuem sabe se você, ainda pensa em mim....\n   D/E\nte amo e nem sei como eu amo\n         C#m7 F#m7                   Bm7\nDói o coração    às vezes que eu lembrar,\n   D/E                A7+  D/E\nte amo e não quero te amar....\n\n         C#m7 F#m7                   Bm7\nDói o coração    às vezes que eu lembrar,\n   D/E                A7+   C#m7 Bm7\nte amo e não quero te amar....\n\n   D/E                A7+   C#m7 Bm7\nte amo e não quero te amar....",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":280,
@@ -3344,9 +3610,10 @@ const MUSICA =
       "tipo":"Country",
       "conhecimento":"Cifra",
       "interprete":"Shania Twain",
-      "conteudo":"",
+      "conteudo":"A\nLet's go, girls!\nCome on!\n\n[Verse 1]\n\n    A                                                             D A\nI'm going out tonight, I'm feelin' alright, gonna let it all hang out,\nA                                                                    \nWanna make some noise, really raise my voice, Yeah, I wanna scream \n  D A\nand shout,\n\n[Intro lick --- pause]\n\nA                                                       D A\nNo inhibitions, make no conditions, get a little, outta line,\nA                                                              D A\nAin't gonna act, politically correct, I only wanna have a good time,\n\n[Pre-chorus]\n\nG                              A\nBest thing about being a woman, Is the prerogative to have a little fun\n and...\n\n[Chorus]\n\nE\nOh, oh, oh, go totally crazy - forget I'm a lady, Men's shirts - short \nskirts\n        C#m                       A           E\nOh, oh, oh, really go wild - yea, doin' it in style\n\nOh, oh, oh, get in the action - feel the attraction, color my hair - do\n what\nI dare\n        C#m                           A              F#m   N.C.        \n             A\nOh, oh, oh, I wanna be free - yeah to feel the way I feel, Man! I feel \nlike a woman!\n\n[Verse 2]\n\nThe girls need a break - tonight we're gonna take, The chance to get \nout on the town\nWe don't need romance - we only wanna dance, we're gonna let our hair \nhang down\n\n[Pre-chorus]\n\nG                              A\nBest thing about being a woman, Is the prerogative to have a little fun\n and...\n\n[Chorus]\nE\nOh, oh, oh, go totally crazy - forget I'm a lady, Men's shirts - short \nskirts\n        C#m                        A           E\nOh, oh, oh, really go wild - yeah, doin' it in style\n\nOh, oh, oh, get in the action - feel the attraction, color my hair - do\n what\nI dare\n        C#m                           A              F#m   N.C.        \n             A\nOh, oh, oh, I wanna be free - yeah to feel the way I feel, Man! I feel \nlike a woman!\n\n[Instrumental]\n\nG D A A  x2\n\n[Pre-chorus]\n\nG                              A                                       \n N.C.\nBest thing about being a woman, Is the prerogative to have a little fun\n\n[Chorus]\n\nE\nOh, oh, oh, go totally crazy - forget I'm a lady, Men's shirts - short \nskirts\n        C#m                        A           E\nOh, oh, oh, really go wild - yeah, doin' it in style\n\nOh, oh, oh, get in the action - feel the attraction, color my hair - do\n what\nI dare\n        C#m                           A              F#m   N.C.        \n             A\nOh, oh, oh, I wanna be free - yeah to feel the way I feel, Man! I feel \nlike a woman!\n\n(Intro Lick throughout end, 3 measures using A G D, A G D, A G D )\n\n[Outro]\nI get totally crazy\nCan you feel it\nCome, come, come on baby\nI feel like a woman\n\nGuess what!\n\n************************************\n\n| h  Hammer-on\n| p  Pull-off\n| b  Bend\n| /  Slide up\n| \\  Slide down",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":281,
@@ -3356,9 +3623,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"The Beatles",
-      "conteudo":"",
+      "conteudo":"Intro D  G  A7 (2X)\n\nD\n  Here comes the sun\nG                 E7\n  Here comes the sun and I say\nD                G D/F# Em Em7 A7\n  It's all right\n\nD\n  Little darling\n             G                A7\nIt's been a long cold lonely winter\nD\n  Little darling\n               G                     A7\nIt feels like years since it's been here\n\nD\n  Here comes the sun\nG                 E7\n  Here comes the sun and I say\nD                G D/F# Em Em7 A7\n  It's all right\n\n( D  A7 )\n\nD\n  Little darling\n              G              A7\nThe smiles returning to the faces\nD\n  Little darling\n               G                     A7\nIt seems like years since it's been here\n\nD\n  Here comes the sun\nG                 E7\n  Here comes the sun and I say\nD               G D/F# Em Em7 A7\n  It's all right\n\n( D  A7 )\n\n( F  C  G/B  G  D  A7 )\n\n F    C    G/B  G       D    A7\nSun, sun, sun, here it comes\n F    C    G/B  G       D    A7\nSun, sun, sun, here it comes\n F    C    G/B  G       D    A7\nSun, sun, sun, here it comes\n F    C    G/B  G       D    A7\nSun, sun, sun, here it comes\n F    C    G/B  G       D    A7\nSun, sun, sun, here it comes\n\n( A7  A7(9) )\n\nD\n  Little darling\n            G              A7\nI feel that ice is slowly melting\nD\n  Little darling\n               G                      A7\nIt seems like years since it's been clear\n\n D\n  Here comes the sun\nG                 E7\n  Here comes the sun and I say\nD               G D/F# Em Em7 A7\n  It's all right\n\nD\n  Here comes the sun\nG                 E7\n  Here comes the sun\nD               G D/F# Em Em7 A7\n  It's all right\nD               G D/F# Em Em7 A7\n  It's all right\n\n( F  C  G/B  G  D )",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":282,
@@ -3368,9 +3636,10 @@ const MUSICA =
       "tipo":"Romantica",
       "conhecimento":"Cifra",
       "interprete":"The Calling",
-      "conteudo":"",
+      "conteudo":"[Intro] C  G4/B  Am7  F6(9)  G4\n\n[Primeira Parte]\n\nC           G4/B\n  So lately,     been wondering\nAm7               F6(9)        G4\n    Who will be there to take my place\nC               G4/B\n  When I'm gone,     you'll need love\nAm7                F6(9)     G4\n    To light the shadows on your face\n\n[Pré-Refrão]\n   Am7               F7M/C\n\nC        G4/B            Am7\n  If a great wave shall fall\n     F6(9)    G4\nAnd fall upon us all\nC          G4/B               Am7\n  Then between the sand and stone\n           F7M/C\nCould you make it on your own\n[Refrão]\n\nC    C9      G4(6)     G6\n  If I could,     then I would\nAm       A9    F7M/C  C4\n   I'll go wherever  you will go\nC     C9      G4(6)     G6\n  Way up high,      or down low\nAm       A9    F7M/C  C4\n   I'll go wherever  you will go\n\n[Segunda Parte]\n\nC            G4/B\n  And maybe,      I'll find out\nAm7           F6(9)        G4\n    A way to make it back someday\nC              G4/B\n  To watch you,     to guide you\nAm7              F6(9)      G4\n    Through the darkest of your days\n\n[Pré-Refrão]\n\nC        G4/B            Am7\n  If a great wave shall fall\n     F6(9)    G4\nAnd fall upon us all\nC         G4/B                Am7\n  Then I hope there's someone out there\n          F7M/C\nWho can bring me back to you\n\n[Refrão]\n\nC    C9      G4(6)     G6\n  If I could,     then I would\nAm       A9    F7M/C  C4\n   I'll go wherever  you will go\nC     C9      G4(6)     G6\n  Way up high,      or down low\nAm       A9    F7M/C  C4\n   I'll go wherever  you will go\n\n[Ponte]\nAm  A9  F7M/C            G6(4)  G6\n       Run Away with my heart\n Em               Am  A9\nRun away with my hope\n F7M/C            G6(4)  G6  Em\nRun away with my love\n\nC            G4/B\n  I know now,     just quite how\nAm7              F6(9)            G4\n    My life and love might still go on\nC               C7/B\n  In your heart,     in your mind\nAm7                  F7M/C\n    I'll stay with you for all of time\n\n[Refrão]\n\nC    C9      G6(4)     G6\n  If I could,     then I would\nAm       A9    F7M/C  C4\n   I'll go wherever  you will go\nC     C9      G6(4)     G6\n  Way up high,      or down low\nAm       A9    F7M/C  C4\n   I'll go wherever  you will go\n\nC    C9       G6(4)  G6   Am  A9\n  If I could turn   back time\n            F7M/C  C4\nI'll go wherever  you will go\nC    C9       G6(4)  G6  Am  A9\n  If I could make   you mine\n            F7M/C  C4\nI'll go wherever  you will go\n\n( C  G6(4)  G6  Am  A9 )\n\n            F7M/C  C4\nI'll go wherever  you will go\n\n[Final] C  G6(4)  G6\n        Am  A9  F7M/C",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":283,
@@ -3380,9 +3649,10 @@ const MUSICA =
       "tipo":"Melancolica",
       "conhecimento":"Cifra",
       "interprete":"The Smiths",
-      "conteudo":"",
+      "conteudo":"[Intro] E7M  C7M  Bm7  A\n        A  B  A  B\n\n      E7M                      C#m\nI was happy in the haze of a drunken hour\n     F#m                         A        B\nBut heaven knows I'm miserable now\n       E7M                       C#m\nI was looking for a job, and then I found a job\n     F#m                         A         B\nAnd heaven knows I'm miserable now\n\nE7M        C#m\nIn my life\n F#m                       A     B\nWhy do I give valuable time\n    E7M                   C#m          F#m    A      B\n To people who don't care if I live or die?\n\n( E7M  C#m  A  A#  B )\n\n   E7M                C#m\nTwo lovers entwined pass me by\n     F#m                       A      B\nAnd heaven knows I'm miserable now\n       E7M                              C#m\nI was looking for a job, and then I found a job\n     F#m                       A      B\nAnd heaven knows I'm miserable now\n\nEm       C#m\nIn my life\nF#m                      A      B\nWhy do I give valuable time\n    Em7                        C#m      F#m     A      B\nTo people who don't care if I    live or die?\n\n( E7M  C7M  Bm7  A )\n( A  B  A  B )\n         E7M                  C#m\nWhat she asked of me at the end of the day\n  F#m                 A      B\nCaligula would have blushed\n            E7M                      C#m\n\"Oh, you've been in the house too long\" she said\n     F#m               A      B\nAnd  I na - turally fled\n\nE7M        A      B\nIn my life\n E7M        A      B\nWhy do I smile\n    E7M                   C#m              F#m    G#  A#\nAt people who I'd much rather kick in the  eye?\n\n( E7M  C#m  A  A  A#  B )\n\n      E7M                      C#m\nI was happy in the haze of a drunken hour\n     F#m                          A      B\nBut heaven knows I'm miserable now\n            E7M                      C#m\n\"Oh, you've been in the house too long\" she said\n     F#m               A      B\nAnd  I na - turally fled\n\nE7M        C#m\nIn my life\n F#m                      A      B\nWhy do I give valuable time\n    E7M                         C#m      F#m      A      B\n To people who don't care if   I   live  or die?\n\n( E7M  C#m  F#m  A  A#  B )\n( E7M  C7M  Bm7  A7M )",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":284,
@@ -3392,9 +3662,10 @@ const MUSICA =
       "tipo":"Nacional",
       "conhecimento":"Cifra",
       "interprete":"Titãs",
-      "conteudo":"",
+      "conteudo":"[Intro]  G5  D/F#  Em\n         G7  C  Cm  G5\n\n[Primeira Parte]\n\nG5        D/F#   Em     G7\n   Devia ter amado mais\n        C\nTer chorado mais\nCm                     G5\n   Ter visto o sol nascer\nG5        D/F#     Em       G7\n   Devia ter arriscado mais\n         C\nE até errado mais\nCm                              G5\n   Ter feito o que eu queria fazer\n\n[Segunda Parte]\nC         Cm      G5\n  Queria ter aceitado\nE7        A7             D7\n   As pessoas como elas são\nC      Cm             G5\n  Cada um sabe a alegria\nE7      Cm                  G5\n   E a dor que traz no coração\n\n[Refrão]\n\nG5                      Am7\n   O acaso vai me proteger\n         Cm               G5\nEnquanto eu andar distraído\nG5                      Am7\n   O acaso vai me proteger\n         Cm\nEnquanto eu andar\n\n[Variação da Primeira Parte]\n\nG5        D/F#      Em\n   Devia ter complicado menos\nG7        C\n   Trabalhado menos\nCm                     G5\n   Ter visto o sol se pôr\n\nG5        D/F#        Em\n   Devia ter me importado menos\nG7          C\n   Com problemas pequenos\nCm                  G5\n   Ter morrido de amor\n\n[Variação Segunda Parte]\nC         Cm      G5\n  Queria ter aceitado\nEm    A7           D7\n   A vida como ela é\n\nC        Cm           G5\n  A cada um cabe alegrias\nEm          Cm        G5\n   E a tristeza que vier\n[Refrão Final]\n\nG5                      Am7\n   O acaso vai me proteger\n         Cm               G5\nEnquanto eu andar distraído\nG                      Am7\n  O acaso vai me proteger\n         Cm\nEnquanto eu andar\nG5                      Am7\n   O acaso vai me proteger\n         Cm               G5\nEnquanto eu andar distraído\nG5                      Am7\n   O acaso vai me proteger\n         Cm\nEnquanto eu andar\n\n[Repete Primeira Parte]\n\nG5        D/F#      Em\n   Devia ter complicado menos\nG7        C\n   Trabalhado menos\nCm                     G5\n   Ter visto o sol se pôr",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":285,
@@ -3404,9 +3675,10 @@ const MUSICA =
       "tipo":"Romantica",
       "conhecimento":"Cifra",
       "interprete":"Victor & Leo",
-      "conteudo":"",
+      "conteudo":"[Intro] Am  G  Dm  E\n\n[Primeira Parte]\n\n             Am                G\nDizem que os olhos são como espelhos\n          Dm\nQue seu brilho sempre reflete aquilo\n                E\nQue seu coração   tá cheio\n             Am              G\nDizem que a boca descreve momentos\n       Dm\nCom palavras de amor revelando\n                    E\nO que trago no meu peito\n\n[Pré-refrão]\n\nF\n  Na minha história com você\n                    Am\nNão é tão diferente\n\nE no brilho dos seus olhos vejo\n            G\nO quando você sente\n                Dm   E\nQuando estou ausente\n\nF\n  E se você me ouve agora\n                Am\nVai me entender\n\nQue falta uma metade\n                   G\nTudo é nada sem você\n                   E\nEu to chegando pra   te ver\n[Refrão]\n\nC\n Tome um banho de flores\n\nPasse o seu perfume\nG\n  Coloque aquela roupa\n              Dm\nQue me traz ciúme\n                 F              E\nQue eu estou chegando para de amar\n\nC\n  Me espera com um sorriso\n\nDe lábios vermelhos\nG\n  Prepare a nossa cama\n              Dm\nPõe vinho no gelo\n                  F\nQue eu quero brindar para esquecer\n       E\nEsses 10 minutos\n F          G  Am\nLonge de você\n\n[Pré-refrão]\n\nF\n  Na minha história com você\n                    Am\nNão é tão diferente\n\nE no brilho dos seus olhos vejo\n            G\nO quando você sente\n                Dm   E\nQuando estou ausente\n\nF\n  E se você me ouve agora\n                Am\nVai me entender\n\nQue falta uma metade\n                   G\nTudo é nada sem você\n                   E\nEu to chegando pra   te ver\n\n[Refrão]\n\nC\n Tome um banho de flores\n\nPasse o seu perfume\nG\n  Coloque aquela roupa\n              Dm\nQue me traz ciúme\n                 F              E\nQue eu estou chegando para de amar\n\nC\n  Me espera com um sorriso\nDe lábios vermelhos\nG\n  Prepare a nossa cama\n              Dm\nPõe vinho no gelo\n                  F\nQue eu quero brindar para esquecer\n       E          C\nEsses 10 minutos longe\n\nC\n Tome um banho de flores\n\nPasse o seu perfume\nG\n  Coloque aquela roupa\n              Dm\nQue me traz ciúme\n                 F              E\nQue eu estou chegando para de amar\n\nC\n  Me espera com um sorriso\n\nDe lábios vermelhos\nG\n  Prepare a nossa cama\n              Dm\nPõe vinho no gelo\n                  F\nQue eu quero brindar para esquecer\n       E\nEsses 10 minutos\n F          G  Am\nLonge de você\n\n[Final] F  G  Am",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":286,
@@ -3415,10 +3687,11 @@ const MUSICA =
       "genero2":null,
       "tipo":"Romantica",
       "conhecimento":"Cifra",
-      "interprete":"Zezé Di Camargo & Luciano",
-      "conteudo":"",
+      "interprete":"zeze-di-camargo-e-luciano",
+      "conteudo":"[Intro] F#m  A  E\n        F#m  A  E\n\n[Primeira Parte]\n\nQueria tanto te dizer\n                 E   E4\nQue eu já não te amo\n     E\nQue seu amor em minha vida\n               B7\nFoi mais um engano\n      F#m\nAté quando eu tenho que fingir\n            A\nSe a minha boca morre de\n    B7          E\nVontade do seu beijo\n\nQueria esquecer você\n                  E4\nApenas um momento\n     E\nMas nunca consegui\n                    B7\nTirar você do pensamento\n           F#m\nQuando eu digo que não devo te amar\n       A\nO meu coração me diz\n     B7             E    F#m  E/G#\nTe quero e não tem jeito\n\n[Pré-Refrão]\n\n    A\nEu sempre fiz de tudo pra me apaixonar\n\nAté um dia alguém deixar\n                E\nSaudade no meu peito\n                B7\nAgora eu tenho medo\nA           B7    E    B7\n  Agora eu tenho medo\n\n[Refrão]\n\nE                            A\n  Você chegou me deixou sem saída\nB7\n   Me fez te querer\n                       E\nQuando eu não mais queria\n                                  B7\nVocê me fez amar quando eu dizia não\n                            A\nE acreditar que no seu coração\n\nTinha um grande amor\n                  E\nQue eu sonhei um dia\n\n                                A\nVocê chegou quando a dor mais doía\nB7                                 E\n   E me encontrou quando eu me perdia\n\nAcho que foi Deus\n                   B7\nQue te mandou pra mim\n                            A\nPra recomeçar e me fazer feliz\n     B7   E\nPor toda vida\n\n[Pré-Refrão]\n\n    A\nEu sempre fiz de tudo pra me apaixonar\n\nAté um dia alguém deixar\n                E\nSaudade no meu peito\n                B7\nAgora eu tenho medo\nA           B7    E    B7\n  Agora eu tenho medo\n\n[Refrão]\n\nE                            A\n  Você chegou me deixou sem saída\nB7\n   Me fez te querer\n                       E\nQuando eu não mais queria\n                                  B7\nVocê me fez amar quando eu dizia não\n                            A\nE acreditar que no seu coração\n\nTinha um grande amor\n                  E\nQue eu sonhei um dia\n                                A\nVocê chegou quando a dor mais doía\nB7                                 E\n   E me encontrou quando eu me perdia\n\nAcho que foi Deus\n                   B7\nQue te mandou pra mim\n                            A\nPra recomeçar e me fazer feliz\n     B7   E\nPor toda vida\n\n[Frase Final]  A  B7  E\n\n                                     ↓                    ",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":287,
@@ -3427,10 +3700,11 @@ const MUSICA =
       "genero2":null,
       "tipo":"Romantica",
       "conhecimento":"Cifra",
-      "interprete":"Zezé Di Camargo & Luciano",
-      "conteudo":"",
+      "interprete":"zeze-di-camargo-e-luciano",
+      "conteudo":"[Intro] C  Dm  A7  Bb2\n        F  C  F  C7\n\nParte 3 de 3 (Violão 2 - Dueto)\n\n[Primeira Parte]\n\nF                  C           Dm   Dm/C\n  Você pode encontrar muitos amores\nBb2                     F/A\n    Mas ninguém vai te dar\n             Gm   Gm7\nO que eu te dei\nC/E               A7           Dm\n    Podem até te dar algum prazer\n                 Bb2           F\nMas posso até jurar, você vai ver\n                     C\nQue ninguém vai te amar\n             F  C7  (Frase)\nComo eu te amei\n\nParte 3 de 3 (Violão 2 dueto)\n\n[Segunda Parte]\nF               C              Dm  Dm/C\n  Você pode provar milhões de beijos\nBb2                   F/A\n    Mas sei que você vai lembrar\n    Gm  Gm7\nDe mim\nC/E                    A7          Dm\n    Pois sempre que um outro te tocar\n              Bb2          F\nNa hora você pode se entregar\n                     C\nMas não vai me esquecer\n             F  C7  (Frase)\nNem mesmo assim\n\n[Refrão]\n\n          F             C          Dm\nEu vou ficar, guardado no seu coração\n           F7       Bb2\nNa noite fria, solidão\n         F/A            Bb/C      C\nSaudade vai chamar meu nome (meu nome)\n          F\nEu vou ficar\n            C           Dm\nNum verso triste de paixão\n         F7         Bb2\nEm cada sonho de verão\n          F/A        Bb/C  C\nNo toque do seu telefone\n\nVocê vai ver\n\n       F  C  F  C7\n\nParte 3 de 3 (Violão 2 - Dueto)\n\n[Segunda Parte]\n\nF               C              Dm  Dm/C\n  Você pode provar milhões de beijos\nBb2                   F/A\n    Mas sei que você vai lembrar\n    Gm  Gm7\nDe mim\nC/E                    A7          Dm\n    Pois sempre que um outro te tocar\n              Bb2          F\nNa hora você pode se entregar\n                     C\nMas não vai me esquecer\n             F  C7 (Frase)\nNem mesmo assim\n\nParte 3 de 3 (Violão 2 - Dueto)\n\n[Refrão Final]\n\n          F             C          Dm\nEu vou ficar, guardado no seu coração\n           F7       Bb2\nNa noite fria, solidão\n         F/A            Bb/C      C\nSaudade vai chamar meu nome (meu nome)\n          F\nEu vou ficar\n            C           Dm\nNum verso triste de paixão\n         F7         Bb2\nEm cada sonho de verão\n          F/A        Bb/C  C\nNo toque do seu telefone\n          F             C          Dm\nEu vou ficar, guardado no seu coração\n           F7       Bb2\nNa noite fria, solidão\n         F/A            Bb/C      C\nSaudade vai chamar meu nome (meu nome)\n          F\nEu vou ficar\n            C           Dm\nNum verso triste de paixão\n         F7         Bb2\nEm cada sonho de verão\n          F/A        Bb/C  C\nNo toque do seu telefone\n\nVocê vai ver\n\n[Final] Bb2  F  C7  F\n        Bb2  F  C7  F\n\nParte 3 de 3 (Violão 2 - Dueto)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":288,
@@ -3440,9 +3714,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"Seu Jorge",
-      "conteudo":"",
+      "conteudo":"[Intro] Bm7  E7(9)  Bm7  E7(9)\n        Bm7  E7(9)  Bm7  E7(9)\n\n[Primeira Parte]\n\nBm7       E7(9)          Bm7\n    Tô namorando aquela mina\n     E7(9)               Em7(9)\nMas não sei se ela me namora\n                      C#m7(5-)\nMina maneira do condomínio\n    F#7(13-)          Bm7\nLá do bairro onde eu moro\n\n      E7(9)          Bm7\nTô namorando aquela mina\n     E7(9)               Em7(9)\nMas não sei se ela me namora\n                      C#m7(5-)\nMina maneira do condomínio\n    F#7(13-)          Bm7\nLá do bairro onde eu moro\n\n[Segunda Parte]\n\n     E7(9)        Bm7\nSeu cabelo me alucina\n E7(9)         Em7(9)\nSua boca me devora\n               C#m7(5-)\nSua voz me ilumina\n F#7(13-)          Bm7\nSeu olhar me apavora\n       E7(9)        Bm7\nMe perdi no seu sorriso\n      E7(9)           Em7(9)\nNem preciso me encontrar\n                    C#m7(5-)\nNão me mostre o paraíso\n       F#7(13-)            Bm7\nQue se eu for, não vou voltar\n         F#7\nPois eu vou\nBm7     F#7\n    Eu vou\nBm7     F#7\n    Eu vou\nBm7     F#7\n    Eu vou\n\n[Terceira Parte]\n\nBm7      E7(9)        Bm7\nEu digo \"oi\" ela nem nada\n E7(9)             Bm7\nPassa na minha calçada\n E7(9)               Em7(9)\nDou bom dia ela nem liga\n\nSe ela chega eu paro tudo\n                      C#m7(5-)\nSe ela passa eu fico todo\n    F#7(13-)          Bm7  E7(9)\nSe vem vindo eu faço figa\n\nBm7          E7(9)             Bm7\n    Eu mando um beijo ela não pega\n E7(9)             Bm7\nPisco olho ela se nega\n   E7(9)           Em7(9)\nFaço pose ela não vê\n\nJogo charme ela ignora\n                     C#m7(5-)\nChego junto ela sai fora\nF#7(13-)            Bm7  E7(9)\nEu escrevo ela não lê\n\n[Refrão]\n\nBm7              E7(9)                      Bm7\n    Minha mina, minha amiga, minha namorada\n             E7(9)                       Em7(9)\nMinha gata, minha sina do meu condomínio\n                                       C#m7(5-)\nMinha musa, minha vida, minha Monalisa\n              F#7(13-)\nMinha Vênus, minha deusa, quero seu fascínio\nBm7              E7(9)                      Bm7\n    Minha mina, minha amiga, minha namorada\n             E7(9)                       Em7(9)\nMinha gata, minha sina do meu condomínio\n                                       C#m7(5-)\nMinha musa, minha vida, minha Monalisa\n              F#7(13-)\nMinha Vênus, minha deusa, quero seu fascínio\n\n( Bm7  E7(9)  Bm7  E7(9) )\n( Bm7  E7(9)  Bm7  E7(9) )\n( Bm7  E7(9)  Bm7  E7(9) )\n( Bm7  E7(9)  Bm7  E7(9) )\n\n[Primeira Parte]\n\n Bm7    E7(9)          Bm7\nTô namorando aquela mina\n         E7(9)           Em7(9)\nMas não sei se ela me namora\n                      C#m7(5-)\nMina maneira do condomínio\n    F#7(13-)          Bm7\nLá do bairro onde eu moro\n\n      E7(9)          Bm7\nTô namorando aquela mina\n     E7(9)               Em7(9)\nMas não sei se ela me namora\n                      C#m7(5-)\nMina maneira do condomínio\n    F#7(13-)          Bm7\nLá do bairro onde eu moro\n\n[Segunda Parte]\n\n    E7(9)               Bm7\nSeu       cabelo me alucina\n E7(9)         Em7(9)\nSua boca me devora\n               C#m7(5-)\nSua voz me ilumina\n    F#7(13-)       Bm7\nSeu olhar me apavora\n       E7(9)        Bm7\nMe perdi no seu sorriso\n E7(9)                Em7(9)\nNem preciso me encontrar\n                    C#m7(5-)\nNão me mostre o paraíso\n           F#7(13-)     Bm7\nQue se eu for, não vou voltar\n         F#7\nPois eu vou\nBm7     F#7\n    Eu vou\nBm7     F#7\n    Eu vou\nBm7     F#7\n    Eu vou\n\n[Terceira Parte]\n\nBm7      E7(9)        Bm7\nEu digo \"oi\" ela nem nada\n E7(9)             Bm7\nPassa na minha calçada\n E7(9)               Em7(9)\nDou bom dia ela nem liga\n\nSe ela chega eu paro tudo\n                      C#m7(5-)\nSe ela passa eu fico todo\n    F#7(13-)          Bm7  E7(9)\nSe vem vindo eu faço figa\n\nBm7          E7(9)             Bm7\n    Eu mando um beijo ela não pega\n E7(9)             Bm7\nPisco olho ela se nega\n   E7(9)           Em7(9)\nFaço pose ela não vê\n\nJogo charme ela ignora\n                     C#m7(5-)\nChego junto ela sai fora\nF#7(13-)            Bm7  E7(9)\nEu escrevo ela não lê\n\n[Refrão]\n\nBm7              E7(9)                      Bm7\n    Minha mina, minha amiga, minha namorada\n             E7(9)                       Em7(9)\nMinha gata, minha sina do meu condomínio\n                                       C#m7(5-)\nMinha musa, minha vida, minha Monalisa\n              F#7(13-)\nMinha Vênus, minha deusa, quero seu fascínio\n\nBm7              E7(9)                      Bm7\n    Minha mina, minha amiga, minha namorada\n             E7(9)                       Em7(9)\nMinha gata, minha sina do meu condomínio\n                                       C#m7(5-)\nMinha musa, minha vida, minha Monalisa\n              F#7(13-)\nMinha Vênus, minha deusa, quero seu fascínio\n\nBm7  E7(9)                Bm7\n           Minha namorada\nE7(9)                   Em7(9)\n      Do meu condomínio\n               C#m7(5-)\nMinha Monalisa\nF#7(13-)\n         Quero seu fascínio\n\nBm7  E7(9)                Bm7\n           Minha namorada\nE7(9)                   Em7(9)\n      Do meu condomínio\n               C#m7(5-)\nMinha Monalisa\nF#7(13-)\n         Quero seu fascínio\n\nBm7              E7(9)                      Bm7\n    Minha mina, minha amiga, minha namorada\n             E7(9)                       Em7(9)\nMinha gata, minha sina do meu condomínio\n                                       C#m7(5-)\nMinha musa, minha vida, minha Monalisa\n              F#7(13-)\nMinha Vênus, minha deusa, quero seu fascínio\n\nBm7              E7(9)                      Bm7\n    Minha mina, minha amiga, minha namorada\n             E7(9)                       Em7(9)\nMinha gata, minha sina do meu condomínio\n                                       C#m7(5-)\nMinha musa, minha vida, minha Monalisa\n              F#7(13-)\nMinha Vênus, minha deusa, quero seu fascínio\n\nBm7  E7(9)                Bm7\n           Minha namorada\nE7(9)                   Em7(9)\n      Do meu condomínio\n               C#m7(5-)\nMinha Monalisa\nF#7(13-)\n         Quero seu fascínio\n\nBm7  E7(9)                Bm7\n           Minha namorada\nE7(9)                   Em7(9)\n      Do meu condomínio\n               C#m7(5-)\nMinha Monalisa\nF#7(13-)\n         Quero seu fascínio\n\nBm7  E7(9)                Bm7\n           Minha namorada\nE7(9)                   Em7(9)\n      Do meu condomínio\n               C#m7(5-)\nMinha Monalisa\nF#7(13-)\n         Quero seu fascínio\n\nBm7  E7(9)                Bm7\n           Minha namorada\nE7(9)                   Em7(9)\n      Do meu condomínio\n               C#m7(5-)\nMinha Monalisa\nF#7(13-)\n         Quero seu fascínio\n\nBm7  E7(9)                Bm7\n           Minha namorada\nE7(9)                   Em7(9)\n      Do meu condomínio\n               C#m7(5-)\nMinha Monalisa\nF#7(13-)\n         Quero seu fascínio\n\nBm7  E7(9)                Bm7\n           Minha namorada\nE7(9)                   Em7(9)\n      Do meu condomínio\n               C#m7(5-)\nMinha Monalisa\nF#7(13-)\n         Quero seu fascínio\n\nBm7              E7(9)                      Bm7\n    Minha mina, minha amiga, minha namorada\n             E7(9)                       Em7(9)\nMinha gata, minha sina do meu condomínio\n                                       C#m7(5-)\nMinha musa, minha vida, minha Monalisa\n              F#7(13-)\nMinha Vênus, minha deusa, quero seu fascínio\n\nBm7              E7(9)                      Bm7\n    Minha mina, minha amiga, minha namorada\n             E7(9)                       Em7(9)\nMinha gata, minha sina do meu condomínio\n                                       C#m7(5-)\nMinha musa, minha vida, minha Monalisa\n              F#7(13-)\nMinha Vênus, minha deusa, quero seu fascínio\n\nBm7  E7(9)                Bm7\n           Minha namorada\nE7(9)                   Em7(9)\n      Do meu condomínio\n               C#m7(5-)\nMinha Monalisa\nF#7(13-)                    Bm7\n         Quero seu fascínio",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":289,
@@ -3452,9 +3727,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"Jorge Ben Jor",
-      "conteudo":"",
+      "conteudo":"[Intro] C#m  G#m11  C#m  G#m11\n\nC#m                                G#m7\n      Essa menina mulher, da pele preta\nC#m                                G#m7\n     Dos olhos azuis, do sorriso branco\nC#m                                G#m7\n     Não está me deixando dormir sossegado\nC#m                                G#m7\n    Será que ela não sabe, que eu fico acordado\nC#m                              G#m7\n    Pensando nela, todo dia toda hora\nC#m                                           G#m7\n    Passando pela minha janela, todo dia toda hora\n\n                         A         C#m\nSabendo que eu fico a olhar, com malícia\n             A           C#m\nA sua pele preta, com malícia\n             A            C#m\nSeus olhos azuis, com malícia\n             A            C#m\nSeu sorriso branco, com malícia\n                  A          C#m\nSeu corpo todo enfim, com malícia\n        G#m7\nCom malícia\n\nC#m                                G#m7\n    Será que quando, eu fico acordado\nC#m                                      G#m7\n    Pensando nela, ela pensa um pouco em mim?\n            A            C#m\nUm pouco em mim, com malícia\n            A            C#m\nUm pouco em mim, com malícia\n            A            C#m\nUm pouco em mim, com malícia",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":290,
@@ -3464,9 +3740,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"Seu Jorge",
-      "conteudo":"",
+      "conteudo":"Intro 4x:  Em7(9) Dm7(9) G4(7/9) C7M B7(11)\n\nEm7(9)       Dm7(9) G4(7/9)\n  Tive razão   posso falar\nC7M                B7(11)\n   Não foi legal, não pegou bem\nEm7(9)              Dm7(9) G4(7/9)\n   Que vontade de chorar  dói\nC7M           B7(11)\n  Em pensar que ela não vem, só dói\nEm7(9)                 Dm7(9)        G4(7/9)\n  Mas pra mim tá tranquilo, eu vou zoar\n                 C7M                       B7(11)\nO clima é de partida, vou dar sequência a minha vida\n        Em7(9)\nE de bobeira é que eu não estou,\n     Dm7(9)      G4(7/9)  C7M\nE você sabe como é, eu vou\n B7(11)                            Em7(9)\nMas poderei voltar quando você quiser.\n Dm7(9) G4(7/9) C7M B7(11)\nô ô ô ô ô ô ô ô, lá lá lá...\n\nEm7(9)       Dm7(9) G4(7/9)\n  Tive razão   posso falar\nC7M                B7(11)\n   Não foi legal, não pegou bem\nEm7(9)              Dm7(9) G4(7/9)\n   Que vontade de chorar  dói\nC7M           B7(11)\n  Em pensar que ela não vem, só dói\nEm7(9)                 Dm7(9)        G4(7/9)\n  Mas pra mim tá tranquilo, eu vou zoar\n                 C7M                       B7(11)\nO clima é de partida, vou dar sequência a minha vida\n        Em7(9)\nE de bobeira é que eu não estou,\n     Dm7(9)      G4(7/9)  C7M\nE você sabe como é, eu vou\n B7(11)                            Em7(9)\nMas poderei voltar quando você quiser.\n Dm7(9) G4(7/9) C7M B7(11)\nô ô ô ô ô ô ô ô, lá lá lá...",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":291,
@@ -3476,9 +3753,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"Só Pra Contrariar",
-      "conteudo":"",
+      "conteudo":"[Intro] E  G#m7  A  A/B\n        E  G#m7  A  A/B\n\n[Primeira Parte]\n\nE                     G#m7\nO que é que eu vou fazer\n                   A\nCom essa tal liberdade\n                 B7\nSe estou na solidão\n               E\nPensando em você\n               G#m7\nEu nunca imaginei\n                 A\nSentir tanta saudade\n\nMeu coração não\n B7\nSabe como te esquecer\n\n[Pré-Refrão]\nE             G#m7\n  Eu andei errado\n             A\nEu pisei na bola\n\nTroquei quem mais\n  B7                 E\nAmava por uma ilusão\n               G#m7\nMas a gente aprende\n                A\nA vida é uma escola\n                  B7\nNão é assim que acaba\n               E\nUma grande paixão\n\n[Refrão]\n\n              G#m7            A\nQuero te abraçar quero te beijar\n A/B               E\nTe desejo noite e dia\n              G#m7          A\nQuero me prender todo em você\n   A/B                   E\nVocê é tudo o que eu queria\n\n              G#m7            A\nQuero te abraçar quero te beijar\n A/B               E\nTe desejo noite e dia\n              G#m7          A\nQuero me prender todo em você\n   A/B                   E\nVocê é tudo o que eu queria\n\n[Segunda Parte]\n\n                      G#m7\nO que é que eu vou fazer\n                 A\nCom esse fim de tarde\n\nPra onde quer que eu\nB7                   E\nOlhe lembro de você\n                  G#m7\nNão sei se fico aqui\n              A\nOu mudo de cidade\n                B7\nSinceramente, amor\n\nNão sei o que fazer\n\n[Pré-Refrão]\n\nE             G#m7\n  Eu andei errado, eu\n          A\nPisei na bola\n                  B7\nAchei que era melhor\n                 E\nCantar outra canção\n               G#m7\nMas a gente aprende\n                A\nA vida é uma escola\n                 B7\nEu troco a liberdade\n              E\nPelo teu perdão\n\n[Refrão]\n\n              G#m7            A\nQuero te abraçar quero te beijar\n A/B               E\nTe desejo noite e dia\n              G#m7          A\nQuero me prender todo em você\n   A/B                   E\nVocê é tudo o que eu queria\n\n              G#m7            A\nQuero te abraçar quero te beijar\n A/B               E\nTe desejo noite e dia\n              G#m7          A\nQuero me prender todo em você\n   A/B                   E\nVocê é tudo o que eu queria\n[Primeira Parte]\n\nE                     G#m7\nO que é que eu vou fazer com\n               A\nEssa tal liberdade\n                 B7\nSe estou na solidão\n               E\nPensando em você\n               G#m7\nEu nunca imaginei\n                 A\nSentir tanta saudade\n\nMeu coração não\n B7\nSabe como te esquecer\n\n[Pré-Refrão]\n\nE             G#m7\n  Eu andei errado, eu\n          A\nPisei na bola\n\nTroquei quem mais\n  B7                 E\nAmava por uma ilusão\n               G#m7\nMas a gente aprende\n                A\nA vida é uma escola\n                  B7\nNão é assim que acaba\n               E\nUma grande paixão\n\n[Refrão]\n\n              G#m7            A\nQuero te abraçar quero te beijar\n A/B               E\nTe desejo noite e dia\n              G#m7          A\nQuero me prender todo em você\n   A/B                   E\nVocê é tudo o que eu queria\n\n              G#m7            A\nQuero te abraçar quero te beijar\n A/B               E\nTe desejo noite e dia\n              G#m7          A\nQuero me prender todo em você\n   A/B                   E\nVocê é tudo o que eu queria\n\n              G#m7            A\nQuero te abraçar quero te beijar\n A/B               E\nTe desejo noite e dia\n              G#m7          A\nQuero me prender todo em você\n   A/B                   E\nVocê é tudo o que eu queria\n\n              G#m7            A\nQuero te abraçar quero te beijar\n A/B               E\nTe desejo noite e dia\n              G#m7          A\nQuero me prender todo em você\n   A/B                   E\nVocê é tudo o que eu queria",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":292,
@@ -3488,9 +3766,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"Mumuzinho",
-      "conteudo":"",
+      "conteudo":"[Intro] E9  F#/E  E9  A/E  A\n\n[Primeira Parte]\n\nE9\nEu amei\n     A2\nNem sempre se calcula o risco\n                E9\nMesmo assim, eu amei\n    A2                Cº\nDesperdicei tanto sorriso\n                 C#m7  C#m/B\nMas no fim, eu chorei\n\nParte 1 de 7 (variação)\n\n[Segunda Parte]\n\n               A2\nMas deixa eu chorar\n                     B7(4/9)\nEu posso me virar sozinho\n    B/A             G#m7\nEu sobrevivo sem carinho\n                   C#m7  B2  A2\nPra ninguém me machucar\n                  B7(4/9)\nEu ando desacreditado\n    B/A                 G#m7\nO amor passou e fez estrago\n                    C#m7\nE o melhor é me fechar\n\n( B2  A2  E/G#  F#m7 )\n\n       B7(4/9)  E7(4/9)\nMe fechar\n\n[Refrão]\n\n A2\nAí você vem, me deu proteção\n    B7(4/9)\nBaixou minha guarda\n                B/A\nMexeu com a emoção\n   G#m7\nTiro fulminante no meu coração\n   C#m7    B2\nJá era, já era\n    A2\nO amor quando cerca\n\nNão dá pra correr\n     B7(4/9)\nPode até ferir\n                B/A\nMas eu quero viver\n    G#m7\nEu corro esse risco se for com você\n   C#m7    B2      A2  B7(4/9)\nJá era, já era o amor\n\n[Primeira Parte]\n\nE9\nEu amei\n     A2\nNem sempre se calcula o risco\n                E9\nMesmo assim, eu amei\n    A2                Cº\nDesperdicei tanto sorriso\n                 C#m7   C#m/B\nMas no fim, eu chorei\n\n[Segunda Parte]\n\n               A2\nMas deixa eu chorar\n                     B7(4/9)\nEu posso me virar sozinho\n    B/A             G#m7\nEu sobrevivo sem carinho\n                   C#m7  B2  A2\nPra ninguém me machucar\n                  B7(4/9)\nEu ando desacreditado\n    B/A                 G#m7\nO amor passou e fez estrago\n                    C#m7\nE o melhor é me fechar\n\n( B2  A2  E/G#  F#m7 )\n\n       B7(4/9)  E7(4/9)\nMe fechar\n[Refrão Final]\n\n A2\nAí você vem, me deu proteção\n    B7(4/9)\nBaixou minha guarda\n                B/A\nMexeu com a emoção\n   G#m7\nTiro fulminante no meu coração\n   C#m7    B2\nJá era, já era\n    A2\nO amor quando cerca\n\nNão dá pra correr\n     B7(4/9)\nPode até ferir\n                B/A\nMas eu quero viver\n    G#m7\nEu corro esse risco se for com você\n   C#m7    B2\nJá era, já era\n\n A2\nAí você vem, me deu proteção\n    B7(4/9)\nBaixou minha guarda\n                B/A\nMexeu com a emoção\n   G#m7\nTiro fulminante no meu coração\n   C#m7    B2\nJá era, já era\n    A2\nO amor quando cerca\n\nNão dá pra correr\n     B7(4/9)\nPode até ferir\n                B/A\nMas eu quero viver\n    G#m7\nEu corro esse risco se for com você\n   C#m7    B2      A2  B2\nJá era, já era o amor\n   C#m7    B2      A2\nJá era, já era o amor\n[Final] E9  A/E  E9",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":293,
@@ -3500,9 +3779,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"Sem Compromisso",
-      "conteudo":"",
+      "conteudo":"Intro: G D Em C D D7\n\nGm            Dm       Eb Cm          Am7/5- D7\nEu era feliz...Sem saber, Isso me revolta\nGm                Dm           Eb Cm          Am7/5-   D7\nTudo que eu fiz...Foi sem querer, Será que tem volta\nGm                                Dm                                \nEu não dei valor, não me dediquei, Ao meu grande amor, Como eu \nEb  Cm\nvacilei\n      Am7/5-     D7\nTô doente de saudade\nGm                               Dm                            Eb Cm\nTanta curtição, Tanta liberdade, Quanta azaração, Quanta falsidade\n       Am7/5-   D7\nTô doente de saudade\nGm      Dm       Eb    Cm  Am7/5-         D7\nEu aprendi, não vale nada, Noite, farra,  madrugada\nGm      Dm       Eb    Cm  Am7/5-      F7\nEu prometi não te magoar, pode confiar\n                Bb  F                 Gm   Dm\nFoi preciso perder, Pra aprender a valorizar\nEb         Cm   Am7/5-      F7\nA mina de fé,...A mina de fé\n                Bb  F                Gm    Dm\nEu preciso entender, Não se deve largar jamais\nEb         Cm   Am7/5-     D7       Gm\nA mina de fé,...a mina de fé é, é, é",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":294,
@@ -3512,9 +3792,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Exaltasamba",
-      "conteudo":"",
+      "conteudo":"[Intro: ]G9/6 Bm7 C9/6 Am7 D7\n\nG9/6\n  Por favor me diz quem é você\nBm7\n  Que me liga toda noite\nC9/6\n  Pelo menos diz seu nome\nAm7               D7/4\n  Quero te conhecer\n\nG9/6\n  Só você meu bem me liga\nBm7\n  Eu vivo tão abandonado\nC9/6\n  Quero alguém em minha vida\nAm7             D7  D#o\nFica do meu lado\n\n         Em7\nDiz quem é você\n     Bm7             D7     D#o\nQuem sabe a gente se entende\n     Em\nSerá um prazer\n     Bm7      C9/6    D7/4\nEu vivo tão carente\n\n    G                      Bm7\nMeu bem , não brinca assim comigo\n              Dm7             G7/13\nTô precisando tanto de uma namorada\n    C9/6             D4/7\nSolidão parece o meu castigo\n            G                D4/7\nFala de uma vez que está apaixonada\n\n     G               Bm7\nToda noite fica me excitando\n                   Dm7        G7/13\nMeu bem , é uma tortura tanta sedução\n       C9/6                   D7/4\nQue loucura acho que estou te amando\n                G                D7/4  D#7\nDesliga e vem depressa pro meu coração\n\n    G#                     Cm7\nMeu bem , não brinca assim comigo\n              D#m7            G#7/13\nTô precisando tanto de uma namorada\n    C#9/6            D#4/7\nSolidão parece o meu castigo\n            G#               D#4/7\nFala de uma vez que está apaixonada\n\n     G#              Cm7\nToda noite fica me excitando\n                   D#m7       G#7/13\nMeu bem , é uma tortura tanta sedução\n       C#9/6                  D#7/4\nQue loucura acho que estou te amando\n                G#               D#7/4\nDesliga e vem depressa pro meu coração",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":295,
@@ -3524,9 +3805,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"Jorge Ben Jor",
-      "conteudo":"",
+      "conteudo":"\"     Em7              Bm7\nO telefone tocou novamente\n         Em7                  Bm7\nFui atender e não era o meu amor\n         Em7                             Bm7\nSerá que ela ainda está muito zangada comigo\n     Am7   D7(9)\nQue pena há,há,há\n    Em7\nQue pena\n     Am7  D7(9)\nQue pena há,há,há\n     Em7\nQue pena\n   Em7                           Bm7\nPois só ela / me entende e me acode\n                  Em7\nNa queda ou na ascensão\n                      Bm7\nEla é a paz da minha guerra\n                       Em7\nEla é meu estado de espírito\n                 Bm7\nEla é a minha proteção\n     Am7  D7(9)\nQue pena há,há,ha\n     Em7\nQue pena\n     Am7  D7(9)\nQue pena há,há,ha\n     Em7\nQue pena\n\n D7                      Em7\nCom ela eu sou mais eu\nD7                      Em7\n   Com ela eu sou um anjo\nD7                     Em7\nCom ela eu sou criança\nC7\nEu sou a paz\nEu sou o amor\n          B7\nE a esperança\n     Em7\nO telefone, tocou novamente\"",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":296,
@@ -3536,9 +3818,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"Só Pra Contrariar",
-      "conteudo":"",
+      "conteudo":"G7M     Bm7\nEra só dizer pra mim\nEm7           Bm7\n  Que não sentia mais\nC7M            G/B\n Que tudo se acabou\n A7                  D7(9/11)\nComo um vento forte que passou\n\nG7M         Bm7\nEu te amei e hoje eu sofro\nEm7             Bm7\n  Mas eu sei o meu lugar\nC7M           G/B\n Me perdoa coração\n A7                   D7(9/11)\nPor tão fácil assim me entregar\nG7M             Bm7\nVocê levou o meu amor\nC7M        Cm6         G7M\n E de você nada restou\n         Bm7     C7M\nEu posso te dizer\n           Cm6\nQue neste mundo\n\n       G7M\nO meu jeito de ser\nBm7\nEra você\n C7M\nEra te amar\n    D7(9/11)\nNão era sofrer",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":297,
@@ -3548,9 +3831,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"Pixote",
-      "conteudo":"",
+      "conteudo":"[Intro] Eb9  F11  Gm11  Bb/D\n\n       Eb9                            F/A\nÉ que não sobrou espaço pra outro alguém\n                                Gm11                 F\nMinha Saudade só cabe no teu abraço, no de mais ninguém\n Eb9                           F/A\nTenho dó de quem me conhecer agora\n                             Dm7\nQue todo amor eu tô jogando fora\n                                      Gm7\nE qualquer um que bate aqui nesse meu coração\n     Bb/D  Gm7  F  Eb9  F11  Gm11  F11\nNão passa nem... dá......por.........ta\n\n F       Fm7          Bb7(4/9)  Eb9\nSe essa boca não beijasse tão  bem\n                              F\nSe esse abraço não fosse tão massa\n                                   Dm7\nSe quer saber se eu quero outro alguém\n                       Gm7  Gm7/F\nNem de graça, nem de graça\n\n          C7(9)\nLeva mal não\n    Eb9             Ebm6\nSó tem espaço pra você no coração",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":298,
@@ -3560,9 +3844,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"Só Pra Contrariar",
-      "conteudo":"",
+      "conteudo":"[Intro] G7M  Bm7  C7M  Cm7\n        G7M  Bm7  C7M  Cm7\n\nG                  Bm                   C\n   Como é que uma coisa assim machuca tanto\n      D7                    G\nE toma conta de todo o meu ser\n               Bm                      C\nÉ uma saudade imensa que partiu meu coração\n            D7                         G\nÉ a dor mais funda que a pessoa pode ter\n                  Bm                C\nÉ um vírus que se pega com mil fantasias\n   D7                     G\nNum simples toque  de olhar\n               Bm                          C\nMe sinto tão carente em consequência desta dor\n           D7                         G\nQue não tem dia e nem tem hora para acabar\n          Bm                   C\nAí eu me afogo num copo de cerveja\n         D7                G\nQue nela esteja minha solução\n                  Bm                   C\nEntão eu chego em casa todo dia embriagado\n                D7                         G\nVou enfrentar o quarto e dormir com a solidão\n           Bm\nMeu Deus não\n       C                    D7\nEu não posso enfrentar essa dor\n\n[Refrāo]\n\n              G    Bm  C\nQue se chama amor\n     D7            G     Bm  C\nTomou conta do meu   ser\n      D7           G\nDia-a-dia pouco a pouco\n     Bm           C\nJá estou ficando louco\n       D7        G    Bm   C  D7\nSó por causa de você\n\n       G7M  Bm7  C7M  Cm7\n\n( G7M  Bm7  C7M  Cm7 )\n( G7M  Bm7  C7M  Cm7 )\n\nG                  Bm                   C\n   Como é que uma coisa assim machuca tanto\n      D7                    G\nE toma conta de todo o meu ser\n               Bm                      C\nÉ uma saudade imensa que partiu meu coração\n            D7                         G\nÉ a dor mais funda que a pessoa pode ter\n                  Bm                C\nÉ um vírus que se pega com mil fantasias\n   D7                     G\nNum simples toque  de olhar\n               Bm                          C\nMe sinto tão carente em consequência desta dor\n           D7                         G\nQue não tem dia e nem tem hora para acabar\n          Bm                   C\nAí eu me afogo num copo de cerveja\n         D7                G\nQue nela esteja minha solução\n                  Bm                   C\nEntão eu chego em casa todo dia embriagado\n                D7                         G\nVou enfrentar o quarto e dormir com a solidão\n           Bm\nMeu Deus não\n       C                    D7\nEu não posso enfrentar essa dor\n\n[Refrāo]\n\n              G    Bm  C\nQue se chama amor\n     D7            G     Bm  C\nTomou conta do meu   ser\n      D7           G\nDia-a-dia pouco a pouco\n     Bm           C\nJá estou ficando louco\n       D7        G    Bm   C  D7\nSó por causa de você\n\nD7              G     Bm  C\n    Que se chama amor\n     D7            G    Bm    C\nTomou conta do meu   ser\n     D7            G\nDia-a-dia pouco a pouco\n     Bm         C\nJá estou ficando louco\n        D7         G      Bm   C\nSó por causa  de você",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":299,
@@ -3572,9 +3857,10 @@ const MUSICA =
       "tipo":"Classico",
       "conhecimento":"Cifra",
       "interprete":"Diogo Nogueira",
-      "conteudo":"",
+      "conteudo":"[Intro] G7M  D7M(2)  G7M\n\n   G7M\n\n   D7M\n\n   G7M\n\n   D7M\n[Primeira Parte]\n\nD7M(2)\n       Vamos amor, vamos curtir\n          Am7\nBora pra beira do mar\n        D7(9)        G7M\nVamos pra onde tá fazendo mais calor\n   G6                 Gm7\nE ninguém pode nos achar\n\nD7M(2)\n       Bora viver\n                 Am7       D7(9)\nVocê e eu agora, eu e você\n                     G7M           G6\nVamos pra onde tudo pode acontecer\n           Eb7M\nInclusive nada\n\n[Pré-Refrão]\n\nEm7(9)\n       Nada pode ser melhor\n                D7M(2)         Em7(9)\nDo que a gente junto, nós dois\n\nMil ideias e uma história de amor\n  D7M(2)               Em7(9)\nE o assunto é nós dois\n\nDois amantes namorando\n              D7M(2)\nNa beira da praia, iá iá iá\nEm7(9)\n       Nada pode ser melhor\n               F#7(4)  (frase)\nPra gente se amar\n[Refrão]\n\n        Em7(9)       G7M\nPé na areia, a caipirinha\n         D7M(2)       B7\nÁgua de coco, a cervejinha\n        Em7(9)        G7M\nPé na areia, água de coco\n          D7M(2)  B7\nBeira do mar\n\n        Em7(9)       G7M\nPé na areia, a caipirinha\n         D7M(2)       B7\nÁgua de coco, a cervejinha\n        Em7(9)        G7M\nPé na areia, água de coco\n          D7M(2)\nBeira do mar\n\n[Primeira Parte]\n\nD7M(2)\n       Vamos amor, vamos curtir\n          Am7\nBora pra beira do mar\n        D7(9)        G7M\nVamos pra onde tá fazendo mais calor\n   G6                 Gm7\nE ninguém pode nos achar\n\nD7M(2)\n       Bora viver\n                 Am7\nVocê e eu agora, eu e você\n        D7(9)        G7M           G6\nVamos pra onde tudo pode acontecer\n           Eb7M\nInclusive nada\n\n[Pré-Refrão]\n\nEm7(9)\n       Nada pode ser melhor\n                D7M(2)         Em7(9)\nDo que a gente junto, nós dois\n\nMil ideias e uma história de amor\n       D7M(2)          Em7(9)\nE o assunto é nós dois\n\nDois amantes namorando\n              D7M(2)\nNa beira da praia, iá iá iá\nEm7(9)\n       Nada pode ser melhor\n               F#7(4)  (frase)\nPra gente se amar\n\n[Refrão Final]\n\n        Em7(9)       G7M\nPé na areia, a caipirinha\n         D7M(2)       B7\nÁgua de coco, a cervejinha\n        Em7(9)        G7M\nPé na areia, água de coco\n          D7M(2)  B7\nBeira do mar\n\n        Em7(9)       G7M\nPé na areia, a caipirinha\n         D7M(2)       B7\nÁgua de coco, a cervejinha\n        Em7(9)        G7M\nPé na areia, água de coco\n          A6/B\nBeira do mar\n\n        Em7(9)       G7M\nPé na areia, a caipirinha\n         D7M(2)       B7\nÁgua de coco, a cervejinha\n        Em7(9)        G7M\nPé na areia, água de coco\n          D7M(2)  B7\nBeira do mar\n\n        Em7(9)       G7M\nPé na areia, a caipirinha\n         D7M(2)       B7\nÁgua de coco, a cervejinha\n        Em7(9)        G7M\nPé na areia, água de coco\n          D7M(2)\nBeira do mar\n\n[Final] G7M  D7M(2)  G7M  D7M(2)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":300,
@@ -3584,9 +3870,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"Soweto",
-      "conteudo":"",
+      "conteudo":"[Intro] A  A7\n\nD                   F#m\n  Dei tanto amor pra você\nG7M    F#m    Em       F#m  G7M\n  Mas você não entendeu\n         F#m   Em         F#m   G7M\n  Nem me olhou, nem me viu\n         F#m   Em         A7\n  Nem me tocou, nem sentiu\n            D     A7\n  O amor nascer\n\nD                   F#m\nE foi o fim pra nós dois\nG7M    F#m    Em       F#m  G7M\nNada restou pra depois\n         F#m   Em       F#m  G\nFoi bom enquanto durou\n         F#m   Em         A7\nEsse romance, esse amor\n            D     F#m7\nPena que acabou\n\n          Bm     F#m        G   F#m\nMas vou viver de novo uma paixão\n        Bm    F#m7   G      A7         D\nE dessa vez vou acertar    bem no coração\n\n           F#m      G\n  E nunca mais vou errar\n       A7       D\n  Como errei com você\n             F#m     G\n  Quero o prazer de amar\n      A7        D    ( A7 )\n  É tempo de aprender",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":301,
@@ -3596,9 +3883,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Belo",
-      "conteudo":"",
+      "conteudo":"F7+\nOlha\n        Dm7\nOlha  nos meus olhos\n        Bb7+\nTem um sentimento\n      Gm7      Bb/C  Gb7+\nUma eternidade\nF7+\nLua\n       Dm7\nCheia de feitiço\n     Bb7+\nAmei um anjo lindo\n   Gm7        C7+\nQue felicidade\nE7        Am7\nAmor você nasceu pra mim\n   Bb7+                   Am7\nO tarô revelou e búzios disseram\n             Bb7+\nQue não tem mistério nosso amor\n     Bb/C\nNas pétala de flor\nGm7            Bb7+\nNão da mal me quer\n           Gm7         Bb/C  C7/9\nSó bem me quer no coração\nF7+\nO amor\nDm7                Bb7+      C7/9\nTudo era vazio mas você chegou\n      F7+\nCom paixão\n     Dm7              Em7/5-     A7\nVocê manda e desmanda no meu coração\n          Dm7                 Dm7+\nE eu não posso mais não posso te perder\n         Cm7       F7            Bb7+\nPensar em te esquecer meu sonho se desfaz\n             Am7                     Dm7\nQuem sabe um dia eu te prenda no meu peito\n                  Gm7         C7        F7+  C7\nCurto tanto o seu jeito gosto tanto de você\n\n      G7     D7+     G7     C7\n Gosto tanto de você               2 X",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":302,
@@ -3608,9 +3896,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"Seu Jorge",
-      "conteudo":"",
+      "conteudo":"[Intro] Am7  Bm7  Am7  Bm7\n        Am7  Bm7  E7\n        Am7  Bm7  Am7  Bm7\n        Am7  Bm7  E7\n        Am7  Bm7  Am7  Bm7\n        Am7  Bm7  E7\n        Am7  Bm7  Am7  Bm7\n        Am7  Bm7  E7\n\n[Primeira Parte]\n\n    Am7  Bm7\nPretinha\nAm7           Bm7         Am7\n   Faço tudo pelo nosso amor\n           Bm7               Am7\nFaço tudo pelo bem de nosso bem (meu bem)\n\n[Segunda Parte]\n\nG/A                    Dm7(9)\n    A saudade é minha dor\nEm7(9)                                 Dm7(9)\n       Que anda arrasando com meu coração\nEm7(9)\n       Não duvide que um dia\n         Am7\nEu te darei o céu\n      Bm7               Am7\nMeu amor junto com um anel\nG/A                 Dm7(9)\n    Pra gente se casar\nEm7(9)                     Dm7(9)\n      No cartório ou na igreja\nEm7(9)            Am7\n      Se você quiser\n           Gm7                C7\nSe não quiser, tudo bem meu bem\n\n[Refrão]\n F                 E7\nMas tente compreender\nAm7M(9)                              C4(7/9)  C7\n        Morando em São Gonçalo você sabe como é\n F                           E7\nHoje a tarde a ponte engarrafou\n            Am7M(9)  C4(7/9)  C7\nE eu fiquei a pé\n F                  E7\nTentei ligar pra você\nAm7M(9)                     C4(7/9)\n        O orelhão da minha rua\n   C7           F\nEstava escangalhado\n                   E7\nMeu cartão tava zerado\n                    Am7  Bm7\nMas você crê se quiser\n\n( Am7  Bm7  Am7  Bm7  E7 )\n\n[Primeira Parte]\n\n    Am7  Bm7\nPretinha\nAm7           Bm7         Am7\n   Faço tudo pelo nosso amor\n           Bm7               Am7\nFaço tudo pelo bem de nosso bem (meu bem)\n\n[Segunda Parte]\n\nG/A                    Dm7(9)\n    A saudade é minha dor\nEm7(9)                                 Dm7(9)\n       Que anda arrasando com meu coração\nEm7(9)\n       Não duvide que um dia\n         Am7\nEu te darei o céu\n      Bm7               Am7\nMeu amor junto com um anel\nG/A                 Dm7(9)\n    Pra gente se casar\nEm7(9)                     Dm7(9)\n      No cartório ou na igreja\nEm7(9)            Am7\n      Se você quiser\n           Gm7                C7\nSe não quiser, tudo bem meu bem\n\n[Refrão]\n\n F                 E7\nMas tente compreender\nAm7M(9)                              C4(7/9)  C7\n        Morando em São Gonçalo você sabe como é\n F                           E7\nHoje a tarde a ponte engarrafou\n            Am7M(9)  C4(7/9)  C7\nE eu fiquei a pé\n F                  E7\nTentei ligar pra você\nAm7M(9)                     C4(7/9)\n        O orelhão da minha rua\n   C7           F\nEstava escangalhado\n                   E7\nMeu cartão tava zerado\n                    Am7  C4(7/9)  C7\nMas você crê se quiser\n\n F                 E7\nMas tente compreender\nAm7M(9)                              C4(7/9)  C7\n        Morando em São Gonçalo você sabe como é\n F                           E7\nHoje a tarde a ponte engarrafou\n            Am7M(9)  C4(7/9)  C7\nE eu fiquei a pé\n F                  E7\nTentei ligar pra você\nAm7M(9)                     C4(7/9)\n        O orelhão da minha rua\n   C7           F\nEstava escangalhado\n                   E7\nMeu cartão tava zerado\n                    Am7  Bm7  Am7  Bm7  Am7  Bm7  E7\nMas você crê se quiser\n                    Am7  Bm7  Am7  Bm7  Am7  Bm7  E7\nMas você crê se quiser\n                    Am7  Bm7  Am7  Bm7  Am7  Bm7  E7\nMas você crê se quiser\n                    Am7  Am7M\nMas você crê se quiser",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":303,
@@ -3620,9 +3909,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"Art Popular",
-      "conteudo":"",
+      "conteudo":"D7M                           A\nQuando você passa, eu só vejo você\n                       A#°        Bm7\nSe a lua brilha em seu rosto, sou eu\n         G/A  A7(9/11-)\nSeu pretendente\nD7M                             A\nSe as subidas não te cansam, sou eu\n                  A#°        Bm7\nQue te carrego sem você perceber\n         G/A  A7(9/11-)\nConstantemente\nD7M                         A\nEu te mostro a verdade do mundo\n                  A#°        Bm7\nMas você não é capaz de aceitar\n    Gm6\nA felicidade\n   Bm7      C/D    G7M\nEu sei, vai te tocar\n  G/A      Bb  G/A\nA luz do amor\nD7M                     G7M\nMas se a vida te der alguém melhor que eu\nD7M                  G7M         C#m7(5-) F#7\nE se o amor vencer todos os preconceitos\n          Bm7          F#m7       G7M    F#m7\nQue você seja feliz, feliz seja feliz\n Em7  F#m7  G7M  G/A  D7M\nEter_na____mente\n\n[Refrão]\n\nEm7   F#7  G  A7  D\nEternamente feliz",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":304,
@@ -3632,9 +3922,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Paralamas do Sucesso",
-      "conteudo":"",
+      "conteudo":"Intro: (A E D) x3 Dm\n\n            A\nEu quis dizer\n\t C#m\nVocê não quis escutar\nD\nAgora não peça\n       Dm\nNão me faça promessas\n       A\nEu não quero te ver\n           C#m\nNem quero acreditar\n\tD\nQue vai ser diferente\n    Dm\nQue tudo mudou\n  C#m\nVocê diz não saber\n      F#m\nO que houve de errado\n\tD\nE o meu erro foi crer\n\tDm\nQue estar\nao seu lado\n      A   E\nbastaria\n\t  D\nAh Meu Deus , era tudo\n\t  A    E\nque eu queria\n    D                     Dm\nEu dizia o seu nome, não\n\nMe abandone\n\n(Parte 2):\nA\nMesmo querendo eu\n    C#m\nnão vou me enganar\n      D\nEu conheço os seus passos\n   Dm\nEu vejo os seus erros\n\t A\nNão há nada de novo\n       C#m\nAinda somos iguais\n  D\nEntão não me chame\n     Dm\nNão olhe pra trás\n  C#m\nVocê diz não saber\n\tF#m\nO que houve de errado\n\t D\nE o meu erro foi crer\n     Dm\nque estar ao seu lado\n     A   E\nbastaria\n\tD\nAh!meu Deus era tudo que eu\n   A    E\nqueria\n   D\nEu dizia o seu nome\n  Dm\nNão me abandone\n  A     E D  A E D Dm\nJamais\n\n(Parte 2):\nA\nMesmo querendo eu\n    C#m\nnão vou me enganar\n      D\nEu conheço os seus passos\n   Dm\nEu vejo os seus erros\n\t A\nNão há nada de novo\n       C#m\nAinda somos iguais\n  D\nEntão não me chame\n     Dm\nNão olhe pra trás\n  C#m\nVocê diz não saber\n\tF#m\nO que houve de errado\n\t D\nE o meu erro foi crer\n     Dm\nque estar ao seu lado\n     A   E\nbastaria\n\tD\nAh!meu Deus era tudo que eu\n   A    E\nqueria\n   D\nEu dizia o seu nome\n  Dm\nNão me abandone\n  A\nJamais\n\nA E D (não me abandone jamais)...",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":305,
@@ -3644,9 +3935,10 @@ const MUSICA =
       "tipo":"Romantica",
       "conhecimento":"Memória",
       "interprete":"Paralamas do Sucesso",
-      "conteudo":"",
+      "conteudo":"Em=X,7,9,9,6,7\nF9=X,8,10,10,8,8\n\n\n\n\n\nIntro: ( C Bm/C Bm Em ) 2x F9\n\n             C                 D/C\nQuando tá escuro e ninguém te ouve\n                  Bm           Em7\nQuando chega a noite e você pode chorar\n                C              D/C\nHá uma luz no túnel dos desesperados\n               Bm                Em7\nHá um cais do porto pra quem precisa chegar\n             C            D/C\nEu tô na lanterna dos afogados\n              Bm               Em7\nEu tô te esperando, vê se não vai demorar\n(F)\nÔÔÔoo....\n\n            C5                  D/C\nUma noite longa por uma vida curta\n                 B5            E5\nMas já não me importa basta poder te ajudar\n                 C5                  D/C\nE são tantas marcas que já fazem parte\n            B5             E5\nDo que sou agora mas ainda sei me virar\n            C5            D/C\nEu tô na lanterna dos afogados\n             B5               E5          (F)\nEu tô te esperando  vê se não vai demorar\n\nInterlúdio: C D/C C D/C Bm C9 F\n\n            C          D/C\nUma noite longa por uma vida curta\n                Bm            Em7\nMas já não me importa, basta poder te ajudar\n            C             D/C\nEu tô na lanterna dos afogados\n               Bm     Em7  C\nEu tô te esperando...",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":306,
@@ -3656,9 +3948,10 @@ const MUSICA =
       "tipo":"Romantica",
       "conhecimento":"Cifra",
       "interprete":"Paralamas do Sucesso",
-      "conteudo":"",
+      "conteudo":"Part Especial:Andréas Kisser\n\n     Em                    Bm                        C7+\nOs livros na estante já não tem mais tanta importância\n     Em                      Bm                       C7+\nDo muito que eu li, do pouco que eu sei, nada me resta\n\n    Em                  Bm               C#\nA não ser a vontade de te encontrar\n   C7+                    G\nE o motivo   eu já nem sei\nEb7+                     G                Eb7+\nNem que seja só para estar ao teu lado\nG                 Eb7+\nSó pra ler no teu rosto\n\n              Em                   Bm            C7+\nUma mensagem de amor             oh...\n              Em                   Bm            C7+\nUma mensagem de amor             uh...\n\n Em                     Bm                  C7+\nÀ noite eu me deito, então escuto a mensagem no ar\n Em                     Bm                    C7+\nTambores rufando,eu já não tenho nada pra te dar\n\n    Em                  Bm                C#\nA não ser a vontade de te encontrar\n   C7+                     G\nE o motivo   eu já nem sei\nEb7+                 G            Eb7+\nNem que seja só para estar ao teu lado\nG            Eb7+\nSó pra ler no teu rosto\n\n              Em                   Bm            C7+\nUma mensagem de amor             oh...\n              Em                   Bm            C7+\nUma mensagem de amor             uh...\n\n              Em                   Bm            C7+\nUma mensagem de amor             uh...\n\n              Em                   Bm            C7+\nUma mensagem de amor             uh...\n\n   Em                      Bm                      C7+\nNo céu estrelado  eu me perco, com os pés na Terra\n   Em                     Bm                       C7+\nVagando entre os astros, nada me move, nem me faz parar\n\n    Em                 Bm               C#\nA não ser a vontade de te encontrar\n   C7+                  G\nE o motivo   eu já nem sei\nEb7+                 G            Eb7+\nNem que seja só para estar ao teu lado\nG                  Eb7+\nSó pra ler no teu rosto\n\n             Em                  Bm           C7+\nUma mensagem de amor             oh...\n             Em                  Bm           C7+\nUma mensagem de amor             uh...\n             Em                  Bm           C7+\nUma mensagem de amor             uh...\n             Em                  Bm           C7+\nUma mensagem de amor             uh...\n\nFIM.",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":307,
@@ -3668,9 +3961,10 @@ const MUSICA =
       "tipo":"Ska",
       "conhecimento":"Memória",
       "interprete":"Paralamas do Sucesso",
-      "conteudo":"",
+      "conteudo":"A              E/G#\nRodas em sol, trovas em do\n    F#m            C#m\nUma brasileira, o\n    F#m              C#m\nUma forma inteira, o\n    D   C#m  Bm   E\nYou, you, you\n\n    A\nNada de mais\n    E/G#\nNada atraves\n    F#m              C#m\nUma legua e meia, o\n    F#m                 C#m\nUma brasa incendeia, o\n    D   C#m  Bm\nYou, you, you\n\n D                 E    Fo\nDeixa o Sal do mar\n          F#m             B7\nDeixe tocar aquela canção\n             D E | D E | D C#m | F#m | -> 2x\nOne more time\n\n    A\nTatibitate\n     E/G#\nTrate-me, trate\n    F#m               C#m\nComo um candeeiro, o\n    F#m          C#m  D C#m Bm\nSomos do interior do milho\n\n  D              E   Fo\nE esse ao de são\n           F#m              B7\nHei de cantar naquela canção\n             D E | D E | D C#m | F#m | -> 2x\nOne more Time",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":308,
@@ -3680,9 +3974,10 @@ const MUSICA =
       "tipo":"Classico",
       "conhecimento":"Memória",
       "interprete":"Paralamas do Sucesso",
-      "conteudo":"",
+      "conteudo":"(G  D  C)\nA novidade veio dar a praia\nNa qualidade rara de sereia\nMetade o busto de uma deusa maia\nMetade um grande rabo de baleia\nA novidade era o máximo\nDo paradoxo escondido na areia\nAlguns a desejar seus beijos de deusa\nOutros a desejar seu rabo pra ceia\n\nG7+          Em7/9\nO mundo tão desigual\n            D\nTudo é tão desigual\n       C7+\nO, o, o, o...\nG7+              Em7/9\nDe um lado esse carnaval\n               D\nDe outro a fome total\n       C7+\nO, o, o, o...\n\n(G  D  C)\nE a novidade que seria um sonho\nO milagre risonho da sereia\nVirava um pesadelo tão medonho\nAli naquela praia, ali na areia\nA novidade era a guerra\nEntre o feliz poeta e o esfomeado\nEstraçalhando uma sereia bonita\nDespedaçando o sonho pra cada lado\n\nG7+         Em7/9\nÔ Mundo tão desigual...\n(G  D  C)\nA Novidade era o máximo...\nG7+         Em7/9\nÔ Mundo tão desigual...",
       "link":"https://www.youtube.com/watch?v=GLQHhfruKgM&list=RDGLQHhfruKgM&start_radio=1",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":309,
@@ -3692,9 +3987,10 @@ const MUSICA =
       "tipo":"Classico",
       "conhecimento":"Cifra",
       "interprete":"Gilberto Gil",
-      "conteudo":"",
+      "conteudo":"[Intro] E7M(9)  E7(4/9)  E7(9)\n        A7M  D7(9) D7(9)/C  E/B  E7(9)\n        A7M  Am7\n\n        E7M(9)  E7(4/9)  E7(9)\n        A7M  D7(9)\n        E7M(9)  E7(4/9)  E7(9)\n        A7M  D7(9)\n\n   E7M(9) E7(4/9) E7(9)      A7M     D7(9)\n\n   D7(9)  C        E/B     E7(9)   A7M\n\n   E7M(9)\n            ↓  ↑                ↓ ↑           \n\n            ↓  ↑               ↓ ↑            \n\n   A7M\n            ↓  ↑               ↓ ↑            \n\n            ↓  ↑               ↓ ↑            \n\n E7M(9)            E7(4/9)  E7(9)\nPapapa, papaia, papa      paia\n       A7M\nPapa, pa-pa-pa\n       D7(9)\nPapa, pa-pa-pa\n E7M(9)            E7(4/9)  E7(9)\nPapapa, papaia, papa      paia\n       A7M\nPapa, pa-pa-pa\n       D7(9)\nPapa, pa-pa-pa\n\n[Primeira Parte]\n\n   E7M(9)     F#m7           G#m7\n\n   A7M        B7(4/9)        C#m7\n\n   G#7(13-)     A7M\n\n   E7M(9)     F#m7           G#m7\n   A7M        B7(4/9)        C#m7\n\n E7M(9)        F#m7\nSubo nesse palco\n      G#m7           A7M\nMinha alma cheira a talco\n B7(4/9)          C#m7\nComo bumbum de bebê\n G#7(13-)  A7M\nDe      bebê\n E7M(9)      F#m7\nMinha aura clara\n        G#m7      A7M        B7(4/9)\nSó quem é clarividente pode ver\n C#m7  B7(4/9)\nPode  ver\n\n  E7M(9)       F#m7\nTrago a minha banda\n         G#m7         A7M\nSó quem sabe onde é Luanda\n B7(4/9)          C#m7\nSaberá lhe dar valor\n G#7(13-)  A7M\nDar     valor\n E7M(9)      F#m7\nVale quanto pesa\n           G#m7         A7M\nPra quem preza o louco bumbum\n       B7(4/9)\nDo tambor\n C#m7  B7(4/9)\nDo tambor\n\n[Refrão]\n\n   C#m7             G#7(13-)\n            ↓  ↑                ↓  ↑  ↓  ↑    \n\n   A7M               B7(4/9)\n            ↓  ↑                ↓  ↑  ↓  ↑    \n\n   C#m7              G#7(13-)\n            ↓  ↑                ↓  ↑  ↓  ↑    \n\n   A7M               B7(4/9)\n            ↓  ↑                ↓  ↑  ↓  ↑    \n C#m7         G#7(13-)\nFogo eterno pra afugentar\nA7M           B7(4/9)\nO inferno pra outro lugar\n C#m7         G#7(13-)\nFogo eterno pra consumir\nA7M         B7(4/9)\nO inferno, fora daqui\n\nC#m7      G#7(13-)    A7M\n     Lalaia, laia, laia\n         B7(4/9)\nLaia, laia\n\nFora daqui\nC#m7      G#7(13-)    A7M\n     Lalaia, laia, laia\n         B7(4/9)\nLaia, laia\n\nFora daqui\nC#m7      G#7(13-)    A7M\n     Lalaia, laia, laia\n         B7(4/9)\nLaia, laia\n\nFora daqui\n\nC#m7      G#7(13-)    A7M\n     Lalaia, laia, laia\n         B7(4/9)\nLaia, laia\n\n[Segunda Parte]\n\n E7M(9)       F#m7\nVenho para a festa\n         G#m7          A7M\nSei que muitos têm na testa\n        B7(4/9)       C#m7\nO Deus-Sol como um sinal\nG#7(13-)  A7M\nUm     sinal\n\n                  E7M(9)      F#m7\nEu, como devoto\n          G#m7         A7M\nTrago um cesto de alegrias\n        B7(4/9)  C#m7   B7(4/9)\nDe quintal,     de quintal\n\n E7M(9)       F#m7\nHá também um cântaro\n      G#m7          A7M\nQuem manda é deusa-música\n   B7(4/9)     C#m7\nPedindo pra deixar\n  G#7(13-)    A7M\nPra       deixar\n E7M(9)     F#m7\nDerramar o bálsamo\n G#m7           A7M         B7(4/9)\nFazer o canto, cantar o cantar\nC#m7        B7(4/9)\n     Lá-lá-iá\n\n[Refrão]\n\n C#m7         G#7(13-)\nFogo eterno pra afugentar\nA7M           B7(4/9)\nO inferno pra outro lugar\n C#m7         G#7(13-)\nFogo eterno pra consumir\nA7M         B7(4/9)\nO inferno, fora daqui\n\nC#m7      G#7(13-)    A7M\n     Lalaia, laia, laia\n         B7(4/9)\nLaia, laia\n\nFora daqui\nC#m7      G#7(13-)    A7M\n     Lalaia, laia, laia\n         B7(4/9)\nLaia, laia\n\nFora daqui\nC#m7      G#7(13-)    A7M\n     Lalaia, laia, laia\n         B7(4/9)\nLaia, laia\nFora daqui\n\nC#m7      G#7(13-)    A7M\n     Lalaia, laia, laia\n         B7(4/9)\nLaia, laia\n\n[Terceira Parte]\n\n( E7M(9)  E7(4/9)  E7(9) )\n( A7M  D7(9) )\n( E7M(9)  E7(4/9)  E7(9) )\n( A7M  Am7 )\n\n   E7M\n            ↓  ↑                ↓ ↑           \n\n            ↓  ↑               ↓ ↑            \n\n   A7M\n            ↓  ↑               ↓ ↑            \n            ↓  ↑               ↓ ↑            \n\n   E7M\n            ↓  ↑                ↓ ↑           \n\n            ↓  ↑               ↓ ↑            \n\n   A7M\n            ↓  ↑               ↓ ↑            \n    ↓   ↓   ↓                                    \n\n   E7M\n            ↓  ↑                ↓ ↑           \n\n            ↓  ↑               ↓ ↑            \n\n   A7M\n            ↓  ↑               ↓ ↑            \n            ↓  ↑               ↓ ↑            \n\n E7M(9)            E7(4/9)  E7(9)\nPapapa, papaia, papa      paia\n       A7M\nPapa, pa-pa-pa\n       D7(9)\nPapa, pa-pa-pa\n\n E7M(9)            E7(4/9)  E7(9)\nPapapa, papaia, papa      paia\n       A7M\nPapa, pa-pa-pa\n       D7(9)\nPapa, pa-pa-pa\n\nE7M(9)\n       Subo nesse palco\n      E7(4/9)      E7(9)\nMinha alma cheira talco\n      A7M\nComo bumbum de bebê\n    D7(9)\nBumbum de bebê\n\n  E7M(9)\nTrago a minha banda\n         E7(4/9)     E7(9)\nSó quem sabe onde é Luanda\n     A7M\nSaberá me dar valor\n D7(9)\nDar valor\n\n E7M(9)            E7(4/9)  E7(9)\nPapapa, papaia, papa      paia\n       A7M\nPapa, pa-pa-pa\n       D7(9)\nPapa, pa-pa-pa\n\n E7M(9)            E7(4/9)  E7(9)\nPapapa, papaia, papa      paia\n       A7M\nPapa, pa-pa-pa\n       D7(9)\nPapa, pa-pa-pa",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":310,
@@ -3704,9 +4000,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Oasis",
-      "conteudo":"",
+      "conteudo":"[Intro] G\n\nG\n Talking to the songbird yesterday\n                        D/F#        Em7\nFlew me to a past  not   far      a-way\n\nShe's a little pirate in my mind\n                           D/F#            G\nSinging songs of love  to   pass   the  time\n\nGonna write a song so she can see\n                          D/F#         Em7\nGive her all the love she gives   to   me\n\nTalk of better days that have yet to come\n                          D/F#           G\nNever felt this love from any----------one\n\nShe's not anyone\nG       D/F#         Em7\n  She's not       anyone\n                  Em7 D/F#\nShe's not anyone\n\nG\n  A man can never dream these kinds of things\n                              D/F#          Em7\nEspecially when she came and spread  her  wings\n\nWhispered in my ear the things I like\n                     D/F#            G\nThen she flew away in-to    the  night\n\nGonna write a song so she can see\n                          D/F#        Em7\nGive her all the love she gives   to   me\n\nTalk of better days that have yet to come\n                          D/F#           G\nNever felt this love from any----------one\n\n( G  D/F#  Em7  D/F# )\n( G  D/F#  Em7  D/F# )\n( G  D/F#  Em7  D/F# )\n( G  D/F#  Em7  D/F# ) ( G )",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":311,
@@ -3716,9 +4013,10 @@ const MUSICA =
       "tipo":"Calma",
       "conhecimento":"Memória",
       "interprete":"Oasis",
-      "conteudo":"",
+      "conteudo":"[Intro] A9  A9/G  A9/F#  A9/E\n\n A9\nHow many special people change?\n A9/G\nHow many lives are living strange?\n  A9/F#                               A9/E\nWhere were you while we were getting high?\n  A9\nSlowly walking down the hall\n A9/G\nFaster than a cannonball\n  A9/F#                                    A9/E\nWhere were you while we were getting high?\n                   A9\nSome day you will find me\n                  A9/G\nCaught beneath the landslide\n       A9/F#                         A9/E\nIn a champagne supernova in the sky\n                   A9\nSome day you will find me\n                  A9/G\nCaught beneath a landslide\n       A9/F#                         A9/E\nIn a champagne supernova, a champagne supernova in the sky\n\n( A9  A9/G  A9/F#  A9/E )\n\n A9\nWake up the dawn and ask her why\nA9/G\nA dreamer dreams she never dies\n A9/F#                              A9/E\nWipe that tear away now from your eye\n  A9\nSlowly walking down the hall\n A9/G\nFaster than a cannonball\n  A4/F#                               E\nWhere were you while we were getting high?\n                   A\nSome day you will find me\n                  G\nCaught beneath the landslide\n        D                         E\nIn a champagne supernova in the sky\n                   A\nSome day you will find me\n                  G\nCaught beneath the landslide\n        D                     E\nIn a champagne supernova, a champagne supernova\n     G7M                                                      A\n'Cause people believe, that they're gonna get away for the summer\n     G\nBut you and I, we live and die\n     D/F#                                         E\nThe world's still spinning round, We don't know why, why, why\n\n( A9  A9/G  A9/F#  A9/E )\n\n A9\nHow many special people change?\n A9/G\nHow many lives are living strange?\n  A9/F#                                    A9/E\nWhere were you while we were getting high?\n  A9\nSlowly walking down the hall\n A9/G\nFaster than a cannonball\n  A9/F#                                     E\nWhere were you while we were getting high?\n\n                   A\nSome day you will find me\n                    G\nCaught beneath the landslide\n       D                         E\nIn a champagne supernova in the sky\n                   A\nSome day you will find me\n                    G\nCaught beneath the landslide\n        D                     E\nIn a champagne supernova, a champagne supernova\nG7M                                                        A\n'Cause people believe that they're gonna get away from the summer\n            G\nBut you and I, we live and die\n     D/F#                                        E\nThe world's still spinning round, we don't know why, why, why\n\n A9\nHow many special people change?\n A9/G\nHow many lives are living strange?\n  A9/F#                                     A9/E\nWhere were you while we were getting high?\n                 A9\nWe were getting high?\n                 A9/G\nWe were getting high?\n                 A9/F#\nWe were getting high?\n                 A9/E\nWe were getting high?\n                 A9\nWe were getting high?\n                 A9/G\nWe were getting high?\n                 A9/F#\nWe were getting high?\n                 A4/E\nWe were getting high?\n                 A9\nWe were getting high\n\n[Final] A9/G  A9/F#  F  G  A",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":312,
@@ -3728,9 +4026,10 @@ const MUSICA =
       "tipo":"Calma",
       "conhecimento":"Cifra",
       "interprete":"Oasis",
-      "conteudo":"",
+      "conteudo":"[Primeira Parte]\n\n G              D\nMaybe, I don't really wanna know\n          Am7\nHow your garden grows\n       C              D\n'Cause I just wanna fly\n\n G              D\nLately, did you ever feel the pain\n        Am7\nIn the morning rain\n       C                D\nAs it soaks you to the bone\n\n[Refrão]\n\nEm                      D\n   Maybe I just wanna fly\n                          Am7\nWanna live I don't wanna die\n                     C\nMaybe I just wanna breathe\n      D               Em\nMaybe I just don't believe\n                          D\nMaybe you're the same as me\n                             Am7\nWe see things they'll never see\n                            F7M\nYou and I are gonna live forever\n   F7M\n\n[Primeira Parte]\n\n        G              D\nI said maybe, I don't really wanna know\n          Am7\nHow your garden grows\n       C              D\n'Cause I just wanna fly\n\n G              D\nLately, did you ever feel the pain\n        Am7\nIn the morning rain\n       C                D\nAs it soaks you to the bone\n\n[Refrão]\n\nEm                     D\n   Maybe I will never be\n                               Am7\nAll the things that I want to be\n                             C\nBut now is not the time to cry\n           D                 Em\nNow's the time to find out why\n                            D\nI think you're the same as me\n                             Am7\nWe see things they'll never see\n                            F7M\nYou and I are gonna live forever\n\n       G  D  Am7  C  D\n       G  D  Am7  F7M\n\n[Segunda Parte - Tab]\n\n G              D\nMaybe, I don't really wanna know\n          Am7\nHow your garden grows\n       C              D\n'Cause I just wanna fly\n\n G              D\nLately, did you ever feel the pain\n        Am7\nIn the morning rain\n       C                D\nAs it soaks you to the bone\n\n[Refrão]\n\nEm                      D\n   Maybe I just wanna fly\n                          Am7\nWanna live I don't wanna die\n                     C\nMaybe I just wanna breathe\n      D               Em\nMaybe I just don't believe\n                          D\nMaybe you're the same as me\n                             Am7\nWe see things they'll never see\n                            F7M\nYou and I are gonna live forever\n  F7M      Am7\n\nAm7               F7M\n    Gonna live forever\nAm7               F7M\n    Gonna live forever\nAm7               F7M\n    Gonna live forever\nAm7                     F7M\n    We're gonna live forever\nAm7                     F7M\n    We're gonna live forever\nAm7                     F7M\n    We're gonna live forever\nAm7                     F7M\n    We're gonna live forever\n\n             Am  F7M  Am  F7M\n             Am  F7M  Am  F7M\n             Am  F7M  Am  F7M  Am",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":313,
@@ -3740,9 +4039,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Oasis",
-      "conteudo":"",
+      "conteudo":"[Intro] C  F7M/C  C  F7M/C\n\n[Primeira Parte]\n\n  C             C9/B         Am\nSlip inside the eye of your mind\n            E             F7M/C  G\nDon't you know you might find\n                    C  Am  G\nA better place to play\n\n C             C9/B        Am\nYou said that you'd never been\n              E                 F7M/C\nBut all the things that you've seen\nG                    C  Am  G\n  Will slowly fade away\n\n[Pré-Refrão]\n\nF                   Fm          C\n  So I start a revolution from my bed\n            F\n'Cause you said the brains\n   Fm             C\nI had went to my head\n  F                Fm               C\nStep outside, the summertime's in bloom\n  G\nStand up beside the fireplace\n E/G#\nTake that look from off your face\n Am             G          F7M/C   G\nYou ain't ever gonna burn my heart out\n\n[Refrão]\n\n     C  C9/B      Am\nAnd so Sally can wait\n      E             F7M/C\nShe knows it's too late\n          G          C  Am  G\nAs we're walking on by\n     C     C9/B   Am  E\nHer soul slides away\n                F7M/C         G\nBut don't look back in anger!\n             C\nI heard you say\n\n( C9/B  Am  E  F7M/C  G  C  Am  G )\n\n[Segunda Parte]\n\n C               C9/B           Am\nTake me to the place where you go\n       E       F7M/C  G\nWhere nobody knows\n                  C  Am  G\nIf it's night or day\n\n  C                     C9/B\nPlease, don't put your life\n        Am\nIn the hands\n      E           F7M/C  G\nOf a rock'n'roll band\n                      C  Am  G\nWho'll throw it all away\n\n[Pré-Refrão]\n\nF                        Fm\n  I'm gonna start a revolution\n      C\nFrom my bed\n            F\n'Cause you said the brains\n   Fm          C\nI had went to my head\n  F               Fm               C\nStep outside the summertime's in bloom\n  G\nStand up beside the fireplace\n E/G#\nTake that look from off your face\n        Am             G\n'Cause you ain't ever gonna\n      F7M/C   G\nBurn my heart out\n\n[Refrão]\n\n     C  C9/B      Am\nAnd so Sally can wait\n      E             F7M/C\nShe knows it's too late\n          G          C  Am  G\nAs we're walking on by\n     C     C9/B   Am  E\nHer soul slides away\n                F7M/C         G\nBut don't look back in anger!\n             C  Am  G\nI heard you say\n\n       G  E/G#  Am  G  F7M/C  G (Pausa)\n\n[Refrão Final]\n\n     C  C9/B      Am\nAnd so Sally can wait\n      E             F7M/C\nShe knows it's too late\n          G          C  Am  G\nAs we're walking on by\n     C     C9/B   Am  E\nHer soul slides away\n                F7M/C         G\nBut don't look back in anger!\n             C  Am  G\nI heard you say\n\n     C  C9/B      Am\nAnd so Sally can wait\n      E             F7M/C\nShe knows it's too late\n          G          C  Am  G\nAs we're walking on by\n     C     C9/B   Am\nHer soul slides away\n                F\nBut don't look back in anger!\n            Fm\nDon't look back in anger!\n             C  G  Am  E  F\nI heard you say\nFm                 C\n   At least not today",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":314,
@@ -3752,9 +4052,10 @@ const MUSICA =
       "tipo":"Melancolica",
       "conhecimento":"Cifra",
       "interprete":"Oasis",
-      "conteudo":"",
+      "conteudo":"[Intro] Am  C\n        Am  A2  Am  C\n        Am  C/D  C9  C9/B\n        Am  A2  Am  Am7\n\n[Primeira Parte]\n\n       Am          F\nSing a sad song in lonely place\n     D2                    E   G\nAnd try to put a word in for me\n          Am            F\nIt's been so long since found a space\n      D2                  E      G\nYou'd better put in two or three\n      Am             F\nWe as people are just walking around\n    D2                           E       G\nOur heads are firmly fixed in the ground\n        Am                 F\nWhat we don't see, well it can't be real\n     D2                     E      G\nWhat we don't touch we cannot feel\n\n[Refrão]\n\nC                    C/B\n  Where we're livin' in this town\n    Am                        F\nThe sun is coming up and it's going down\n         C            G                      D D2\nBut it's all just the same at the end of the day\n        C            C/B\nAnd we cheat and we lie\nAm                             F\nNobody says it's wrong so we don't ask why\n          C            G                      D   D2\n'Cos it's all just the same at the end of the day\n                   F    C\nAre we throwing it all away\n                   F    C\nWe're throwing it all away\n                   F    C                   E4   E\nWe're throwing it all away at the end of the day\n\n( Am  C )\n( Am  A2  Am  C )\n( Am  C/D  C9  C9/B )\n( Am  A2  Am  Am7 )\n\n[Segunda Parte]\n\n        Am               F\nIf you need it something I can give\n  D2                  E   G\nI know I'd help you if I can\n          Am              F\nIf you're honest and you say what you did\n    D2                      E     G\nYou know that I would give you my hand\n      Am           F\nOr a sad song in a lonely place\n    D2                     E    G\nI'll try and put a word in for you\n           Am                F\nYou need a shoulder? Well if that's the case\n     D2                       E    G\nYou know there's nothing I wouldn't do\n\n[Refrão]\n\nC                    C/B\n  Where we're livin' in this town\n    Am                        F\nThe sun is coming up and it's going down\n         C            G                      D D2\nBut it's all just the same at the end of the day\n        C            C/B\nAnd we cheat and we lie\nAm                             F\nNobody says it's wrong so we don't ask why\n          C            G                      D   D2\n'Cos it's all just the same at the end of the day\n\n               F        C\nDon't throw it all    away\n               F        C\nDon't throw it all    away\n               F        C\nDon't throw it all    away\n               F        C\nDon't throw it all    away\n\n               F        C\nDon't throw it all    away\n               F        C\nDon't throw it all    away\n               F        C\nDon't throw it all    away\n               F        C                        E4  E\nDon't throw it all    away...  at the end of the day\n\n[Final] Am  C\n        Am  A2  Am  C\n        Am  C/D  C9  C9/B\n        Am  A2  Am  Am7",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":315,
@@ -3764,9 +4065,10 @@ const MUSICA =
       "tipo":"Calma",
       "conhecimento":"Cifra",
       "interprete":"Oasis",
-      "conteudo":"",
+      "conteudo":"[Intro] Am7  G  F7M/C\n        Am7  G  F7M/C\n        Am7  G  F/C\n        Am7  G  F/C\n\n         Am7             G        F7M/C\n\n   Am7              G       F7M/C\n\n[Primeira Parte]\n  Am7           G                  F/C\nSlide away and give it all you've got\n Am7      G                F/C\nMy today fell in from the top\n    Am7\nI dream of you\n    G                   F/C\nAnd all the things you say\nAm7                            G  F/C\n    I wonder where you are now\n\n Am7          G                  F/C\nHold me down, all the world's asleep\n   Am7\nI need you now you've\n  G                F/C (Riff 1)\nKnocked me off my feet\n    Am7\nI dream of you\n    G              F/C (Riff 1)\nWe talk of growing old\nAm7                            G  F/C\n    But you said please don't!\n\n[Pré-Refrão]\n\n  G        F/C     G            F/C\nSlide in, baby, together we'll fly\nG            F/C\nI've tried praying\n       G                                G7\nBut I don't know what you're saying to me\n\n[Refrão]\n                 C\nNow that you're mine\n              G\nWe'll find a way\n                F7M\nOf chasing the sun\n\n               Am7\nLet me be the one\n                 G\nWho shines with you\n        D7\nIn the morning\n                           F7M\nWe you don't know what to do\n\n          C\nTwo of a kind\n              G\nWe'll find a way\n                  F7M\nTo do what we've done\n               Am7\nLet me be the one\n                 G\nWho shines with you\n                   F (Riff 2)\nAnd we can slide away\nD7/F#         F  (Riff 2)\n      Slide Away\nD7/F#         F  (Riff 2)\n      Slide Away\nD7/F#      G  E7\n      Away\n\n[Primeira Parte]\n\n  Am7           G                  F/C\nSlide away and give it all you've got\n Am7      G                F/C (Riff 1)\nMy today fell in from the top\n    Am7\nI dream of you\n    G                   F/C\nAnd all the things you say\nAm7                            G  F/C (Riff 1)\n    I wonder where you are now\n\n[Pré-Refrão]\n\n  G        F/C     G            F/C\nSlide in, baby, together we'll fly\nG            F/C\nI've tried praying\n       G                                G7\nBut I don't know what you're saying to me\n\n[Refrão]\n\n                 C\nNow that you're mine\n              G\nWe'll find a way\n                F7M\nOf chasing the sun\n\n               Am7\nLet me be the one\n                 G\nWho shines with you\n        D7\nIn the morning\n                           F7M\nWe you don't know what to do\n\n          C\nTwo of a kind\n              G\nWe'll find a way\n                  F7M\nTo do what we've done\n               Am7\nLet me be the one\n                 G\nWho shines with you\n                   F (Riff 2)\nAnd we can slide away\nD7/F#         F  (Riff 2)\n      Slide Away\nD7/F#         F  (Riff 2)\n      Slide Away\nD7/F#         F  (Riff 2)\n      Slide Away\nD7/F#         F  (Riff 2)\n      Slide Away\nD7/F#         F  (Riff 2)\n      Slide Away\nD7/F#         F  (Riff 2)\n      Slide Away\nD7/F#         F  (Riff 2) D7/F#\n      Slide Away\n\n[Final]\n\n        F  D7/F#\nSlide Away\n        F  D7/F#\nSlide Away\n        F  D7/F#\nSlide Away\n        F  D7/F#\nSlide Away\n        F  D7/F#\nSlide Away\n        F  D7/F#\nSlide Away\n        F           D7/F#\nSlide Away, Slide Away\n        F           D7/F#\nSlide Away, Slide Away\n\n( F  D7/F#  F  D7/F# )\n( F  D7/F#  F  D7/F# )",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":316,
@@ -3776,9 +4078,10 @@ const MUSICA =
       "tipo":"Melancolica",
       "conhecimento":"Cifra",
       "interprete":"Oasis",
-      "conteudo":"",
+      "conteudo":"                  Am7   G               F7M          D2\n\nAm7                           G\nA cold and frosty morning there's not a lot to say\n            F7M                   D2\nAbout the things caught in my mind\nAm7                         G\nAnd as the day was dawning my plane flew away\n               F7M                  D2\nWith all the things caught in my mind\n\nDm                                   F\nAnd I wanna be there when you're coming down\nDm                                   F       G\nAnd I wanna be there when you hit the ground\n\n            C                   G/B\nSo don't go away, say what you say\n                      Am7                G\nBut say that you'll stay, forever and a day\n                   F                       G\nIn the time of my life, 'cause I need more time\n                 Am             G         F\nYes I need more time just to make things right\n\n Am7                       G\nDamn my situation and the games I have to play\n               F7M                  D2\nWith all the things caught in my mind\n Am7                 G\nDamn my education I can't find the words to say\n            F7M                  D2\nAbout the things caught in my mind\nDm                                   F\nAnd I don't wanna be there when you're coming down\nDm                                   F\nAnd I don't wanna be there when you hit the ground\n\n G            C                 G/B\nSo don't go away, say what you say\n    ´                 Am7                G\nBut say that you'll stay, forever and a day\n                   F                      G\nIn the time of my life cause I need more time\n                 Am             G         F\nYes I need more time just to make things right\n\n Fm\nMe and you what's going on\n\nF                               Fm\nAll we seem to know is how to show the feelings that are wrong\n\n             C                 G/B\nSo don't go away, say what you say\n    ´                 Am7                G\nBut say that you'll stay, forever and a day\n                   F                      G\nIn the time of my life cause I need more time\n                 Am             G         F\nYes I need more time just to make things right\n\n              C                 G/B\nSo don't go away, say what you say\n    ´                 Am7                G\nBut say that you'll stay, forever and a day\n                   F                      G\nIn the time of my life cause I need more time\n                 Am             G         F\nYes I need more time just to make things right\n                 Am             G         F\nYes I need more time just to make things right\n                Am             G          F   Fm\nYes I need more time just to make things right\n               C\nSo, don't go away\n\n[Final] C  C/G  Am\n        C  C/G  Am",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":317,
@@ -3788,9 +4091,10 @@ const MUSICA =
       "tipo":"Melancolica",
       "conhecimento":"Cifra",
       "interprete":"Legião Urbana",
-      "conteudo":"",
+      "conteudo":"[(intro ]2x)  C  G/B  Am7  D  (2x)  G\n\n(parte 1)\n\n(parte 2)\n\n(repete parte 1)\n\n(parte 3)\n\n(violão solo)\n\n(parte 1)\n\n(parte 2)\n\n(parte 3)\n\n(parte 4)\n\n(primeira parte)\n C                     G/B\nSempre precisei de um pouco de atenção\nC\nAcho que não sei quem sou\n    G/B\nSó sei do que não gosto\nC                       G/B\n  E nesses dias tão estranhos\n       Bb6(11+)\nFica poeira se escondendo pelos cantos\nC                 G/B\n  Este é o nosso mundo\n             C                 G/B\nE o que é demais nunca é o bastante\n              C                      G/B\nE a primeira vez é sempre a última chance\n         Bb6(11+)\nNinguém vê onde chegamos\n                     C\nOs assassinos estão livres, nós não estamos\n\n(primeira parte)\n\n(parte 1)\n\n(3x)\n\n(parte 2)\n\n   Bb6(11+)\n\n(parte 3)\n\n(violão solo)\n\n(parte 1)\n\n(parte 2)\n\n(parte 3)\n\n(segunda parte)\nG\n  Vamos sair! Mas não temos mais dinheiro\n\nOs meus amigos todos estão procurando emprego\n    F7M(11+)\nVoltamos a viver como há dez anos atrás\n     C/G\nE a cada hora que passa\n\nEnvelhecemos dez semanas\nG\n  Vamos lá, tudo bem! Eu só quero me divertir\n\nEsquecer, dessa noite ter um lugar legal pra ir\nF7M(11+)\n        Já entregamos o alvo e a artilharia\n      C/G\nComparamos nossas vidas e esperamos que um dia\n        G\nNossas vidas possam se encontrar\n\n(segunda parte)\nC               G/B              C\n  Quando me vi tendo de viver comigo apenas\n         G/B\nE com o mundo\nC                       G/B\n  Você me veio como um sonho bom\n     Bb6(11+)\nE me assustei\n            C\nNão sou perfeito eu não esqueço\nC                    G/B\n  A riqueza que nós temos\n     C            G/B\nNinguém consegue perceber\nC                    G/B   Bb6(11+)\n  E de pensar nisso tudo,  eu, homem feito\n C\nTive medo e não consegui dormir\n\n(segunda parte - violão solo)\n\n(parte 1)\n\n(parte 2)\n\n(parte 3)\n\n(parte 4)\n\n(parte 5)\n\n(segunda parte)\nG\n  Vamos sair! Mas não temos mais dinheiro\n\nOs meus amigos todos estão procurando emprego\n    F7M(11+)\nVoltamos a viver como há dez anos atrás\n     C/G\nE a cada hora que passa\n\nEnvelhecemos dez semanas\nG\n  Vamos lá, tudo bem! Eu só quero me divertir\n\nEsquecer, dessa noite ter um lugar legal pra ir\nF7M(11+)\n        Já entregamos o alvo e a artilharia\n      C/G\nComparamos nossas vidas e mesmo assim\n     G\nNão tenho pena de ninguém\n\n( G  Em  D ) (4x) G\n\n(final - violão solo)\n\n(parte 1)\n\n(parte 2)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":318,
@@ -3800,9 +4104,10 @@ const MUSICA =
       "tipo":"Romantica",
       "conhecimento":"Memória",
       "interprete":"Legião Urbana",
-      "conteudo":"",
+      "conteudo":"Intro: E A D E (2x)\n\nE            A9               D9\nQuem um dia irá dizer que existe razão\n             E\nnas coisas feitas pelo coração\n        A9                 D9     E\nE quem irá dizer que não existe razão\n    B                            E\nEduardo abriu os olhos mas não quis se levantar\n        A9                     E\nFicou deitado e viu que horas eram\n          B                  E                       A\nEnquanto Mônica tomava um conhaque noutro canto da cidade\n            B       (B4 B B9 B5)\ncomo eles disseram\n\nB         E                 A\nEduardo e Mônica um dia se encontraram sem querer\n        D                           E\nE conversaram muito mesmo para tentar se conhecer\n  E                              A\nFoi um carinha do cursinho do Eduardo que disse\n            D9                   E\n- Tem uma festa legal, a gente quer se divertir\n                    A\nFesta estranha com gente esquisita\n         D9               E\n- Eu não tô legal, não aguento mais birita\n     B                 E\nE a Mônica riu e quis saber um pouco mais\n          A                           E\nSobre o boyzinho que tentava impressionar\n       B                    E\nE o Eduardo meio tonto só pensava em ir para casa\n           A                  B    (B4 B B9 B5)\n- É quase duas, eu vou me ferrar\n\nB         E                A                 D\nEduardo e Mônica trocaram telefone, depois telefonaram\n                      E\nE decidiram se encontrar\n   E                   A\nO Eduardo sugeriu uma lanchonete\n               D                     E\nMas a Mônica queria ver o filme do Godard\n         B                            E\nSe encontraram, então, no parque da cidade\n             A                     E\nA Mônica de moto e o Eduardo de camelo\n     B                     E\nO Eduardo achou estranho e melhor não comentar\n        A                      B     (B4 B B9 B5)\nMas a menina tinha tinta no cabelo\n\n B        E                   A\nEduardo e Mônica eram nada parecidos\n            D                    E\nEla era de leão e ele tinha dezesseis\n E                     A\nEla fazia medicina e falava alemão\n        D                      E\nE ele ainda nas aulinhas de inglês\n E                             A\nEla gostava do Bandeira e do Bauhaus\n                        D                        E\nDe Van Gogh e dos Mutantes, de Caetano e de Rimbaud\n   E                     A               D\nE o Eduardo gostava de novela e jogava futebol de botão\n         E\ncom seu avô\n E                         A\nEla falava coisas sobre o planalto central, também\n  D           E\nmagia e meditação\n E                             A\nE o Eduardo ainda estava no esquema\n             D             E\nescola-cinema-clube-televisão\n    B                E                      A                       E\nE mesmo com tudo diferente veio mesmo de repente uma vontade de se ver\n       B                       E                   A                 B    (B4 B B9 B5)\nE os dois se encontravam todo dia e a vontade crescia como tinha que ser\n\nB          E                 A\nEduardo e Mônica fizeram natação,\n              D                      E\nfotografia, teatro e artesanato e foram viajar\n  E                      A                            D                 E\nA Mônica explicava pro Eduardo coisas sobre o céu, a terra, a água e o ar\n                                A                D              E\nEle aprendeu a beber, deixou o cabelo crescer e decidiu trabalhar\nE                    A                 D              E\nE ela se formou no mesmo mês que ele passou no vestibular\nE                       A                        D                    E\nE os dois comemoraram juntos e também brigaram juntos muitas vezes depois\n   E                       A\nE todo mundo diz que ele completa ela\n           D                       E\nE vice-versa, que nem feijão com arroz\n        B                   E\nConstruíram uma casa uns 2 anos atrás\n           A                       E\nMais ou menos quando os gêmeos vieram\n     B                 E                   A                    B     (B4 B B9 B5)\nBatalharam grana, seguraram legal a barra mais pesada que tiveram\n\nB         E                      A\nEduardo e Mônica voltaram para Brasília\n              D                   E\nE a nossa amizade dá saudade no verão\n                E              A\nSó que nessas férias não vão viajar\n          D                         E            (2x) (E E9 E A9 A9/13 A9)\nPorque o filhinho do Eduardo tá de recuperação\nE              A              D                       E\nE quem um dia irá dizer que existe razão nas coisas feitas pelo coração\n        A                  D      E    (D  E) (10x)  B A G#m F#m E\nE quem irá dizer que não existe razão",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":319,
@@ -3812,9 +4117,10 @@ const MUSICA =
       "tipo":"Melancolica",
       "conhecimento":"Cifra",
       "interprete":"Legião Urbana",
-      "conteudo":"",
+      "conteudo":"Intr. (Dm C Am)\n\n                                      Dm     C\nUma menina me ensinou\n                                   Am\nQuase tudo que eu sei\n                                  Dm\nEra quase escravidão\n    C                                              Am\nMas ela me tratava como um rei\n                                  Dm      C\nEla fazia muitos planos\n                                  Am\nEu só queria estar ali\n                                Dm\nSempre ao lado dela\n                C             Am\nEu não tinha onde ir\n                                       Dm    C\nMas, egoísta que eu sou,\n                                  Am\nMe esqueci de ajudar\n                                        Dm   C\nA ela como ela me ajudou\n                                  Am\nE não quis me separar\n                                         Dm\nEla também estava perdida\n              C                                             Am\nE por isso se agarrava a mim também\n                                     Dm\nE eu me agarrava a ela\n                                C               Am\nPorque eu não tinha mais ninguém\n\n\n[Refrão]                             Dm                  C                  Am\nE eu dizia: Ainda é cedo, cedo, cedo, cedo, cedo\n                                     Dm                  C                  Am\nE eu dizia: Ainda é cedo, cedo, cedo, cedo, cedo\n                                     Dm                  C                  Am\nE eu dizia: Ainda é cedo, cedo, cedo, cedo, cedo\n                                         Dm          C   Am\nAh, eu dizia: Ainda é cedo...\n\n(Dm C Am)\n\n                               Dm      C\nSei que ela terminou\n                                   Am\nO que eu não comecei\n                                  Dm   C\nE o que ela descobriu\n                                          Am\nEu aprendi também, eu sei\n                                                Dm\nEla me falou: - Você tem medo\n              C                                            Am\nAí eu disse: - Quem tem medo é você\n                                       Dm\nFalamos o que não devia\n                      C            Am\nNunca ser dito por ninguém\n                                          Dm\nEla me disse: - Eu não sei\nC                                           Am\nMais o que eu  sinto por você\n                               Dm            C                      Am\nVamos dar um tempo, um dia a gente se vê\n                                      Dm                 C                  Am\nE eu dizia: Ainda é cedo, cedo, cedo, cedo, cedo\n\n\n[Refrão]                              Dm                 C                  Am\nE eu dizia: Ainda é cedo, cedo, cedo, cedo, cedo\n                                     Dm                  C                  Am\nE eu dizia: Ainda é cedo, cedo, cedo, cedo, cedo\n                                     Dm                  C                  Am\nE eu dizia: Ainda é cedo, cedo, cedo, cedo, cedo\n                                         Dm       C Am\nAh, eu dizia: Ainda é cedo...\n\n(Dm C Am)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":320,
@@ -3824,9 +4130,10 @@ const MUSICA =
       "tipo":"Melancolica",
       "conhecimento":"Cifra",
       "interprete":"Legião Urbana",
-      "conteudo":"",
+      "conteudo":"[Intro] ​G  D  D11\n        ​G  D  D11\n        ​G  D  D11\n\n[Primeira Parte]\n\n  ​G\n    ​↓       ↓                                \n\n  ​D            D11\n    ​↓            ↓       ↓                   \n\n[Intro] Am7  D11  Bm  Em\n        ​Am  D7  Bm  Em7\n\n[Segunda Parte]\n  ​Am7\n      ​↓        ↓        ↓        ↓           \n\n  ​D11\n      ​↓        ↓        ↓        ↓           \n\n  ​Bm\n      ​↓        ↓        ↓        ↓           \n\n  ​Em\n      ​↓        ↓        ↓        ↓           \n  ​Am\n      ​↓        ↓        ↓        ↓           \n\n  ​D7\n      ​↓        ↓        ↓        ↓           \n\n  ​Bm\n      ​↓         ↓         ↓         ↓        \n\n  ​Em7\n      ​↓         ↓         ↓         ↓        \n\n[Primeira Parte]\n  ​Am7\n    ​↓                  ↓                     \n\n  ​D11\n    ​↓   ↑ ↓ ↑    ↓   ↑ ↓ ↑                   \n\n  ​Bm7\n    ​↓   ↑ ↓ ↑    ↓   ↑ ↓ ↑                   \n\n  ​Em\n    ​↓   ↑ ↓ ↑    ↓   ↑ ↓ ↑                   \n\nAm7\n    ​Quem me dera ao menos uma vez\n        ​D11\nTer de volta todo o ouro\nQue entreguei a quem\n       ​Bm7\nConseguiu me convencer\n\nQue era prova de amizade\n       ​Em\nSe alguém levasse embora\n\nAté o que eu não tinha\n\nAm7\n    ​Quem me dera ao menos uma vez\n      ​D11\nEsquecer que acreditei\n\nQue era por brincadeira\n     ​Bm7\nQue se cortava sempre um pano de chão\n    ​Em\nDe linho nobre e pura seda\n\nAm7\n    ​Quem me dera ao menos uma vez\n      ​D11\nExplicar o que ninguém\n\nConsegue entender\n            ​Bm7\nQue o que aconteceu ainda está por vir\n       ​Em\nE o futuro não é mais\n\nComo era antigamente\n\nAm7\n    ​Quem me dera ao menos uma vez\n    ​D11\nProvar que quem tem mais\n\nDo que precisa ter\n       ​Bm7\nQuase sempre se convence\n\nQue não tem o bastante\n​ Em\nFala demais por não ter nada a dizer\nAm7\n    ​Quem me dera ao menos uma vez\n            ​D11\nQue o mais simples fosse visto\n\nComo o mais importante\nBm7\n    ​Mas nos deram espelhos\n  ​ Em\nE vimos um mundo doente\n\nAm7\n    ​Quem me dera ao menos uma vez\n     ​ D11\nEntender como um só Deus\n\nAo mesmo tempo é três\n       ​ Bm7\nE esse mesmo Deus foi morto por vocês\n        ​Em\nSua maldade, então\n\nDeixaram Deus tão triste\n\n[Segunda Parte]\n\nC  G7M/B       Am7\n  ​Eu quis o perigo\n           ​D/F#          G\nE até sangrei sozinho entenda\n   ​D/F#                    Em\nAssim pude trazer você de volta pra mim\n        ​C\nQuando descobri que é sempre só você\n          ​D11       G        D/F#\nQue me entende do início ao fim\n\nEm\n   ​E é só você que tem\n   ​C\nA cura pro meu vício de insistir\n          ​D11\nNessa saudade que eu sinto\n                ​F11+      G\nDe tudo que eu ainda não vi\n( Am7  D11  Bm  Em )\n( Am  D7  Bm  Em7 )\n\n[Segunda Parte]\n\n  ​Am7\n      ​↓        ↓        ↓        ↓           \n\n  ​D11\n      ​↓        ↓        ↓        ↓           \n\n  ​Bm\n      ​↓        ↓        ↓        ↓           \n\n  ​Em\n      ​↓        ↓        ↓        ↓           \n  ​Am\n      ​↓        ↓        ↓        ↓           \n\n  ​D7\n      ​↓        ↓        ↓        ↓           \n\n  ​Bm\n      ​↓         ↓         ↓         ↓        \n\n  ​Em7\n      ​↓         ↓         ↓         ↓        \n\n[Terceira Parte]\n\nAm7\n    ​Quem me dera ao menos uma vez\n       ​D11\nAcreditar por um instante\nEm tudo que existe\n     ​Bm7\nE acreditar que o mundo é perfeito\n       ​Em\nE que todas as pessoas são felizes\n\nAm7\n    ​Quem me dera ao menos uma vez\n   ​D11\nFazer com que o mundo\n\nSaiba que seu nome\n   ​Bm7\nEstá em tudo e mesmo assim\n     ​Em\nNinguém lhe diz ao menos obrigado\n\nAm7\n    ​Quem me dera ao menos uma vez\nD11\n    ​Como a mais bela tribo\nBm7\n    ​Dos mais belos índios\n    ​ Em\nNão ser atacado por ser inocente\n\n[Segunda Parte]\n\nC  G7M/B       Am7\n  ​Eu quis o perigo\n           ​D/F#          G\nE até sangrei sozinho entenda\n   ​D/F#                    Em\nAssim pude trazer você de volta pra mim\n        ​C\nQuando descobri que é sempre só você\n          ​D11       G        D/F#\nQue me entende do início ao fim\n\nEm\n   ​E é só você que tem\n   ​C\nA cura pro meu vício de insistir\n          ​D11\nNessa saudade que eu sinto\n                ​F11+      G\nDe tudo que eu ainda não vi\n[Final]\n\nC\n  ​Nos deram espelhos\n                   ​F11+  G\nE vimos um mundo doente\n\nTentei chorar e não consegui\n\n    ​↑ ↓         ↑ ↓         ↑ ↓                      \n\n    ​↑ ↓         ↑ ↓         ↑                   ",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":321,
@@ -3836,9 +4143,10 @@ const MUSICA =
       "tipo":"Melancolica",
       "conhecimento":"Cifra",
       "interprete":"Legião Urbana",
-      "conteudo":"",
+      "conteudo":"[Intro] D  Am7  D  G4  G\n        D  Am7  D  G4  G\n\n[Primeira Parte]\nD                 Am7\n  Parece cocaína,     mas é só tristeza\nD               Am7\n  Talvez tua cidade\n           D\n Muitos temores nascem do cansaço\nAm7\n    E da solidão\nD              Am7\n  Descompasso,     desperdício\n\n    G                      Em\nHerdeiros são agora da virtude que perdemos\nD                    Am7\n  Há tempos tive um sonho\n        D              Am7\nNão me lembro, não me lembro\n\n[Ponte]\n\nF                      C\n  Tua tristeza é tão exata\nF                       C\n  E hoje o dia é tão bonito\nD                   Am7\n  Já estamos acostumados\nD                       G4   G\n  A não termos mais nem isso\n\n[Segunda Parte]\n\n    D              Am7\nOs sonhos vêm, os sonhos vão\n   D            Am7\nO resto é imperfeito\n    D                   Am7\nDisseste que se tua voz\n                 D\nTivesse força igual\n                  Am7\nÀ imensa dor que sentes\n\n[Pré-Refrão]\n\n      G                  Em\nTeu grito acordaria não só a tua casa\n       D               Am7\nMas a vizinhança inteira\nD              Am7\n  E há tempos nem os santos\nF                   C\n  Têm ao certo a medida da maldade\n      F                          C\nE há tempos são os jovens que adoecem\n      F                       C\nE há tempos o encanto está ausente\n                      F\nE há ferrugem nos sorrisos\n                          C\nE só o acaso estende os braços\n                          A\nA quem procura abrigo e proteção\n\n[Final]\n\n      D                 G\nMeu amor, disciplina é liberdade\nD              G\n  Compaixão é fortaleza\nD                G\n  Ter bondade é ter coragem\n       D\nLá em casa tem um poço\n      G             D\nMas a água é muito limpa",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":322,
@@ -3848,9 +4156,10 @@ const MUSICA =
       "tipo":"Melancolica",
       "conhecimento":"Cifra",
       "interprete":"Legião Urbana",
-      "conteudo":"",
+      "conteudo":" D           D5(7M/9)   G   G5/F# Em7    A5(9)   G         D  \n   Quando o sol        bater       na janela do teu  quarto\nD5(9) A5(9)\n\n          D   D5(7M/9) G G5/F# Em7 A5(9)       G          D  \nLembra e vê   êêê...     uuu          Que o caminho é um só\nD5(9) A5(9)\n\nG                                           A5(9)\n Porque esperar se podemos começar tudo de novo, agora mesmo?\n         G\nA humanidade é desumana, mas ainda temos chance\n                 A5(9)\nO sol nasce pra todos, só não sabe quem não quer\n D           D5(7M/9)   G   G5/F# Em7    A5(9)   G         D  \n   Quando o sol        bater       na janela do teu  quarto\nD5(9) A5(9)\n\n          D   D5(7M/9) G G5/F# Em7 A5(9)       G          D  \nLembra e vê   êêê...     uuu          Que o caminho é um só\nD5(9) A5(9)\n\nEm                     A5(9)            Em\nAté bem pouco tempo atrás poderíamos mudar o mundo\n         A5(9)\nQuem roubou nossa coragem?\n Bm     C9 G       D  A5(9)       Em            A5(9)\nTudo é dor e toda dor   vem do desejo de não sentirmos dor\n D           D5(7M/9)   G   G5/F# Em7    A5(9)   G         D  \n   Quando o sol        bater       na janela do teu  quarto\nD5(9) A5(9)\n\n          D   D5(7M/9) G G5/F# Em7 A5(9)       G          D  \nLembra e vê   êêê...     uuu          Que o caminho é um só\nD5(9) A5(9)\n\n(Repete a música)\n\nBase do solo final: G D A5(9) G D  D5(9) A\nSolo final:",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":323,
@@ -3860,9 +4169,10 @@ const MUSICA =
       "tipo":"Melancolica",
       "conhecimento":"Cifra",
       "interprete":"Legião Urbana",
-      "conteudo":"",
+      "conteudo":"[Intro ]2x: D D9 G A\n\n\n  D                  D9     G       A\nQuero me encontrar, mas não sei onde estou\n       D                   D9 G     F\nVem comigo procurar algum lu____gar mais calmo\n C  C9       D    C C9          D\nLonge dessa confusão   e dessa gente\n     Em        A\nQue não se respeita\n        G       D         G/B      C9     D\nTenho quase certeza que eu    não sou daqui\n[Refrão]\n          A                 A9\nAcho que gosto de São Paulo\n    C          D\nGosto de São João\n A                    A9    C         D\nGosto de São Francisco      e São Sebastião\n      Em                   G    A\nE eu gosto de meninos e meninas\n\n     D                  D9\nVai ver que é assim mesmo\n       G              A\nE vai ser assim     pra sempre\n       D                     D9 G         F\nVai ficando complicado e ao mesmo tempo dife___rente\n          C C9      D         C C9    D\nEstou cansado de bater e ninguém   abrir\n            Em     A     G      D\nVocê me deixou sentindo tanto frio\n G/B     C9      D\nNão sei mais o que dizer\n\n\nA             A9 C            D\n  Te fiz comida,      velei teu sono\nA             A9 C          D\n  Fui teu amigo,   te levei comigo\n         Em                        G   A\nE me diz:   pra mim o que é que ficou?\n\nD                 D9   G      A\n  Me deixa ver como    viver é bom\n         D                 D9  G        F\nNão é a vida como está, e sim as coisas como são\n           C  C9     D     C C9   D\nVocê não quis    tentar me a___judar\n      Em A                G   D\nEntão,     a culpa é de quem?\n               G/B  C9  D\nA culpa é de quem?\n\n    A           A9    C   D\nEu canto em português errado\n           A           A9    C            D\nAcho que o imperfeito não participa do passado\n             Em\nTroco as pessoas\n               G  A\nTroco os pronomes\n\n    D               D9     G      A\nPreciso de oxigênio,      preciso ter amigos\n    D                D9    G      F\nPreciso ter dinheiro,     preciso de carinho\nC  C9         D      C   C9            D\nAcho que te amava, agora acho que te odeio\n      Em           A\nSão tudo pequenas coisas\n   G    D       G/B  C9  D\nE tudo deve passar\n\n[Refrão]\n         A            A9\nAcho que gosto de São Paulo\n    C          D\nGosto de São João\n A                    A9    C         D\nGosto de São Francisco      e São Sebastião\n      Em                   G    A\nE eu gosto de meninos e meninas\n\n( D  D9 G    A ) (2x)",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":324,
@@ -3872,9 +4182,10 @@ const MUSICA =
       "tipo":"Protesto",
       "conhecimento":"Cifra",
       "interprete":"Legião Urbana",
-      "conteudo":"",
+      "conteudo":"[Intro] Em  C  D (12x)\n\n[Primeira Parte]\n\n       Em          C   D\nNas favelas, no senado\nEm                   C   D\n   Sujeira pra todo lado\n            Em               C  D\nNinguém respeita a constituição\n     Em                   C         D  Em  C  D\nMas todos acreditam no futuro da nação\n\n[Refrão]\n\n      Em        C  D\nQue país é esse\n      Em        C  D\nQue país é esse\n      Em        C  D\nQue país é esse\n\n( Em  C  D )\n( Em  C  D )\n( Em  C  D )\n( Em  C  D )\n\n[Segunda Parte]\n\n       Em            C          D\nNo Amazonas, no Araguaia iá iá iá\n       Em             C  D\nNa baixada fluminense\n       Em             C   D\nMato Grosso, Minas Gerais\n         Em               C  D\nE no nordeste tudo em paz\n         Em          C  D\nNa morte eu descanso\n       Em               C  D\nMas o sangue anda solto\n          Em        C  D\nManchando os papéis\n     Em          C  D\nDocumentos fiéis\n       Em             C  D\nAo descanso do patrão\n\n[Refrão]\n\n      Em        C  D\nQue país é esse\n      Em        C  D\nQue país é esse\n      Em        C  D\nQue país é esse\n      Em        C  D\nQue país é esse\n\n( Em  C  D )\n( Em  C  D )\n( Em  C  D )\n( Em  C  D )\n\n[Ponte]\n          Em          C  D\nTerceiro mundo se for\n       Em         C  D\nPiada no exterior\n          Em                C  D\nMas o Brasil vai ficar rico\n           Em           C  D\nVamos faturar um milhão\n           Em             C     D\nQuando vendermos todas as almas\n           Em                C  D\nDos nossos índios num leilão\n\n[Refrão]\n\n      Em        C  D\nQue país é esse\n      Em        C  D\nQue país é esse\n      Em        C  D\nQue país é esse\n      Em        C  D  Em\nQue país é esse",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":325,
@@ -3884,9 +4195,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Titãs",
-      "conteudo":"",
+      "conteudo":"[Intro] G\n\n[Primeira Parte]\n\n   D          C     D    C\nVocê apareceu   do nada\n     G    D     C      G\nE você mexeu demais comigo\n      G    D      C        G\nNão quero ser só mais um amigo\n   D              C    D    C\nVocê nunca me viu   sozinho\n     G     D       C      G\nE você nunca me ouviu chorar\n     G       D   C      G    C D\nNão dá pra imaginar o quanto\n\n[Refrão]\n\n   G       B7      C\nÉ cedo ou tarde demais\n       G    D           C     G\nPra dizer adeus, pra dizer jamais\n   G       B7      C\nÉ cedo ou tarde demais\n       G    D           C     G\nPra dizer adeus, pra dizer jamais\n\n[Primeira Parte - Variação Letra]\n    D            C       D   C\nÀs vezes fico assim pensando\n   G     D        C    G\nEssa distância é tão ruim\n      G    D      C       G\nPor que você não vem pra mim\n    D             C     D    C\nEu já fiquei tão mal sozinho\n    G     D        C      G\nEu já tentei, eu quis chamar\n     G       D   C    G    C D\nNão dá pra imaginar quanto\n\n[Refrão]\n\n   G       B7      C\nÉ cedo ou tarde demais\n       G    D           C     G\nPra dizer adeus, pra dizer jamais\n   G       B7      C\nÉ cedo ou tarde demais\n       G    D           C     D\nPra dizer adeus, pra dizer jamais\n\n( C  D  C )\n( C  D  C )\n\n[Segunda Parte]\n\nD                      C\n  Eu já fiquei tão mal   sozinho\nD\n  Eu já tentei, eu quis\nC\n  Não dá pra imaginar o quanto\n[Refrão Final]\n\n   G       B7      C\nÉ cedo ou tarde demais\n       G    D           C     G\nPra dizer adeus, pra dizer jamais\n   G       B7      C\nÉ cedo ou tarde demais\n       G    D           C     G\nPra dizer adeus, pra dizer jamais\n   G       B7      G\nÉ cedo ou tarde demais",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":326,
@@ -3896,9 +4208,10 @@ const MUSICA =
       "tipo":"Ska",
       "conhecimento":"Cifra",
       "interprete":"Titãs",
-      "conteudo":"",
+      "conteudo":"[Intro] Bm  E9  Bm  E9\n        F#  E  F#  E\n\n[Primeira Parte]\nF#\n   Meu pai não tinha educação\nE\n  Ainda me lembro, era um grande coração\nF#\n   Ganhava a vida com muito suor\nE\n  E mesmo assim não podia ser pior\nF#\n   Pouco dinheiro pra poder pagar\nE\n  Todas as contas e despesas do lar\n\n[Pré-Refrão 1]\n\n     Bm\nMas Deus quis vê-lo no chão\n                  E\nCom as mãos levantadas pro céu\n\nImplorando perdão\n    Bm\nChorei, meu pai disse: \"Boa sorte\"\n       E\nCom a mão no meu ombro\n\nEm seu leito de morte\n\nE disse:\n\n[Refrão]\n\n  B                    B7M/A#\n\"Marvin, agora é só você\n                B7/A\nE não vai adiantar\n                 E/G#   G#/B#  C#m\nChorar vai me fazer sofrer\"\n\n( F#  E  F#  E )\n\n[Segunda Parte]\n\nF#\n   Três dias depois de morrer\nE\n  Meu pai, eu queria saber\nF#\n   Mas não botava nem um pé na escola\nE\n  Mamãe lembrava disso a toda hora\nF#\n   Todo dia antes do sol sair\nE\n  Eu trabalhava sem me distrair\n\n[Pré-Refrão 2]\n\n    Bm\nAs vezes acho que não vai dar pé\n     E\nEu queria fugir, mas onde eu estiver\n    Bm\nEu sei muito bem o que ele quis dizer\n     E\nMeu pai, eu me lembro, não me deixa esquecer\n\nEle disse:\n\n[Refrão 2]\n\n  B                      B7M/A#\n\"Marvin, a vida é pra valer\n                 B7/A\nEu fiz o meu melhor\n                    E/G#   G#/B#  C#m\nE o seu destino eu sei de cor\"\n\nB\n  E então um dia uma forte chuva veio\nB7M/A#\n       E acabou com o trabalho de um ano inteiro\nB7/A\n      E aos treze anos de idade eu sentia\n        E/G#\ntodo o peso do mundo em  minhas costas\n       G#/B#            C#m\nEu queria jogar mas perdi a aposta\n\n[Terceira Parte]\n\nF#\n   Trabalhava feito um burro nos campos\nE\n  Só via carne se roubasse um frango\nF#\n   Meu pai cuidava de toda a família\nE\n  Sem perceber segui a mesma trilha\nF#\n   Toda noite minha mãe orava\n  E\n\"Deus, era em nome da fome que eu roubava\"\n\n[Pré-Refrão 3]\n\n    Bm\nDez anos passaram, cresceram meus irmãos\n     E\nE os anjos levaram minha mãe pelas mãos\n    Bm\nChorei, meu pai disse: \"Boa sorte\"\n       E\nCom a mão no meu ombro\n\nEm seu leito de morte\n\n[Refrão]\n\n  B                      B7M/A#\n\"Marvin, a vida é pra valer\n                 B7/A\nEu fiz o meu melhor\n                    E/G#   G#/C  C#m\nE o seu destino eu sei de cor\"",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":327,
@@ -3908,9 +4221,10 @@ const MUSICA =
       "tipo":"Romantica",
       "conhecimento":"Memória",
       "interprete":"Titãs",
-      "conteudo":"",
+      "conteudo":"[Intro] A  C#m  Bm  E\n        A  C#m  Bm  E\n\n A        C#m\nVocê me chama\nBm              E\nEu quero ir pro cinema\n A       C#m\nVocê reclama\n Bm                E\nMeu coração não contenta\n A        C#m\nVocê me ama\n          Bm             E\nMas de repente a madrugada\n   A\nMudou\n        C#m Bm\nE certamente\n   E                A\nAquele trem já passou\n         C#m\nE se passou\n        Bm     E     A  C#m\nPassou daqui pra melhor\n Bm       E\nFoi\n\n[Refrão]\n\n A          E/G#\nSó quero saber\n                 F#m\nDo que pode dar certo\n D                  A\nNao tenho tempo a perder\n\n A          E/G#\nSó quero saber\n                 F#m\nDo que pode dar certo\n D                  A\nNao tenho tempo a perder\n A          E/G#\nSó quero saber\n                 F#m\nDo que pode dar certo\n D                  A\nNao tenho tempo a perder\n A          E/G#\nSó quero saber\n                 F#m\nDo que pode dar certo\n D                  A\nNao tenho tempo a perder\n\n[Segunda Parte]\n\n A        C#m\nAunque me llames\n Bm                E\nAunque vayamos al cine\n A        C#m\nAunque reclames\n Bm                E\nAunque ese amor no camine\n A        C#m                Bm\nAunque eran planes y hoy yo lo siento\n E\nSi casi nada quedó\n A        C#m        Bm\nFue solo un cuento\n  E\nFue nuestra historia de amor\n A        C#m      Bm   E       A    C#m\nY no te voy a decir si fue lo mejor\nBm    E\nPues\n\n[Refrão]\n\n A          E/G#\nSolo quiero saber\n                 F#m\nLo que puede dar cierto\n D                  A\nNo tengo tiempo a perder\n A          E/G#\nSolo quiero saber\n                 F#m\nLo que puede dar cierto\n D                  A\nNo tengo tiempo a perder\n\n A          E/G#\nSolo quiero saber\n                 F#m\nLo que puede dar cierto\n D                  A\nNo tengo tiempo a perder\n\n A          E/G#\nSolo quiero saber\n                 F#m\nLo que puede dar cierto\n D                  A\nNo tengo tiempo a perder\n\n[Refrão Final]\n\n A          E/G#\nSolo quiero saber\n                 F#m\nLo que puede dar cierto\n D                  A\nNo tengo tiempo a perder\n\n A          E/G#\nSolo quiero saber\n                 F#m\nLo que puede dar cierto\n D                  A\nNo tengo tiempo a perder\n\n A          E/G#\nSolo quiero saber\n                 F#m\nLo que puede dar cierto\n D                  A\nNo tengo tiempo a perder\n A          E/G#\nSolo quiero saber\n                 F#m\nLo que puede dar cierto\n D                  A\nNo tengo tiempo a perder",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":328,
@@ -3920,9 +4234,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Cifra",
       "interprete":"Titãs",
-      "conteudo":"",
+      "conteudo":"[Intro] Am\n\n[Primeira Parte]\n\n           Am\nNão posso mais viver assim ao seu ladinho\n          Dm\nPor isso colo o meu ouvido\n                  Am\nNo radinho de pilha\n\n           G\nPra te sintonizar\n   F          E    E/G#  E/A\nSozinha, numa ilha\n\n[Refrão]\n\n   E/B   Am\nSonífera Ilha!\n              Dm\nDescansa meus olhos\n               E\nSossega minha boca\n             Am\nMe enche de luz\n\nSonífera Ilha!\n              Dm\nDescansa meus olhos\n               E\nSossega minha boca\n             Am\nMe enche de luz\n\n[Primeira Parte]\n\n           Am        Am/F      Am/E  Am\nNão posso mais viver assim ao seu ladinho\n          Dm\nPor isso colo o meu ouvido\n                  Am  Am/F  Am/E\nNo radinho de pilha\n\n( Am  Am/F  Am/E )\n\n     Am/E  G\nPra te sintonizar\n   F          E    E/G#  E/A\nSozinha, numa ilha\n\n[Refrão Final]\n\n   E/B   Am\nSonífera Ilha!\n              Dm\nDescansa meus olhos\n               E\nSossega minha boca\n             A7\nMe enche de luz\n         Dm\nSonífera Ilha!\nG               C  F\n  Descansa meus olhos\n               E   E/G#  E/A\nSossega minha boca\n   E/B       Am\nMe enche de luz\n\nSonífera Ilha!\n              Dm\nDescansa meus    olhos\n               E\nSossega minha boca\n             A7\nMe enche de luz\n         Dm\nSonífera Ilha!\nG               C  F\n  Descansa meus olhos\n               E\nSossega minha boca",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":329,
@@ -3932,9 +4247,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Titãs",
-      "conteudo":"",
+      "conteudo":"[Intro] D  D7M  D7  G  Gm6\n        D  Bm  E  G  A7\n\n[Primeira Parte]\n\n        D\nQuem espera que a vida\n      D7M\nSeja feita de ilusão\n       D7\nPode até ficar maluco\n       G\nOu morrer na solidão\n      Gm6\nÉ preciso ter cuidado\n          D            Bm\nPra mais tarde não sofrer\nE          G       A7\nÉ preciso saber viver\n\n      D\nToda pedra no caminho\n      D7M\nVocê pode retirar\n       D7\nNuma flor que tem espinhos\n      G\nVocê pode se arranhar\n      Gm6\nSe o bem e o mal existem\n      D         Bm\nVocê pode escolher\nE          G       A7\nÉ preciso saber viver\n\n[Refrão]\n\nG          D       Bm\nÉ preciso saber viver\nG          D       Bm\nÉ preciso saber viver\nG          D       Bm\nÉ preciso saber viver\n E          G  A7\nSaber viver\n\n       D  Bm  E  G  A7\n       D  D7M  D7  G  Gm6\n       D  Bm  E  G  A7\n\n[Primeira Parte]\n        D\nQuem espera que a vida\n      D7M\nSeja feita de ilusão\n       D7\nPode até ficar maluco\n       G\nOu morrer na solidão\n      Gm6\nÉ preciso ter cuidado\n          D            Bm\nPra mais tarde não sofrer\nE          G       A7\nÉ preciso saber viver\n\n      D\nToda pedra no caminho\n      D7M\nVocê pode retirar\n       D7\nNuma flor que tem espinhos\n      G\nVocê pode se arranhar\n      Gm6\nSe o bem e o mal existem\n      D         Bm\nVocê pode escolher\nE          G       A7\nÉ preciso saber viver\n\n[Refrão]\n\nG          D       Bm\nÉ preciso saber viver\nG          D       Bm\nÉ preciso saber viver\nG          D       Bm\nÉ preciso saber viver\n E          G  A7\nSaber viver\n\nG          D       Bm\nÉ preciso saber viver\nG          D       Bm\nÉ preciso saber viver\nG          D       Bm\nÉ preciso saber viver\n E          G  A7\nSaber viver\n\nG          D       Bm\nÉ preciso saber viver\nG          D       Bm\nÉ preciso saber viver\nG          D       Bm\nÉ preciso saber viver\n E          G  A7  D\nSaber viver",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":330,
@@ -3944,9 +4260,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Cifra",
       "interprete":"Titãs",
-      "conteudo":"",
+      "conteudo":"[Intro] C  F  G  C  F  G\n        C  F  G  F  C  F  C\n        F  G  C  F  G  C  F  G\n\n  C\nDesde os primórdios\n  F          G\nAté hoje em dia\n   C\nO homem ainda faz\n         F        G\nO que o macaco fazia\n    C              F         G\nEu não trabalhava, eu não sabia\n       C                 F        G\nQue o homem criava e também destruía\n\n C\nHomem primata\n F        G       C\nCapitalismo Selvagem\nF  G\nÔô ô\n\n C\nHomem primata\n F        G       C\nCapitalismo Selvagem\nF  G\nÔô ô\n\nC\nEu aprendi\n   F         G\nA vida é um jogo\n C\nCada um por si\n   F           G\nE Deus contra todos\n C\nVocê vai morrer\n   F           G\nE não vai pro céu\n   C\nÉ bom aprender\n   F        G\nA vida é cruel\n\n C\nHomem primata\n F        G       C\nCapitalismo Selvagem\nF  G\nÔô ô\n\nF         G     F  G        C\nEu me perdi na selva de pedra\nF         C  F         C\nEu me perdi, eu me perdi\n\nF         G     F  G        C\nEu me perdi na selva de pedra\nF         C  F         C\nEu me perdi, eu me perdi\n\n F\n\"I'm a cave man\n A young man\n\nC\nI fight with my hands\nWith my hands\n\nF\nI am a jungle man\nA monkey man\n\n C\nConcrete jungle!\nConcrete jungle!",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":331,
@@ -3956,9 +4273,10 @@ const MUSICA =
       "tipo":"Nacional",
       "conhecimento":"Memória",
       "interprete":"Titãs",
-      "conteudo":"",
+      "conteudo":"[Intro]  Bb  Eb7M  Bb  Bb/F  F7\n\n        Bb                             Eb\nEu não caibo mais nas roupas que eu cabia\n       F                      Bb    Eb\nEu não encho mais a casa de alegria\n   Bb                            Eb\nOs anos se passaram enquanto eu dormia\n    F                       Bb   Bb7\nE quem eu queria bem me esquecia\n\n Eb                      Dm\nSerá que eu falei o que ninguém ouvia?\n Bb                        F\nSerá que eu escutei o que ninguém dizia?\n\n   Eb          Dm     Bb   Eb     Bb   Eb\nEu    não vou me adaptar  me adaptar\n\n    Bb                           Eb\nEu não tenho mais a cara que eu tinha\n      F                     Bb     Eb\nNo espelho essa cara não é minha\n            Bb                               Eb\nMas é que quando eu me toquei, achei tão estranho\n   F                          Bb     Bb7\nA minha barba estava desse tamanho\n\n Eb                      Dm\nSerá que eu falei o que ninguém ouvia?\n Bb                        F\nSerá que eu escutei o que ninguém dizia?\n\n   Eb          Dm      Bb    Eb     Bb   Eb             Bb    \nEu    não vou me  adaptar   me adaptar  não vou me adaptar   \nEb        Gm\nme adaptar a\n\n        Bb                             Eb\nEu não caibo mais nas roupas que eu cabia\n       F                      Bb    Eb\nEu não encho mais a casa de alegria\n   Bb                            Eb\nOs anos se passaram enquanto eu dormia\n    F                         Bb   Bb7\nE quem eu queria bem me esquecia\n\n Eb                      Dm\nSerá que eu falei o que ninguém ouvia?\n Bb                        F\nSerá que eu escutei o que ninguém dizia?\n\n   Eb          Dm      Bb    Eb     Bb   Eb             Bb    \nEu    não vou me  adaptar   me adaptar  não vou me adaptar   \nEb         Gm\nme adaptar\n     Eb\nNão vou\n\n        Bb                       Eb\nEu não tenho mais a cara que eu tinha\n   F                        Bb    Eb\nNo espelho essa cara já não é minha\n            Bb                        Eb\nMas é que quando eu me toquei, achei tão... estranho\n   F                          Bb     Bb7\nA minha barba estava desse tamanho\n\n Eb                      Dm\nSerá que eu falei o que ninguém ouvia?\n Bb                        F\nSerá que eu escutei o que ninguém dizia?\n\n   Eb          Dm      Bb             Eb     Bb           Eb     \nEu    não vou me  adaptar (não vou)  me adaptar(não vou) não vou \n        Bb\nme adaptar",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":332,
@@ -3968,9 +4286,10 @@ const MUSICA =
       "tipo":"Classico",
       "conhecimento":"Cifra",
       "interprete":"Demonios da Garoa",
-      "conteudo":"",
+      "conteudo":"[Intro] Em  A7  Em  A7  D7  G\n\nG                                   Bm\nLaia, laia-laia, laia, laia-laia, laia!\n   C                                D7\nLaia, laia-laia, laia, laia-laia, laia!\n\n  G\nVocê não olha mais pra mim\n  Em\nSerá que quem errou fui eu?\n  C\nA gente não se fala mais por quê?\n  D7\nSerá que foi motivo meu?\n G\nExiste alguma coisa, enfim\n    Em\nQue nós temos que entender\n    C\nQue você não nasceu pra mim\n  D7\nE nem eu nasci pra você\n\nEm          Bm\nIlusão só o que passou\nEm                Bm\nA lembrança foi o que ficou\n       C                       G\nMeus momentos com você, eu guardei no coração\n       A7                       D7\nMas eu tenho meus motivos pra dizer que não\nG                   Em                   C\nVocê me fez sofrer... você me fez chorar\n                               D7\nVocê brincou com o seu querer... pedindo pra ficar\nG                   Em                   C\nVocê me fez sofrer... você me fez chorar\n                               D7\nVocê brincou com o seu querer... pedindo pra ficar",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":333,
@@ -3980,9 +4299,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"BSGI",
-      "conteudo":"",
+      "conteudo":"       A            E\nDentro do meu ser alegria faz\n  D                   A\nSurgir a certeza de vencer\n       F#m        C#m\nNasce a decisão de poder criar\nD                E\nUm mundo bem melhor\n\n       A              E\nEm meu coração forte emoção\nD                  A\nNova esperança de viver\nF#m              C#m\nVou poder voar a qualquer lugar\n  D              E\nO sonho se realizou\n\nA       F#m       C#m\nEis é o século da paz\n      D            A\nCorrenteza do humanismo\n      D            E\nOnde brilha eternamente\n\nEis é o século da paz\nCorrenteza do humanismo\nOnde brilha eternamente\n\n         D      E    A\n... A feli...cida...de",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":334,
@@ -3992,9 +4312,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"BSGI",
-      "conteudo":"",
+      "conteudo":"Am  G    F    G\n\n        C\nConquistar a vitória infalível\n        Am\nTransmitir alegria e força,\n        F\nLevantar-se só,\nG                    C\nEis nossa grande missão!\n   Am\nRenovando a coragem e a decisão\n        F\nVou pela estrada dourada avançar\n        D7\nOnde o sol do humanismo\n                  G\nIlumina a Era da Paz\n    C\nCultivar o amor entre as pessoas,\n    Am\nFortalece a amizade e a união\n    F\nExpande a harmonia,\nD7                   E\nGerando uma onda que faz\n    F\na felicidade brotar\nG                   F\nE florescer em nossos corações.\nc                G/B         Am\nJovens, fonte de luz e esperança!\nEm                       F\nHomens, mulheres de fibra e paixão,\nD7                   G\nMonarcas da Era da Paz\nc                G/B         Am\nSejam invencíveis no palco da vida,\nEm                       F\nRompendo as barreiras e unindo as nações\nD7              G\nPor uma Era de Paz\nC\nCultivar o amor entre as pessoas,\nAm\nFortalece a amizade e a união\nF\nExpande a harmonia,\nD7                    E\nGerando uma onda que faz\n      F\na felicidade brotar\nG                 F\nE florescer em nossos corações.\nc                G/B         Am\nJovens, fonte de luz e esperança!\nEm                       F\nHomens, mulheres de fibra e paixão,\nD7                   G\nMonarcas da Era da Paz\nc                G/B         Am\nErgam bem alto o bastão da justiça,\nEm                       F\nCriando uma história de glória\nG                 F\nEis nosso grande ideal!\nC\nConquistar a vitória infalível,\nAm\nTransmitir alegria e força,\nF\nLevantar-se só,\nG\nEis nossa grande missão!\n\nAm G F G",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":335,
@@ -4004,9 +4325,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"BSGI",
-      "conteudo":"",
+      "conteudo":"C#m D# E F E\n\nC#m\nCompanheiros da grande missão\nA            E          A      E\nda lei verdadeira do nosso ideal\nBm             A          B     A\navancemos sentindo um mestre da vida em nós\n                B\nsob a sinfonia da paz\nC#m\nmajestoso como um grande rio\nA            E          A      E\nabrindo o caminho da paz mundial\nB             A          B     A\nvenceremos com força e paixão\n                                B\ne fazendo ecoar a grande vitória do ser\nE                B\nVencer vamos vencer\nA           B       E\ntornando um grande valor\nE                B\nno pais da esperança\nA           B       E\no futuro é de todos nós",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":337,
@@ -4016,9 +4338,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"BSGI",
-      "conteudo":"",
+      "conteudo":"F#m  Bm\n     Lá, lá, laiá,\nF#m           C#7\nLá, lá laiá,\n              F#m\nLaiá, laiá, laiá\n\nBm\nLá, lá, laiá,\nF#m           C#7\nLá, lá laiá,\n              F#m\nLaiá, laiá, laiá\n\n   F#m\nSensei o nosso sonho, está realizado\n                        C#7\nCom vossa presença no Brasil\n\nPor isso agradecemos De todo o coração Alegres nós mostramos\n             F#m\nA nossa gratidão\n\nF#m\nSalve Sensei\n                             C#\nSempre bem-vindo ao nosso Brasil\nC#7\nSalve Sensei\n                            F#m\nAlegrando o nosso peito varonil\n\n       F#m            F#m\nVos acolhemos,vos abraçamos\n                              Bm\nSomos felizes nesta era de Mappo\n\nBm                F#m\nMuito obrigado Sensei\n     Bm          C#7         F#m\nOferecemos essas flores com amor\n                Bm\nLá, laiá, lá, laiá, lá, laiá,\nF#m           C#7\nLá, lá laiá,\n              F#m\nLaiá, laiá, laiá\n\nBm\nLá, lá, laiá,\nF#m           C#7\nLá, lá laiá,\n              F#m\nLaiá, laiá, laiá",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":338,
@@ -4028,9 +4351,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"BSGI",
-      "conteudo":"",
+      "conteudo":"[Intro] Cm  Fm  Cm  G  Cm\n\n                  Cm   Fm          G\nÉ luz, é sol, é manhã, mais um dia vem\nCm       Fm        G                Cm\nRaiando, eu me vou preparando prá lutar\n\nG             Cm            Fm      Cm  Fm  G\nLevo avante a minha missão, sem des-a--ni-mar\nCm                       Fm\n   Momento alegre sinto,   tendo meus companheiros\nCm                  G\n   Feliz lutando também\n\n   Cm      Fm   Cm  G            Cm\nSensei, Sensei, Sensei de todos nós\n\n                     Cm  Fm          G\nA tarde o sol queima o  meu rosto feliz\nCm            Fm          G                 Cm\nPorém, o que, no coração, queima é forte paixão\n\nG            Cm            Fm     Cm  Fm  G\nMarejando em suor sem fim, sigo a di-vul-gar\nCm                   Fm\n   Este Ensino impar,   base da nossa vida\nCm                 G\n   Suprema força motriz\n\n   Cm      Fm   Cm  G            Cm\nSensei, Sensei, Sensei de todos nós\n\n                   Cm  Fm            G\nA noite vem mas eu não cesso o meu labor\nCm            Fm          G                 Cm\nPor que parar se meu país só terá que progredir\n\nG            Cm          Fm     Cm   Fm  G\nArriscando a vida enfim, hei de cons-tru-ir\nCm                        Fm\n   Junto dos companheiros,   fiéis em toda luta\nCm                   G\n   Nação de grande valor\n\n   Cm      Fm   Cm  G        Cm\nSensei, Sensei, lutaremos Sensei\n   Cm      Fm   Cm  G        Cm\nSensei, Sensei, lutaremos Sensei",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":339,
@@ -4040,9 +4364,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"BSGI",
-      "conteudo":"",
+      "conteudo":"Intro: Fm7  Bb  Eb  Ab  Ddim  G7  Cm  G7\n\nCm G7          Cm     Fm7    Bb          Eb\nNo infinito passado jurei seguir o meu mestre\nFm7     Bb      Eb      Ab    Ddim  G7         Cm   G7\nultrapassando calúnias eu vou concretizar a missão\nCm          G7        Cm     Fm7 Bb         Eb\nBailando no Pico da Águia, lutando como um leão\nFm7       Bb        Eb  Ab\nAvançarei com bravura e fé\nDdim     G7       Cm\nSou o Pilar da Nação.\n   Fm7   Bb         Eb\nFarol no fim do oceano\n    Ab              G7\nNos últimos dias da lei\nFm7        Bb      Eb   Ab\nSurge uma luz no horizonte\nDdim     G7         Cm  G7\nSempre seguindo Sensei\nCm       G7       Cm    Fm7     Bb       Eb\nMeu coração é Gakkai e sinto orgulho de ser\nFm           Bb      Eb      Ab\nSou um guerreiro da paz mundial\nDdim    G7            Cm\nSempre haverei de vencer\n   Fm7    Bb         Eb\nFarol no fim do oceano\n    Ab               G7\nNos últimos dias da lei\nFm7       Bb         Eb  Ab\nSurge uma luz no horizonte\nDdim     G7         Cm  G7\nSempre seguindo Sensei",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":340,
@@ -4052,9 +4377,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"BSGI",
-      "conteudo":"",
+      "conteudo":"[Intro] Am  Dm  C  E\n        Am  Dm  C  E  Am\n\nAm              Dm\nSe há lágrimas a correr\nC              E\nHá tristezas para vencer\nAm              Dm\nUm lugar ao Sol desfrutar\nC     E      Am\nVer florir um ideal\nAm\nNosso Brasil, nossa missão\nDm      E      Am\nNossa grande paixão\nAm              E\nSem temor, com muito amor\nDm              E\nCantando essa canção\nAm\nChamemos vamos chamar\nDm      E      Am\nSensei perto de nós\nAm              E\nConstruamos o amanhã\nDm      E      Am\nJuntos com Sensei\nAm              Dm\nMais um dia já raiou\nC              E\nE o Sol surgiu no além\nAm              Dm\nDe quem é o céu azul\nC      E      Am\nNão é meu é de todos nós\nAm\nPorque então viver assim\nDm      E      Am\nTristonho a chorar\nAm              E    Am   Dm  E\nSer feliz é não cair, é construir a si\nAm\nChamemos vamos chamar\nDm      E      Am\nSensei perto de nós\nAm              E\nConstruamos o amanhã\nDm      E      Am\nJuntos com Sense",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":341,
@@ -4064,9 +4390,10 @@ const MUSICA =
       "tipo":null,
       "conhecimento":"Cifra",
       "interprete":"BSGI",
-      "conteudo":"",
+      "conteudo":"C                  Am   F      G\nVenha ver um novo dia, amanhecer,\nC                  Am   F      G\nComprovando com justiça a alegria de viver,\nC                  Am   F      G\nVenha ver um novo dia, amanhecer\nC                  Am   F      G\nComprovando com justiça a alegria de viver,\nC                  Am   F      G\nVamos caminhar, rumo ao século da vida,\nDm                   F\nCom um brilho no olhar,\nC                   G\nE um sorriso radiante,\nDm                  F\nQue possa restaurar,\nAm         G       Am\nA verdade no coração,\nDm                  F\nDe toda uma cidade,\nAm                  G\nDe toda uma nação\nF                   Dm\nCom coragem e esperança,\nc            G                 Am\nVamos traçando as linhas do futuro\nDm\nDesenhando em cores\nF                    G\nVitórias nas páginas Douradas\n\nC                  Am   F      G\nVenha ver um novo dia, amanhecer,\nC                  Am   F      G\nComprovando com justiça a alegria de viver,\nC                  Am   F      G\nVenha ver um novo dia, amanhecer\nC                  Am   F      G  F      G     C\nVenha ver um novo dia amanhecer para ser feliz",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":342,
@@ -4076,9 +4403,10 @@ const MUSICA =
       "tipo":"Animada",
       "conhecimento":"Cifra",
       "interprete":"Rio negro e Solimões",
-      "conteudo":"",
+      "conteudo":"G                D             C        G\nDeu um arroxo no peito, eu fiquei apavorado\n                   D        C             G\nSão Paulo ficou pequena, o lugarzinho abafado\n                   C                     G\nPeguei a Via Anhanguera e a coisa ficou pior\n                   D            C          G\nQuando passei em Campinas dava pena, dava dó\n                  D          C              G\nNo trevo de Americana, pensei não vou aguentar\n                 D            C           G\nDe Limeira até Araras fui chorando sem parar\n                 C                   G\nUma parada em Leme, dei um alô à platéia\n                 D             C             G\nFoi lá em Pirassununga que eu tive uma boa idéia\n                A                      D\nE parar em Ribeirão, tomar um chopp gelado\n                     C               D          G\nDe lá eu passei em Franca, comprei uma bota invocada\n                  D             C           G\nE na festa de Barretos cheguei muito apaixonado\n                 D         C           G\nA saudade é um prego, coração é um martelo\n                      D            C            G\nFere o peito e doí na alma e vai virando um flagelo (2x)\nG                 D             C             G\nDe Uberaba à Uberlândia fui contemplando a beleza\n                     D            C         G\nDando um tapa na saudade ouvindo moda sertaneja\n                 C                       G\nCidade de Araguari, do meu pranto era a prova\n                   D          C              G\nFui curar minha ressaca nas águas de Caldas Novas\n                        D          C         G\nTem coisas que a gente pensa, coração fica doente\n                  D         C            G\nPensei na lua-de-mel na pousada do Rio Quente\n                  C                       G\nE no trevo de Morrinhos chorando igual criança\n                        D         C          G\nTe encontrar lá em Goiânia, eu cheio de esperança\n                   A                        D\nE se na linda Goiânia eu não encontrar ninguém\n                    C          D         G\nAmanhã bem cedo eu sigo com destino à Belém\n                  D          C                 G\nVou até o fim do mundo mas quero encontrar meu bem\nA saudade é um prego...",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":343,
@@ -4088,9 +4416,10 @@ const MUSICA =
       "tipo":"hardrock",
       "conhecimento":"Cifra",
       "interprete":"Kansas",
-      "conteudo":"",
+      "conteudo":"[Intro] C  C7M  C9  C\n        A9  A4  Am  A9\n        C9  C  C7M  C9\n        Am  A9  A4  Am  G/B\n\n   C              C7M           C9\n\n   C9             C              C7M\n\n[Primeira Parte]\n\n     C   G/B  Am\nI close my    eyes\nG           Dm7\nOnly for a moment\n          Am         G/B\nAnd the moments gone\nC    G/B  Am\nAll my  dreams\n G             Dm7\nPass before my eyes\n        Am\nA curiosity\n\n[Refrão]\n\nD9/F#  G           Am  Am7/G\n      Dust in the Wind\nD9/F#            G           Am\nAll They are is dust in the wind\n\n[Segunda Parte]\n\n C   G/B  Am\nSame old song\n G              Dm7\nJust a drop of water\n      Am          G/B\nIn an endless sea\n\nC    G/B  Am  G               Dm7\nAll we   do crumbles to the ground\n              Am\nThough we refuse to see\n\n[Refrão]\nD9/F#  G           Am    Am7/G\n      Dust in the Wind\nD9/F#          G           Am9\nAll we are is dust in the wind\n\n( G6/A  F7M(11+)/A )\n\n         Am9  G6/A  F7M(11+)  C  C7M\n\n   F7M(11+)                                   Am9\n\n   F7M(11+)                                      C  C7M\n\n         A9  A4  Am  A9\n         C9  C  C7M  C9\n         Am  A9  A4  Am  G/B\n\n   C7M               C9            Am  A9     A4  Am  G/B\n\n[Terceira Parte]\n C      G/B  Am\nDon't  hang  on\n G               Dm7\nNothing lasts forever\n        Am            G/B\nBut the earth and sky\n     C   G/B  Am\nIt slips a___way\nG\nAll your money\n Dm7           Am\nWon't another minute buy\n\n[Refrão]\n\nD9/F#  G           Am  Am7/G\n      Dust in the Wind\nD9/F#          G           Am  Am7/G\nAll we are is dust in the wind\n\nD9/F#  G           Am  Am7/G\n      Dust in the Wind\nD9/F#          G            Am\nEverything is dust  in the wind\n\n[Final] Am  A9  A4\n        Am  A9  A4\n        Am  A9  A4\n        Am  A9  A4\n        Am  A9  A4",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":344,
@@ -4100,9 +4429,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Cifra",
       "interprete":"Extreme",
-      "conteudo":"",
+      "conteudo":"Tuning: (Eb Ab Db Gb Bb eb)\n\nIntro: (G  G/B  Csus9   Am7   C    D    Dsus4) 2x\n\n\nG     G/B      Csus9           Am7    C        D    Dsus4         G    G/B         Csus9          Am7    C     D Dsus4  Em Em/B\nSaying \"I love you\" is not the words I want to hear   from you    It's not that I want you not to say, but if you only knew\n       Am7    D7              G      D/F#     Em                Em/B          Am                 D               G7             C\n    How easy it would be to show me how you feel    More than words    Is all you have to do to make it real\n             Cm                G            Em                   Em9+         Am7    D      G\n    Then you wouldn't have to say that you love me    Cause I'd already know\n\n\n[Refrão]    G/B              D/F#       Em        Bm      C                                            G/B          Am7\n    What would you do if my heart was torn in two   More than words to show you feel\n               D              G                 G/B                D/F#      Em            Bm\n    That your love for me is real   What would you say if I took those words away\n    C                            G/B          Am7                    D7              G  G/B\n    Then you couldn't make things new   Just by saying I love you\n\n\n    C                       Am7  D    Dsus4   G   G/B       C                 Am7  D7\n    La la ri la la ri la ri la, more than words        La la ri la la ri la\n\n\nG G/B             Csus9            Am7              D  Dsus4  G         G/B           Csus9                     Am7               D   Dsus4\nNow that I've tried to talk to you and make you  understand       All you have to do is close your eyes and just reach out\nEm      Em/B         Am7        D7                  G    D/F#   Em            Em/B           Am\nyour hands    And touch me, hold me close, don't ever let me go    More than words\n  D           G7             C                                   Cm                G            Em    Em9+             Am7    D7  F7/D            G\n    Is all I ever needed you to show    Then you wouldn't have to say that you love me    Cause I'd already       know\n\n\n[Refrão]    G/B              D/F#       Em        Bm      C                                              Am7\n    What would you do if my heart was torn in two   More than words to show you feel\n               D              G                 G/B                D/F#      Em            Bm\n    That your love for me is real   What would you say if I took those words away\n    C                             Am7                               D7                G\n    Then you couldn't make things new   Just by saying I love you",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":345,
@@ -4112,9 +4442,10 @@ const MUSICA =
       "tipo":"Baladinha",
       "conhecimento":"Memória",
       "interprete":"Dance of Days",
-      "conteudo":"",
+      "conteudo":"Riff 1:\n|-14/12-12-12/11-11/9-9/11--14/12-12-12/14-14-14--| \n|-xx/xx-xx-xx/-x--x/x-x/-x--xx/xx-xx-xx/xx-xx-xx--| \n|-12/10-10-10/-9--9/7-7/-9--12/10-10-10/12-12-12--| \n\n|-14/12-12-12/11-11/9-9/11/7-7-7/9-9-9/12/3--| \n|-xx/xx-xx-xx/-x--x/x-x/-x/x-x-x/x-x-x/xx/x--| \n|-12/10-10-10/-9--9/7-7/-9/5-5-5/7-7-7/10/1--| \n\nRiff 2:\n\nRiff 4:\n|-14~/12~/11~/12~/14~/12~/11~/12~/14~/12~/11~/12~/14~~--| \n|-xx~/xx~/-x~/xx~/xx~/xx~/-x~/xx~/xx~/xx~/-x~/xx~/xx~~--| \n|-12~/10~/-9~/10~/12~/10~/-9~/10~/12~/10~/-9~/10~/12~~--| \n\nIntro: (Riff 1 - 2x)\n\n(Riff 2)\nDiz que não é tarde\nDiz que não vai começar\na dizer que já vai.\nComece uma frase\ne eu te digo outra vez mais:\n\"Tudo bem... Tanto faz...\"\n\n( Bm  G ) (Riff 3)\nDiz pra mim que vais estar lá\nsempre pra me segurar,\nse eu deixar que,\nme atires rumo ao céu.\nMe diz, que eu vou acreditar\n\n( D  A  Bm  G ) (Riff 1)\ne nem vou pensar se me chamar\npra fugir contigo outra vez\nNão vou pensar se amanhã\na certeza será talvez.\n\nIntervalo: (Riff 4 - 2x)\nTalvez.. lalala\nTalvez.. lalalalala\n\n(Riff 2)\nHá tanto medo agora\nque vamos ver o que restou\napós a tempestade...\nTanto se fez perder...\nE é tão errado\nescolher o deserto\npra ancorar nossas pernas.\n\n( Bm  G ) (Riff 3)\nNão permitas\nque a solidão me seja o fim\nao gritar por teu nome.\nDiz, que eu vou guardar-te sempre\nem meu rosto este mesmo olhar\n\n( D  A  Bm  G ) (Riff 1)\ne nem vou pensar se me chamar\npra fugir contigo outra vez.\nNão vou pensar se amanhã\na certeza será talvez.\n\n(Riff 2)\nComece uma frase Sofia,\nqual aquelas que acendiam estrelas.\nMe deixa uma vez mais\nencantado pela voz que vence madrugadas.\n\n( D  A  Bm  G ) (Riff 2)\nAh, sofrer em teus braços\nseria o meu prazer\ne viver em mil pedaços\nseria tudo pra mim...\n\n( D  A  Bm  G ) (Riff 1)\ne nem vou pensar se me chamar\npra fugir contigo outra vez.\nNão vou pensar se amanhã\na certeza será talvez.\n\n(Riff  4 - 2x)\nTalvez.. lalala\nTalvez.. lalalalala",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":346,
@@ -4124,9 +4455,10 @@ const MUSICA =
       "tipo":"Classico",
       "conhecimento":"Cifra",
       "interprete":"Matogrosso e Mathias",
-      "conteudo":"",
+      "conteudo":"[Intro] Am  D  G  C  G\n\n             C  D              Bm  Em\nOlhos de paixão, lábios de carmim\n               Am            C\nBeijo de hortelã, pele de maçã\n  D           G\nCheiro de jasmim\n            C    D         Bm  Em\nSorriso inocente, a me iludir\n            Am               C  D\nVoz de sedução, você é a canção\n                  G    C G\nMais linda que eu ouvi\n\n D              Em\nMinha loucura, minha ternura\nC            D          G   D/F#  Em\nAh se eu soubesse escrever\n    D                   Em\nO quanto eu te amo, o quanto eu te adoro\n          C         D           G\nNessa canção seria pouco pra dizer\n         D           Em\nDoce paixão, no coração\n            C       D         G\nJá não sei mais, viver sem você\n         D           Em\nDoce paixão, no coração\n            C       D         G\nJá não sei mais, viver sem você\n\n            C    D         Bm  Em\nSorriso inocente, a me iludir\n            Am               C  D\nVoz de sedução, você é a canção\n                  G    C G\nMais linda que eu ouvi\n\n D              Em\nMinha loucura, minha ternura\nC            D          G   D/F#  Em\nAh se eu soubesse escrever\n    D                   Em\nO quanto eu te amo, o quanto eu te adoro\n          C         D           G\nNessa canção seria pouco pra dizer\n\n         D           Em\nDoce paixão, no coração\n            C       D         G\nJá não sei mais, viver sem você\n         D           Em\nDoce paixão, no coração\n            C       D         G\nJá não sei mais, viver sem você\n\n         D           Em\nDoce paixão, no coração\n            C       D         G\nJá não sei mais, viver sem você\n         D           Em\nDoce paixão, no coração\n            C       D         G\nJá não sei mais, viver sem você",
       "link":"",
-      "linkKaraoke":""
+      "linkKaraoke":"",
+      "linkCifra2":""
    },
    {
       "id":347,
@@ -4136,9 +4468,140 @@ const MUSICA =
       "tipo":"Calma",
       "conhecimento":"Cifra",
       "interprete":"Maurcio Manieri",
-      "conteudo":"",
+      "conteudo":"Afinação: Eb Ab Db Gb Bb eb\n\nIntro: A7+(9) E7(4)(9) (2x)\n\nA7+(9)        E7(4)(9)              A7+(9)\nMeu bem-querer      é segredo, é sagrado\n            E7(4)(9)     A7+(9)  E7(4)(9)\nEstá sacramentado em meu coração\nA7+(9)        E7(4)(9)           A7+(9)\nMeu bem-querer      tem um quê de pecado\n     E7(4)(9)    A7+(9) E/G# C#7(9-) F#m7(9)\nAcariciado  pela emoção\n\n             C#m7            D7+\nMeu  bem-querer,  meu  encanto\n               Dm7     E7(9-)\n estou  sofrendo tanto\n\n C#m7/11          Fº          Eº\n        Amor, e o que é o sofrer\nD#º  D#m(13-)(5-)   C#m7\n     Para mim   que estou\n\nC#7(9)/B A6(9) F#m7 E7(4)(9)              A7+(9)\n                    Jurado  pra morrer de amor\n\nInterlúdio: A7+(9) E7(4)(9) (2x)\n\nA7+(9)        E7(4)(9)              A7+(9)\nMeu bem-querer      é segredo, é sagrado\n            E7(4)(9)     A7+(9)  E7(4)(9)\nEstá sacramentado em meu coração\nA7+(9)        E7(4)(9)           A7+(9)\nMeu bem-querer      tem um quê de pecado\n     E7(4)(9)    A7+(9) E/G# C#7(9-) F#m7(9)\nAcariciado  pela emoção\n\n             C#m7            D7+\nMeu  bem-querer,  meu  encanto\n               Dm7     E7(9-)\n estou  sofrendo tanto\n\n C#m7/11          Fº          Eº\n        Amor, e o que é o sofrer\nD#º  D#m(13-)(5-)   C#m7\n     Para mim   que estou\n\nC#7(9)/B A6(9) F#m7 E7(4)(9)              A7+(9)\n                    Jurado  pra morrer de amor\n\nFinal: A7+(5-) G7+(5-)/A G7+(5-)\nF7+(5-)/A F7+(5-) A7+(9)",
       "link":"",
-      "linkKaraoke":"https://www.youtube.com/watch?v=vWwxE2HIAnA"
+      "linkKaraoke":"https://www.youtube.com/watch?v=vWwxE2HIAnA",
+      "linkCifra2":""
+   },
+   {
+      "id":348,
+      "musica":"Sorriso contagiante",
+      "genero":"Anime",
+      "genero2":null,
+      "tipo":"Baladinha",
+      "conhecimento":"Cifra",
+      "interprete":"yu-yu-hakusho",
+      "conteudo":"[Intro] F7M  E7  Am7  Am7\n        F7M  E7  A7  Gm7  C7\n\n  F7M               C/E\nO corre corre da cidade grande\n      Am7\nTanta gente passa, estou só\n  F7M              C/E\nO vento sopra pelo campo e traz\n        Am7\nUma lembrança sua, estou só\n\n             F7M  G\nJá nem sei dizer\n              Em7           Am  Am/G\nQual destes lugares me dói mais\n          G   F  Am7    C   G/B  Am7\nMas sei me de-ci-dir  porque cresci\n    F                      G7(9)\nSou forte, estou pronto a lutar\n\nF7M\n Eu fico louco\n    E7        Am7     Am7/G\nE a energia e o poder vão crescer\n  F7M                     E7\nE bate, de repente, um desejo latente\n    Am7              Gm11  C7(4/9)\nEm romper limites e sonhar\nF7M\n Eu fico louco\n    E7                Am7          Am7/G\nMas um sorriso me faz entender, saber porque\n   F7M                    E7\nAlguém esquece a dor e encontra, no amor\n  Am    Am/G         C7(4/9)\nA força pra poder dizer\nF             G7(9)\nAri gato gozaimasu",
+      "link":"",
+      "linkKaraoke":"",
+      "linkCifra2":""
+   },
+   {
+      "id":349,
+      "musica":"We gotta power",
+      "genero":"Anime",
+      "genero2":null,
+      "tipo":"Animada",
+      "conhecimento":"Cifra",
+      "interprete":"Dragon ball z",
+      "conteudo":"(Intro) Em   B   B9\n\n Bm   Em        Bm      C7M  C\nPosso pressentir o perigo e o caos\n       G    D   C   D    Em       B B9\ne ninguém agora vai me amedrontar\n Bm    Em         Bm    Am  C7M   C\nCom a minha mente vou a mil lugares\n       G    D   C   D       Em         B B9\nE a imaginação me dá forças pra voar\n\nAm      C        G     B\nSonhos desejamos alcançar\nAm      C        G                  B\nSer alguém com o poder maior que você já tem\n\nEm    D   Em       D\nLiberdade é correr pelo céu\nEm       D    G      D   Em\nsempre unidos vamos triunfar\nEm\nE se a nossa luta é pra valer\nD\nVou mostrar meu valor\nG  D/F# Em     C          D          Em D   G\nDragon Ball Z  Meu compromisso é sempre vencer\n\nLiberdade nova era vai chegar  energia tenho para usar\nE com a alegria de viver ninguem vai me deter\nDragonBallZ meu compromisso é sempre vencer!!!!",
+      "link":"",
+      "linkKaraoke":"",
+      "linkCifra2":""
+   },
+   {
+      "id":350,
+      "musica":"Pegasus Fantasy",
+      "genero":"Anime",
+      "genero2":null,
+      "tipo":"Animada",
+      "conhecimento":"Cifra",
+      "interprete":"Angra",
+      "conteudo":"        Cm\nFaça elevar\n               Gm\nO cosmo no seu coração\n       Ab        Bb         Eb      G\nTodo o mal, combater, despertar o poder!\n           Cm\nSua constelação\n              Gm\nSempre irá te proteger\n  Ab               Bb         Cm\nSupera a dor e dá forças pra lutar\n\nAb       Bb\nPegasus Fantasy\n        Eb  D  Cm  G\nDesejos a rea__lizar\n\n  Ab                  Bb\nPois as asas de um coração sonhador\n         G\nNinguém irá roubar\n\n      Cm                       Ab\nSaint Seiya! Guerreiro das estrelas\n      Bb                 Eb     G\nSaint Seiya! Nada a temer  oh yeah\n      Cm                       Ab\nSaint Seiya! Unidos por sua força\n      Bb\nSaint Seiya! Pégasus\n         Cm Ab Bb Cm\nAté vencer! Eeeeee!",
+      "link":"",
+      "linkKaraoke":"",
+      "linkCifra2":""
+   },
+   {
+      "id":351,
+      "musica":"Girassol",
+      "genero":"Forró",
+      "genero2":null,
+      "tipo":"Animada",
+      "conhecimento":"Memória",
+      "interprete":"Zé Ramalho",
+      "conteudo":"[Intro: ]E F#m G#m F#m (2x)\n\n E                  F#m\nTchu ru ru ru ru ru ru ru         2 vezes\nG#m              F#m\nTchu ru ru ru ru ru\n\nE    F#m          G#m\n A favor da comunidade\n       F#m            E\nQue espera o bloco passar\n       F#m          G#m\nNinguém fica na solidão\n  F#m             E\nEmbarca com suas dores\n     F#m            G#m  F#m\nPrá longe do seu lugar\n\nE    F#m          G#m\n A favor da comunidade\n       F#m            E\nQue espera o bloco passar\n       F#m          G#m\nNinguém fica na solidão\n   F#m            E\nO Bloco vai te levar\n        F#m          G#m  F#m\nNinguém fica na solidão\n A\n A verdade prova que\n    C\n o tempo é o senhor\n              G\n dos dois destinos\n              D\n dos dois destinos\n\n A\n já que prá ser homem\n          C\n tem que ter a grandeza\n          G            D\n de um menino de um menino\n\n         A\n No coração de quem faz a guerra\n   C                  G\n nascerá uma flor amarela\n          D\n como um girassol\n          A\n como um girassol\n          C              G        D    A\n como um girassol... amarelo! amarelo!\n\n E                  F#m\nTchu ru ru ru ru ru ru ru         2 vezes\nG#m              F#m\nTchu ru ru ru ru ru\n\nE     F#m        G#m\n Todo dia, toda hora\n     F#m           E\nna batida da evolução\n      F#m       G#m\nharmonia do passista\n         F#m         E\nvai encantar a avenida\n         F#m         G#m     F#m      E\ne todo o povo vai sorrir, sorrir, sorrir.\n         F#m         G#m     F#m\ne todo o povo vai sorrir.\n\n A\n A verdade prova que\n    C\n o tempo é o senhor\n              G\n dos dois destinos\n              D\n dos dois destinos\n\n A\n Já que prá ser homem\n          C\n tem que ter a grandeza\n          G            D\n de um menino de um menino\n\n         A\n No coração de quem faz a guerra\n   C                  G\n nascerá uma flor amarela\n          D\n como um girassol\n          A\n como um girassol\n          C              G        D\n como um girassol... amarelo! amarelo!\n          A\n como um girassol\n          C              G        D    A\n como um girassol... amarelo! amarelo!\n\n E                  F#m\nTchu ru ru ru ru ru ru ru         4 vezes\nG#m              F#m\nTchu ru ru ru ru ru\n\nE",
+      "link":"",
+      "linkKaraoke":"",
+      "linkCifra2":""
+   },
+   {
+      "id":352,
+      "musica":"Mania de você",
+      "genero":"Rock",
+      "genero2":null,
+      "tipo":"Baladinha",
+      "conhecimento":"Cifra",
+      "interprete":"Rita Lee",
+      "conteudo":"[Intro] Am7(11)  D7(9)  Am7(11)  D7(9)\n        Am7(11)  D7(9)  Am7(11)  D7(9)\n\n[Primeira Parte]\n\n     Am7(11)     D7(9)        Am7(11)  D7(9)\nMeu bem você me dá água na boca\n    Am7(11)     D7(9)          Dm7(9)  G\nVestindo fantasias, tirando a rou_____pa\n    Dm7(9)   G              C7M         C7M(6)\nMolhada de suor de tanto a gente se beijar\n    B7(4)      B7(11)  E7(4)  E7\nDe tanto imaginar  loucu_____ras\n\n   Am7(11)    D7(9)         Am7(11)  D7(9)\nA gente faz amor por telepatia\n     Am7(11)          D7(9)      Dm7(9)  G\nNo chão, no mar, na lua, na melodi_______a\n   Dm7(9)   G             C7M         C7M(6)\nMania de você de tanto a gente se beijar\n    B7(4)      B7(11)  E7(4)  E7\nDe tanto imaginar  loucu_____ras\n\n( Am7(11)  D7(9) )\n\n[Refrão]\n\n Am7(11)            D7(9)\nNada melhor do que não fazer nada\n Am7(11)           D7(9)\nSó pra deitar e rolar com você\n Am7(11)            D7(9)\nNada melhor do que não fazer nada\n Am7(11)           D7(9)     Dm7(9)  G\nSó pra deitar e rolar com você\n\n( Dm7(9)  G  C7M  C7M(6) )\n( B7(4)  B7(11)  E7(4)  E7 )\n\n( Am7(11)  D7(9)  Am7(11)  D7(9) )\n( Am7(11)  D7(9)  Am7(11)  D7(9) )\n\nRiff:\n\n[Primeira Parte]\n\n     Am7(11)     D7(9)        Am7(11)  D7(9)\nMeu bem você me dá água na boca\n    Am7(11)     D7(9)          Dm7(9)  G\nVestindo fantasias, tirando a rou_____pa\n    Dm7(9)   G              C7M         C7M(6)\nMolhada de suor de tanto a gente se beijar\n    B7(4)      B7(11)  E7(4)  E7\nDe tanto imaginar  loucu_____ras\n\n   Am7(11)    D7(9)         Am7(11)  D7(9)\nA gente faz amor por telepatia\n     Am7(11)          D7(9)      Dm7(9)  G\nNo chão, no mar, na lua, na melodi_______a\n   Dm7(9)   G             C7M         C7M(6)\nMania de você de tanto a gente se beijar\n    B7(4)      B7(11)  E7(4)  E7\nDe tanto imaginar  loucu_____ras\n\n( Am7(11)  D7(9)  Am7(11)  D7(9) )\n\n[Refrão]\n\n Am7(11)            D7(9)\nNada melhor do que não fazer nada\n Am7(11)           D7(9)\nSó pra deitar e rolar com você\n Am7(11)            D7(9)\nNada melhor do que não fazer nada\n Am7(11)           D7(9)\nSó pra deitar e rolar com você\nAm7(11)        D7(9)\n        Com você\nAm7(11)        D7(9)\n        Com você\n\n[Final] Am7(11)  D7(9)  Am7(11)  D7(9)\n        Am7(11)  D7(9)  Am7(11)  D7(9)\n        Am7(11)  D7(9)  Am7(11)  D7(9)  Am7(11)",
+      "link":"",
+      "linkKaraoke":"",
+      "linkCifra2":""
+   },
+   {
+      "id":353,
+      "musica":"Ovelha negra",
+      "genero":"Rock",
+      "genero2":null,
+      "tipo":"Calma",
+      "conhecimento":"Cifra",
+      "interprete":"Rita Lee",
+      "conteudo":"[Primeira Parte]\n\nD             G         D   G\n  Levava uma vida sossegada\nD             G              D    G\n  Gostava de sombra e água fresca\nD                   G\n  Meu Deus, quanto tempo\n       A7      A4(6)  A7\nEu passei sem sa_____ber?\n\nD                 G             D    G\n  Foi quando meu pai me disse: filha\nD                  G          D    G\n  Você é a ovelha negra da família\nD          G         A7   A4(6)  A7\n  Agora é hora de você assu_____mir\n\nE sumir\n\n[Refrão]\n\nG        Bm\n  Baby, baby\nBb                 F\n   Não adianta chamar\nC                        G\n  Quando alguém está perdido\nA7\n   Procurando se encontrar\nG        Bm\n  Baby, baby\nBb                      F\n   Não vale a pena esperar, oh não\nC                 G\n  Tire isso da cabeça\nA7\n   Ponha o resto no lugar\n\n( A7(4/9)  A7 )\n[Primeira Parte]\n\nD             G         D   G\n  Levava uma vida sossegada\nD             G              D    G\n  Gostava de sombra e água fresca\nD                   G\n  Meu Deus, quanto tempo\n       A7      A4(6)  A7\nEu passei sem sa_____ber?\n\nD                 G             D    G\n  Foi quando meu pai me disse: filha\nD                  G          D    G\n  Você é a ovelha negra da família\nD          G         A7   A4(6)  A7\n  Agora é hora de você assu_____mir\n\nE sumir\n\n[Refrão]\n\nG        Bm\n  Baby, baby\nBb                 F\n   Não adianta chamar\nC                        G\n  Quando alguém está perdido\nA7\n   Procurando se encontrar\nG        Bm\n  Baby, baby\nBb                      F\n   Não vale a pena esperar , oh não\nC                 G\n  Tire isso da cabeça\nA7\n   Ponha o resto no lugar\n\n( A7 )\n\nOvelha negra da família\n\nNão vai mais voltar\n\nNão vai sumir",
+      "link":"",
+      "linkKaraoke":"",
+      "linkCifra2":""
+   },
+   {
+      "id":354,
+      "musica":"Sem medo de ser feliz",
+      "genero":null,
+      "genero2":null,
+      "tipo":null,
+      "conhecimento":null,
+      "interprete":"zeze-di-camargo-e-luciano",
+      "conteudo":"[Intro] E\n\n(Sem Capo)\n\n[Primeira Parte]\n\n E                     B7\nTira essa paixão da cabeça\n A                       E\nTira essa tristeza no olhar\n                         B7\nJá não faz sentido essa busca\n A                     E\nJá não vale a pena chorar\n\n          B7            A\nTempo perdido, amor bandido\n            E\nQue ele te fez\n          B7                 A\nFinal da história, você sem rumo\n          E  E4\nMais uma vez\n\n   E\nE como o rio busca o mar\n              B7\nVocê vem me procurar\n     A\nE encontra em meu peito esse amor\n                     E  E4\nQue ele não quis te dar\n\n[Refrão]\n\n   E\nEntão viaja no meu corpo\n             G#7\nSem medo de ser feliz\n         A\nE eu te dou meu amor\n       B7       E\nFaço amor como nunca fiz\n\n           B7\nPerco a cabeça, me queimo em seu fogo\n         E\nEu sem juízo, faço o seu jogo\n              B7\nSou seu brinquedo\n                            E\nO seu presente que caiu do céu\n\n         B7\nFaço de tudo, pra te agradar\n                E\nDorme em meus braços te faço sonhar\n( E   F#m  G#m ) A    B7\n Mas nem   a____manheceu\n           E   B/D#  C#m\nVocê já me esque____ceu\n\n A                 B7\nMais uma vez você vai\n G#m               C#m\nLeva um pedaço de mim\n F#m                B7\nMais uma vez vou ficar\n                E\nTe esperando aqui\n\n[Primeira Parte]\n\n E                     B7\nTira essa paixão da cabeça\n A                       E\nTira essa tristeza no olhar\n                         B7\nJá não faz sentido essa busca\n A                     E\nJá não vale a pena chorar\n\n          B7             A\nTempo perdido, amor bandido\n            E\nQue ele te fez\n          B7                  A\nFinal da história, você sem rumo\n          E  E4\nMais uma vez\n\n  E\nE como o rio busca o mar\n              B7\nVocê vem me procurar\n     A\nE encontra em meu peito esse amor\n                     E  B7\nQue ele não quis te dar\n\n[Refrão]\n\n   E\nEntão viaja no meu corpo\n             G#7\nSem medo de ser feliz\n         A\nE eu te dou meu amor\n       B7       E\nFaço amor como nunca fiz\n\n           B7\nPerco a cabeça, me queimo em seu fogo\n         E\nEu sem juízo, faço o seu jogo\n              B7\nSou seu brinquedo\n                            E\nO seu presente que caiu do céu\n\n         B7\nFaço de tudo, pra te agradar\n                E\nDorme em meus braços te faço sonhar\n( E   F#m  G#m ) A    B7\n Mas nem   a____manheceu\n           E   B/D#  C#m\nVocê já me esque____ceu\n\n A                 B7\nMais uma vez você vai\n G#m               C#m\nLeva um pedaço de mim\n F#m                B7\nMais uma vez vou ficar\n                E\nTe esperando aqui\n\n A                 B7\nMais uma vez você vai\n G#m7             C#m7\nLeva um pedaço de mim\n F#m                B7\nMais uma vez vou ficar\n                A  Am  E\nTe esperando aqui\n\n[Final] E\n\n(Sem Capo)",
+      "link":"",
+      "linkKaraoke":"",
+      "linkCifra2":""
+   },
+   {
+      "id":355,
+      "musica":"Acima do Sol",
+      "genero":"Rock",
+      "genero2":null,
+      "tipo":"Baladinha",
+      "conhecimento":"Memória",
+      "interprete":"Skank",
+      "conteudo":"[Intro]\n\n  Am7    C      G\nUuuh, uuuuh, uuuh\n  Am7    C      G\nUuuh, uuuuh, uuuh\n\n[Primeira Parte]\n\n   Am7\nAssim ela já vai\n\nAchar o cara que lhe queira\n           G\nComo você não quis fazer\n         Am7\nSim, eu sei que ela só vai\n\nAchar alguém pra vida inteira\n           G\nComo você não quis\n\n[Segunda Parte]\n\n     Am7\nTão fácil perceber\n\nQue a sorte escolheu você\n        G\nE você cego nem nota\n        Am7\nQuando tudo ainda é nada\n\nQuando o dia é madrugada\n         G\nVocê gastou sua cota\n\n        Am7\nEu não posso te ajudar\n\nEsse caminho não há outro\n              G\nQue por você faça\n       Am7\nEu queria insistir\n\nMas o caminho só existe\n             G\nQuando você passa\n\n[Refrão]\n\n  Am7   C       G\nUuuh, uuuuh, uuuh\n\n[Terceira Parte]\n\n        Am7\nQuando muito ainda é pouco\n\nVocê quer infantil e louco\n         G\nUm sol acima do sol\n            Am7\nMas quando sempre é sempre nunca\n\nQuando ao lado ainda é muito mais longe\n      G\nQue qualquer lugar\n\n[Refrão]\n\n       Am7\nÔ, um dia ela já vai\n\nAchar o cara que lhe queira\n           G\nComo você não quis fazer\n         Am7\nSim, eu sei que ela só vai\n\nAchar alguém pra vida inteira\n           G\nComo você não quis\n\n  Am7    C      G\nUuuh, uuuuh, uuuh\n  Am7   C       G\nUuuh, uuuuh, uuuh\n\n[Quarta Parte]\n\n      Am7\nSe a sorte lhe sorriu\n\nPorque não sorrir de volta\n           G\nVocê nunca olha a sua volta\n      Am7\nNão quero estar sendo mal\n\nMoralista ou banal\n              G\nAqui está o que me afligia\n\n[Quinta Parte]\n\n       Am7\nÔ, um dia ela já vai\n\nAchar o cara que lhe queira\n           G\nComo você não quis fazer\n         Am7\nSim, eu sei que ela só vai\n\nAchar alguém pra vida inteira\n           G\nComo você não quis\n\n[Refrão Final]\n\n  Am7    C      G\nUuuh, uuuuh, uuuh\n  Am7   C       G\nUuuh, uuuuh, uuuh\n  Am7   C       G\nUuuh, uuuuh, uuuh\n  Am7   C       G\nUuuh, uuuuh, uuuh",
+      "link":"",
+      "linkKaraoke":"",
+      "linkCifra2":""
+   },
+   {
+      "id":356,
+      "musica":"Nao deixe o samba morrer",
+      "genero":"Samba",
+      "genero2":null,
+      "tipo":"Animada",
+      "conhecimento":"Memória",
+      "interprete":"Alcione",
+      "conteudo":"    Intro:\n\nBm                                 Em\nQuando eu não puder pisar mais na avenida\n  C#m7/5-         F#7                     Bm\nQuando as minhas pernas não puderem aguentar\n           Em  A7              D7+  D7\nLevar meu corpo junto com meu samba\n               G7+            F#7          Bm\nO meu anel de bamba entrego a quem mereça usar\n          Em    A7               D7+\nEu vou ficar no meio do povo espiando\n        Bm7                Em\nMinha escola perdendo ou ganhando\n A7           D  F#m7/5-  B7\nMais um carnaval\n  Em              C#m7/5-\nAntes de me despedir\n D6                     Bm7\nDeixo ao sambista mais novo\n  G7    F#7     Bm Bm7\nO meu pedido final\n\n[Refrão]                     Em\nNão deixe o samba morrer\n\nC#m7/5-              Bm\nNão deixe o samba acabar\n   Bm7                C#m7/5-\nO morro foi feito de samba\n    F#7                Bm\nDe samba pra gente sambar",
+      "link":"",
+      "linkKaraoke":"",
+      "linkCifra2":""
+   },
+   {
+      "id":357,
+      "musica":"ela é demais",
+      "genero":"Sertanejo",
+      "genero2":null,
+      "tipo":"Animada",
+      "conhecimento":null,
+      "interprete":"Rick & Renner",
+      "conteudo":"INT: G Em C D\n\nG                                       Em\nEla tem um jeito lindo de me olhar nos olhos\n                  C\nMe despertando sonhos\n              D\nLoucuras de amor\nG                                  Em\nEla tem um jeito doce de tocar meu corpo\n               C\nQue me deixa louco\n             D\nUm louco sonhador\nG              Em            C\nEla sabe me prender como ninguém\nD\nTem seus mistérios\nG                   Em\nSabe se fazer como ninguém\nC          D\nMeu caso sério\nG              Em               C\nUma Deusa, uma louca , uma feiticeira\nD        G\nEla é demais\nG              Em                        C\nQuando beija a minha boca e se entrega inteira\nD                  G\nMeu Deus ela é demais\n\n                   INT\n G                                    Em\nEla tem um brilho forte, brilha feito estrela\n              C                      D\nHá eu adoro vê-lá, fazendo aquele amor\nG                                           Em\nQue me enlouquece, me embriaga me envolve inteiro\n             C\nE me faz prisioneiro\n            D\nUm louco sonhador....",
+      "link":"",
+      "linkKaraoke":"",
+      "linkCifra2":""
    }
 ];
 
@@ -4172,6 +4635,60 @@ const REPERTORIOS =
       "id":5,
       "nome":"Karaoke",
       "musicas":[252,7,245,265,127,221,125,117,347],
+      "link":""
+   },
+   {
+      "id":6,
+      "nome":"Ensaio 1",
+      "musicas":[67,76,264,195,71,193,267,299],
+      "link":""
+   },
+   {
+      "id":7,
+      "nome":"Musicas cavaquinho",
+      "musicas":[],
+      "link":""
+   },
+   {
+      "id":8,
+      "nome":"Musicas cavaquinho",
+      "musicas":[54,243,6,185,186,297,288,298,191,299,190,293,296,289,292,291,303,188,294,301,79],
+      "link":""
+   },
+   {
+      "id":9,
+      "nome":"Repertorio de agosto",
+      "musicas":[61,92,40,307,87,80,49,290,131,132,102,117,116,62,135,108,89,107,78,4,351,138,2,88,51,46],
+      "link":""
+   },
+   {
+      "id":10,
+      "nome":"Ensaio 06-09",
+      "musicas":[146,32,28,29,165,216,93],
+      "link":""
+   },
+   {
+      "id":11,
+      "nome":"ensaio 12-09-26",
+      "musicas":[146,216,143],
+      "link":""
+   },
+   {
+      "id":12,
+      "nome":"Barzinho de cabeça",
+      "musicas":[308,78,224,46,44,30,133,62,90,307,87,120,50],
+      "link":""
+   },
+   {
+      "id":13,
+      "nome":"Sertanejo Classico",
+      "musicas":[226,134,354,287,286,357],
+      "link":""
+   },
+   {
+      "id":14,
+      "nome":"reuniao de palestra 10-26",
+      "musicas":[61,49,116,337,132,117,2,74,355],
       "link":""
    }
 ];

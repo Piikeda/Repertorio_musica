@@ -244,7 +244,7 @@ select:hover{border-color:var(--gold);}
 </div>
 
 <script src="data.js"></script>
-<script src="filters.js"></script>
+<script src="filters.js?v=5"></script>
 <script>
 const params = new URLSearchParams(location.search);
 
@@ -337,6 +337,7 @@ function render(){
       </div>
       <div class="song-know ${knowClass(d.conhecimento)}" title="${d.conhecimento||''}"></div>
       <a href="${cifraUrl(d.interprete,d.musica)}" target="_blank" class="song-cifra" title="Cifra Club">Cifra</a>
+      ${`<a href="${d.linkCifra2 || cifra2Url(d.interprete,d.musica)}" target="_blank" class="song-cifra song-cifra2" title="Cifra 2">Cifra 2</a>`}
       ${d.link?`<a href="${d.link}" target="_blank" class="song-link" title="Acompanhamento">⛓</a>`:''}
       ${d.linkKaraoke?`<a href="${d.linkKaraoke}" target="_blank" class="song-link" title="Karaoke">🎤</a>`:''}
     </div>`).join('');

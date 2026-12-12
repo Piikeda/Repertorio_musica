@@ -57,14 +57,49 @@ document.getElementById('btnLimpar').addEventListener('click', () => {
 });
 
 const STORAGE_KEY = 'repertorio_musica_v1';
-function persistToStorage(){
-  try{ localStorage.setItem(STORAGE_KEY, JSON.stringify({ MUSICA, REPERTORIOS })); }catch(e){}
+
+// Mesma lógica de carimbo usada em filters.js: as duas fontes (localStorage e
+// data.js) são gravadas com o mesmo savedAt, o que permite decidir qual está
+// mais recente no carregamento.
+function persistToStorage(savedAt){
+  try{
+    const payload = { MUSICA, REPERTORIOS };
+    const ts = (savedAt === null) ? 0
+             : (typeof savedAt === 'number' && savedAt > 0) ? savedAt
+             : Date.now();
+    if(ts > 0) payload.savedAt = ts;
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+  }catch(e){}
+}
+function fileSavedAt(){
+  return (typeof SAVED_AT === 'number' && SAVED_AT > 0) ? SAVED_AT : 0;
+}
+function storageSavedAt(value){
+  return (typeof value === 'number' && value > 0) ? value : 0;
+}
+function fonteQueVale(lsAt, faAt, lsN, faN){
+  if(lsAt > 0 && faAt > 0) return faAt >= lsAt ? 'arquivo' : 'localStorage';
+  if(faAt > 0) return 'arquivo';
+  if(lsAt > 0) return 'localStorage';
+  return faN >= lsN ? 'arquivo' : 'localStorage';
 }
 function loadFromStorage(){
   try{
     const raw = localStorage.getItem(STORAGE_KEY);
     if(!raw) return;
     const data = JSON.parse(raw);
+    if(!Array.isArray(data.MUSICA) && !Array.isArray(data.REPERTORIOS)) return;
+
+    const lsAt = storageSavedAt(data.savedAt);
+    const faAt = fileSavedAt();
+    const lsN = Array.isArray(data.REPERTORIOS) ? data.REPERTORIOS.length : 0;
+    const faN = Array.isArray(REPERTORIOS) ? REPERTORIOS.length : 0;
+    const igual = (lsAt === faAt) && (lsN === faN);
+
+    if(fonteQueVale(lsAt, faAt, lsN, faN) === 'arquivo'){
+      if(!igual) persistToStorage(faAt > 0 ? faAt : null);
+      return;
+    }
     if(Array.isArray(data.MUSICA)) MUSICA.splice(0, MUSICA.length, ...data.MUSICA);
     if(Array.isArray(data.REPERTORIOS)) REPERTORIOS.splice(0, REPERTORIOS.length, ...data.REPERTORIOS);
   }catch(e){}
@@ -139,12 +174,13 @@ document.getElementById('btnProcessar').addEventListener('click', async () => {
   if(adjusted.length) {
     const save = confirm(`${adjusted.length} música(s) ajustada(s). Salvar?`);
     if(save) {
-      persistToStorage();
+      const ts = Date.now();
+      persistToStorage(ts);
       try {
         const resp = await fetch('/save', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ file: 'data.js', content: generateDataJS() })
+          body: JSON.stringify({ file: 'data.js', content: generateDataJS(ts) })
         });
         if(resp.ok) alert('Salvo com sucesso!');
         else alert('Salvo no navegador (localStorage). O servidor local não está disponível.');
@@ -155,8 +191,9 @@ document.getElementById('btnProcessar').addEventListener('click', async () => {
   }
 });
 
-function generateDataJS(){
-  const lines = ['const MUSICA ='];
+function generateDataJS(ts){
+  const savedAt = (typeof ts === 'number' && ts > 0) ? ts : Date.now();
+  const lines = [`const SAVED_AT = ${savedAt};`, 'const MUSICA ='];
   lines.push('[');
   MUSICA.forEach((s, i) => {
     const comma = i < MUSICA.length - 1 ? ',' : '';
@@ -170,7 +207,8 @@ function generateDataJS(){
     lines.push(`      "interprete":${JSON.stringify(s.interprete)},`);
     lines.push(`      "conteudo":${JSON.stringify(s.conteudo)},`);
     lines.push(`      "link":${JSON.stringify(s.link || '')},`);
-    lines.push(`      "linkKaraoke":${JSON.stringify(s.linkKaraoke || '')}`);
+    lines.push(`      "linkKaraoke":${JSON.stringify(s.linkKaraoke || '')},`);
+    lines.push(`      "linkCifra2":${JSON.stringify(s.linkCifra2 || '')}`);
     lines.push(`   }${comma}`);
   });
   lines.push('];');

@@ -1,9 +1,40 @@
 const STORAGE_KEY = 'repertorio_musica_v1';
 
-function persistToStorage(){
+// Grava o conjunto atual no localStorage carimbando quando foi salvo.
+//   persistToStorage()      -> usa a hora atual
+//   persistToStorage(ts)    -> usa o ts informado
+//   persistToStorage(null)  -> não grava carimbo (compatível com dados antigos)
+function persistToStorage(savedAt){
   try{
-    localStorage.setItem(STORAGE_KEY, JSON.stringify({ MUSICA, REPERTORIOS }));
+    const payload = { MUSICA, REPERTORIOS };
+    const ts = (savedAt === null) ? 0
+             : (typeof savedAt === 'number' && savedAt > 0) ? savedAt
+             : Date.now();
+    if(ts > 0) payload.savedAt = ts;
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
   }catch(e){}
+}
+
+// Carimbo do último salvamento registrado no data.js (const SAVED_AT).
+// Arquivos antigos não têm a constante -> 0.
+function fileSavedAt(){
+  return (typeof SAVED_AT === 'number' && SAVED_AT > 0) ? SAVED_AT : 0;
+}
+
+function storageSavedAt(value){
+  return (typeof value === 'number' && value > 0) ? value : 0;
+}
+
+// Decide qual das duas fontes vale: 'arquivo' (data.js) ou 'localStorage'.
+// Quem tem carimbo é mais novo que quem não tem (o código novo grava os dois
+// juntos, então falta de carimbo = dado antigo ou gravação que falhou).
+// Com os dois carimbos, vale o mais recente. Sem nenhum — dados antigos —
+// vale o conjunto com mais repertórios, com o arquivo como padrão em empate.
+function fonteQueVale(lsAt, faAt, lsN, faN){
+  if(lsAt > 0 && faAt > 0) return faAt >= lsAt ? 'arquivo' : 'localStorage';
+  if(faAt > 0) return 'arquivo';
+  if(lsAt > 0) return 'localStorage';
+  return faN >= lsN ? 'arquivo' : 'localStorage';
 }
 
 function loadFromStorage(){
@@ -11,21 +42,53 @@ function loadFromStorage(){
     const raw = localStorage.getItem(STORAGE_KEY);
     if(!raw) return;
     const data = JSON.parse(raw);
+    if(!Array.isArray(data.MUSICA) && !Array.isArray(data.REPERTORIOS)) return;
+
+    const lsAt = storageSavedAt(data.savedAt);
+    const faAt = fileSavedAt();
+    const lsN = Array.isArray(data.REPERTORIOS) ? data.REPERTORIOS.length : 0;
+    const faN = Array.isArray(REPERTORIOS) ? REPERTORIOS.length : 0;
+    const igual = (lsAt === faAt) && (lsN === faN);
+
+    if(fonteQueVale(lsAt, faAt, lsN, faN) === 'arquivo'){
+      // data.js vale: mantém o que veio do arquivo e cura o localStorage.
+      if(!igual) persistToStorage(faAt > 0 ? faAt : null);
+      return;
+    }
+
+    // localStorage vale: aplica e regrava o data.js em silêncio.
     if(Array.isArray(data.MUSICA)) MUSICA.splice(0, MUSICA.length, ...data.MUSICA);
     if(Array.isArray(data.REPERTORIOS)) REPERTORIOS.splice(0, REPERTORIOS.length, ...data.REPERTORIOS);
+    if(!igual) saveToFile(true);
   }catch(e){}
 }
 
-async function saveToFile(){
-  persistToStorage();
-  const content = generateDataJS();
+async function saveToFile(silent){
+  // Um único carimbo para as duas fontes: localStorage e data.js ficam idênticos.
+  const ts = Date.now();
+  persistToStorage(ts);
+  const content = generateDataJS(ts);
+  let saved = false;
+  let errors = [];
   try{
-    await fetch('/save', {
+    if(window.chrome && window.chrome.webview){
+      window.chrome.webview.postMessage(JSON.stringify({action:'saveFile', file:'data.js', content:content}));
+      saved = true;
+    }
+  }catch(e){ errors.push('bridge: ' + e.message); }
+  try{
+    const resp = await fetch('/save', {
       method:'POST',
       headers:{'Content-Type':'application/json'},
       body: JSON.stringify({ file:'data.js', content })
     });
-  }catch(e){}
+    if(resp.ok) saved = true;
+    else errors.push('fetch status: ' + resp.status);
+  }catch(e){ errors.push('fetch: ' + e.message); }
+  if(!silent){
+    if(saved) alert('Salvo com sucesso!');
+    else alert('ERRO ao salvar:\n' + errors.join('\n'));
+  }
 }
 
 loadFromStorage();
@@ -46,6 +109,13 @@ function cifraUrl(interprete, musica){
   return `https://www.cifraclub.com.br/${i}/${m}/imprimir.html#columns=true&footerChords=false&tabs=false&font=11`;
 }
 
+function cifra2Url(interprete, musica){
+  const i = slugCifra(interprete);
+  const m = slugCifra(musica);
+  const inicial = i.charAt(0);
+  return `https://www.bananacifras.com/simplificada/${inicial}/${i}/${m}`;
+}
+
 function normalize(s){
   return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 }
@@ -58,8 +128,11 @@ function knowClass(c){
   return 'know-none';
 }
 
-function generateDataJS(){
-  const lines = ['const MUSICA ='];
+// Gera o conteúdo do data.js. O carimbo SAVED_AT é o mesmo usado no
+// localStorage, o que permite decidir qual das duas fontes está mais recente.
+function generateDataJS(ts){
+  const savedAt = (typeof ts === 'number' && ts > 0) ? ts : Date.now();
+  const lines = [`const SAVED_AT = ${savedAt};`, 'const MUSICA ='];
   lines.push('[');
   MUSICA.forEach((s, i) => {
     const comma = i < MUSICA.length - 1 ? ',' : '';
@@ -73,7 +146,8 @@ function generateDataJS(){
     lines.push(`      "interprete":${JSON.stringify(s.interprete)},`);
     lines.push(`      "conteudo":${JSON.stringify(s.conteudo)},`);
     lines.push(`      "link":${JSON.stringify(s.link || '')},`);
-    lines.push(`      "linkKaraoke":${JSON.stringify(s.linkKaraoke || '')}`);
+    lines.push(`      "linkKaraoke":${JSON.stringify(s.linkKaraoke || '')},`);
+    lines.push(`      "linkCifra2":${JSON.stringify(s.linkCifra2 || '')}`);
     lines.push(`   }${comma}`);
   });
   lines.push('];');
@@ -105,6 +179,7 @@ class SongFilters {
       genero: new Set(),
       genero2: new Set(),
       tipo: new Set(),
+      conhecimento: new Set(),
       interprete: '',
       repertorio: '',
       karaoke: false
@@ -167,10 +242,12 @@ class SongFilters {
     const generos2 = this.uniqueSorted('genero2');
     const tipos = this.uniqueSorted('tipo');
     const interpretes = this.uniqueSorted('interprete');
+    const conhecimentos = this.uniqueSorted('conhecimento');
 
     if(cfg.chipsGenero) this.buildChips(cfg.chipsGenero, generos, 'genero');
     if(cfg.chipsGenero2) this.buildChips(cfg.chipsGenero2, generos2, 'genero2');
     if(cfg.chipsTipo) this.buildChips(cfg.chipsTipo, tipos, 'tipo');
+    if(cfg.chipsConhecimento) this.buildChips(cfg.chipsConhecimento, conhecimentos, 'conhecimento');
 
     if(cfg.interpreteSelect){
       this.buildSelect(cfg.interpreteSelect, interpretes, cfg.interpretePlaceholder || 'Todos os intérpretes', this.state.interprete);
@@ -206,6 +283,10 @@ class SongFilters {
       const match = this.state.tipo.has(d.tipo) || (this.state.tipo.has('(vazio)') && !d.tipo);
       if(!match) return false;
     }
+    if(this.state.conhecimento.size){
+      const match = this.state.conhecimento.has(d.conhecimento) || (this.state.conhecimento.has('(vazio)') && !d.conhecimento);
+      if(!match) return false;
+    }
     if(this.state.interprete && d.interprete !== this.state.interprete) return false;
     if(this.state.karaoke && !d.linkKaraoke) return false;
     if(this.state.repertorio){
@@ -239,6 +320,7 @@ class SongFilters {
     this.state.genero.clear();
     this.state.genero2.clear();
     this.state.tipo.clear();
+    this.state.conhecimento.clear();
     this.state.interprete = '';
     this.state.repertorio = '';
     this.state.karaoke = false;

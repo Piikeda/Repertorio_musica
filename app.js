@@ -1,5 +1,50 @@
 function capitalize(s){ return (s||'').replace(/\b\w/g, c => c.toUpperCase()); }
 
+// ---------- sort prefs (localStorage) ----------
+const SORT_REPO_KEY = 'repertorio_repo_sort_v1';
+const SORT_REPO_SONG_KEY = 'repertorio_repo_song_sort_v1';
+
+function getSortPref(key, fallback){
+  try{ return localStorage.getItem(key) || fallback; }catch(e){ return fallback; }
+}
+function setSortPref(key, val){
+  try{ localStorage.setItem(key, val); }catch(e){}
+}
+
+let repoSort = getSortPref(SORT_REPO_KEY, 'manual');
+let repoSortDir = getSortPref(SORT_REPO_KEY + '_dir', 'asc');
+let repoSongSort = getSortPref(SORT_REPO_SONG_KEY, 'manual');
+let repoSongSortDir = getSortPref(SORT_REPO_SONG_KEY + '_dir', 'asc');
+
+function toggleRepoDir(){
+  repoSortDir = repoSortDir === 'asc' ? 'desc' : 'asc';
+  setSortPref(SORT_REPO_KEY + '_dir', repoSortDir);
+  renderRepoList();
+}
+function toggleRepoSongDir(){
+  repoSongSortDir = repoSongSortDir === 'asc' ? 'desc' : 'asc';
+  setSortPref(SORT_REPO_SONG_KEY + '_dir', repoSongSortDir);
+  if(activeRepoId){
+    const repo = REPERTORIOS.find(r => r.id === activeRepoId);
+    if(repo) renderRepoDetailSongs(repo);
+  }
+}
+
+function sortRepoList(list){
+  if(repoSort === 'nome') list.sort((a,b) => a.nome.localeCompare(b.nome,'pt-BR'));
+  else if(repoSort === 'qtd') list.sort((a,b) => a.musicas.length - b.musicas.length);
+  if(repoSort !== 'manual' && repoSortDir === 'desc') list.reverse();
+  return list;
+}
+
+function sortRepoSongs(songs){
+  if(repoSongSort === 'musica') songs.sort((a,b) => a.musica.localeCompare(b.musica,'pt-BR'));
+  else if(repoSongSort === 'interprete') songs.sort((a,b) => (a.interprete||'').localeCompare(b.interprete||'','pt-BR'));
+  else if(repoSongSort === 'genero') songs.sort((a,b) => (a.genero||'').localeCompare(b.genero||'','pt-BR'));
+  if(repoSongSort !== 'manual' && repoSongSortDir === 'desc') songs.reverse();
+  return songs;
+}
+
 const filters = new SongFilters({
   onFilter: render
 });
@@ -9,6 +54,7 @@ function rebuildFilters(){
     chipsGenero: document.getElementById('chipsGenero'),
     chipsGenero2: document.getElementById('chipsGenero2'),
     chipsTipo: document.getElementById('chipsTipo'),
+    chipsConhecimento: document.getElementById('chipsConhecimento'),
     interpreteSelect: document.getElementById('interpreteSelect'),
     repertorioSelect: document.getElementById('repertorioSelect'),
     datalists: {
@@ -179,35 +225,138 @@ editForm.addEventListener('submit', async (e) => {
 
 // ---------- conteudo modal ----------
 let conteudoSong = null;
+let conteudoLista = [];   // lista filtrada/ordenada no momento em que o modal abriu
+let conteudoPos = -1;     // posição da música atual nessa lista
+
+// Cifra com mais de 35 linhas é exibida em caixas lado a lado de 35 em 35:
+// 1ª caixa com as 35 primeiras linhas, 2ª com as próximas 35 e,
+// se ainda sobrar texto, uma 3ª caixa com o resto (máx. 3 caixas).
+// Em tela estreita (celular em pé) fica 1 caixa só, com o texto inteiro.
+const CIFRA_LINHAS = 35;
+const CIFRA_CAIXAS = 3;
+
+function telaEstreita(){
+  return window.matchMedia('(max-width:640px)').matches;
+}
+
+function splitConteudo(texto){
+  const linhas = (texto || '').split('\n');
+  const partes = [];
+  for(let i = 0; i < CIFRA_CAIXAS; i++){
+    const inicio = i * CIFRA_LINHAS;
+    if(inicio >= linhas.length) break;
+    // a última caixa leva todo o resto
+    const fim = (i === CIFRA_CAIXAS - 1) ? linhas.length : inicio + CIFRA_LINHAS;
+    partes.push(linhas.slice(inicio, fim).join('\n'));
+    if(fim >= linhas.length) break;
+  }
+  return partes.length ? partes : [''];
+}
+
+function joinConteudo(){
+  return Array.prototype.filter.call(arguments, p => p && p.length).join('\n');
+}
+
+// texto atual das caixas, na ordem
+function valorConteudo(){
+  return joinConteudo(
+    document.getElementById('cConteudo').value,
+    document.getElementById('cConteudo2').value,
+    document.getElementById('cConteudo3').value
+  );
+}
+
+// só mostra as caixas que têm texto
+function atualizarSplitConteudo(){
+  document.getElementById('cConteudo2Label').hidden =
+    document.getElementById('cConteudo2').value.length === 0;
+  document.getElementById('cConteudo3Label').hidden =
+    document.getElementById('cConteudo3').value.length === 0;
+}
 
 function openConteudo(index){
-  conteudoSong = MUSICA[index];
-  document.getElementById('cMusica').textContent = conteudoSong.musica;
-  document.getElementById('cConteudo').value = conteudoSong.conteudo || '';
+  const alvo = MUSICA[index];
+  if(!alvo) return;
+  // a navegação < > segue a lista como está na tela (filtro + ordenação)
+  conteudoLista = getListaOrdenada();
+  conteudoPos = conteudoLista.indexOf(alvo);
+  if(conteudoPos < 0){ // não estava na lista filtrada: navega só nela
+    conteudoLista = [alvo];
+    conteudoPos = 0;
+  }
+  aplicarConteudo();
   document.getElementById('conteudoOverlay').classList.add('open');
+}
+
+function aplicarConteudo(){
+  conteudoSong = conteudoLista[conteudoPos];
+  document.getElementById('cMusica').textContent = conteudoSong.musica;
+  // em tela estreita não divide: 1 caixa com o texto inteiro
+  const partes = telaEstreita()
+    ? [conteudoSong.conteudo || '']
+    : splitConteudo(conteudoSong.conteudo);
+  document.getElementById('cConteudo').value = partes[0] || '';
+  document.getElementById('cConteudo2').value = partes[1] || '';
+  document.getElementById('cConteudo3').value = partes[2] || '';
+  atualizarSplitConteudo();
+  atualizarNavConteudo();
+}
+
+function atualizarNavConteudo(){
+  const total = conteudoLista.length;
+  document.getElementById('conteudoPosLabel').textContent =
+    total > 1 ? `${conteudoPos + 1} / ${total}` : '';
+  document.getElementById('conteudoPrev').disabled = conteudoPos <= 0;
+  document.getElementById('conteudoNext').disabled = conteudoPos >= total - 1;
+}
+
+function navegarConteudo(delta){
+  const nova = conteudoPos + delta;
+  if(nova < 0 || nova >= conteudoLista.length) return;
+  // não perde edição não salva sem avisar
+  const atual = valorConteudo();
+  if(conteudoSong && atual !== (conteudoSong.conteudo || '')){
+    if(!confirm('Há alterações não salvas nesta cifra. Navegar mesmo assim?')) return;
+  }
+  conteudoPos = nova;
+  aplicarConteudo();
 }
 
 function closeConteudo(){
   document.getElementById('conteudoOverlay').classList.remove('open');
   conteudoSong = null;
+  conteudoLista = [];
+  conteudoPos = -1;
 }
 
 document.getElementById('conteudoClose').addEventListener('click', closeConteudo);
 document.getElementById('conteudoCancel').addEventListener('click', closeConteudo);
+document.getElementById('conteudoPrev').addEventListener('click', () => navegarConteudo(-1));
+document.getElementById('conteudoNext').addEventListener('click', () => navegarConteudo(1));
+
+// setas do teclado navegam enquanto o modal estiver aberto
+document.addEventListener('keydown', e => {
+  if(!document.getElementById('conteudoOverlay').classList.contains('open')) return;
+  if(e.target.tagName === 'TEXTAREA' || e.target.tagName === 'INPUT') return;
+  if(e.key === 'ArrowLeft'){ e.preventDefault(); navegarConteudo(-1); }
+  else if(e.key === 'ArrowRight'){ e.preventDefault(); navegarConteudo(1); }
+});
 
 
 document.getElementById('conteudoForm').addEventListener('submit', async (e) => {
   e.preventDefault();
   if(!conteudoSong) return;
   if(!confirm('Salvar conteúdo?')) return;
-  conteudoSong.conteudo = document.getElementById('cConteudo').value;
+  conteudoSong.conteudo = valorConteudo();
   await saveToFile();
   closeConteudo();
   render();
 });
 
-function render(){
-  let filtered = filters.getFiltered();
+// Lista exibida na tela: filtro atual + ordenação escolhida.
+// Usada pelo render e pela navegação < > do modal de conteúdo.
+function getListaOrdenada(){
+  const filtered = filters.getFiltered();
   const sortKey = document.getElementById('sortSelect').value;
   if(sortKey === 'idAsc') filtered.sort((a,b) => a.id - b.id);
   else if(sortKey === 'idDesc') filtered.sort((a,b) => b.id - a.id);
@@ -215,6 +364,11 @@ function render(){
   else if(sortKey === 'interprete') filtered.sort((a,b) => (a.interprete||'').localeCompare(b.interprete||'','pt-BR'));
   else if(sortKey === 'genero') filtered.sort((a,b) => (a.genero||'').localeCompare(b.genero||'','pt-BR'));
   else if(sortKey === 'tipo') filtered.sort((a,b) => (a.tipo||'').localeCompare(b.tipo||'','pt-BR'));
+  return filtered;
+}
+
+function render(){
+  const filtered = getListaOrdenada();
   const list = document.getElementById('trackList');
   document.getElementById('resultCount').textContent = filtered.length;
 
@@ -238,7 +392,10 @@ function render(){
       </div>
       <div class="track-tipo">${d.tipo ? `<span class="tag tag-tipo">${d.tipo}</span>` : ''}</div>
       <div class="track-know ${knowClass(d.conhecimento)}" title="${d.conhecimento || ''}"></div>
-      <a class="track-cifra" href="${cifraUrl(d.interprete, d.musica)}" target="_blank" title="Abrir no Cifra Club" onclick="event.stopPropagation()">Cifra</a>
+      <div class="track-cifras">
+        <a class="track-cifra" href="${cifraUrl(d.interprete, d.musica)}" target="_blank" title="Abrir no Cifra Club" onclick="event.stopPropagation()">Cifra</a>
+        <a class="track-cifra track-cifra2" href="${d.linkCifra2 || cifra2Url(d.interprete, d.musica)}" target="_blank" title="Cifra 2" onclick="event.stopPropagation()">Cifra 2</a>
+      </div>
       <button class="track-link ${d.link ? 'has-link' : ''}" title="Acompanhamento" onclick="event.stopPropagation(); ${d.link ? `window.open('${d.link}','_blank')` : ''}">⛓</button>
       ${d.linkKaraoke ? `<a class="track-karaoke" href="${d.linkKaraoke}" target="_blank" title="Abrir karaoke" onclick="event.stopPropagation()">🎤</a>` : ''}
       <button class="track-notepad" title="Conteúdo" onclick="event.stopPropagation(); openConteudo(${realIndex})"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></button>
@@ -262,10 +419,26 @@ document.getElementById('btnHeroToggle').addEventListener('click', () => {
   document.body.classList.toggle('hero-collapsed');
 });
 
+// ---------- tema (claro / verde / escuro) ----------
+function applyTheme(theme){
+  if(theme === 'light') delete document.documentElement.dataset.theme;
+  else document.documentElement.dataset.theme = theme;
+  document.querySelectorAll('[data-theme-option]').forEach(b => {
+    b.classList.toggle('active', b.dataset.themeOption === theme);
+  });
+}
+applyTheme(getSortPref('theme', 'light'));
+document.getElementById('themeSwitch').addEventListener('click', e => {
+  const btn = e.target.closest('[data-theme-option]');
+  if(!btn) return;
+  applyTheme(btn.dataset.themeOption);
+  setSortPref('theme', btn.dataset.themeOption);
+});
+
 document.getElementById('btnExcel').addEventListener('click', () => {
   const filtered = filters.getFiltered();
-  const headers = ['ID','Música','Intérprete','Gênero','Gênero 2','Tipo','Conhecimento','Link','Link Karaoke'];
-  const rows = filtered.map(s => [s.id, s.musica, s.interprete||'', s.genero||'', s.genero2||'', s.tipo||'', s.conhecimento||'', s.link||'', s.linkKaraoke||'']);
+  const headers = ['ID','Música','Intérprete','Gênero','Gênero 2','Tipo','Conhecimento','Link','Link Karaoke','Link Cifra 2'];
+  const rows = filtered.map(s => [s.id, s.musica, s.interprete||'', s.genero||'', s.genero2||'', s.tipo||'', s.conhecimento||'', s.link||'', s.linkKaraoke||'', s.linkCifra2||'']);
   const csvContent = [headers, ...rows].map(r => r.map(v => '"' + String(v).replace(/"/g,'""') + '"').join(',')).join('\n');
   const blob = new Blob(['\uFEFF' + csvContent], { type: 'text/csv;charset=utf-8;' });
   const url = URL.createObjectURL(blob);
@@ -279,10 +452,10 @@ document.getElementById('btnExcel').addEventListener('click', () => {
 
 document.getElementById('btnXlsx').addEventListener('click', () => {
   const filtered = filters.getFiltered();
-  const data = [['ID','Música','Intérprete','Gênero','Gênero 2','Tipo','Conhecimento','Conteúdo','Link','Link Karaoke']];
-  filtered.forEach(s => data.push([s.id, s.musica, s.interprete||'', s.genero||'', s.genero2||'', s.tipo||'', s.conhecimento||'', s.conteudo||'', s.link||'', s.linkKaraoke||'']));
+  const data = [['ID','Música','Intérprete','Gênero','Gênero 2','Tipo','Conhecimento','Conteúdo','Link','Link Karaoke','Link Cifra 2']];
+  filtered.forEach(s => data.push([s.id, s.musica, s.interprete||'', s.genero||'', s.genero2||'', s.tipo||'', s.conhecimento||'', s.conteudo||'', s.link||'', s.linkKaraoke||'', s.linkCifra2||'']));
   const ws = XLSX.utils.aoa_to_sheet(data);
-  ws['!cols'] = [{wch:6},{wch:30},{wch:25},{wch:18},{wch:18},{wch:15},{wch:12},{wch:40},{wch:30},{wch:30}];
+  ws['!cols'] = [{wch:6},{wch:30},{wch:25},{wch:18},{wch:18},{wch:15},{wch:12},{wch:40},{wch:30},{wch:30},{wch:30}];
   const wb = XLSX.utils.book_new();
   XLSX.utils.book_append_sheet(wb, ws, 'Repertório');
   XLSX.writeFile(wb, 'repertorio.xlsx');
@@ -319,7 +492,8 @@ document.getElementById('importForm').addEventListener('submit', async (e) => {
       conhecimento: item.conhecimento || null,
       conteudo: item.conteudo || '',
       link: item.link || '',
-      linkKaraoke: item.linkKaraoke || ''
+      linkKaraoke: item.linkKaraoke || '',
+      linkCifra2: item.linkCifra2 || ''
     });
     added++;
   });
@@ -343,16 +517,80 @@ document.getElementById('btnPrint').addEventListener('click', () => {
   window.open('imprimir.html', '_blank');
 });
 
+// ---------- buscar cifras para as músicas sem conteúdo ----------
+// Só preenche "conteudo" vazio; nunca substitui o que já existe.
+// Fontes, nesta ordem: Cifra Club -> Banana Cifras -> cifras.com.br.
+document.getElementById('btnCifras').addEventListener('click', async () => {
+  const btn = document.getElementById('btnCifras');
+  if(btn.disabled) return;
+
+  const pendentes = MUSICA.filter(s => !s.conteudo || !s.conteudo.trim());
+  if(!pendentes.length){ showToast('Todas as músicas já têm cifra'); return; }
+
+  if(!confirm(`Buscar cifras para ${pendentes.length} música(s) sem conteúdo?\n\n` +
+              `Fontes: Cifra Club → Banana Cifras → cifras.com.br\n` +
+              `(músicas que já têm conteúdo não serão tocadas)`)) return;
+
+  btn.disabled = true;
+  const rotulo = btn.innerHTML;
+  let ok = 0, falhas = 0;
+  const motivos = [];
+
+  for(let n = 0; n < pendentes.length; n++){
+    const s = pendentes[n];
+    btn.innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> ${n + 1}/${pendentes.length}`;
+    try{
+      const r = await buscarCifraMusica(s.interprete, s.musica);
+      // reconfere: em teoria ninguém mexeu, mas a regra é não substituir
+      if(!r.erro && r.texto && (!s.conteudo || !s.conteudo.trim())){
+        s.conteudo = r.texto;
+        ok++;
+      } else if(r.erro){
+        falhas++;
+        motivos.push(s.musica + ': ' + r.erro);
+      }
+    }catch(e){
+      falhas++;
+      motivos.push(s.musica + ': ' + e.message);
+    }
+    // pausa entre músicas para não ser bloqueado
+    if(n < pendentes.length - 1) await new Promise(res => setTimeout(res, 800));
+  }
+
+  btn.innerHTML = rotulo;
+  btn.disabled = false;
+
+  if(ok > 0){
+    await saveToFile(true);
+    render();
+    showToast(`${ok} cifra(s) preenchida(s)` + (falhas ? ` · ${falhas} não encontrada(s)` : ''));
+  } else {
+    showToast('Nenhuma cifra encontrada' + (falhas ? ` (${falhas} falhas)` : ''));
+  }
+  if(motivos.length) console.log('[buscar cifras] detalhe das falhas:\n' + motivos.join('\n'));
+});
+
 // ---------- repertorios ----------
 let activeRepoId = null;
 
 function renderRepoList(){
   const list = document.getElementById('repoList');
+  const countEl = document.getElementById('repoSortCount');
+  const dirBtn = document.getElementById('repoDirBtn');
+  const sortSel = document.getElementById('repoSortSelect');
+
+  sortSel.value = repoSort;
+  dirBtn.style.display = repoSort === 'manual' ? 'none' : '';
+  dirBtn.textContent = repoSortDir === 'asc' ? '↑' : '↓';
+  countEl.textContent = REPERTORIOS.length + ' repertório' + (REPERTORIOS.length !== 1 ? 's' : '');
+
   if(!REPERTORIOS.length){
     list.innerHTML = '<div class="empty-state"><div class="big">Nenhum repertório</div>Crie um novo repertório para começar.</div>';
     return;
   }
-  list.innerHTML = REPERTORIOS.map(r => {
+
+  const sorted = sortRepoList([...REPERTORIOS]);
+  list.innerHTML = sorted.map(r => {
     const count = r.musicas.length;
     return `
     <div class="repo-card" data-id="${r.id}">
@@ -408,11 +646,26 @@ function openRepoDetail(id){
 
 function renderRepoDetailSongs(repo){
   const list = document.getElementById('repoDetailList');
+  const countEl = document.getElementById('repoSongSortCount');
+  const dirBtn = document.getElementById('repoSongDirBtn');
+  const sortSel = document.getElementById('repoSongSortSelect');
+
+  sortSel.value = repoSongSort;
+  dirBtn.style.display = repoSongSort === 'manual' ? 'none' : '';
+
   if(!repo.musicas.length){
+    countEl.textContent = '0 músicas';
+    dirBtn.style.display = 'none';
     list.innerHTML = '<div class="empty-state" style="padding:30px;"><div class="big">Vazio</div>Adicione músicas a este repertório.</div>';
     return;
   }
-  const songs = repo.musicas.map(id => MUSICA.find(s => s.id === id)).filter(Boolean);
+
+  let songs = repo.musicas.map(id => MUSICA.find(s => s.id === id)).filter(Boolean);
+  songs = sortRepoSongs([...songs]);
+
+  countEl.textContent = songs.length + ' música' + (songs.length !== 1 ? 's' : '');
+  dirBtn.textContent = repoSongSortDir === 'asc' ? '↑' : '↓';
+
   list.innerHTML = songs.map((s, i) => `
     <div class="repo-song">
       <div class="repo-song-num">${String(i+1).padStart(2,'0')}</div>
@@ -420,6 +673,11 @@ function renderRepoDetailSongs(repo){
         <div class="repo-song-title">${s.musica}</div>
         <div class="repo-song-artist">${s.interprete || '—'}</div>
       </div>
+      ${repoSongSort === 'manual' ? `
+      <span class="repo-song-move">
+        <button class="repo-move-btn" title="Mover para cima" ${i === 0 ? 'disabled' : ''} onclick="event.stopPropagation(); moveRepoSong(${repo.id}, ${s.id}, -1)">↑</button>
+        <button class="repo-move-btn" title="Mover para baixo" ${i === songs.length-1 ? 'disabled' : ''} onclick="event.stopPropagation(); moveRepoSong(${repo.id}, ${s.id}, 1)">↓</button>
+      </span>` : ''}
       <button class="track-remove" title="Remover do repertório" onclick="event.stopPropagation(); removeSongFromRepo(${repo.id}, ${s.id})">×</button>
     </div>`).join('');
 }
@@ -429,11 +687,24 @@ function removeSongFromRepo(repoId, songId){
   const repo = REPERTORIOS.find(r => r.id === repoId);
   if(!repo) return;
   repo.musicas = repo.musicas.filter(id => id !== songId);
-  saveToFile();
+  saveToFile(true);
   rebuildFilters();
   renderRepoDetailSongs(repo);
   renderRepoList();
   render();
+}
+
+function moveRepoSong(repoId, songId, delta){
+  const repo = REPERTORIOS.find(r => r.id === repoId);
+  if(!repo) return;
+  const idx = repo.musicas.indexOf(songId);
+  const target = idx + delta;
+  if(idx === -1 || target < 0 || target >= repo.musicas.length) return;
+  repo.musicas.splice(idx, 1);
+  repo.musicas.splice(target, 0, songId);
+  saveToFile(true);
+  rebuildFilters();
+  renderRepoDetailSongs(repo);
 }
 
 function closeRepoDetail(){
@@ -506,6 +777,7 @@ function rebuildPickerFilters(){
     chipsGenero: document.getElementById('pickerChipsGenero'),
     chipsGenero2: document.getElementById('pickerChipsGenero2'),
     chipsTipo: document.getElementById('pickerChipsTipo'),
+    chipsConhecimento: document.getElementById('pickerChipsConhecimento'),
     interpreteSelect: document.getElementById('pickerInterpreteSelect')
   });
 }
@@ -530,12 +802,11 @@ function renderRepoSongPickerFiltered(){
 }
 
 async function addSongToRepo(repoId, songId){
-  if(!confirm('Adicionar música ao repertório?')) return;
   const repo = REPERTORIOS.find(r => r.id === repoId);
   if(!repo) return;
   if(repo.musicas.includes(songId)) return;
   repo.musicas.push(songId);
-  await saveToFile();
+  await saveToFile(true);
   rebuildFilters();
   renderRepoDetailSongs(repo);
   renderRepoList();
@@ -554,3 +825,21 @@ function showToast(msg){
     setTimeout(() => t.remove(), 400);
   }, 3000);
 }
+
+// ---------- sort listeners ----------
+document.getElementById('repoSortSelect').addEventListener('change', (e) => {
+  repoSort = e.target.value;
+  setSortPref(SORT_REPO_KEY, repoSort);
+  renderRepoList();
+});
+document.getElementById('repoDirBtn').addEventListener('click', toggleRepoDir);
+
+document.getElementById('repoSongSortSelect').addEventListener('change', (e) => {
+  repoSongSort = e.target.value;
+  setSortPref(SORT_REPO_SONG_KEY, repoSongSort);
+  if(activeRepoId){
+    const repo = REPERTORIOS.find(r => r.id === activeRepoId);
+    if(repo) renderRepoDetailSongs(repo);
+  }
+});
+document.getElementById('repoSongDirBtn').addEventListener('click', toggleRepoSongDir);

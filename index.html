@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
@@ -7,7 +7,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=19">
+<script>
+  try{ var t = localStorage.getItem('theme'); if(t) document.documentElement.dataset.theme = t; }catch(e){}
+</script>
 </head>
 <body>
 
@@ -23,18 +26,29 @@
   <div class="hero-body">
     <div class="disc"></div>
     <div class="hero-text">
-      <div class="hero-collapse">
-        <div class="eyebrow">Caderno de repertório</div>
-        <h1>O que a gente <em>toca</em></h1>
-        <p class="hero-sub">Busque por música, filtre por gênero e por clima da faixa pra montar a noite antes mesmo de chegar no palco.</p>
+      <div class="hero-top">
+        <div class="hero-collapse">
+          <div class="eyebrow">Caderno de repertório</div>
+          <h1>O que a gente <em>toca</em></h1>
+          <p class="hero-sub">Busque por música, filtre por gênero e por clima da faixa pra montar a noite antes mesmo de chegar no palco.</p>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b id="statTotal">–</b><span>Músicas</span></div>
+          <div class="stat"><b id="statGeneros">–</b><span>Gêneros</span></div>
+          <div class="stat"><b id="statGeneros2">–</b><span>Gêneros 2</span></div>
+          <div class="stat"><b id="statArtistas">–</b><span>Intérpretes</span></div>
+        </div>
       </div>
-      
-      <div class="hero-stats">
-        <div class="stat"><b id="statTotal">–</b><span>Músicas</span></div>
-        <div class="stat"><b id="statGeneros">–</b><span>Gêneros</span></div>
-        <div class="stat"><b id="statGeneros2">–</b><span>Gêneros 2</span></div>
-        <div class="stat"><b id="statArtistas">–</b><span>Intérpretes</span></div>
+      <div class="hero-toolbar">
+        <div class="results-head">
+          <span><b id="resultCount">0</b> músicas encontradas ● dourado = sabe de memória · ● cinza = precisa de cifra</span>
+        </div>
         <div class="results-actions">
+        <div class="theme-switch" id="themeSwitch" title="Tema">
+          <button type="button" data-theme-option="light"><span class="theme-dot light"></span>Claro</button>
+          <button type="button" data-theme-option="green"><span class="theme-dot green"></span>Verde</button>
+          <button type="button" data-theme-option="dark"><span class="theme-dot dark"></span>Escuro</button>
+        </div>
         <select class="btn-print" id="sortSelect">
           <option value="default">Ordenar</option>
           <option value="idAsc">ID ↑</option>
@@ -61,11 +75,11 @@
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
           Importar
         </button>
+        <button class="btn-print" id="btnCifras" title="Buscar cifras apenas para as músicas que estão sem conteúdo (Cifra Club → Banana Cifras → cifras.com.br)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+          Buscar cifras
+        </button>
       </div>
-
-      </div>
-      <div class="results-head">    
-        <span><b id="resultCount">0</b> músicas encontradas ● dourado = sabe de memória · ● cinza = precisa de cifra</span>
       </div>
     </div>
   </div>
@@ -118,24 +132,31 @@
         </div>
       </div>
       
-      <div class="filter-block collapsible collapsed">
+      <div class="filter-block collapsible">
         <div class="filter-label">Gênero <button class="clear-btn" data-clear="genero">limpar</button></div>
         <div class="filter-body">
           <div class="chips" id="chipsGenero"></div>
         </div>
       </div>
 
-      <div class="filter-block collapsible collapsed">
+      <div class="filter-block collapsible">
         <div class="filter-label">Gênero 2 <button class="clear-btn" data-clear="genero2">limpar</button></div>
         <div class="filter-body">
           <div class="chips" id="chipsGenero2"></div>
         </div>
       </div>
 
-      <div class="filter-block collapsible collapsed">
+      <div class="filter-block collapsible">
         <div class="filter-label">Tipo / clima <button class="clear-btn" data-clear="tipo">limpar</button></div>
         <div class="filter-body">
           <div class="chips" id="chipsTipo"></div>
+        </div>
+      </div>
+
+      <div class="filter-block collapsible collapsed">
+        <div class="filter-label">Como sabemos <button class="clear-btn" data-clear="conhecimento">limpar</button></div>
+        <div class="filter-body">
+          <div class="chips" id="chipsConhecimento"></div>
         </div>
       </div>
 
@@ -179,6 +200,17 @@
     <div class="tab-panel" id="panelRepertorios">
       <div class="repo-header">
         <button class="repo-new-btn" id="repoNewBtn">+ Novo repertório</button>
+      </div>
+      <div class="repo-sort-row">
+        <span class="repo-sort-count" id="repoSortCount">0 repertórios</span>
+        <span class="repo-sort-controls">
+          <button class="repo-dir-btn" id="repoDirBtn" title="Inverter direção" style="display:none;">↕</button>
+          <select class="repo-sort-select" id="repoSortSelect">
+            <option value="manual">Ordem de criação</option>
+            <option value="nome">Nome</option>
+            <option value="qtd">Nº de músicas</option>
+          </select>
+        </span>
       </div>
       <div class="repo-list" id="repoList"></div>
     </div>
@@ -225,11 +257,19 @@
 <div class="edit-overlay" id="conteudoOverlay">
   <div class="edit-modal">
     <div class="edit-header">
-      <h2>Conteúdo — <span id="cMusica"></span></h2>
-      <button class="edit-close" id="conteudoClose">×</button>
+      <h2>Conteúdo — <span id="cMusica"></span> <span class="conteudo-pos" id="conteudoPosLabel"></span></h2>
+      <div class="conteudo-nav">
+        <button type="button" class="conteudo-nav-btn" id="conteudoPrev" title="Música anterior (na lista filtrada)">&lt;</button>
+        <button type="button" class="conteudo-nav-btn" id="conteudoNext" title="Próxima música (na lista filtrada)">&gt;</button>
+        <button class="edit-close" id="conteudoClose">×</button>
+      </div>
     </div>
     <form class="edit-form" id="conteudoForm">
-      <label>Conteúdo<textarea id="cConteudo" rows="16"></textarea></label>
+      <div class="conteudo-campos">
+        <label id="cConteudoLabel">Conteúdo<textarea id="cConteudo" rows="16"></textarea></label>
+        <label id="cConteudo2Label" hidden>Conteúdo — 2ª parte<textarea id="cConteudo2"></textarea></label>
+        <label id="cConteudo3Label" hidden>Conteúdo — resto<textarea id="cConteudo3"></textarea></label>
+      </div>
       <div class="edit-actions">
         <button type="button" class="edit-cancel" id="conteudoCancel">Cancelar</button>
         <button type="submit" class="edit-save">Salvar</button>
@@ -247,6 +287,18 @@
     <div class="repo-detail-actions">
       <button class="edit-save" id="repoAddSongBtn">+ Adicionar música</button>
       <button class="edit-cancel" id="repoDeleteBtn" style="color:var(--wine);border-color:var(--wine);">Excluir repertório</button>
+    </div>
+    <div class="repo-sort-row">
+      <span class="repo-sort-count" id="repoSongSortCount">0 músicas</span>
+      <span class="repo-sort-controls">
+        <button class="repo-dir-btn" id="repoSongDirBtn" title="Inverter direção" style="display:none;">↕</button>
+        <select class="repo-sort-select" id="repoSongSortSelect">
+          <option value="manual">Ordem do repertório</option>
+          <option value="musica">Música</option>
+          <option value="interprete">Intérprete</option>
+          <option value="genero">Gênero</option>
+        </select>
+      </span>
     </div>
     <div class="repo-detail-list" id="repoDetailList"></div>
   </div>
@@ -304,6 +356,12 @@
             <div class="chips" id="pickerChipsTipo"></div>
           </div>
         </div>
+        <div class="filter-block collapsible collapsed">
+          <div class="filter-label">Como sabemos</div>
+          <div class="filter-body">
+            <div class="chips" id="pickerChipsConhecimento"></div>
+          </div>
+        </div>
         <div class="repo-picker-chip-group">
           <label class="karaoke-toggle">
             <input type="checkbox" id="pickerKaraokeFilter">
@@ -324,7 +382,7 @@
       <button class="edit-close" id="importClose">×</button>
     </div>
     <form class="edit-form" id="importForm">
-      <label>JSON<br><textarea id="importJson" rows="12" placeholder='[{"musica":"Nome","interprete":"Artista","genero":"Forró","genero2":"","tipo":"","conhecimento":"","conteudo":"","link":"","linkKaraoke":""}]'></textarea></label>
+      <label>JSON<br><textarea id="importJson" rows="12" placeholder='[{"musica":"Nome","interprete":"Artista","genero":"Forró","genero2":"","tipo":"","conhecimento":"","conteudo":"","link":"","linkKaraoke":"","linkCifra2":""}]'></textarea></label>
       <div class="edit-actions">
         <button type="button" class="edit-cancel" id="importCancel">Cancelar</button>
         <button type="submit" class="edit-save">Importar</button>
@@ -346,13 +404,15 @@
       s.interprete = clean(s.interprete);
       s.link = s.link || '';
       s.linkKaraoke = s.linkKaraoke || '';
+      s.linkCifra2 = s.linkCifra2 || '';
     });
     REPERTORIOS.forEach(r => {
       if(typeof r.link !== 'string') r.link = '';
     });
   })();
 </script>
-<script src="filters.js"></script>
-<script src="app.js"></script>
+<script src="filters.js?v=5"></script>
+<script src="cifras.js?v=1"></script>
+<script src="app.js?v=10"></script>
 </body>
 </html>
