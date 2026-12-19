@@ -380,6 +380,17 @@ function getListaOrdenada(){
 }
 
 function render(){
+  // Item "Ordem do repertório" no seletor de ordenação: aparece (e é
+  // selecionado) só quando há repertório filtrado; some ao limpar o filtro.
+  const sortSel = document.getElementById('sortSelect');
+  const optRepo = sortSel.querySelector('option[value="repertorio"]');
+  if(optRepo){
+    const temRepo = !!filters.state.repertorio;
+    optRepo.hidden = !temRepo;
+    if(!temRepo && sortSel.value === 'repertorio') sortSel.value = 'default';
+    else if(temRepo && sortSel.value === 'default') sortSel.value = 'repertorio';
+  }
+
   const filtered = getListaOrdenada();
   const list = document.getElementById('trackList');
   document.getElementById('resultCount').textContent = filtered.length;
