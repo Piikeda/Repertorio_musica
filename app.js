@@ -228,25 +228,37 @@ let conteudoSong = null;
 let conteudoLista = [];   // lista filtrada/ordenada no momento em que o modal abriu
 let conteudoPos = -1;     // posição da música atual nessa lista
 
-// Cifra com mais de 35 linhas é exibida em caixas lado a lado de 35 em 35:
-// 1ª caixa com as 35 primeiras linhas, 2ª com as próximas 35 e,
-// se ainda sobrar texto, uma 3ª caixa com o resto (máx. 3 caixas).
-// Em tela estreita (celular em pé) fica 1 caixa só, com o texto inteiro.
-const CIFRA_LINHAS = 35;
+// Cifra é exibida em caixas lado a lado:
+//  • desktop/notebook: 30 linhas por caixa
+//  • tablet / iPad (641–1280px): 20 linhas por caixa (10 a menos)
+//  • celular em pé (≤640px): 1 caixa só, com o texto inteiro
+// São no máximo 3 caixas; a última leva todo o resto.
+const CIFRA_LINHAS = 30;
+const CIFRA_LINHAS_TABLET = 20;
 const CIFRA_CAIXAS = 3;
+const MQ_TABLET = '(min-width:641px) and (max-width:1280px)';
 
 function telaEstreita(){
   return window.matchMedia('(max-width:640px)').matches;
 }
 
+function telaTablet(){
+  return window.matchMedia(MQ_TABLET).matches;
+}
+
+function linhasPorCaixa(){
+  return telaTablet() ? CIFRA_LINHAS_TABLET : CIFRA_LINHAS;
+}
+
 function splitConteudo(texto){
+  const porCaixa = linhasPorCaixa();
   const linhas = (texto || '').split('\n');
   const partes = [];
   for(let i = 0; i < CIFRA_CAIXAS; i++){
-    const inicio = i * CIFRA_LINHAS;
+    const inicio = i * porCaixa;
     if(inicio >= linhas.length) break;
     // a última caixa leva todo o resto
-    const fim = (i === CIFRA_CAIXAS - 1) ? linhas.length : inicio + CIFRA_LINHAS;
+    const fim = (i === CIFRA_CAIXAS - 1) ? linhas.length : inicio + porCaixa;
     partes.push(linhas.slice(inicio, fim).join('\n'));
     if(fim >= linhas.length) break;
   }
@@ -399,6 +411,7 @@ function render(){
       <button class="track-link ${d.link ? 'has-link' : ''}" title="Acompanhamento" onclick="event.stopPropagation(); ${d.link ? `window.open('${d.link}','_blank')` : ''}">⛓</button>
       ${d.linkKaraoke ? `<a class="track-karaoke" href="${d.linkKaraoke}" target="_blank" title="Abrir karaoke" onclick="event.stopPropagation()">🎤</a>` : ''}
       <button class="track-notepad" title="Conteúdo" onclick="event.stopPropagation(); openConteudo(${realIndex})"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></button>
+      <button class="track-repos" title="Adicionar a repertórios" onclick="event.stopPropagation(); abrirAddRepos(MUSICA[${realIndex}])">📚</button>
       <button class="track-edit" title="Editar" onclick="event.stopPropagation(); openEdit(MUSICA[${realIndex}])">✎</button>
       <button class="track-remove" title="Remover" onclick="event.stopPropagation(); removeSong(${realIndex})">×</button>
     </div>`;
@@ -514,7 +527,7 @@ document.getElementById('btnPrint').addEventListener('click', () => {
   if(filters.state.repertorio) params.set('repertorio', filters.state.repertorio);
   if(filters.state.search) params.set('q', filters.state.search);
   const qs = params.toString();
-  window.open('imprimir.html', '_blank');
+  window.open('imprimir.html' + (qs ? '?' + qs : ''), '_blank');
 });
 
 // ---------- buscar cifras para as músicas sem conteúdo ----------
@@ -813,6 +826,139 @@ async function addSongToRepo(repoId, songId){
   render();
   renderRepoSongPickerFiltered();
 }
+
+// ---------- adicionar a música em VÁRIOS repertórios ----------
+let addReposSong = null;
+const SORT_ADD_REPOS_KEY = 'add_repos_sort';
+let addReposSort = getSortPref(SORT_ADD_REPOS_KEY, 'crescente');
+
+function escHtmlRepos(s){
+  return String(s == null ? '' : s)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+// Extrai uma data do nome do repertório (ex.: "ensaio 12-09-26", "07-11-26",
+// "reuniao de palestra 10-26", "Ensaio 06-09"). Sem data => null (vai p/ o fim).
+function dataDoNomeRepertorio(nome){
+  const m = String(nome || '').match(/(\d{1,2})[-\/](\d{1,2})(?:[-\/](\d{2,4}))?/);
+  if(!m) return null;
+  const a = parseInt(m[1], 10), b = parseInt(m[2], 10);
+  let ano = m[3] ? parseInt(m[3], 10) : null;
+  if(ano !== null){
+    if(ano < 100) ano += 2000;
+    if(a <= 31 && b <= 12) return new Date(ano, b - 1, a).getTime();   // dia-mês-ano
+    if(b <= 31 && a <= 12) return new Date(ano, a - 1, b).getTime();   // mês-dia-ano
+    return null;
+  }
+  if(a <= 31 && b <= 12) return new Date(new Date().getFullYear(), b - 1, a).getTime(); // dia-mês
+  if(a <= 12) return new Date(2000 + b, a - 1, 1).getTime();                              // mês-ano
+  return null;
+}
+
+function ordenarRepsParaPick(lista, modo){
+  const arr = [...lista];
+  if(modo === 'crescente') arr.sort((x, y) => x.id - y.id);
+  else if(modo === 'decrescente') arr.sort((x, y) => y.id - x.id);
+  else if(modo === 'alfabeto') arr.sort((x, y) => (x.nome || '').localeCompare(y.nome || '', 'pt-BR'));
+  else if(modo === 'data'){
+    arr.sort((x, y) => {
+      const dx = dataDoNomeRepertorio(x.nome), dy = dataDoNomeRepertorio(y.nome);
+      if(dx != null && dy != null) return dx - dy;
+      if(dx != null) return -1;   // com data fica na frente
+      if(dy != null) return 1;
+      return x.id - y.id;         // sem data: ordem de criação, no fim
+    });
+  }
+  return arr;
+}
+
+function abrirAddRepos(song){
+  if(!song) return;
+  addReposSong = song;
+  document.getElementById('addReposMusica').textContent =
+    song.musica + (song.interprete ? ' — ' + song.interprete : '');
+  document.getElementById('addReposSort').value = addReposSort;
+  renderAddReposList();
+  document.getElementById('addReposOverlay').classList.add('open');
+}
+
+function fecharAddRepos(){
+  document.getElementById('addReposOverlay').classList.remove('open');
+  addReposSong = null;
+}
+
+function renderAddReposList(){
+  const list = document.getElementById('addReposList');
+  if(!addReposSong){ list.innerHTML = ''; return; }
+  const atuais = new Set(REPERTORIOS.filter(r => (r.musicas || []).includes(addReposSong.id)).map(r => r.id));
+  const ordenados = ordenarRepsParaPick(REPERTORIOS, addReposSort);
+  if(!ordenados.length){
+    list.innerHTML = '<div class="empty-state" style="padding:16px;">Nenhum repertório criado ainda.</div>';
+    atualizarAddReposCount();
+    return;
+  }
+  list.innerHTML = ordenados.map(r => `
+    <label class="add-repos-item">
+      <input type="checkbox" data-repo="${r.id}" ${atuais.has(r.id) ? 'checked' : ''}>
+      <span class="add-repos-nome">${escHtmlRepos(r.nome)}</span>
+      <span class="add-repos-qtd">${(r.musicas || []).length} música(s)</span>
+    </label>`).join('');
+  atualizarAddReposCount();
+}
+
+function atualizarAddReposCount(){
+  const n = document.querySelectorAll('#addReposList input[type=checkbox]:checked').length;
+  document.getElementById('addReposCount').textContent = n + ' selecionado(s)';
+}
+
+async function salvarAddRepos(){
+  if(!addReposSong) return;
+  const song = addReposSong;
+  let add = 0, rem = 0;
+  document.querySelectorAll('#addReposList input[type=checkbox]').forEach(cb => {
+    const repo = REPERTORIOS.find(r => r.id === parseInt(cb.dataset.repo, 10));
+    if(!repo) return;
+    const tem = (repo.musicas || []).includes(song.id);
+    if(cb.checked && !tem){ repo.musicas.push(song.id); add++; }
+    else if(!cb.checked && tem){ repo.musicas = repo.musicas.filter(x => x !== song.id); rem++; }
+  });
+  fecharAddRepos();
+  if(add || rem){
+    await saveToFile(true);
+    rebuildFilters();
+    renderRepoList();
+    render();
+    if(typeof activeRepoId !== 'undefined' && activeRepoId != null){
+      const r = REPERTORIOS.find(x => x.id === activeRepoId);
+      if(r) renderRepoDetailSongs(r);
+    }
+    const msg = document.getElementById('addMsg');
+    if(msg){
+      msg.textContent = (add && rem)
+        ? `"${song.musica}": ${add} repertório(s) incluído(s) e ${rem} removido(s).`
+        : add
+          ? `"${song.musica}" adicionada a ${add} repertório(s).`
+          : `"${song.musica}" removida de ${rem} repertório(s).`;
+      msg.classList.add('show');
+      setTimeout(() => msg.classList.remove('show'), 3200);
+    }
+  }
+}
+
+document.getElementById('addReposClose').addEventListener('click', fecharAddRepos);
+document.getElementById('addReposCancel').addEventListener('click', fecharAddRepos);
+document.getElementById('addReposSave').addEventListener('click', salvarAddRepos);
+document.getElementById('addReposSort').addEventListener('change', (e) => {
+  addReposSort = e.target.value;
+  setSortPref(SORT_ADD_REPOS_KEY, addReposSort);
+  renderAddReposList();
+});
+document.getElementById('addReposList').addEventListener('change', atualizarAddReposCount);
+
+// botão "Adicionar a repertórios" dentro do modal de Conteúdo (a cifra)
+document.getElementById('conteudoAddRepos').addEventListener('click', () => {
+  if(conteudoSong) abrirAddRepos(conteudoSong);
+});
 
 function showToast(msg){
   let t = document.createElement('div');

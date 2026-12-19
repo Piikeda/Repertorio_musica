@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=19">
+<link rel="stylesheet" href="style.css?v=22">
 <script>
   try{ var t = localStorage.getItem('theme'); if(t) document.documentElement.dataset.theme = t; }catch(e){}
 </script>
@@ -271,6 +271,7 @@
         <label id="cConteudo3Label" hidden>Conteúdo — resto<textarea id="cConteudo3"></textarea></label>
       </div>
       <div class="edit-actions">
+        <button type="button" class="edit-cancel edit-actions-start" id="conteudoAddRepos">Adicionar a repertórios</button>
         <button type="button" class="edit-cancel" id="conteudoCancel">Cancelar</button>
         <button type="submit" class="edit-save">Salvar</button>
       </div>
@@ -375,6 +376,33 @@
   </div>
 </div>
 
+<div class="edit-overlay" id="addReposOverlay">
+  <div class="edit-modal" style="max-width:560px;">
+    <div class="edit-header">
+      <h2>Adicionar a repertórios</h2>
+      <button class="edit-close" id="addReposClose">×</button>
+    </div>
+    <div class="add-repos-musica" id="addReposMusica"></div>
+    <div class="add-repos-sort">
+      <span class="filter-label">Ordenar por</span>
+      <div class="select-wrap">
+        <select id="addReposSort">
+          <option value="crescente">Ordem de criação (crescente)</option>
+          <option value="decrescente">Ordem de criação (decrescente)</option>
+          <option value="alfabeto">Alfabético (A→Z)</option>
+          <option value="data">Data</option>
+        </select>
+      </div>
+      <span class="add-repos-count" id="addReposCount"></span>
+    </div>
+    <div class="repo-picker-list" id="addReposList"></div>
+    <div class="add-repos-actions">
+      <button type="button" class="edit-cancel" id="addReposCancel">Cancelar</button>
+      <button type="button" class="edit-save" id="addReposSave">Salvar</button>
+    </div>
+  </div>
+</div>
+
 <div class="edit-overlay" id="importOverlay">
   <div class="edit-modal">
     <div class="edit-header">
@@ -411,8 +439,8 @@
     });
   })();
 </script>
-<script src="filters.js?v=5"></script>
+<script src="filters.js?v=6"></script>
 <script src="cifras.js?v=1"></script>
-<script src="app.js?v=10"></script>
+<script src="app.js?v=14"></script>
 </body>
 </html>

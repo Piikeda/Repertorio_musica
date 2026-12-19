@@ -671,6 +671,78 @@
     transition:color .15s;
   }
   .track-notepad:hover{ color:var(--gold); }
+
+  /* botão "Adicionar a repertórios" na linha da música */
+  .track-repos{
+    background:none;
+    border:none;
+    color:var(--ink-soft);
+    cursor:pointer;
+    font-size:15px;
+    line-height:1;
+    padding:0;
+    justify-self:end;
+    transition:color .15s;
+  }
+  .track-repos:hover{ color:var(--gold); }
+
+  /* seletor: adicionar a música em vários repertórios */
+  .edit-actions-start{ margin-right:auto; }
+  #addReposOverlay .edit-modal{
+    min-height:auto;
+    max-height:88vh;
+    display:flex;
+    flex-direction:column;
+  }
+  .add-repos-musica{
+    font-family:var(--font-mono);
+    font-size:12px;
+    color:var(--ink-soft);
+    padding:14px 26px 0;
+  }
+  .add-repos-sort{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    flex-wrap:wrap;
+    padding:14px 26px 12px;
+    border-bottom:1px solid var(--line-soft);
+  }
+  .add-repos-count{
+    margin-left:auto;
+    font-family:var(--font-mono);
+    font-size:11px;
+    color:var(--ink-soft);
+  }
+  #addReposOverlay .repo-picker-list{ padding-top:14px; }
+  .add-repos-item{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:9px 12px;
+    border:1px solid var(--line-soft);
+    border-radius:10px;
+    cursor:pointer;
+    transition:border-color .15s, background .15s;
+  }
+  .add-repos-item + .add-repos-item{ margin-top:6px; }
+  .add-repos-item:hover{ border-color:var(--gold); background:var(--paper-soft); }
+  .add-repos-item input{ accent-color:var(--gold); width:16px; height:16px; cursor:pointer; }
+  .add-repos-nome{ font-size:14px; font-weight:500; }
+  .add-repos-qtd{
+    margin-left:auto;
+    font-family:var(--font-mono);
+    font-size:11px;
+    color:var(--ink-soft);
+    white-space:nowrap;
+  }
+  .add-repos-actions{
+    display:flex;
+    gap:10px;
+    justify-content:flex-end;
+    padding:14px 26px 22px;
+    border-top:1px solid var(--line-soft);
+  }
   .track-link{
     background:none;
     border:none;
@@ -841,7 +913,7 @@
   }
   .track{
     display:grid;
-    grid-template-columns:36px minmax(0, 1fr) auto auto auto auto auto auto auto auto 18px;
+    grid-template-columns:36px minmax(0, 1fr) auto auto auto auto auto auto auto auto auto 18px;
     align-items:center;
     gap:12px;
     padding:14px 20px;
@@ -1141,10 +1213,10 @@
     line-height:1.6;
     resize:none;
   }
-  /* as caixas ficam lado a lado, cada uma com 35 linhas de altura */
+  /* as caixas ficam lado a lado, cada uma com 30 linhas de altura */
   #conteudoOverlay .conteudo-campos{
     flex:1 1 auto;
-    height:772px;        /* 35 linhas (13px × 1.6) + borda/padding + rótulo */
+    height:668px;        /* 30 linhas (13px × 1.6) + borda/padding + rótulo */
     min-height:0;
     display:flex;
     flex-direction:row;
@@ -1163,6 +1235,12 @@
     #conteudoOverlay .conteudo-campos{
       flex-direction:column;
       height:auto;
+    }
+  }
+  /* tablet / iPad: 10 linhas a menos por caixa (20) */
+  @media (min-width:641px) and (max-width:1280px){
+    #conteudoOverlay .conteudo-campos{
+      height:460px;   /* 20 linhas (13px × 1.6) + borda/padding + rótulo */
     }
   }
 

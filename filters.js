@@ -302,7 +302,22 @@ class SongFilters {
   }
 
   getFiltered(){
-    return this.data.filter(d => this.matches(d)).sort((a,b)=>a.musica.localeCompare(b.musica,'pt-BR'));
+    const filtered = this.data.filter(d => this.matches(d));
+    // Com repertório selecionado, a lista segue a ordem do repertório (a mesma
+    // do detalhe, "Ordem do repertório"); sem repertório, ordem alfabética.
+    if(this.state.repertorio){
+      const repo = this.repertorios.find(r => r.id === parseInt(this.state.repertorio, 10));
+      if(repo){
+        const pos = new Map();
+        repo.musicas.forEach((id, i) => { if(!pos.has(id)) pos.set(id, i); });
+        return filtered.sort((a, b) => {
+          const ia = pos.has(a.id) ? pos.get(a.id) : Number.MAX_SAFE_INTEGER;
+          const ib = pos.has(b.id) ? pos.get(b.id) : Number.MAX_SAFE_INTEGER;
+          return ia - ib || (a.musica || '').localeCompare(b.musica || '', 'pt-BR');
+        });
+      }
+    }
+    return filtered.sort((a,b)=>a.musica.localeCompare(b.musica,'pt-BR'));
   }
 
   setClear(key){
